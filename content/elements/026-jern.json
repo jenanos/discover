@@ -1,0 +1,119 @@
+{
+  "id": "26",
+  "number": 26,
+  "status": "published",
+  "accent": "#d79a78",
+  "background": "#0c0908",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Overgangsmetall",
+      "sources": [
+        "snl-jern"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Fast stoff",
+      "sources": [
+        "rsc-26"
+      ]
+    },
+    {
+      "label": "Atommasse",
+      "value": "55,845 u",
+      "sources": [
+        "ciaaw"
+      ]
+    },
+    {
+      "label": "Tetthet",
+      "value": "7,87 g/cm³",
+      "sources": [
+        "rsc-26"
+      ]
+    },
+    {
+      "label": "Smeltepunkt",
+      "value": "1538 °C",
+      "sources": [
+        "rsc-26"
+      ]
+    }
+  ],
+  "image": {
+    "file": "026-jern.webp",
+    "caption": "Skive av jernmeteoritten Gibeon fra Namibia. Den er av jern med litt nikkel.",
+    "credit": "gibeon"
+  },
+  "facts": [
+    {
+      "id": "jern-1",
+      "title": "Et mønster fra verdensrommet",
+      "text": "Mønsteret i meteoritten oppsto inne i en asteroide. Der kjølnet jern og nikkel bare noen få grader på en million år. Da fikk krystallene tid til å vokse seg store nok til å sees med øyet.",
+      "sources": [
+        "snl-widmanstatten"
+      ]
+    },
+    {
+      "id": "jern-2",
+      "title": "Jernet i blodet ditt",
+      "text": "Kroppen til et menneske inneholder rundt fire gram jern, omtrent som en liten spiker. Mye av det sitter i de røde blodcellene. Der fester oksygenet seg og blir fraktet fra lungene til resten av kroppen.",
+      "sources": [
+        "rsc-26",
+        "snl-jern"
+      ]
+    },
+    {
+      "id": "jern-3",
+      "title": "Hvorfor er Mars rød?",
+      "text": "Støvet på Mars inneholder jern som har rustet. Vinden virvler det opp i den tynne lufta, og derfor ser hele planeten rødlig ut. Det er altså nesten samme farge som på en gammel spade.",
+      "sources": [
+        "nasa-mars"
+      ]
+    },
+    {
+      "id": "jern-4",
+      "title": "Jern fra himmelen",
+      "text": "Lenge før folk kunne smelte jernmalm, fant de jern i meteoritter. I Egypt er det funnet gjenstander fra rundt 3500 før vår tid. Nikkelet i dem viser at jernet kom fra verdensrommet.",
+      "sources": [
+        "rsc-26"
+      ]
+    },
+    {
+      "id": "jern-5",
+      "title": "Hva skjer når sykkelen ruster?",
+      "text": "Rust dannes når jern møter både oksygen og vann. Den er porøs og beskytter ikke metallet under, så prosessen fortsetter innover. Maling og olje hjelper fordi de holder vannet ute.",
+      "sources": [
+        "snl-rust",
+        "snl-jern"
+      ]
+    },
+    {
+      "id": "jern-6",
+      "title": "Det norske jernet kom fra myra",
+      "text": "Vikingene trengte ikke gruver for å skaffe jern. De samlet myrmalm, som felles ut på bunnen av myrer og tjern. Så ble malmen smeltet i små ovner som ble fyrt med trekull.",
+      "sources": [
+        "snl-myrmalm"
+      ]
+    },
+    {
+      "id": "jern-7",
+      "title": "En liten klype karbon",
+      "text": "Rent jern er ganske mykt. Blander man inn litt karbon, aldri mer enn omtrent to prosent, får man stål. Tilsetter man også nok krom, blir stålet rustfritt og passer godt i skuffen med bestikk.",
+      "sources": [
+        "snl-stal",
+        "rsc-26"
+      ]
+    },
+    {
+      "id": "jern-8",
+      "title": "Jordas indre er av jern",
+      "text": "Langt under føttene våre ligger en kjerne som mest består av jern. Den ytterste delen er flytende. Innerst er trykket så enormt at jernet er fast, selv om det er glohett.",
+      "sources": [
+        "snl-jern",
+        "rsc-26"
+      ]
+    }
+  ]
+}

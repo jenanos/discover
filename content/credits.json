@@ -1,0 +1,99 @@
+{
+  "sun-sdo": {
+    "subject": "Sola, 31. august 2012",
+    "title": "Magnificent CME Erupts on the Sun - August 31",
+    "creator": "NASA/GSFC/SDO",
+    "display": "Foto: NASA/GSFC/SDO",
+    "license": "Offentlig eie (NASA)",
+    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "sourceUrl": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001661",
+    "changes": "Skalert, rund utfasing mot mørk bakgrunn, justert lys."
+  },
+  "aurora-iss": {
+    "subject": "Nordlys over St. Lawrence-bukta, 4. januar 2025",
+    "title": "A red and green aurora borealis above Canada's Gulf of St. Lawrence (iss072e451060)",
+    "creator": "NASA",
+    "display": "Foto: NASA",
+    "license": "Offentlig eie (NASA)",
+    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "sourceUrl": "https://images.nasa.gov/details/iss072e451060",
+    "changes": "Beskåret, tonet ut til høyre og nederst, justert lys."
+  },
+  "eget-ballong": {
+    "subject": "Heliumballong",
+    "title": "Ballong (egen illustrasjon)",
+    "creator": "Discover-prosjektet",
+    "display": "Egen illustrasjon",
+    "license": "Eget verk, laget i Blender med tools/images/scene.py",
+    "changes": "Egenprodusert 3D-rendering."
+  },
+  "eget-folie": {
+    "subject": "Sammenkrøllet aluminiumsfolie",
+    "title": "Folieball (egen illustrasjon)",
+    "creator": "Discover-prosjektet",
+    "display": "Egen illustrasjon",
+    "license": "Eget verk, laget i Blender med tools/images/scene.py",
+    "changes": "Egenprodusert 3D-rendering."
+  },
+  "grafitt-diamant": {
+    "subject": "Grafitt fra Sri Lanka og oktaedrisk diamant fra Mir-gruva",
+    "title": "Graphite (Sri Lanka) 1 / Octahedral diamond (Mir Kimberlite; Mirnyy, Siberia, Russia) 3",
+    "creator": "James St. John",
+    "display": "Foto: James St. John, CC BY 2.0",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://www.flickr.com/photos/jsjgeology/17982122872/",
+    "sourceUrl2": "https://www.flickr.com/photos/jsjgeology/39043710601/",
+    "changes": "To bilder frilagt og satt sammen på ny bakgrunn, justert lys og farge."
+  },
+  "silisium-stav": {
+    "subject": "Stav av polykrystallinsk silisium",
+    "title": "Polycrystalline silicon rod",
+    "creator": "Warut Roonguthai",
+    "display": "Foto: Warut Roonguthai, CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Polycrystalline_silicon_rod.jpg",
+    "changes": "Frilagt på ny bakgrunn, justert lys og farge. Den bearbeidede versjonen deles under samme lisens."
+  },
+  "gibeon": {
+    "subject": "Etset skive av jernmeteoritten Gibeon",
+    "title": "Octahedrite (Gibeon Meteorite) 21",
+    "creator": "James St. John",
+    "display": "Foto: James St. John, CC BY 2.0",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Octahedrite_(Gibeon_Meteorite)_21.jpg",
+    "changes": "Frilagt på ny bakgrunn, justert lys og farge."
+  },
+  "kobber-digon3": {
+    "subject": "Gedigent kobber",
+    "title": "Native Copper Macro Digon3",
+    "creator": "Jonathan Zander (Digon3)",
+    "display": "Foto: Jonathan Zander (Digon3), CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Native_Copper_Macro_Digon3.jpg",
+    "changes": "Frilagt på ny bakgrunn, justert lys og farge. Den bearbeidede versjonen deles under samme lisens."
+  },
+  "solv-kongsberg": {
+    "subject": "Gedigent sølv fra Kongsberg",
+    "title": "Silver (Kongsberg, Norway) 1",
+    "creator": "James St. John",
+    "display": "Foto: James St. John, CC BY 2.0",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Silver_(Kongsberg,_Norway)_1_(17090660918).jpg",
+    "changes": "Frilagt på ny bakgrunn, justert lys og farge."
+  },
+  "gull-australia": {
+    "subject": "Gullklump fra Australia",
+    "title": "Gold nugget (Australia) 4",
+    "creator": "James St. John",
+    "display": "Foto: James St. John, CC BY 2.0",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gold_nugget_(Australia)_4_(16848647509).jpg",
+    "changes": "Frilagt på ny bakgrunn, justert lys og farge."
+  }
+}

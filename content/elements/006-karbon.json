@@ -1,0 +1,118 @@
+{
+  "id": "6",
+  "number": 6,
+  "status": "published",
+  "accent": "#a9b8cf",
+  "background": "#090a0c",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Ikke-metall",
+      "sources": [
+        "snl-karbon"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Fast stoff",
+      "sources": [
+        "rsc-6"
+      ]
+    },
+    {
+      "label": "Atommasse",
+      "value": "12,011 u",
+      "sources": [
+        "ciaaw"
+      ]
+    },
+    {
+      "label": "Tetthet, grafitt",
+      "value": "2,2 g/cm³",
+      "sources": [
+        "rsc-6"
+      ]
+    },
+    {
+      "label": "Tetthet, diamant",
+      "value": "3,5 g/cm³",
+      "sources": [
+        "rsc-6"
+      ]
+    }
+  ],
+  "image": {
+    "file": "006-karbon.webp",
+    "caption": "Grafitt fra Sri Lanka og en liten rådiamant. Begge er karbon. Ikke i samme målestokk.",
+    "credit": "grafitt-diamant"
+  },
+  "facts": [
+    {
+      "id": "karbon-1",
+      "title": "Samme atomer, to helt ulike steiner",
+      "text": "Den svarte grafitten og den klare diamanten består begge av karbon. Forskjellen er hvordan atomene sitter sammen. I grafitt ligger de i lag, i diamant er alle låst fast i hverandre.",
+      "sources": [
+        "snl-diamant",
+        "rsc-6"
+      ]
+    },
+    {
+      "id": "karbon-2",
+      "title": "Det er ikke bly i blyanten",
+      "text": "Blyantstiften er laget av grafitt og leire. Når du skriver, gnis tynne flak av grafitten av og blir liggende på papiret. Mer leire gir en hardere blyant og en lysere strek.",
+      "sources": [
+        "snl-blyant"
+      ]
+    },
+    {
+      "id": "karbon-3",
+      "title": "Hvor mye karbon er du laget av?",
+      "text": "Omtrent 17 prosent av kroppen er karbon. Veier du 30 kilo, bærer du altså på rundt fem kilo. Det sitter i muskler, fett og arvestoff, og alt har kommet inn gjennom maten.",
+      "sources": [
+        "snl-karbon"
+      ]
+    },
+    {
+      "id": "karbon-4",
+      "title": "En klokke inni gamle ting",
+      "text": "Alt som lever, tar opp litt radioaktivt karbon-14. Etter døden halveres mengden på 5730 år. Derfor kan arkeologer måle hvor gammelt et trestykke eller et bein er, opptil rundt 50 000 år.",
+      "sources": [
+        "snl-c14"
+      ]
+    },
+    {
+      "id": "karbon-5",
+      "title": "Et filter fullt av hull",
+      "text": "I mange kjøkkenvifter sitter det aktivt kull. Kullet er fullt av bittesmå porer, og der fester matos og andre luktstoffer seg. Det samme trikset brukes i gassmasker.",
+      "sources": [
+        "rsc-6"
+      ]
+    },
+    {
+      "id": "karbon-6",
+      "title": "Lette ski og sterke fly",
+      "text": "Karbonfiber er tynne tråder av nesten rent karbon. Støpt inn i plast blir de både sterke og svært lette. Derfor finner du dem i ski, tennisracketer, fly og raketter.",
+      "sources": [
+        "rsc-6",
+        "snl-karbonfiber"
+      ]
+    },
+    {
+      "id": "karbon-7",
+      "title": "Diamanter kommer med heis",
+      "text": "Naturlige diamanter dannes 150–200 kilometer nede i jorda, der trykket er enormt. Vulkanutbrudd fraktet dem opp mot overflaten i smale rør av bergarten kimberlitt.",
+      "sources": [
+        "snl-diamant"
+      ]
+    },
+    {
+      "id": "karbon-8",
+      "title": "Laget i en stjerne",
+      "text": "Karbonet i brødskiva di er eldre enn jorda. Det ble laget i stjerner som smeltet sammen lettere atomer. Da stjernene døde, ble karbonet spredt ut i rommet og ble en del av nye planeter.",
+      "sources": [
+        "rsc-6",
+        "snl-karbon"
+      ]
+    }
+  ]
+}

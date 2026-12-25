@@ -1,0 +1,123 @@
+{
+  "id": "29",
+  "number": 29,
+  "status": "published",
+  "accent": "#e39670",
+  "background": "#0d0806",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Overgangsmetall",
+      "sources": [
+        "snl-kobber"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Fast stoff",
+      "sources": [
+        "rsc-29"
+      ]
+    },
+    {
+      "label": "Atommasse",
+      "value": "63,546 u",
+      "sources": [
+        "ciaaw"
+      ]
+    },
+    {
+      "label": "Tetthet",
+      "value": "8,96 g/cm³",
+      "sources": [
+        "rsc-29"
+      ]
+    },
+    {
+      "label": "Smeltepunkt",
+      "value": "1085 °C",
+      "sources": [
+        "rsc-29"
+      ]
+    }
+  ],
+  "image": {
+    "file": "029-kobber.webp",
+    "caption": "Gedigent kobber, altså metall slik det kan finnes i naturen.",
+    "credit": "kobber-digon3"
+  },
+  "facts": [
+    {
+      "id": "kobber-1",
+      "title": "Hva skjuler seg i veggen?",
+      "text": "Bak stikkontakten går det ledninger av kobber. Metallet leder strøm svært godt, og det er så mykt at det kan trekkes ut til lange, tynne tråder uten å ryke.",
+      "sources": [
+        "rsc-29",
+        "snl-kobber"
+      ]
+    },
+    {
+      "id": "kobber-2",
+      "title": "Hvorfor er Frihetsgudinnen grønn?",
+      "text": "Statuen er kledd med rundt 80 tonn kobber, bare et par millimeter tykt. I fuktig luft får kobber et grønt belegg som kalles irr. Da den var ny, var den brun som en blank mynt.",
+      "sources": [
+        "nps-frihetsgudinnen",
+        "snl-patina",
+        "snl-kobber"
+      ],
+      "note": "176 000 pund = 79,8 tonn; 3/32 tomme = 2,4 mm."
+    },
+    {
+      "id": "kobber-3",
+      "title": "Byen som kobberet bygde",
+      "text": "I 1644 startet gruvedriften på Røros, og den varte i 333 år. Verket laget mer enn 100 000 tonn kobber. De gamle trehusene og slagghaugene er i dag på UNESCOs verdensarvliste.",
+      "sources": [
+        "snl-roros"
+      ]
+    },
+    {
+      "id": "kobber-4",
+      "title": "Blått blod finnes",
+      "text": "Blekkspruter, krepser og snegler frakter ikke oksygen med jern slik vi gjør. De bruker et stoff med kobber i, hemocyanin. Når det tar opp oksygen, blir blodet blått.",
+      "sources": [
+        "snl-hemocyaniner",
+        "ebi-hemocyanin"
+      ]
+    },
+    {
+      "id": "kobber-5",
+      "title": "En liten blanding med stor virkning",
+      "text": "Rent kobber er for mykt til et godt sverd. Men med litt tinn i smelten blir det til bronse, som er mye hardere. Oppdagelsen var så viktig at en hel tidsalder har fått navn etter den.",
+      "sources": [
+        "rsc-29",
+        "snl-bronse"
+      ]
+    },
+    {
+      "id": "kobber-6",
+      "title": "Musikken trenger kobber",
+      "text": "Trompeter og tromboner er ofte laget av messing, en blanding av kobber og sink. Den er sterk, men lar seg likevel forme til lange rør og store klokker. Det er kobberet som gir den varme fargen.",
+      "sources": [
+        "snl-messing"
+      ]
+    },
+    {
+      "id": "kobber-7",
+      "title": "Landet med mest kobber",
+      "text": "Nesten en fjerdedel av alt kobber fra verdens gruver kommer fra Chile. I 2025 var det omtrent 5,3 millioner tonn. Mye av det blir til kabler, motorer og elektronikk.",
+      "sources": [
+        "usgs-copper",
+        "rsc-29"
+      ],
+      "note": "USGS-anslag for 2025: 5,3 av 23 millioner tonn."
+    },
+    {
+      "id": "kobber-8",
+      "title": "Metallet du trenger til frokost",
+      "text": "Kroppen trenger litt kobber hver dag, bare litt over ett milligram. Det hjelper cellene med å få energi ut av maten. For mye er derimot giftig, så her er det lite som skal til.",
+      "sources": [
+        "rsc-29"
+      ]
+    }
+  ]
+}

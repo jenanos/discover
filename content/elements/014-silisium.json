@@ -1,0 +1,119 @@
+{
+  "id": "14",
+  "number": 14,
+  "status": "published",
+  "accent": "#8fb4dc",
+  "background": "#080b0f",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Halvmetall",
+      "sources": [
+        "snl-silisium"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Fast stoff",
+      "sources": [
+        "rsc-14"
+      ]
+    },
+    {
+      "label": "Atommasse",
+      "value": "28,085 u",
+      "sources": [
+        "ciaaw"
+      ]
+    },
+    {
+      "label": "Tetthet",
+      "value": "2,33 g/cm³",
+      "sources": [
+        "rsc-14"
+      ]
+    },
+    {
+      "label": "Smeltepunkt",
+      "value": "1414 °C",
+      "sources": [
+        "rsc-14"
+      ]
+    }
+  ],
+  "image": {
+    "file": "014-silisium.webp",
+    "caption": "Stav av rent, polykrystallinsk silisium.",
+    "credit": "silisium-stav"
+  },
+  "facts": [
+    {
+      "id": "silisium-1",
+      "title": "Hva er mobilen laget av?",
+      "text": "Inni telefonen sitter databrikker av svært rent silisium. Fabrikkene setter inn ørsmå mengder av andre stoffer, som bor og fosfor. Slik kan de styre akkurat hvor strømmen skal gå.",
+      "sources": [
+        "rsc-14"
+      ]
+    },
+    {
+      "id": "silisium-2",
+      "title": "En strand full av silisium",
+      "text": "Vanlig sand er ofte kvarts, som er silisium og oksygen. Det samme stoffet finnes i flint, bergkrystall og lilla ametyst. Silisium for seg selv ligger derimot aldri og venter i naturen.",
+      "sources": [
+        "rsc-14"
+      ]
+    },
+    {
+      "id": "silisium-3",
+      "title": "Hvordan blir sand til vindu?",
+      "text": "Vindusglass lages hovedsakelig av kvartssand, soda og kalkstein. Blandingen varmes til den smelter, og når den kjøles ned, blir den gjennomsiktig. Neste gang du ser ut, ser du altså gjennom gammel sand.",
+      "sources": [
+        "snl-glass",
+        "rsc-14"
+      ]
+    },
+    {
+      "id": "silisium-4",
+      "title": "Silisium eller silikon?",
+      "text": "De to blandes ofte sammen. Silisium er et hardt og blankt grunnstoff. Silikon er et mykt materiale laget av silisium, oksygen og karbonholdige grupper. Du finner det i bakeformer og i fugene på badet.",
+      "sources": [
+        "rsc-14",
+        "snl-silisium"
+      ]
+    },
+    {
+      "id": "silisium-5",
+      "title": "Strøm rett fra lyset",
+      "text": "De fleste solceller er laget av krystallinsk silisium. Når lys treffer cellen, løsner elektroner og begynner å bevege seg. Da får vi strøm, helt uten bevegelige deler.",
+      "sources": [
+        "snl-solceller"
+      ]
+    },
+    {
+      "id": "silisium-6",
+      "title": "Hvorfor brenner brenneslen?",
+      "text": "Brennhårene på neslen er stivet av med blant annet kisel, som er silisium og oksygen. Når du tar borti, knekker den lille kulen på tuppen. Resten virker som en sprøyte.",
+      "sources": [
+        "snl-brennhar"
+      ]
+    },
+    {
+      "id": "silisium-7",
+      "title": "Et av menneskets første verktøy",
+      "text": "Lenge før metallene brukte mennesker flint til kniver og skrapere. Flint er en form for silisiumdioksid. Når den slås i stykker, kan kantene bli svært skarpe.",
+      "sources": [
+        "rsc-14"
+      ]
+    },
+    {
+      "id": "silisium-8",
+      "title": "Norge smelter kvarts",
+      "text": "I store ovner fjerner karbon oksygenet fra kvarts, og igjen blir silisium. I 2025 laget Norge omtrent 130 000 tonn silisiummetall. Slikt silisium brukes blant annet i aluminium og silikon.",
+      "sources": [
+        "usgs-silicon",
+        "rsc-14"
+      ],
+      "note": "USGS-anslag for 2025, silisiummetall utenom ferrosilisium."
+    }
+  ]
+}

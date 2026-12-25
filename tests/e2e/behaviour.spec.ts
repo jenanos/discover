@@ -1,0 +1,123 @@
+import { expect, test } from '@playwright/test';
+import { expectItem, item, open, title, watch } from './helpers';
+
+for (const path of ['', 'elements/', 'elements/?id=79&motion=off']) {
+  test(`«${path || '/'}» laster alt fra prosjektstien`, async ({ page }) => {
+    const problems = watch(page);
+    const urls: string[] = [];
+    page.on('request', (r) => urls.push(r.url()));
+    await open(page, path);
+    await expect(page.locator('.scene img')).toHaveCount(1);
+    expect(await page.locator('.scene img').evaluate((i: HTMLImageElement) => i.naturalWidth)).toBe(1920);
+    await expectItem(page, path.includes('79') ? '79' : '1');
+    await page.reload();
+    await page.waitForSelector('.is-ready .scene img');
+    expect(problems).toEqual([]);
+    expect(urls.filter((u) => !u.startsWith('http://localhost:4173/discover/') && !u.startsWith('data:'))).toEqual([]);
+    expect(urls.filter((u) => u.endsWith('.webp')).every((u) => u.includes(path.includes('79') ? '079-gull' : '001-hydrogen'))).toBe(true);
+  });
+}
+
+test('første åpning er godt under 1 MB', async ({ page }) => {
+  const sizes: Promise<number>[] = [];
+  page.on('requestfinished', (r) => { if (!r.url().startsWith('data:')) sizes.push(r.sizes().then((s) => s.responseBodySize)); });
+  await open(page, 'elements/?id=79');
+  await expect(page.locator('.scene img')).toHaveCount(1);
+  await page.waitForLoadState('networkidle');
+  const bytes = (await Promise.all(sizes)).reduce((a, b) => a + b, 0);
+  expect(sizes.length).toBe(8); // side, skript, stil, data, bilde og tre fontfiler
+  expect(bytes).toBeGreaterThan(50_000);
+  expect(bytes).toBeLessThan(400_000);
+});
+
+test('bytter oppslag ved midnatt og etter dvale', async ({ page }) => {
+  await open(page, 'elements/', '2027-01-01T23:59:20+01:00');
+  await expectItem(page, '1');
+  await page.clock.runFor(41_000);
+  await expectItem(page, '2');
+  await page.clock.runFor(2_000);
+  await expect(page.locator('#name')).toHaveText('Helium');
+  await expect(page.locator('.scene')).toHaveCount(1);
+  // Siden sover i tre døgn og blir så synlig igjen.
+  await page.clock.pauseAt(new Date('2027-01-05T07:00:00+01:00'));
+  await page.evaluate(() => document.dispatchEvent(new Event('visibilitychange')));
+  await expectItem(page, '13');
+  await page.clock.runFor(2_000);
+  await expect(page.locator('#name')).toHaveText('Aluminium');
+  await expect(title(page)).toHaveText('Hvorfor skal boksen pantes?');
+});
+
+test('går flere runder uten å hope opp lag eller miste tråden', async ({ page }) => {
+  const problems = watch(page);
+  await open(page, 'elements/?interval=60&facts=20');
+  const seen: (string | null)[] = [await item(page)];
+  for (let i = 0; i < 22; i++) {
+    // Midt mellom to bytter: ett intervall fram gir nøyaktig ett nytt oppslag.
+    await page.clock.runFor(i === 0 ? 40_000 : 38_000);
+    await page.clock.runFor(20_500);
+    await expect.poll(() => item(page)).not.toBe(seen[i]);
+    seen.push(await item(page));
+    await page.clock.runFor(1_500);
+    expect(await page.locator('.scene').count()).toBe(1);
+  }
+  expect(seen.slice(0, 11)).toEqual(['1', '2', '6', '8', '13', '14', '26', '29', '47', '79', '1']);
+  expect(problems).toEqual([]);
+});
+
+test('ugyldige parametere gir dagens oppslag', async ({ page }) => {
+  const problems = watch(page);
+  await open(page, 'elements/?id=999&facts=0&interval=-1&order=tull');
+  await expectItem(page, '1');
+  const before = await title(page).textContent();
+  await page.clock.runFor(29_000);
+  await expect(title(page)).toHaveText(before!);
+  await page.clock.runFor(2_000);
+  await expect(title(page)).not.toHaveText(before!);
+  expect(problems).toEqual([]);
+});
+
+test('manglende bilde lar tekst og periodesystem stå', async ({ page }) => {
+  await page.route('**/*.webp', (r) => r.abort());
+  await open(page, 'elements/?id=79');
+  await expect(page.locator('#name')).toHaveText('Gull');
+  await expect(page.locator('.scene img')).toHaveCount(0);
+  await expect(page.locator('#caption-text')).toHaveText('');
+  await expect(page.locator('.cell-current')).toHaveCount(1);
+  await expect(title(page)).toBeVisible();
+  await page.clock.runFor(31_000);
+  await expect(title(page)).not.toHaveText('Hvor tung er en liter gull?');
+});
+
+test('manglende innholdsfil gir navn og periodesystem, og siden henter seg inn igjen', async ({ page }) => {
+  await page.route('**/079-gull-*.json', (r) => r.fulfill({ status: 404 }));
+  await open(page, 'elements/?id=79');
+  await expect(page.locator('#name')).toHaveText('Gull');
+  await expect(page.locator('#symbol')).toHaveText('Au');
+  await page.unroute('**/079-gull-*.json');
+  await page.clock.runFor(31_000);
+  await expect(page.locator('.scene img')).toHaveCount(1);
+});
+
+test('motion=off slår av all animasjon, men ikke faktabyttet', async ({ page }) => {
+  await open(page, 'elements/?id=79&motion=off&facts=10');
+  const style = await page.locator('.scene img').evaluate((e) => [getComputedStyle(e).animationName, getComputedStyle(document.getElementById('fact')!).transitionDuration]);
+  expect(style).toEqual(['none', '0s']);
+  await page.clock.runFor(10_050);
+  await expect(title(page)).toHaveText('Alt gullet får plass i en bygård');
+});
+
+test('systemvalget redusert bevegelse gir det samme', async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await open(page, 'elements/?id=79&facts=10');
+  expect(await page.locator('.scene img').evaluate((e) => getComputedStyle(e).animationName)).toBe('none');
+  await page.clock.runFor(10_050);
+  await expect(title(page)).toHaveText('Alt gullet får plass i en bygård');
+});
+
+test('en enhet i en annen tidssone følger datoen i Oslo', async ({ browser }) => {
+  const context = await browser.newContext({ timezoneId: 'America/Los_Angeles' });
+  const page = await context.newPage();
+  await open(page, 'http://localhost:4173/discover/elements/', '2027-01-01T23:30:00Z');
+  await expectItem(page, '2');
+  await context.close();
+});

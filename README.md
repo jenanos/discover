@@ -1,0 +1,100 @@
+# Discover
+
+En illustrert faktabok for TV. Hver dag viser den ett grunnstoff med et stort motiv, noen nøkkeltall og korte faktatekster som byttes av seg selv. Siden er laget for å åpnes på en Chromecast fra Homey og trenger verken klikk, lyd eller innlogging.
+
+Første versjon er **Elements**: ti grunnstoffer (H, He, C, O, Al, Si, Fe, Cu, Ag og Au) med åtte faktatekster hver, og hele periodesystemet.
+
+**Nettsted:** <https://jenanos.github.io/discover/>
+
+![Gull](docs/skjermbilder/gull-1080p.png)
+
+## Lenker til Homey
+
+La Homey åpne én av disse på Chromecasten. Ingenting annet må settes opp.
+
+| Lenke | Hva den gjør |
+| --- | --- |
+| `https://jenanos.github.io/discover/elements/` | Dagens grunnstoff, ny faktatekst hvert 30. sekund |
+| `…/elements/?order=shuffle` | Blandet rekkefølge, alle én gang per runde |
+| `…/elements/?order=random` | Tilfeldig valg hver dag |
+| `…/elements/?interval=300` | Nytt grunnstoff hvert femte minutt |
+| `…/elements/?id=79` | Hold gull på skjermen |
+| `…/elements/?id=29&facts=20&motion=off` | Kobber, ny tekst hvert 20. sekund, ingen bevegelse |
+
+`/discover/` viser det samme som `/discover/elements/`, men skal senere bli en felles morgenvisning. Bruk `/elements/` hvis du alltid vil ha grunnstoffer.
+
+### Parametere
+
+| Navn | Verdier | Standard | Grenser |
+| --- | --- | --- | --- |
+| `order` | `sequential`, `shuffle`, `random` | `sequential` | |
+| `id` | atomnummeret til et ferdig oppslag | dagens | |
+| `facts` | sekunder per faktatekst | 30 | 10–3600 |
+| `interval` | sekunder per grunnstoff | ett per dag | 60–86 400 |
+| `motion` | `off` slår av all animasjon | på | |
+
+- Tall utenfor grensene flyttes til nærmeste grense. Null, negative tall og tekst ignoreres.
+- Ukjente verdier og ID-er ignoreres, og siden viser dagens oppslag.
+- En gyldig `id` går foran dato, `order` og `interval`.
+- Har systemet slått på redusert bevegelse, byttes tekstene uten overgang.
+
+### Slik velges dagens oppslag
+
+- Datoen er alltid kalenderdatoen i Oslo, også når enheten bruker en annen tidssone. Oppslaget skifter ved midnatt.
+- Sekvensen starter 1. januar 2027 med hydrogen. Datoen settes i [`src/config.ts`](src/config.ts). Tidligere datoer teller bakover.
+- Valget regnes ut fra dato, rekkefølge og lista over ferdige oppslag. Ingenting lagres på enheten.
+- Med `interval` starter siden på dagens oppslag og går videre fra det. Ved midnatt begynner den på det nye døgnets oppslag.
+- **Når du legger til et oppslag, endres rekkefølgen.** Plassen regnes som «dager siden start» delt på antall oppslag, så dagens stoff kan hoppe den dagen du publiserer. Etterpå er alt stabilt igjen.
+
+## Kjøre lokalt
+
+Krever Node 22.18 eller nyere.
+
+```bash
+npm install
+npm run dev          # utvikling, http://localhost:5173/elements/
+npm run check        # typesjekk, innholdskontroll, enhetstester og bygging
+npm run preview      # viser bygget på http://localhost:4173/discover/
+
+npx playwright install chromium   # én gang
+npm run test:e2e     # nettlesertester mot det ferdige bygget
+```
+
+Mangler nettleseren systembiblioteker på Linux, kjør `npx playwright install --with-deps chromium`.
+
+## Legge til et grunnstoff
+
+Eksempel: neon, atomnummer 10. Visningskoden skal ikke endres.
+
+1. Legg et bilde på 1920 × 1080 i `content/images/010-neon.webp`. Motivet skal ligge til venstre, over periodesystemet, og tone ut i mørk bakgrunn mot høyre. Største størrelse er 300 kB. Se [`tools/images/`](tools/images/README.md).
+2. Legg inn opphav og lisens i `content/credits.json`.
+3. Kopier `content/elements/079-gull.json` til `content/elements/010-neon.json`. Endre `id`, `number`, farger, 3–5 egenskaper, bilde og minst åtte faktatekster.
+4. Hver egenskap og faktatekst må vise til minst én kilde i `content/sources.json`. Legg til nye kilder der.
+5. Kjør `npm run check` og `npm run test:e2e`, og se på `/elements/?id=10`. Legg også `'10'` inn i `IDS` i `tests/e2e/helpers.ts` og tallet i lista i `tests/unit/content.test.ts`.
+
+Navn og symbol hentes fra `content/periodic-table.json`. Sett `"status": "draft"` for å jobbe med et oppslag uten å vise det. Kontrollen stopper bygget ved manglende kilde, manglende bilde, for lange tekster, lav kontrast og desimalpunktum.
+
+## Publisering på GitHub Pages
+
+[`pages.yml`](.github/workflows/pages.yml) tester og publiserer ved hver push til `main`. I et nytt repo må du én gang velge **Settings → Pages → Source: GitHub Actions**. Pages og Actions er gratis for offentlige repoer.
+
+Bygget bruker bare relative adresser. Det virker derfor både under `/discover/` og på et eget domene uten endringer.
+
+## Oppbygging
+
+| Sted | Innhold |
+| --- | --- |
+| `content/` | Oppslag, periodesystem, kilder, krediteringer og bilder |
+| `src/core/` | Dato, valg av oppslag, tidsplan og URL-parametere. Vet ingenting om grunnstoffer |
+| `src/elements/` | Visningen av grunnstoffer |
+| `build/` | Innholdskontroll, Vite-plugin og lokal server |
+| `tools/images/` | Skriptene som lagde bildene |
+| `docs/` | [Prøving på TV](docs/tv-test.md), [sluttrapport](docs/rapport.md) og skjermbilder |
+
+### Støttede nettlesere
+
+JavaScript bygges til ES2015 i ett vanlig skript, og CSS til det Chrome 60 forstår. Visningen er prøvd i Chromium 61 fra 2017. Koden bruker `fetch`, `Promise`, `URLSearchParams`, `Intl` med tidssoner, flexbox, egendefinerte CSS-egenskaper og WebP. Mangler nettleseren tidssonedata, brukes EUs sommertidsregel. Mangler `decode()`, brukes vanlig bildelasting.
+
+## Lisenser
+
+Bildene kommer fra NASA, Wikimedia Commons og Flickr, eller er laget til prosjektet. Se [KREDITERING.md](KREDITERING.md). To av bildene, silisium og kobber, er delt under CC BY-SA 3.0, og det gjelder også de bearbeidede versjonene. Det er ikke valgt lisens for koden og tekstene ennå.

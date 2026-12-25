@@ -1,0 +1,120 @@
+{
+  "id": "13",
+  "number": 13,
+  "status": "published",
+  "accent": "#a8c0d6",
+  "background": "#090b0e",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Metall",
+      "sources": [
+        "snl-aluminium"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Fast stoff",
+      "sources": [
+        "rsc-13"
+      ]
+    },
+    {
+      "label": "Atommasse",
+      "value": "26,982 u",
+      "sources": [
+        "ciaaw"
+      ]
+    },
+    {
+      "label": "Tetthet",
+      "value": "2,70 g/cm³",
+      "sources": [
+        "rsc-13"
+      ]
+    },
+    {
+      "label": "Smeltepunkt",
+      "value": "660 °C",
+      "sources": [
+        "rsc-13"
+      ]
+    }
+  ],
+  "image": {
+    "file": "013-aluminium.webp",
+    "caption": "Sammenkrøllet aluminiumsfolie. Folie er nesten rent aluminium.",
+    "credit": "eget-folie"
+  },
+  "facts": [
+    {
+      "id": "aluminium-1",
+      "title": "Hvorfor skal boksen pantes?",
+      "text": "Å smelte om en brusboks krever bare rundt fem prosent av energien som går med til å lage nytt aluminium. Metallet blir like godt igjen, og kan bli til en ny boks, en sykkel eller en bildel.",
+      "sources": [
+        "snl-aluminium",
+        "rsc-13"
+      ]
+    },
+    {
+      "id": "aluminium-2",
+      "title": "Keiserens fineste tallerkener",
+      "text": "På 1850-tallet var aluminium dyrere enn gull. Keiser Napoleon 3. av Frankrike hadde et eget servise av aluminium til de fornemste gjestene. De andre måtte nøye seg med gull.",
+      "sources": [
+        "snl-aluminium"
+      ]
+    },
+    {
+      "id": "aluminium-3",
+      "title": "Vanlig, men godt gjemt",
+      "text": "Aluminium er det vanligste metallet i jordskorpa, rundt åtte prosent av vekten. Likevel ble det tatt i bruk lenge etter jern og kobber. I naturen sitter det nemlig fast i mineraler og er vanskelig å få løs.",
+      "sources": [
+        "rsc-13",
+        "snl-aluminium"
+      ]
+    },
+    {
+      "id": "aluminium-4",
+      "title": "Strøm i fast form",
+      "text": "Det går med svært mye strøm for å lage aluminium. Norge har vannkraft og lager derfor mye av metallet: omtrent 1,3 millioner tonn i 2025. Det er mer enn 200 kilo per innbygger.",
+      "sources": [
+        "usgs-aluminum",
+        "rsc-13"
+      ],
+      "note": "Anslag for 2025. 1,3 mill. tonn delt på ca. 5,6 mill. innbyggere er omtrent 230 kg."
+    },
+    {
+      "id": "aluminium-5",
+      "title": "Metallet som verner seg selv",
+      "text": "Aluminium reagerer med lufta på et øyeblikk. Da får det en tynn og tett hinne av aluminiumoksid, som beskytter metallet under. Derfor smuldrer ikke stigen bort, selv om den står ute i regnet.",
+      "sources": [
+        "snl-aluminium"
+      ]
+    },
+    {
+      "id": "aluminium-6",
+      "title": "Tre ganger lettere enn jern",
+      "text": "En kloss av aluminium veier omtrent en tredel av en like stor kloss av jern. Med litt kobber, magnesium eller andre metaller i blandingen blir det også sterkt nok til flykropper.",
+      "sources": [
+        "rsc-13",
+        "rsc-26"
+      ]
+    },
+    {
+      "id": "aluminium-7",
+      "title": "Hva henger i strømmastene?",
+      "text": "I store kraftledninger er det ofte aluminium som fører strømmen. Kobber leder bedre i en like tykk kabel. Men kilo for kilo leder aluminium nesten dobbelt så godt, og det er billigere.",
+      "sources": [
+        "rsc-13"
+      ]
+    },
+    {
+      "id": "aluminium-8",
+      "title": "Rubiner og safirer",
+      "text": "Aluminium kan også bli til edelsteiner. Rubin og safir er begge mineralet korund, som er laget av aluminium og oksygen. Litt krom gjør steinen rød. Små mengder jern og titan gjør den blå.",
+      "sources": [
+        "snl-korund"
+      ]
+    }
+  ]
+}

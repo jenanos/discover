@@ -1,0 +1,120 @@
+{
+  "id": "1",
+  "number": 1,
+  "status": "published",
+  "accent": "#f0a35e",
+  "background": "#080504",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Ikke-metall",
+      "sources": [
+        "snl-hydrogen"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Gass",
+      "sources": [
+        "rsc-1"
+      ]
+    },
+    {
+      "label": "Atommasse",
+      "value": "1,008 u",
+      "sources": [
+        "ciaaw"
+      ]
+    },
+    {
+      "label": "Tetthet ved 25 °C",
+      "value": "0,08 g per liter",
+      "sources": [
+        "rsc-1"
+      ]
+    },
+    {
+      "label": "Smeltepunkt",
+      "value": "−259 °C",
+      "sources": [
+        "rsc-1"
+      ]
+    }
+  ],
+  "image": {
+    "file": "001-hydrogen.webp",
+    "caption": "Sola fotografert i ultrafiolett lys. Den består mest av hydrogen.",
+    "credit": "sun-sdo"
+  },
+  "facts": [
+    {
+      "id": "hydrogen-1",
+      "title": "Hva får sola til å skinne?",
+      "text": "Dypt inne i sola er det rundt 15 millioner grader. Der smelter hydrogenkjerner sammen til helium, og litt av massen blir til energi. Det er denne energien vi kjenner som sollys og varme.",
+      "sources": [
+        "nasa-sola"
+      ]
+    },
+    {
+      "id": "hydrogen-2",
+      "title": "Det er hydrogen i vannglasset",
+      "text": "Hvert vannmolekyl har to hydrogenatomer og ett oksygenatom. Navnet hydrogen betyr «vanndanner», og på norsk het stoffet lenge vannstoff. Når hydrogen brenner, blir det nemlig vann.",
+      "sources": [
+        "rsc-1",
+        "snl-hydrogen"
+      ]
+    },
+    {
+      "id": "hydrogen-3",
+      "title": "Det finnes mest av det minste",
+      "text": "Hydrogen har det enkleste atomet av alle, vanligvis bare ett proton og ett elektron. Likevel vinner det på antall: Omtrent ni av ti atomer i universet er hydrogenatomer.",
+      "sources": [
+        "snl-hydrogen"
+      ]
+    },
+    {
+      "id": "hydrogen-4",
+      "title": "Hvorfor bruker vi ikke hydrogen i luftskip?",
+      "text": "Hydrogengass er rundt fjorten ganger lettere enn luft og løfter svært godt. Men gassen brenner også lett. Da luftskipet Hindenburg tok fyr i 1937, var det slutt på hydrogen i passasjerluftskip.",
+      "sources": [
+        "rsc-1",
+        "snl-hydrogen"
+      ],
+      "note": "14 ganger: molar masse for tørr luft (28,97) delt på H₂ (2,016)."
+    },
+    {
+      "id": "hydrogen-5",
+      "title": "Et hav uten vann",
+      "text": "På Jupiter er trykket så høyt at hydrogengass presses sammen til væske. Planeten har derfor solsystemets største hav, men det er laget av hydrogen. Ingen båt kunne seilt der, for havet har ingen tydelig overflate.",
+      "sources": [
+        "nasa-jupiter"
+      ]
+    },
+    {
+      "id": "hydrogen-6",
+      "title": "Fra gass til brødskive",
+      "text": "Kornet i brødet trenger nitrogen for å vokse. Fabrikker lar hydrogen reagere med nitrogen fra lufta og lager ammoniakk, som blir til kunstgjødsel. Dette er det vi bruker mest hydrogen til.",
+      "sources": [
+        "snl-hydrogen",
+        "rsc-1"
+      ]
+    },
+    {
+      "id": "hydrogen-7",
+      "title": "Rakettmotoren som slipper ut vann",
+      "text": "Flytende hydrogen har drevet både romferger og måneraketter. I motoren reagerer det med oksygen og gir enorm kraft. Eksosen er for det meste glovarm vanndamp.",
+      "sources": [
+        "rsc-1",
+        "snl-hydrogen"
+      ]
+    },
+    {
+      "id": "hydrogen-8",
+      "title": "Gassen som rømmer fra jorda",
+      "text": "Hydrogengass er så lett at tyngdekraften ikke klarer å holde på den. Det som slipper ut i lufta, forsvinner etter hvert ut i verdensrommet. Heldigvis sitter det meste av jordas hydrogen fast i vann.",
+      "sources": [
+        "rsc-1"
+      ]
+    }
+  ]
+}

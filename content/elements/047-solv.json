@@ -1,0 +1,123 @@
+{
+  "id": "47",
+  "number": 47,
+  "status": "published",
+  "accent": "#c3cbd8",
+  "background": "#090a0d",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Overgangsmetall",
+      "sources": [
+        "snl-solv"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Fast stoff",
+      "sources": [
+        "rsc-47"
+      ]
+    },
+    {
+      "label": "Atommasse",
+      "value": "107,87 u",
+      "sources": [
+        "ciaaw"
+      ]
+    },
+    {
+      "label": "Tetthet",
+      "value": "10,5 g/cm³",
+      "sources": [
+        "rsc-47"
+      ]
+    },
+    {
+      "label": "Smeltepunkt",
+      "value": "962 °C",
+      "sources": [
+        "rsc-47"
+      ]
+    }
+  ],
+  "image": {
+    "file": "047-solv.webp",
+    "caption": "Gedigent sølv fra Kongsberg. Slike krøllete tråder kan vokse fram i fjellet.",
+    "credit": "solv-kongsberg"
+  },
+  "facts": [
+    {
+      "id": "solv-1",
+      "title": "Gjeterbarna på Kongsberg",
+      "text": "Sommeren 1623 fant to gjeterbarn sølv i fjellet der Kongsberg ligger i dag. Allerede samme høst startet kongen gruvedrift. Fram til 1950-årene ble det hentet ut rundt 1350 tonn sølv.",
+      "sources": [
+        "snl-kongsberg",
+        "snl-solv"
+      ]
+    },
+    {
+      "id": "solv-2",
+      "title": "Hvorfor blir sølvskjeen svart?",
+      "text": "Sølv ruster ikke, men det reagerer med svovel. Lufta inneholder små mengder svovelforbindelser. Etter hvert får skjeen et mørkt belegg av sølvsulfid, som kan pusses bort igjen.",
+      "sources": [
+        "snl-solv",
+        "rsc-47"
+      ]
+    },
+    {
+      "id": "solv-3",
+      "title": "Det beste speilet",
+      "text": "Ingen andre metaller kaster tilbake synlig lys så godt som sølv. Derfor ble det tatt i bruk i speil. Baksiden må beskyttes, ellers mørkner sølvet med tiden.",
+      "sources": [
+        "rsc-47",
+        "snl-solv"
+      ]
+    },
+    {
+      "id": "solv-4",
+      "title": "Bilder tegnet med sølv",
+      "text": "Før digitalkameraet var sølv helt nødvendig for å ta bilder. Filmen var dekket av sølvforbindelser som reagerte på lys. De gamle bildene i familiealbumet begynte altså som ørsmå korn av sølvsalter.",
+      "sources": [
+        "snl-solv",
+        "rsc-47"
+      ]
+    },
+    {
+      "id": "solv-5",
+      "title": "Landet som fikk navn etter sølv",
+      "text": "Argentina betyr «sølvlandet». Spanske erobrere trodde det fantes store mengder sølv der, men de tok feil. Navnet er i slekt med det latinske argentum, som også har gitt sølv symbolet Ag.",
+      "sources": [
+        "snl-argentina",
+        "snl-solv"
+      ]
+    },
+    {
+      "id": "solv-6",
+      "title": "Sokker som lukter mindre",
+      "text": "Bakterier som spiser svette, lager den sure lukten i sokker. Sølv hindrer dem i å vokse. Derfor vever noen produsenter sølvbelagte tråder eller små mengder sølv inn i treningstøy.",
+      "sources": [
+        "rsc-47",
+        "snl-solv"
+      ]
+    },
+    {
+      "id": "solv-7",
+      "title": "Sølv kommer ofte på kjøpet",
+      "text": "Det meste av sølvet i verden hentes ikke fra egne sølvgruver. Det følger med når folk utvinner bly, sink, kobber og gull. I 2025 ble det tatt ut omtrent 26 000 tonn til sammen.",
+      "sources": [
+        "usgs-silver",
+        "rsc-47"
+      ],
+      "note": "USGS-anslag for 2025."
+    },
+    {
+      "id": "solv-8",
+      "title": "Hva betyr 925 på smykket?",
+      "text": "Rent sølv er ganske mykt og får lett bulker. Derfor blandes det gjerne med litt kobber. Står det 925 på smykket, er 92,5 prosent av metallet sølv. Det kalles sterlingsølv.",
+      "sources": [
+        "rsc-47"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "id": "2",
+  "number": 2,
+  "status": "published",
+  "accent": "#e58a7b",
+  "background": "#0c080a",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Edelgass",
+      "sources": [
+        "snl-helium"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Gass",
+      "sources": [
+        "rsc-2"
+      ]
+    },
+    {
+      "label": "Atommasse",
+      "value": "4,003 u",
+      "sources": [
+        "ciaaw"
+      ]
+    },
+    {
+      "label": "Tetthet ved 25 °C",
+      "value": "0,16 g per liter",
+      "sources": [
+        "rsc-2"
+      ]
+    },
+    {
+      "label": "Kokepunkt",
+      "value": "−269 °C",
+      "sources": [
+        "rsc-2"
+      ]
+    }
+  ],
+  "image": {
+    "file": "002-helium.webp",
+    "caption": "Helium er usynlig, men løfter ballongen fordi gassen er lettere enn lufta rundt.",
+    "credit": "eget-ballong"
+  },
+  "facts": [
+    {
+      "id": "helium-1",
+      "title": "Hvorfor stiger ballongen?",
+      "text": "En liter luft veier rundt sju ganger så mye som en liter helium. Lufta rundt presser derfor ballongen oppover, omtrent slik vann presser en badeball opp til overflaten.",
+      "sources": [
+        "rsc-2",
+        "snl-helium"
+      ],
+      "note": "Sju ganger: molar masse for tørr luft (28,97) delt på helium (4,003)."
+    },
+    {
+      "id": "helium-2",
+      "title": "Funnet på sola først",
+      "text": "I 1868 så forskere en ukjent gul linje i lyset fra sola. De ga det nye stoffet navn etter det greske ordet for sol, helios. Først i 1895 ble helium sikkert påvist på jorda.",
+      "sources": [
+        "rsc-2"
+      ]
+    },
+    {
+      "id": "helium-3",
+      "title": "Kulda inne i MR-maskinen",
+      "text": "Magneten i en MR-maskin må være iskald for å lede strøm uten motstand. Flytende helium kjøler den ned mot 269 kuldegrader. Pasienten ligger likevel trygt i vanlig romtemperatur.",
+      "sources": [
+        "rsc-2",
+        "snl-helium"
+      ]
+    },
+    {
+      "id": "helium-4",
+      "title": "Ballonggass fra dypet",
+      "text": "Heliumet i en ballong kan være millioner av år gammelt. Det dannes når radioaktive stoffer i jordskorpa brytes ned. Noe av gassen blir fanget sammen med naturgass, og der henter vi den ut.",
+      "sources": [
+        "rsc-2"
+      ]
+    },
+    {
+      "id": "helium-5",
+      "title": "Hvorfor får man Donald-stemme?",
+      "text": "Lyd går mye raskere i helium enn i luft. Da forsterker munn og svelg de lyseste tonene i stemmen. Ikke prøv selv: Helium fortrenger oksygen, og du kan besvime.",
+      "sources": [
+        "snl-heliumstemme",
+        "snl-helium"
+      ]
+    },
+    {
+      "id": "helium-6",
+      "title": "Væsken som ikke vil fryse",
+      "text": "Alle andre grunnstoffer blir faste når de er kalde nok. Helium forblir flytende helt ned mot det absolutte nullpunkt, så lenge trykket er normalt. For å få det fast må man også presse hardt.",
+      "sources": [
+        "snl-helium",
+        "rsc-2"
+      ]
+    },
+    {
+      "id": "helium-7",
+      "title": "Kaldere enn verdensrommet",
+      "text": "I partikkelknuseren LHC ved Genève holder 120 tonn helium magnetene på 271 kuldegrader. Det er kaldere enn det tomme verdensrommet, og et av de kaldeste stedene på jorda.",
+      "sources": [
+        "cern-kulde"
+      ],
+      "note": "1,9 K mot bakgrunnsstrålingens ca. 2,7 K."
+    },
+    {
+      "id": "helium-8",
+      "title": "Ballongen som reiser videre",
+      "text": "Når en heliumballong sprekker, er ikke gassen brukt opp. Heliumet stiger videre opp i atmosfæren og lekker til slutt ut i verdensrommet. Der er det til gjengjeld nest vanligst av alle grunnstoffer.",
+      "sources": [
+        "rsc-2"
+      ]
+    }
+  ]
+}

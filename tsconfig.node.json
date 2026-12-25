@@ -1,0 +1,5 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": { "target": "ES2023", "lib": ["ES2023", "DOM"], "types": ["node"], "allowImportingTsExtensions": true, "erasableSyntaxOnly": true },
+  "include": ["build", "tests", "*.config.ts", "src/elements/virtual.d.ts"]
+}

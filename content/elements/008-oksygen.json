@@ -1,0 +1,118 @@
+{
+  "id": "8",
+  "number": 8,
+  "status": "published",
+  "accent": "#86d3b2",
+  "background": "#05090b",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Ikke-metall",
+      "sources": [
+        "snl-oksygen"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Gass",
+      "sources": [
+        "rsc-8"
+      ]
+    },
+    {
+      "label": "Atommasse",
+      "value": "15,999 u",
+      "sources": [
+        "ciaaw"
+      ]
+    },
+    {
+      "label": "Tetthet ved 25 °C",
+      "value": "1,31 g per liter",
+      "sources": [
+        "rsc-8"
+      ]
+    },
+    {
+      "label": "Smeltepunkt",
+      "value": "−219 °C",
+      "sources": [
+        "rsc-8"
+      ]
+    }
+  ],
+  "image": {
+    "file": "008-oksygen.webp",
+    "caption": "Nordlys over Canada, sett fra romstasjonen ISS. Oksygenatomer gir grønt og rødt lys.",
+    "credit": "aurora-iss"
+  },
+  "facts": [
+    {
+      "id": "oksygen-1",
+      "title": "Hvorfor er nordlyset grønt?",
+      "text": "Når partikler fra sola treffer oksygenatomer høyt oppe i atmosfæren, begynner atomene å lyse. Det gir den kjente grønne fargen. Enda høyere oppe kan oksygenet også lyse rødt.",
+      "sources": [
+        "snl-nordlys"
+      ]
+    },
+    {
+      "id": "oksygen-2",
+      "title": "Hva er det i et åndedrag?",
+      "text": "Bare omtrent en femdel av lufta du puster inn, er oksygen. Nesten alt det andre er nitrogen. En voksen bruker likevel rundt 0,9 kilo oksygen i løpet av ett døgn.",
+      "sources": [
+        "snl-oksygen"
+      ]
+    },
+    {
+      "id": "oksygen-3",
+      "title": "Du står på oksygen",
+      "text": "Steinene under oss er fulle av oksygen. Nesten halvparten av vekten til jordskorpa er oksygen, bundet til blant annet silisium og metaller. I bunden form er det verken gass eller noe vi kan puste i.",
+      "sources": [
+        "rsc-8",
+        "snl-oksygen"
+      ]
+    },
+    {
+      "id": "oksygen-4",
+      "title": "Havet lager også luft",
+      "text": "Omtrent halvparten av oksygenet som lages på jorda, kommer fra havet. Det meste lages av planteplankton, små organismer som bruker sollys slik trær gjør. Livet i havet bruker selv opp omtrent like mye.",
+      "sources": [
+        "noaa-oksygen"
+      ]
+    },
+    {
+      "id": "oksygen-5",
+      "title": "Hvorfor blåser vi på glørne?",
+      "text": "Ved trenger oksygen for å brenne. Når du blåser på bålet, får glørne ny luft og mer oksygen, og da øker varmen. Legger du lokk på en brennende kjele, skjer det motsatte.",
+      "sources": [
+        "rsc-8",
+        "snl-oksygen"
+      ]
+    },
+    {
+      "id": "oksygen-6",
+      "title": "Solkrem i atmosfæren",
+      "text": "Tre oksygenatomer kan slå seg sammen til ozon. Høyt over oss danner denne gassen et lag som stopper mye av solas ultrafiolette stråling. Uten ozonlaget ville livet på land hatt det langt verre.",
+      "sources": [
+        "snl-ozon",
+        "snl-oksygen"
+      ]
+    },
+    {
+      "id": "oksygen-7",
+      "title": "Tre oppdaget det samme",
+      "text": "Svenske Scheele laget oksygen i 1771, men rakk ikke å fortelle det først. Britiske Priestley publiserte sitt funn etter et forsøk i 1774. Franske Lavoisier forklarte hva stoffet var. Nå deler de æren.",
+      "sources": [
+        "rsc-8"
+      ]
+    },
+    {
+      "id": "oksygen-8",
+      "title": "En gave fra bakterier",
+      "text": "Den første tiden var det nesten ikke oksygengass i lufta på jorda. Så begynte blågrønnbakterier å bruke sollys og slippe ut oksygen. For rundt to milliarder år siden begynte gassen å hope seg opp.",
+      "sources": [
+        "rsc-8"
+      ]
+    }
+  ]
+}

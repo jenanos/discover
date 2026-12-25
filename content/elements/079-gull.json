@@ -1,0 +1,119 @@
+{
+  "id": "79",
+  "number": 79,
+  "status": "published",
+  "accent": "#dcae58",
+  "background": "#0d0805",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Overgangsmetall",
+      "sources": [
+        "rsc-79"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Fast stoff",
+      "sources": [
+        "rsc-79"
+      ]
+    },
+    {
+      "label": "Atommasse",
+      "value": "196,97 u",
+      "sources": [
+        "ciaaw"
+      ]
+    },
+    {
+      "label": "Tetthet",
+      "value": "19,3 g/cm³",
+      "sources": [
+        "rsc-79"
+      ]
+    },
+    {
+      "label": "Smeltepunkt",
+      "value": "1064 °C",
+      "sources": [
+        "rsc-79"
+      ]
+    }
+  ],
+  "image": {
+    "file": "079-gull.webp",
+    "caption": "Gullklump fra Australia, slik naturen har formet den.",
+    "credit": "gull-australia"
+  },
+  "facts": [
+    {
+      "id": "gull-1",
+      "title": "Hvor tung er en liter gull?",
+      "text": "Tenk deg at du kunne fylle en melkekartong på én liter med massivt gull. Da ville den veid litt over 19 kilo, omtrent like mye som 19 liter vann.",
+      "sources": [
+        "rsc-79"
+      ]
+    },
+    {
+      "id": "gull-2",
+      "title": "Alt gullet får plass i en bygård",
+      "text": "USGS regner med at rundt 244 000 tonn gull er funnet til nå, også det som ennå ligger i bakken. Samlet i én terning ville det bare blitt 23 meter langt, bredt og høyt.",
+      "sources": [
+        "usgs-gull-funnet"
+      ]
+    },
+    {
+      "id": "gull-3",
+      "title": "Smidd i en kollisjon",
+      "text": "Når to nøytronstjerner kolliderer, kan det dannes store mengder tunge grunnstoffer. Forskere tror at mye av universets gull er laget slik. Ringen på fingeren kan altså ha en voldsom fortid.",
+      "sources": [
+        "doe-noytronstjerner"
+      ]
+    },
+    {
+      "id": "gull-4",
+      "title": "Hva betyr 18 karat?",
+      "text": "Helt rent gull er 24 karat, men det er så mykt at det lett får merker. I et smykke på 18 karat er 18 av 24 deler gull. Resten er ofte sølv og kobber, som gjør det hardere.",
+      "sources": [
+        "snl-gull",
+        "rsc-79"
+      ]
+    },
+    {
+      "id": "gull-5",
+      "title": "Et romteleskop med gullspeil",
+      "text": "De store speilene på James Webb-teleskopet har et belegg av gull som bare er 100 nanometer tykt. Gull er svært god til å reflektere infrarødt lys, den varmestrålingen teleskopet leter etter.",
+      "sources": [
+        "nasa-webb"
+      ]
+    },
+    {
+      "id": "gull-6",
+      "title": "Gull i telefonen",
+      "text": "Gull leder strøm godt og ruster ikke. Derfor brukes tynne lag og tråder av gull i kontakter og databrikker. Det er lite i hver telefon, men elektronikk bruker rundt sju prosent av verdens gull.",
+      "sources": [
+        "rsc-79",
+        "usgs-gold"
+      ],
+      "note": "USGS: 7 % av verdensforbruket i 2025, uten børshandlede fond."
+    },
+    {
+      "id": "gull-7",
+      "title": "Tynnere enn det tynneste papir",
+      "text": "Gull kan hamres ut til blader på en titusendels millimeter. Ti tusen slike oppå hverandre blir bare én millimeter høyt. Med bladgull kan en bilderamme se ut som om den er av massivt gull.",
+      "sources": [
+        "snl-bladgull",
+        "rsc-79"
+      ]
+    },
+    {
+      "id": "gull-8",
+      "title": "Skatten i havet",
+      "text": "Det er gull oppløst i sjøvannet. Men en million tonn vann inneholder bare omtrent fire gram. Mange har drømt om å hente det ut, men alle forsøk har til nå vært et tapsprosjekt.",
+      "sources": [
+        "rsc-79"
+      ]
+    }
+  ]
+}
