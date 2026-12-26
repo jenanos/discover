@@ -1,0 +1,134 @@
+{
+  "id": "trappist-1",
+  "order": 28,
+  "name": "TRAPPIST-1",
+  "label": "Liten, rød stjerne med sju planeter",
+  "place": "trappist",
+  "status": "published",
+  "accent": "#ffa781",
+  "background": "#0e0604",
+  "properties": [
+    {
+      "label": "Avstand",
+      "value": "40 lysår",
+      "sources": [
+        "eso-trappist",
+        "nasa-trappist"
+      ]
+    },
+    {
+      "label": "Planeter",
+      "value": "7",
+      "sources": [
+        "eso-trappist",
+        "nasa-trappist"
+      ]
+    },
+    {
+      "label": "Masse",
+      "value": "8 prosent av sola",
+      "sources": [
+        "eso-trappist"
+      ]
+    },
+    {
+      "label": "Størrelse",
+      "value": "litt større enn Jupiter",
+      "sources": [
+        "eso-trappist"
+      ]
+    },
+    {
+      "label": "Stjernebilde",
+      "value": "Vannmannen",
+      "sources": [
+        "eso-trappist"
+      ]
+    }
+  ],
+  "image": {
+    "file": "cosmos-trappist-1.webp",
+    "caption": "Slik kan det se ut ved TRAPPIST-1. Tegning av en av planetene og stjernen.",
+    "credit": "trappist-eso"
+  },
+  "facts": [
+    {
+      "id": "trappist-1-1",
+      "title": "Sju planeter i jordstørrelse",
+      "text": "Rundt den lille stjernen TRAPPIST-1 går det sju planeter, og alle er omtrent like store som jorda. Da de ble presentert i 2017, var det ny rekord.",
+      "sources": [
+        "eso-trappist",
+        "nasa-trappist"
+      ]
+    },
+    {
+      "id": "trappist-1-2",
+      "title": "Små skygger avslørte dem",
+      "text": "Ingen har sett planetene ved TRAPPIST-1. Men når en av dem går foran stjernen, blir lyset litt svakere. Ved å måle de små skyggene fant forskerne alle sju.",
+      "sources": [
+        "eso-trappist"
+      ]
+    },
+    {
+      "id": "trappist-1-3",
+      "title": "Et solsystem i miniatyr",
+      "text": "Alle de sju planetene går så tett rundt stjernen at de hadde fått plass innenfor banen til Merkur. Det ligner mer på Jupiter og månene enn på solsystemet vårt.",
+      "sources": [
+        "nasa-trappist",
+        "eso-trappist"
+      ]
+    },
+    {
+      "id": "trappist-1-4",
+      "title": "Tre på passe avstand",
+      "text": "Tre av planetene får akkurat så mye varme at det kan finnes hav på overflaten. De heter e, f og g. Om det virkelig er vann der, vet ingen ennå.",
+      "sources": [
+        "eso-trappist",
+        "nasa-trappist"
+      ]
+    },
+    {
+      "id": "trappist-1-5",
+      "title": "Himmel full av søsterplaneter",
+      "text": "Står du på en av planetene ved TRAPPIST-1, kan du se de andre på himmelen. De synes like godt som månen gjør hos oss.",
+      "sources": [
+        "nasa-trappist"
+      ]
+    },
+    {
+      "id": "trappist-1-6",
+      "title": "En stjerne på størrelse med Jupiter",
+      "text": "TRAPPIST-1 er bare litt større enn planeten Jupiter, og veier 8 prosent av sola. Den er så svak at du ikke kan se den uten teleskop, selv om den er ganske nær.",
+      "sources": [
+        "eso-trappist"
+      ],
+      "note": "«Appears very dim» hos ESO."
+    },
+    {
+      "id": "trappist-1-7",
+      "title": "Webb så etter luft",
+      "text": "I 2023 målte romteleskopet James Webb varmen fra den innerste planeten. Det fant lite som tyder på at den har luft. De andre planetene ligger lenger ute og er kjøligere.",
+      "sources": [
+        "nasa-trappist"
+      ]
+    },
+    {
+      "id": "trappist-1-8",
+      "title": "Oppkalt etter et teleskop",
+      "text": "Stjernen har navn etter TRAPPIST, et belgisk teleskop i Chile. Speilet er bare 60 centimeter bredt. Det var likevel nok til å finne de første tre planetene.",
+      "sources": [
+        "eso-trappist",
+        "eso-trappist-2016"
+      ]
+    },
+    {
+      "id": "trappist-1-9",
+      "title": "Planeter som holder takten",
+      "text": "Planetene ved TRAPPIST-1 går i fast rytme. Noen steder går den innerste tre runder mens naboen går to. Slik ble de trolig til sammen lenger ute, og flyttet innover sammen.",
+      "sources": [
+        "eso-trappist"
+      ],
+      "note": "Periodene er nær enkle brøker som 5:3 og 3:2."
+    }
+  ]
+}

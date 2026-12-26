@@ -1,0 +1,132 @@
+{
+  "id": "io",
+  "order": 10,
+  "name": "Io",
+  "label": "Jupiters tredje største måne",
+  "place": "io",
+  "status": "published",
+  "accent": "#f2de78",
+  "background": "#0c0a04",
+  "properties": [
+    {
+      "label": "Diameter",
+      "value": "3630 km",
+      "sources": [
+        "snl-io"
+      ]
+    },
+    {
+      "label": "Avstand fra Jupiter",
+      "value": "422 000 km",
+      "sources": [
+        "nasa-io-fakta"
+      ]
+    },
+    {
+      "label": "En runde",
+      "value": "1,8 døgn",
+      "sources": [
+        "snl-io"
+      ]
+    },
+    {
+      "label": "Vulkaner",
+      "value": "flere hundre",
+      "sources": [
+        "nasa-io",
+        "nasa-io-fakta"
+      ]
+    },
+    {
+      "label": "Oppdaget",
+      "value": "1610",
+      "sources": [
+        "nasa-io-fakta",
+        "snl-io"
+      ]
+    }
+  ],
+  "image": {
+    "file": "cosmos-io.webp",
+    "caption": "Io fotografert av romsonden Galileo. De mørke flekkene er spor etter vulkaner.",
+    "credit": "io-galileo"
+  },
+  "facts": [
+    {
+      "id": "io-1",
+      "title": "Flest vulkanutbrudd av alle",
+      "text": "Ingen steder i solsystemet er det så mye vulkaner som på Io. Noen spruter lava flere titalls kilometer rett opp. De kraftigste utbruddene kan sees med store teleskoper på jorda.",
+      "sources": [
+        "nasa-io",
+        "nasa-io-fakta"
+      ]
+    },
+    {
+      "id": "io-2",
+      "title": "Bakken går opp og ned",
+      "text": "På jorda kan havet stige og synke 18 meter der tidevannet er størst. På Io er det selve bakken som går opp og ned, med så mye som 100 meter.",
+      "sources": [
+        "nasa-io-fakta"
+      ]
+    },
+    {
+      "id": "io-3",
+      "title": "Knadd som en deig",
+      "text": "Jupiter drar i Io fra den ene siden, og månene Europa og Ganymedes fra den andre. Io blir knadd og strukket hele tiden. Det gjør månen så varm at steinen smelter.",
+      "sources": [
+        "nasa-io",
+        "nasa-io-fakta",
+        "snl-io"
+      ]
+    },
+    {
+      "id": "io-4",
+      "title": "Hvorfor er Io gul?",
+      "text": "Vulkanene på Io spruter ut svovel, og det drysser ned og legger seg over hele månen. Derfor er den gul og brun, og ser litt ut som en pizza.",
+      "sources": [
+        "snl-io"
+      ]
+    },
+    {
+      "id": "io-5",
+      "title": "Månen som fjerner sine egne arr",
+      "text": "De fleste måner er fulle av kratre etter steiner som har truffet dem. På Io finnes det ikke ett eneste stort. Lavaen fyller hullene så fort at alle sporene blir borte.",
+      "sources": [
+        "nasa-io",
+        "snl-io"
+      ]
+    },
+    {
+      "id": "io-6",
+      "title": "Utbruddet som blendet kameraet",
+      "text": "I 1999 fotograferte romsonden Galileo et vulkanutbrudd på Io. Lavaen lyste så sterkt at kameraet ble blendet. De varmeste stedene er bare hvite på bildet.",
+      "sources": [
+        "snl-io"
+      ]
+    },
+    {
+      "id": "io-7",
+      "title": "Strøm i en hel måne",
+      "text": "Io går i bane gjennom det kraftige magnetfeltet til Jupiter. Da virker månen som en gedigen dynamo på 400 000 volt. Strømmen lager lyn høyt oppe i lufta på Jupiter.",
+      "sources": [
+        "nasa-io-fakta"
+      ]
+    },
+    {
+      "id": "io-8",
+      "title": "Hun som ble til en ku",
+      "text": "I de greske sagnene var Io en kvinne som ble forvandlet til en ku, midt i en krangel mellom guden Zevs og kona hans. Hos romerne heter det samme gudeparet Jupiter og Juno.",
+      "sources": [
+        "nasa-io-fakta"
+      ]
+    },
+    {
+      "id": "io-9",
+      "title": "Regnet ut før noen så det",
+      "text": "Forskere regnet ut at Jupiter måtte varme opp Io. Så kom romsonden Voyager 1 dit i 1979, og fant ni vulkaner i utbrudd. En av dem sendte svovel 100 kilometer til værs.",
+      "sources": [
+        "snl-io"
+      ]
+    }
+  ]
+}

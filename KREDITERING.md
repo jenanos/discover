@@ -103,6 +103,276 @@ Samme opplysninger følger med nettstedet i `kreditering.txt`. Kilden er `conten
 - Kilde: <https://commons.wikimedia.org/wiki/File:Andromeda_Galaxy_(with_h-alpha).jpg>
 - Endringer: Beskåret, tonet ut mot mørk bakgrunn, justert lys.
 
+### Sola i ultrafiolett lys, 10. september 2025
+
+- Fil: `content/images/cosmos-sola.webp`
+- Tittel: Image of Sun From NASA's Solar Dynamics Observatory (PIA26681)
+- Opphav: NASA/GSFC/SDO
+- Lisens: [Offentlig eie (NASA)](https://www.nasa.gov/nasa-brand-center/images-and-media/)
+- Kilde: <https://images.nasa.gov/details/PIA26681>
+- Endringer: Beskåret og skalert på ny bakgrunn, justert lys. Skrift fjernet. Ytterste del av koronaen tonet ut.
+
+### Asteroiden Bennu, 2. desember 2018
+
+- Fil: `content/images/cosmos-bennu.webp`
+- Tittel: BennuAsteroid.jpg
+- Opphav: NASA/Goddard/University of Arizona
+- Lisens: [Offentlig eie (NASA)](https://www.nasa.gov/nasa-brand-center/images-and-media/)
+- Kilde: <https://commons.wikimedia.org/wiki/File:BennuAsteroid.jpg>
+- Endringer: Beskåret og skalert på ny bakgrunn, justert lys.
+
+### Dvergplaneten Ceres
+
+- Fil: `content/images/cosmos-ceres.webp`
+- Tittel: High Resolution Ceres View (PIA21906)
+- Opphav: NASA/JPL-Caltech/UCLA/MPS/DLR/IDA
+- Lisens: [Offentlig eie (NASA)](https://www.nasa.gov/nasa-brand-center/images-and-media/)
+- Kilde: <https://images.nasa.gov/details/PIA21906>
+- Endringer: Beskåret og skalert på ny bakgrunn, justert lys. Svak varm tone og skygge lagt til.
+
+### Jupiter-månen Io
+
+- Fil: `content/images/cosmos-io.webp`
+- Tittel: Global image of Io true color (PIA02308)
+- Opphav: NASA/JPL/University of Arizona
+- Lisens: [Offentlig eie (NASA)](https://www.nasa.gov/nasa-brand-center/images-and-media/)
+- Kilde: <https://images.nasa.gov/details/PIA02308>
+- Endringer: Beskåret og skalert på ny bakgrunn, justert lys. Skygge lagt til på den ene siden. Fargene er dempet.
+
+### Jupiter-månen Europa
+
+- Fil: `content/images/cosmos-europa.webp`
+- Tittel: Europa Stunning Surface (PIA19048)
+- Opphav: NASA/JPL-Caltech/SETI Institute
+- Lisens: [Offentlig eie (NASA)](https://www.nasa.gov/nasa-brand-center/images-and-media/)
+- Kilde: <https://images.nasa.gov/details/PIA19048>
+- Endringer: Beskåret og skalert på ny bakgrunn, justert lys.
+
+### Jupiter-månen Ganymedes, 7. juni 2021
+
+- Fil: `content/images/cosmos-ganymedes.webp`
+- Tittel: Juno's Ganymede Close-up (PIA24681)
+- Opphav: NASA/JPL-Caltech/SwRI/MSSS
+- Lisens: [Offentlig eie (NASA)](https://www.nasa.gov/nasa-brand-center/images-and-media/)
+- Kilde: <https://images.nasa.gov/details/PIA24681>
+- Endringer: Dreid en kvart runde, beskåret og skalert på ny bakgrunn, justert lys.
+
+### Jupiter-månen Callisto
+
+- Fil: `content/images/cosmos-callisto.webp`
+- Tittel: Global Callisto in Color (PIA03456)
+- Opphav: NASA/JPL/DLR
+- Lisens: [Offentlig eie (NASA)](https://www.nasa.gov/nasa-brand-center/images-and-media/)
+- Kilde: <https://images.nasa.gov/details/PIA03456>
+- Endringer: Beskåret og skalert på ny bakgrunn, justert lys. Skygge lagt til på den ene siden. Fargene er dempet.
+
+### Komet 67P/Tsjurjumov–Gerasimenko, 19. september 2014
+
+- Fil: `content/images/cosmos-67p.webp`
+- Tittel: Comet 67P on 19 September 2014 NavCam mosaic
+- Opphav: ESA/Rosetta/NAVCAM
+- Lisens: [CC BY-SA 3.0 IGO](https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en)
+- Kilde: <https://commons.wikimedia.org/wiki/File:Comet_67P_on_19_September_2014_NavCam_mosaic.jpg>
+- Endringer: Beskåret og skalert på ny bakgrunn, justert lys. Den bearbeidede versjonen har samme lisens.
+
+### Saturn-månen Titan i infrarødt lys, 13. november 2015
+
+- Fil: `content/images/cosmos-titan.webp`
+- Tittel: Peering Through Titan Haze (PIA20016)
+- Opphav: NASA/JPL/University of Arizona/University of Idaho
+- Lisens: [Offentlig eie (NASA)](https://www.nasa.gov/nasa-brand-center/images-and-media/)
+- Kilde: <https://images.nasa.gov/details/PIA20016>
+- Endringer: Beskåret og skalert på ny bakgrunn, justert lys. Skygge lagt til på den ene siden.
+
+### Saturn-månen Enceladus
+
+- Fil: `content/images/cosmos-enceladus.webp`
+- Tittel: Zooming In On Enceladus Mosaic (PIA06254)
+- Opphav: NASA/JPL/Space Science Institute
+- Lisens: [Offentlig eie (NASA)](https://www.nasa.gov/nasa-brand-center/images-and-media/)
+- Kilde: <https://images.nasa.gov/details/PIA06254>
+- Endringer: Beskåret og skalert på ny bakgrunn, justert lys.
+
+### Neptun-månen Triton, 1989
+
+- Fil: `content/images/cosmos-triton.webp`
+- Tittel: Global Color Mosaic of Triton (PIA00317)
+- Opphav: NASA/JPL/USGS
+- Lisens: [Offentlig eie (NASA)](https://www.nasa.gov/nasa-brand-center/images-and-media/)
+- Kilde: <https://images.nasa.gov/details/PIA00317>
+- Endringer: Beskåret og skalert på ny bakgrunn, justert lys.
+
+### Kjernen i Halleys komet, mars 1986
+
+- Fil: `content/images/cosmos-halley.webp`
+- Tittel: Comet Halley (PIA17485)
+- Opphav: NASA/ESA/Giotto Project
+- Lisens: [Offentlig eie (NASA)](https://www.nasa.gov/nasa-brand-center/images-and-media/)
+- Kilde: <https://images.nasa.gov/details/PIA17485>
+- Endringer: Beskåret, tonet ut mot mørk bakgrunn, justert lys.
+
+### Dvergplaneten Pluto, juli 2015
+
+- Fil: `content/images/cosmos-pluto.webp`
+- Tittel: Pluto in True Color (PIA19857)
+- Opphav: NASA/JHUAPL/SwRI
+- Lisens: [Offentlig eie (NASA)](https://www.nasa.gov/nasa-brand-center/images-and-media/)
+- Kilde: <https://images.nasa.gov/details/PIA19857>
+- Endringer: Beskåret og skalert på ny bakgrunn, justert lys.
+
+### Dvergplaneten Haumea og månene Hi’iaka og Namaka, illustrasjon
+
+- Fil: `content/images/cosmos-haumea.webp`
+- Tittel: 2003EL61art.jpg
+- Opphav: NASA, ESA, and A. Feild (STScI)
+- Lisens: [Offentlig eie (NASA)](https://www.nasa.gov/nasa-brand-center/images-and-media/)
+- Kilde: <https://commons.wikimedia.org/wiki/File:2003EL61art.jpg>
+- Endringer: Beskåret og skalert på ny bakgrunn, justert lys.
+
+### Dvergplaneten Makemake, illustrasjon
+
+- Fil: `content/images/cosmos-makemake.webp`
+- Tittel: Artist’s impression of the surface of the dwarf planet Makemake
+- Opphav: ESO/L. Calçada/Nick Risinger (skysurvey.org)
+- Lisens: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- Kilde: <https://www.eso.org/public/images/eso1246a/>
+- Endringer: Beskåret, tonet ut mot mørk bakgrunn, justert lys.
+
+### Dvergplaneten Eris, illustrasjon
+
+- Fil: `content/images/cosmos-eris.webp`
+- Tittel: Artist’s impression of the dwarf planet Eris
+- Opphav: ESO/L. Calçada and Nick Risinger (skysurvey.org)
+- Lisens: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- Kilde: <https://www.eso.org/public/images/eso1142a/>
+- Endringer: Beskåret, tonet ut mot mørk bakgrunn, justert lys.
+
+### Stjernen Proxima Centauri
+
+- Fil: `content/images/cosmos-proxima-centauri.webp`
+- Tittel: New shot of Proxima Centauri, our nearest neighbour
+- Opphav: ESA/Hubble & NASA
+- Lisens: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- Kilde: <https://esahubble.org/images/potw1343a/>
+- Endringer: Beskåret, tonet ut mot mørk bakgrunn, justert lys.
+
+### Stjernene Sirius A og Sirius B
+
+- Fil: `content/images/cosmos-sirius.webp`
+- Tittel: The Dog Star, Sirius A, and its tiny companion
+- Opphav: NASA, ESA, H. Bond (STScI), and M. Barstow (University of Leicester)
+- Lisens: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- Kilde: <https://esahubble.org/images/heic0516a/>
+- Endringer: Beskåret, tonet ut mot mørk bakgrunn, justert lys.
+
+### Planet ved stjernen TRAPPIST-1, illustrasjon
+
+- Fil: `content/images/cosmos-trappist-1.webp`
+- Tittel: Artist’s impression of the TRAPPIST-1 planetary system
+- Opphav: ESO/N. Bartmann/spaceengine.org
+- Lisens: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- Kilde: <https://www.eso.org/public/images/eso1706a/>
+- Endringer: Beskåret, tonet ut mot mørk bakgrunn, justert lys.
+
+### Stjernespor rundt Polaris over teleskopet Gemini North, Hawaii
+
+- Fil: `content/images/cosmos-polaris.webp`
+- Tittel: Star Trails Above Gemini North
+- Opphav: International Gemini Observatory/NOIRLab/NSF/AURA/T. Matsopoulos
+- Lisens: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- Kilde: <https://noirlab.edu/public/images/iotw2506a/>
+- Endringer: Beskåret, tonet ut mot mørk bakgrunn, justert lys.
+
+### Stjernen Betelgeuse, målt med radioteleskop
+
+- Fil: `content/images/cosmos-betelgeuse.webp`
+- Tittel: Betelgeuse captured by ALMA
+- Opphav: ALMA (ESO/NAOJ/NRAO)/E. O’Gorman/P. Kervella
+- Lisens: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- Kilde: <https://www.eso.org/public/images/potw1726a/>
+- Endringer: Beskåret, tonet ut mot mørk bakgrunn, justert lys.
+
+### Oriontåka
+
+- Fil: `content/images/cosmos-oriontaka.webp`
+- Tittel: Hubble’s sharpest view of the Orion Nebula
+- Opphav: NASA, ESA, M. Robberto (Space Telescope Science Institute/ESA) and the Hubble Space Telescope Orion Treasury Project Team
+- Lisens: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- Kilde: <https://esahubble.org/images/heic0601a/>
+- Endringer: Beskåret, tonet ut mot mørk bakgrunn, justert lys.
+
+### Ringtåka
+
+- Fil: `content/images/cosmos-ringtaka.webp`
+- Tittel: Hubble image of the Ring Nebula (Messier 57)
+- Opphav: NASA, ESA, and C. Robert O’Dell (Vanderbilt University)
+- Lisens: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- Kilde: <https://esahubble.org/images/heic1310a/>
+- Endringer: Beskåret, tonet ut mot mørk bakgrunn, justert lys.
+
+### Krabbetåka
+
+- Fil: `content/images/cosmos-krabbetaka.webp`
+- Tittel: Most detailed image of the Crab Nebula
+- Opphav: NASA, ESA and Allison Loll/Jeff Hester (Arizona State University). Acknowledgement: Davide De Martin (ESA/Hubble)
+- Lisens: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- Kilde: <https://esahubble.org/images/heic0515a/>
+- Endringer: Beskåret, tonet ut mot mørk bakgrunn, justert lys.
+
+### Skapelsens søyler i Ørnetåka
+
+- Fil: `content/images/cosmos-ornetaka.webp`
+- Tittel: New view of the Pillars of Creation — visible
+- Opphav: NASA, ESA/Hubble and the Hubble Heritage Team
+- Lisens: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- Kilde: <https://esahubble.org/images/heic1501a/>
+- Endringer: Beskåret, tonet ut mot mørk bakgrunn, justert lys.
+
+### Det svarte hullet Sagittarius A*, målt med radioteleskoper
+
+- Fil: `content/images/cosmos-sagittarius-a.webp`
+- Tittel: First image of our black hole
+- Opphav: EHT Collaboration
+- Lisens: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- Kilde: <https://www.eso.org/public/images/eso2208-eht-mwa/>
+- Endringer: Beskåret, tonet ut mot mørk bakgrunn, justert lys.
+
+### Melkeveien sett utenfra, illustrasjon
+
+- Fil: `content/images/cosmos-melkeveien.webp`
+- Tittel: Our Milky Way Gets a Makeover Artist Concept (PIA10748)
+- Opphav: NASA/JPL-Caltech
+- Lisens: [Offentlig eie (NASA)](https://www.nasa.gov/nasa-brand-center/images-and-media/)
+- Kilde: <https://images.nasa.gov/details/PIA10748>
+- Endringer: Beskåret og skalert på ny bakgrunn, justert lys.
+
+### Den store magellanske sky i infrarødt lys
+
+- Fil: `content/images/cosmos-magellanske-sky.webp`
+- Tittel: The Large Magellanic Cloud revealed by VISTA
+- Opphav: ESO/VMC Survey
+- Lisens: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- Kilde: <https://www.eso.org/public/images/eso1914a/>
+- Endringer: Beskåret, tonet ut mot mørk bakgrunn, justert lys.
+
+### Det svarte hullet i galaksen M87, målt med radioteleskoper
+
+- Fil: `content/images/cosmos-m87.webp`
+- Tittel: First Image of a Black Hole
+- Opphav: EHT Collaboration
+- Lisens: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- Kilde: <https://www.eso.org/public/images/eso1907a/>
+- Endringer: Beskåret, tonet ut mot mørk bakgrunn, justert lys.
+
+### Den kosmiske bakgrunnsstrålingen over hele himmelen
+
+- Fil: `content/images/cosmos-bakgrunnsstralingen.webp`
+- Tittel: Best Map Ever of the Universe (PIA16873)
+- Opphav: ESA and the Planck Collaboration
+- Lisens: [Offentlig eie (NASA)](https://www.nasa.gov/nasa-brand-center/images-and-media/)
+- Kilde: <https://images.nasa.gov/details/PIA16873>
+- Endringer: Beskåret og skalert på ny bakgrunn, justert lys.
+
 ### Sola, 31. august 2012
 
 - Fil: `content/images/001-hydrogen.webp`

@@ -1,0 +1,140 @@
+{
+  "id": "betelgeuse",
+  "order": 30,
+  "name": "Betelgeuse",
+  "label": "Rød superkjempe i stjernebildet Orion",
+  "place": "betelgeuse",
+  "status": "published",
+  "accent": "#ffb48a",
+  "background": "#0f0704",
+  "properties": [
+    {
+      "label": "Avstand",
+      "value": "rundt 600 lysår",
+      "sources": [
+        "eso-betelgeuse-alma",
+        "snl-betelgeuse"
+      ]
+    },
+    {
+      "label": "Type",
+      "value": "rød superkjempe",
+      "sources": [
+        "snl-betelgeuse",
+        "nasa-betelgeuse"
+      ]
+    },
+    {
+      "label": "Bredde",
+      "value": "700–900 ganger sola",
+      "sources": [
+        "snl-betelgeuse"
+      ]
+    },
+    {
+      "label": "Masse",
+      "value": "16,5–19 ganger sola",
+      "sources": [
+        "snl-betelgeuse"
+      ]
+    },
+    {
+      "label": "Alder",
+      "value": "8–10 millioner år",
+      "sources": [
+        "snl-betelgeuse",
+        "eso-betelgeuse-alma"
+      ]
+    }
+  ],
+  "image": {
+    "file": "cosmos-betelgeuse.webp",
+    "caption": "Betelgeuse målt med radioteleskopet ALMA i Chile. Fargene er kunstige.",
+    "credit": "betelgeuse-alma"
+  },
+  "facts": [
+    {
+      "id": "betelgeuse-1",
+      "title": "Ville slukt jorda",
+      "text": "Betelgeuse er så stor at vi knapt kan fatte det. Sto den der sola er, ville den nådd langt forbi banen til Mars. Merkur, Venus, jorda og Mars hadde vært inne i stjernen.",
+      "sources": [
+        "nasa-betelgeuse",
+        "snl-betelgeuse",
+        "nasa-planettabell"
+      ],
+      "note": "700 × 0,696 mill. km = 487 mill. km. Mars går 228 mill. km fra sola. NASA skriver at den når forbi Jupiter, 778 mill. km."
+    },
+    {
+      "id": "betelgeuse-2",
+      "title": "Kommer til å smelle",
+      "text": "En dag eksploderer Betelgeuse som en supernova. Da kan den sees midt på dagen. Det skjer kanskje om 100 000 år, og det er ikke farlig for oss.",
+      "sources": [
+        "snl-betelgeuse"
+      ]
+    },
+    {
+      "id": "betelgeuse-3",
+      "title": "Hvor ble det av lyset?",
+      "text": "Vinteren 2019–2020 ble Betelgeuse plutselig mye mørkere. Mange lurte på om den skulle eksplodere. Men stjernen hadde bare spyttet ut varm gass. Gassen ble kald og laget en støvsky som skygget for lyset.",
+      "sources": [
+        "eso-betelgeuse",
+        "nasa-betelgeuse"
+      ]
+    },
+    {
+      "id": "betelgeuse-4",
+      "title": "Kjempens skulder",
+      "text": "Navnet kommer fra arabisk og betyr «kjempens skulder». Kjempen er jegeren Orion. Du finner ham på vinterhimmelen ved å lete etter tre stjerner på rad, beltet hans.",
+      "sources": [
+        "snl-betelgeuse",
+        "nasa-hubble-orion"
+      ]
+    },
+    {
+      "id": "betelgeuse-5",
+      "title": "Ung, men snart ferdig",
+      "text": "Betelgeuse er omtrent 10 millioner år. Det er nesten ingenting for en stjerne. Sola er over 400 ganger så gammel. Store stjerner lever fort og dør tidlig.",
+      "sources": [
+        "snl-betelgeuse",
+        "nasa-sola"
+      ],
+      "note": "4,5–4,6 mrd. / 10 mill. = 450."
+    },
+    {
+      "id": "betelgeuse-6",
+      "title": "Stjernen som puster",
+      "text": "Betelgeuse vokser og krymper, som om den puster. Ett åndedrag tar 420 dager, altså godt over et år. Samtidig blir lyset sterkere og svakere.",
+      "sources": [
+        "nasa-betelgeuse"
+      ]
+    },
+    {
+      "id": "betelgeuse-7",
+      "title": "Lyset er fra middelalderen",
+      "text": "Lyset fra Betelgeuse bruker rundt 600 år på veien til oss. Det du ser i kveld, dro av gårde på 1400-tallet, lenge før noen hadde laget et teleskop.",
+      "sources": [
+        "eso-betelgeuse-alma",
+        "snl-betelgeuse"
+      ],
+      "note": "2026 − 600 = 1426."
+    },
+    {
+      "id": "betelgeuse-8",
+      "title": "Støvet som kan bli til planeter",
+      "text": "Betelgeuse blåser hele tiden stoff ut i rommet, blant annet karbon. Slikt stjernestøv kan en dag bli til nye planeter. Karbon trengs også i alt levende.",
+      "sources": [
+        "nasa-betelgeuse",
+        "eso-betelgeuse"
+      ]
+    },
+    {
+      "id": "betelgeuse-9",
+      "title": "En stjerne vi kan se flekker på",
+      "text": "Nesten alle stjerner er bare prikker, selv i store teleskoper. Betelgeuse er så stor og så nær at vi ser flekker på den. Det er bobler av gass på vei opp og ned.",
+      "sources": [
+        "nasa-betelgeuse",
+        "eso-betelgeuse"
+      ]
+    }
+  ]
+}

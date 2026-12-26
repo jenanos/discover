@@ -1,0 +1,133 @@
+{
+  "id": "europa",
+  "order": 11,
+  "name": "Europa",
+  "label": "Jupiters fjerde største måne",
+  "place": "europa",
+  "status": "published",
+  "accent": "#e2c9ae",
+  "background": "#08090d",
+  "properties": [
+    {
+      "label": "Diameter",
+      "value": "3121 km",
+      "sources": [
+        "snl-europa"
+      ]
+    },
+    {
+      "label": "Avstand fra Jupiter",
+      "value": "671 000 km",
+      "sources": [
+        "nasa-europa-fakta",
+        "snl-europa"
+      ]
+    },
+    {
+      "label": "En runde",
+      "value": "3,55 døgn",
+      "sources": [
+        "snl-europa"
+      ]
+    },
+    {
+      "label": "Overflaten",
+      "value": "under −160 °C",
+      "sources": [
+        "snl-europa"
+      ]
+    },
+    {
+      "label": "Tykkelsen på isen",
+      "value": "15–25 km",
+      "sources": [
+        "nasa-europa-fakta",
+        "snl-europa"
+      ]
+    }
+  ],
+  "image": {
+    "file": "cosmos-europa.webp",
+    "caption": "Europa sett av romsonden Galileo på 1990-tallet. Strekene er lange sprekker i isen.",
+    "credit": "europa-galileo"
+  },
+  "facts": [
+    {
+      "id": "europa-1",
+      "title": "Dobbelt så mye vann som hos oss",
+      "text": "Europa er mindre enn månen vår. Likevel kan det være dobbelt så mye vann der som i alle havene på jorda. Havet ligger under isen, og kan være 60 til 150 kilometer dypt.",
+      "sources": [
+        "nasa-europa-fakta",
+        "snl-europa"
+      ]
+    },
+    {
+      "id": "europa-2",
+      "title": "Den glatteste kloden vi kjenner",
+      "text": "Europa har ingen fjell og nesten ingen kratre. Overflaten er den jevneste på noen kjent klode i solsystemet, som en skøytebane på størrelse med månen.",
+      "sources": [
+        "snl-europa"
+      ]
+    },
+    {
+      "id": "europa-3",
+      "title": "En sonde på vei",
+      "text": "Romsonden Europa Clipper ble skutt opp i 2024 og svingte innom jorda i desember 2026 for å få mer fart. I april 2030 skal den være framme. Da skal den fly tett forbi Europa 49 ganger.",
+      "sources": [
+        "nasa-clipper"
+      ]
+    },
+    {
+      "id": "europa-4",
+      "title": "Isen passer sammen som et puslespill",
+      "text": "På bilder av Europa så forskerne at kantene på hver side av noen sprekker passer perfekt sammen. Isen har revnet og glidd fra hverandre, og ny is har fylt gapet.",
+      "sources": [
+        "nasa-europa-fakta"
+      ]
+    },
+    {
+      "id": "europa-5",
+      "title": "Hvis Europa var månen vår",
+      "text": "Byttet vi ut månen med Europa, ville den sett omtrent like stor ut på himmelen. Men den ville lyst mye sterkere, for isen speiler over fem ganger så mye sollys.",
+      "sources": [
+        "nasa-europa-fakta",
+        "snl-europa"
+      ]
+    },
+    {
+      "id": "europa-6",
+      "title": "Hvorfor fryser ikke havet?",
+      "text": "Det er under 160 kuldegrader på Europa. Men Jupiter drar i månen så den strekkes og klemmes hele tiden, og det lager varme innvendig. Isen på toppen holder på varmen.",
+      "sources": [
+        "snl-europa",
+        "nasa-europa-fakta"
+      ]
+    },
+    {
+      "id": "europa-7",
+      "title": "Kan noe leve i mørket?",
+      "text": "Dypt under isen er det helt svart. Men på havbunnen på jorda lever det dyr ved varme kilder, helt uten sollys. Finnes slike kilder på Europa, kan kanskje noe leve der også.",
+      "sources": [
+        "snl-europa",
+        "nasa-europa-fakta"
+      ]
+    },
+    {
+      "id": "europa-8",
+      "title": "Dampen over isen",
+      "text": "I 2019 målte forskere vanndamp over Europa for første gang. Kanskje spruter det vann opp gjennom sprekkene. Da kan en romsonde smake på havet bare ved å fly forbi.",
+      "sources": [
+        "nasa-europa-fakta"
+      ]
+    },
+    {
+      "id": "europa-9",
+      "title": "Gammel måne med ung hud",
+      "text": "Europa er 4,5 milliarder år gammel, men overflaten er bare 40 til 90 millioner år. Isen må ha fornyet seg igjen og igjen, og visket ut de gamle kratrene.",
+      "sources": [
+        "nasa-europa-fakta",
+        "snl-europa"
+      ]
+    }
+  ]
+}

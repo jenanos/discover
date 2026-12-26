@@ -1,0 +1,133 @@
+{
+  "id": "halley",
+  "order": 21,
+  "name": "Halley",
+  "label": "Kometen som kommer hvert 76. år",
+  "place": "halley",
+  "status": "published",
+  "accent": "#d4e2f6",
+  "background": "#07080d",
+  "properties": [
+    {
+      "label": "Lengden på kjernen",
+      "value": "15 km",
+      "sources": [
+        "snl-halley",
+        "nasa-halley"
+      ]
+    },
+    {
+      "label": "Et år",
+      "value": "rundt 76 jordår",
+      "sources": [
+        "nasa-halley"
+      ]
+    },
+    {
+      "label": "Nærmest sola",
+      "value": "88 millioner km",
+      "sources": [
+        "nasa-halley"
+      ]
+    },
+    {
+      "label": "Lengst fra sola",
+      "value": "5,3 milliarder km",
+      "sources": [
+        "nasa-halley"
+      ]
+    },
+    {
+      "label": "Neste besøk",
+      "value": "2061",
+      "sources": [
+        "snl-halley",
+        "nasa-halley"
+      ]
+    }
+  ],
+  "image": {
+    "file": "cosmos-halley.webp",
+    "caption": "Kjernen i Halleys komet, sett av romsonden Giotto i 1986. Gass og støv spruter ut.",
+    "credit": "halley-giotto"
+  },
+  "facts": [
+    {
+      "id": "halley-1",
+      "title": "Neste gang er i 2061",
+      "text": "Halleys komet suser forbi sola omtrent hvert 76. år. Sist var i 1986, og neste gang blir sommeren 2061. Hvor gammel er du da?",
+      "sources": [
+        "snl-halley",
+        "nasa-halley"
+      ]
+    },
+    {
+      "id": "halley-2",
+      "title": "Han hadde rett, men fikk ikke se det",
+      "text": "I 1705 skjønte Edmond Halley at kometene i 1531, 1607 og 1682 var den samme. Han regnet ut at den ville komme igjen i 1758. Det gjorde den, men da var Halley død.",
+      "sources": [
+        "snl-halley",
+        "nasa-halley"
+      ]
+    },
+    {
+      "id": "halley-3",
+      "title": "Kometen i 1066",
+      "text": "I 1066 lyste Halleys komet på himmelen, og mange så det som et varsel. Samme år falt den norske kongen Harald Hardråde i England. Kometen er brodert inn i Bayeuxteppet.",
+      "sources": [
+        "snl-halley",
+        "nasa-halley"
+      ]
+    },
+    {
+      "id": "halley-4",
+      "title": "Sonden som ble truffet",
+      "text": "I 1986 fløy romsonden Giotto 596 kilometer fra kjernen i kometen. Sekunder før ble den truffet av et støvkorn på ett gram, og skjermene på jorda gikk i svart. Men Giotto overlevde.",
+      "sources": [
+        "esa-giotto"
+      ]
+    },
+    {
+      "id": "halley-5",
+      "title": "De fleste trodde den var hvit",
+      "text": "Forskerne ventet en glitrende klump av is. Bildene fra 1986 viste noe helt annet: Kjernen er formet som en peanøtt og svartere enn kull.",
+      "sources": [
+        "snl-halley"
+      ]
+    },
+    {
+      "id": "halley-6",
+      "title": "Stjerneskudd fra en komet",
+      "text": "Hver gang Halley kommer innom, slipper den støv og småstein. To ganger i året flyr jorda gjennom restene. Da ser vi stjerneskudd, i mai og i oktober.",
+      "sources": [
+        "nasa-halley",
+        "snl-halley"
+      ]
+    },
+    {
+      "id": "halley-7",
+      "title": "Nesten like klar som Venus",
+      "text": "I april 837 kom Halley nærmere jorda enn noen gang vi vet om, bare 5 millioner kilometer unna. Da lyste den nesten like sterkt som Venus.",
+      "sources": [
+        "nasa-halley"
+      ]
+    },
+    {
+      "id": "halley-8",
+      "title": "Superrask, så supertreg",
+      "text": "Nær sola fyker Halley av sted i 196 000 kilometer i timen. Lengst ute, bortenfor Neptun, er farten nede i 3300. Derfor er kometen nesten alltid langt borte.",
+      "sources": [
+        "nasa-halley"
+      ],
+      "note": "54,55 km/s × 3600 = 196 380 km/t. 0,91 km/s × 3600 = 3276 km/t."
+    },
+    {
+      "id": "halley-9",
+      "title": "Litt mindre for hver gang",
+      "text": "For hver runde rundt sola mister Halley mellom én og tre meter av overflaten. Det blir til den lange halen. En vanlig komet varer i rundt tusen runder.",
+      "sources": [
+        "nasa-halley"
+      ]
+    }
+  ]
+}

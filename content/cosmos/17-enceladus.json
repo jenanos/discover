@@ -1,0 +1,136 @@
+{
+  "id": "enceladus",
+  "order": 17,
+  "name": "Enceladus",
+  "label": "Ismåne ved Saturn",
+  "place": "enceladus",
+  "status": "published",
+  "accent": "#bfe2f5",
+  "background": "#06090d",
+  "properties": [
+    {
+      "label": "Diameter",
+      "value": "510 km",
+      "sources": [
+        "snl-enceladus"
+      ]
+    },
+    {
+      "label": "Avstand fra Saturn",
+      "value": "238 000 km",
+      "sources": [
+        "snl-enceladus",
+        "nasa-enceladus"
+      ]
+    },
+    {
+      "label": "En runde",
+      "value": "33 timer",
+      "sources": [
+        "nasa-enceladus",
+        "snl-enceladus"
+      ]
+    },
+    {
+      "label": "Overflaten",
+      "value": "−201 °C",
+      "sources": [
+        "nasa-enceladus"
+      ]
+    },
+    {
+      "label": "Tykkelsen på isen",
+      "value": "20–25 km",
+      "sources": [
+        "nasa-enceladus"
+      ]
+    }
+  ],
+  "image": {
+    "file": "cosmos-enceladus.webp",
+    "caption": "Enceladus sett av romsonden Cassini i 2005. Fargene er kunstige, så sprekkene blir blå.",
+    "credit": "enceladus-cassini"
+  },
+  "facts": [
+    {
+      "id": "enceladus-1",
+      "title": "Den hviteste kloden",
+      "text": "Enceladus er dekket av ren, hvit is, og kaster tilbake over 90 prosent av sollyset. Ingen annen klode i solsystemet er så hvit. Derfor blir den heller ikke varm: Det er 201 kuldegrader.",
+      "sources": [
+        "snl-enceladus",
+        "nasa-enceladus"
+      ]
+    },
+    {
+      "id": "enceladus-2",
+      "title": "Månen som snør på seg selv",
+      "text": "Fra sprekker i isen spruter det damp og iskorn i 400 meter i sekundet, fortere enn lyden i luft. Det meste faller ned igjen som snø og holder månen hvit.",
+      "sources": [
+        "nasa-enceladus"
+      ],
+      "note": "Lydens hastighet i luft er rundt 340 m/s."
+    },
+    {
+      "id": "enceladus-3",
+      "title": "Liten måne, stort hav",
+      "text": "Enceladus er rundt 500 kilometer tvers over. Månen vår er nesten sju ganger bredere. Likevel har den lille månen et hav, og kanskje det som trengs for liv.",
+      "sources": [
+        "nasa-enceladus",
+        "snl-enceladus",
+        "nasa-planettabell"
+      ],
+      "note": "3475 / 510 = 6,8."
+    },
+    {
+      "id": "enceladus-4",
+      "title": "Tigerstripene",
+      "text": "Ved sørpolen på Enceladus er det lange sprekker som er varmere enn isen rundt. Forskerne kaller dem tigerstriper. Det er herfra månen spruter havet sitt ut i rommet.",
+      "sources": [
+        "nasa-enceladus"
+      ]
+    },
+    {
+      "id": "enceladus-5",
+      "title": "Et hav du kan smake på",
+      "text": "På de fleste ismåner ligger havet gjemt under tykk is. På Enceladus spruter det rett ut i rommet. Romsonden Cassini fløy gjennom spruten og målte hva den inneholdt, helt uten å lande eller bore.",
+      "sources": [
+        "nasa-enceladus",
+        "nasa-europa-fakta"
+      ]
+    },
+    {
+      "id": "enceladus-6",
+      "title": "Varme kilder på havbunnen",
+      "text": "I en av ringene rundt Saturn fant forskerne bittesmå korn som bare blir til der vann og stein er over 90 grader. De kom fra Enceladus, så på havbunnen der er det trolig varme kilder.",
+      "sources": [
+        "nasa-enceladus"
+      ]
+    },
+    {
+      "id": "enceladus-7",
+      "title": "Strukket av en annen måne",
+      "text": "Hver gang månen Dione går én runde rundt Saturn, går Enceladus to. Da drar Dione i den, så Enceladus blir strukket og klemt. Det lager varmen som holder havet flytende.",
+      "sources": [
+        "nasa-enceladus"
+      ]
+    },
+    {
+      "id": "enceladus-8",
+      "title": "Faren fant den, sønnen ga den navn",
+      "text": "William Herschel oppdaget Enceladus i 1789. Det var sønnen John som foreslo navnet, nesten 60 år senere. Enceladus var en kjempe i de greske sagnene.",
+      "sources": [
+        "nasa-enceladus",
+        "snl-enceladus"
+      ],
+      "note": "1847 − 1789 = 58."
+    },
+    {
+      "id": "enceladus-9",
+      "title": "Hus av is",
+      "text": "Rundt sørpolen på Enceladus ligger det isblokker så store som hus. Der er det nesten ingen kratre, så isen må være ganske ny. Andre steder er månen full av gamle kratre.",
+      "sources": [
+        "nasa-enceladus"
+      ]
+    }
+  ]
+}

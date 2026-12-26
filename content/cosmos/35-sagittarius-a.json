@@ -1,0 +1,134 @@
+{
+  "id": "sagittarius-a",
+  "order": 35,
+  "name": "Sagittarius A*",
+  "label": "Det svarte hullet midt i Melkeveien",
+  "place": "sentrum",
+  "status": "published",
+  "accent": "#ffbf80",
+  "background": "#0b0603",
+  "properties": [
+    {
+      "label": "Avstand",
+      "value": "27 000 lysår",
+      "sources": [
+        "eso-sgra",
+        "eso-sgra-magnet"
+      ]
+    },
+    {
+      "label": "Masse",
+      "value": "4 millioner soler",
+      "sources": [
+        "eso-sgra",
+        "nobel-2020"
+      ]
+    },
+    {
+      "label": "Type",
+      "value": "svart hull",
+      "sources": [
+        "eso-sgra",
+        "snl-melkeveien"
+      ]
+    },
+    {
+      "label": "Første bilde",
+      "value": "2022",
+      "sources": [
+        "eso-sgra",
+        "eso-sgra-magnet"
+      ]
+    },
+    {
+      "label": "Uttales",
+      "value": "«A-stjerne»",
+      "sources": [
+        "eso-sgra"
+      ]
+    }
+  ],
+  "image": {
+    "file": "cosmos-sagittarius-a.webp",
+    "caption": "Gass rundt det svarte hullet, målt med radioteleskoper. Fargene er kunstige.",
+    "credit": "sagittarius-a-eht"
+  },
+  "facts": [
+    {
+      "id": "sagittarius-a-1",
+      "title": "Kjempen i midten av galaksen",
+      "text": "Midt i Melkeveien ligger et svart hull som veier like mye som fire millioner soler. Tyngdekraften er så sterk at ikke engang lys slipper ut.",
+      "sources": [
+        "eso-sgra",
+        "nobel-2020"
+      ]
+    },
+    {
+      "id": "sagittarius-a-2",
+      "title": "Et bilde av en skygge",
+      "text": "Selve hullet er helt svart og kan ikke sees. Det vi ser, er glødende gass rundt det. Den mørke flekken i midten er skyggen av det svarte hullet.",
+      "sources": [
+        "eso-sgra"
+      ]
+    },
+    {
+      "id": "sagittarius-a-3",
+      "title": "Som en smultring på månen",
+      "text": "Hullet er enormt, men veldig langt borte. På himmelen er ringen like liten som en smultring på månen. Derfor var det svært vanskelig å ta bilde av den.",
+      "sources": [
+        "eso-sgra"
+      ]
+    },
+    {
+      "id": "sagittarius-a-4",
+      "title": "Et teleskop så stort som jorda",
+      "text": "Ingen teleskoper var store nok til å ta bildet alene. Forskerne koblet sammen åtte rundt om i verden, fra Spania til Sørpolen, så de virket som ett på størrelse med jorda.",
+      "sources": [
+        "eso-sgra"
+      ]
+    },
+    {
+      "id": "sagittarius-a-5",
+      "title": "Valpen som jager halen sin",
+      "text": "Gassen rundt hullet bruker bare minutter på en runde. Derfor endret motivet seg hele tiden. En forsker sammenlignet det med å fotografere en valp som jager sin egen hale.",
+      "sources": [
+        "eso-sgra"
+      ]
+    },
+    {
+      "id": "sagittarius-a-6",
+      "title": "Nobelpris for å følge med",
+      "text": "I nesten tretti år fulgte to forskerlag stjernene midt i Melkeveien. De suste rundt noe tungt og usynlig. For det fikk Andrea Ghez og Reinhard Genzel halve Nobelprisen i fysikk i 2020.",
+      "sources": [
+        "nobel-2020"
+      ],
+      "note": "Fra begynnelsen av 1990-tallet til 2020."
+    },
+    {
+      "id": "sagittarius-a-7",
+      "title": "Nei, vi blir ikke slukt",
+      "text": "Det svarte hullet ligger 27 000 lysår unna. Sola går trygt i bane rundt midten av galaksen, akkurat som jorda går rundt sola. En runde tar 250 millioner år.",
+      "sources": [
+        "eso-sgra",
+        "snl-melkeveien",
+        "nasa-melkeveien"
+      ]
+    },
+    {
+      "id": "sagittarius-a-8",
+      "title": "Albert Einstein tvilte",
+      "text": "Einsteins egne formler sier at svarte hull kan finnes. Selv trodde han ikke at de var virkelige. Ti år etter at han døde, viste Roger Penrose at de kan bli til.",
+      "sources": [
+        "nobel-2020"
+      ]
+    },
+    {
+      "id": "sagittarius-a-9",
+      "title": "Magneten rundt mørket",
+      "text": "I 2024 så forskerne at det går sterke magnetfelt i spiral rundt hullet. De ligner på dem ved det mye større svarte hullet i galaksen M87.",
+      "sources": [
+        "eso-sgra-magnet"
+      ]
+    }
+  ]
+}

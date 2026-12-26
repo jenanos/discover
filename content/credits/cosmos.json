@@ -98,5 +98,305 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Andromeda_Galaxy_(with_h-alpha).jpg",
     "changes": "Beskåret, tonet ut mot mørk bakgrunn, justert lys."
+  },
+  "sola-sdo": {
+    "subject": "Sola i ultrafiolett lys, 10. september 2025",
+    "title": "Image of Sun From NASA's Solar Dynamics Observatory (PIA26681)",
+    "creator": "NASA/GSFC/SDO",
+    "display": "Foto: NASA/GSFC/SDO",
+    "license": "Offentlig eie (NASA)",
+    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "sourceUrl": "https://images.nasa.gov/details/PIA26681",
+    "changes": "Beskåret og skalert på ny bakgrunn, justert lys. Skrift fjernet. Ytterste del av koronaen tonet ut."
+  },
+  "bennu-osiris": {
+    "subject": "Asteroiden Bennu, 2. desember 2018",
+    "title": "BennuAsteroid.jpg",
+    "creator": "NASA/Goddard/University of Arizona",
+    "display": "Foto: NASA/Goddard/University of Arizona",
+    "license": "Offentlig eie (NASA)",
+    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:BennuAsteroid.jpg",
+    "changes": "Beskåret og skalert på ny bakgrunn, justert lys."
+  },
+  "ceres-dawn": {
+    "subject": "Dvergplaneten Ceres",
+    "title": "High Resolution Ceres View (PIA21906)",
+    "creator": "NASA/JPL-Caltech/UCLA/MPS/DLR/IDA",
+    "display": "Foto: NASA/JPL-Caltech/UCLA/MPS/DLR/IDA",
+    "license": "Offentlig eie (NASA)",
+    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "sourceUrl": "https://images.nasa.gov/details/PIA21906",
+    "changes": "Beskåret og skalert på ny bakgrunn, justert lys. Svak varm tone og skygge lagt til."
+  },
+  "io-galileo": {
+    "subject": "Jupiter-månen Io",
+    "title": "Global image of Io true color (PIA02308)",
+    "creator": "NASA/JPL/University of Arizona",
+    "display": "Foto: NASA/JPL/University of Arizona",
+    "license": "Offentlig eie (NASA)",
+    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "sourceUrl": "https://images.nasa.gov/details/PIA02308",
+    "changes": "Beskåret og skalert på ny bakgrunn, justert lys. Skygge lagt til på den ene siden. Fargene er dempet."
+  },
+  "europa-galileo": {
+    "subject": "Jupiter-månen Europa",
+    "title": "Europa Stunning Surface (PIA19048)",
+    "creator": "NASA/JPL-Caltech/SETI Institute",
+    "display": "Foto: NASA/JPL-Caltech/SETI Institute",
+    "license": "Offentlig eie (NASA)",
+    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "sourceUrl": "https://images.nasa.gov/details/PIA19048",
+    "changes": "Beskåret og skalert på ny bakgrunn, justert lys."
+  },
+  "ganymedes-juno": {
+    "subject": "Jupiter-månen Ganymedes, 7. juni 2021",
+    "title": "Juno's Ganymede Close-up (PIA24681)",
+    "creator": "NASA/JPL-Caltech/SwRI/MSSS",
+    "display": "Foto: NASA/JPL-Caltech/SwRI/MSSS",
+    "license": "Offentlig eie (NASA)",
+    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "sourceUrl": "https://images.nasa.gov/details/PIA24681",
+    "changes": "Dreid en kvart runde, beskåret og skalert på ny bakgrunn, justert lys."
+  },
+  "callisto-galileo": {
+    "subject": "Jupiter-månen Callisto",
+    "title": "Global Callisto in Color (PIA03456)",
+    "creator": "NASA/JPL/DLR",
+    "display": "Foto: NASA/JPL/DLR",
+    "license": "Offentlig eie (NASA)",
+    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "sourceUrl": "https://images.nasa.gov/details/PIA03456",
+    "changes": "Beskåret og skalert på ny bakgrunn, justert lys. Skygge lagt til på den ene siden. Fargene er dempet."
+  },
+  "67p-rosetta": {
+    "subject": "Komet 67P/Tsjurjumov–Gerasimenko, 19. september 2014",
+    "title": "Comet 67P on 19 September 2014 NavCam mosaic",
+    "creator": "ESA/Rosetta/NAVCAM",
+    "display": "Foto: ESA/Rosetta/NAVCAM, CC BY-SA 3.0 IGO",
+    "license": "CC BY-SA 3.0 IGO",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Comet_67P_on_19_September_2014_NavCam_mosaic.jpg",
+    "changes": "Beskåret og skalert på ny bakgrunn, justert lys. Den bearbeidede versjonen har samme lisens."
+  },
+  "titan-cassini": {
+    "subject": "Saturn-månen Titan i infrarødt lys, 13. november 2015",
+    "title": "Peering Through Titan Haze (PIA20016)",
+    "creator": "NASA/JPL/University of Arizona/University of Idaho",
+    "display": "Bilde: NASA/JPL/University of Arizona/University of Idaho",
+    "license": "Offentlig eie (NASA)",
+    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "sourceUrl": "https://images.nasa.gov/details/PIA20016",
+    "changes": "Beskåret og skalert på ny bakgrunn, justert lys. Skygge lagt til på den ene siden."
+  },
+  "enceladus-cassini": {
+    "subject": "Saturn-månen Enceladus",
+    "title": "Zooming In On Enceladus Mosaic (PIA06254)",
+    "creator": "NASA/JPL/Space Science Institute",
+    "display": "Foto: NASA/JPL/Space Science Institute",
+    "license": "Offentlig eie (NASA)",
+    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "sourceUrl": "https://images.nasa.gov/details/PIA06254",
+    "changes": "Beskåret og skalert på ny bakgrunn, justert lys."
+  },
+  "triton-voyager": {
+    "subject": "Neptun-månen Triton, 1989",
+    "title": "Global Color Mosaic of Triton (PIA00317)",
+    "creator": "NASA/JPL/USGS",
+    "display": "Foto: NASA/JPL/USGS",
+    "license": "Offentlig eie (NASA)",
+    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "sourceUrl": "https://images.nasa.gov/details/PIA00317",
+    "changes": "Beskåret og skalert på ny bakgrunn, justert lys."
+  },
+  "halley-giotto": {
+    "subject": "Kjernen i Halleys komet, mars 1986",
+    "title": "Comet Halley (PIA17485)",
+    "creator": "NASA/ESA/Giotto Project",
+    "display": "Foto: NASA/ESA/Giotto Project",
+    "license": "Offentlig eie (NASA)",
+    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "sourceUrl": "https://images.nasa.gov/details/PIA17485",
+    "changes": "Beskåret, tonet ut mot mørk bakgrunn, justert lys."
+  },
+  "pluto-newhorizons": {
+    "subject": "Dvergplaneten Pluto, juli 2015",
+    "title": "Pluto in True Color (PIA19857)",
+    "creator": "NASA/JHUAPL/SwRI",
+    "display": "Foto: NASA/JHUAPL/SwRI",
+    "license": "Offentlig eie (NASA)",
+    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "sourceUrl": "https://images.nasa.gov/details/PIA19857",
+    "changes": "Beskåret og skalert på ny bakgrunn, justert lys."
+  },
+  "haumea-stsci": {
+    "subject": "Dvergplaneten Haumea og månene Hi’iaka og Namaka, illustrasjon",
+    "title": "2003EL61art.jpg",
+    "creator": "NASA, ESA, and A. Feild (STScI)",
+    "display": "Illustrasjon: NASA, ESA, and A. Feild (STScI)",
+    "license": "Offentlig eie (NASA)",
+    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2003EL61art.jpg",
+    "changes": "Beskåret og skalert på ny bakgrunn, justert lys."
+  },
+  "makemake-eso": {
+    "subject": "Dvergplaneten Makemake, illustrasjon",
+    "title": "Artist’s impression of the surface of the dwarf planet Makemake",
+    "creator": "ESO/L. Calçada/Nick Risinger (skysurvey.org)",
+    "display": "Illustrasjon: ESO/L. Calçada/Nick Risinger (skysurvey.org), CC BY 4.0",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://www.eso.org/public/images/eso1246a/",
+    "changes": "Beskåret, tonet ut mot mørk bakgrunn, justert lys."
+  },
+  "eris-eso": {
+    "subject": "Dvergplaneten Eris, illustrasjon",
+    "title": "Artist’s impression of the dwarf planet Eris",
+    "creator": "ESO/L. Calçada and Nick Risinger (skysurvey.org)",
+    "display": "Illustrasjon: ESO/L. Calçada and Nick Risinger (skysurvey.org), CC BY 4.0",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://www.eso.org/public/images/eso1142a/",
+    "changes": "Beskåret, tonet ut mot mørk bakgrunn, justert lys."
+  },
+  "proxima-hubble": {
+    "subject": "Stjernen Proxima Centauri",
+    "title": "New shot of Proxima Centauri, our nearest neighbour",
+    "creator": "ESA/Hubble & NASA",
+    "display": "Foto: ESA/Hubble & NASA, CC BY 4.0",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://esahubble.org/images/potw1343a/",
+    "changes": "Beskåret, tonet ut mot mørk bakgrunn, justert lys."
+  },
+  "sirius-hubble": {
+    "subject": "Stjernene Sirius A og Sirius B",
+    "title": "The Dog Star, Sirius A, and its tiny companion",
+    "creator": "NASA, ESA, H. Bond (STScI), and M. Barstow (University of Leicester)",
+    "display": "Foto: NASA, ESA, H. Bond (STScI), and M. Barstow (University of Leicester), CC BY 4.0",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://esahubble.org/images/heic0516a/",
+    "changes": "Beskåret, tonet ut mot mørk bakgrunn, justert lys."
+  },
+  "trappist-eso": {
+    "subject": "Planet ved stjernen TRAPPIST-1, illustrasjon",
+    "title": "Artist’s impression of the TRAPPIST-1 planetary system",
+    "creator": "ESO/N. Bartmann/spaceengine.org",
+    "display": "Illustrasjon: ESO/N. Bartmann/spaceengine.org, CC BY 4.0",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://www.eso.org/public/images/eso1706a/",
+    "changes": "Beskåret, tonet ut mot mørk bakgrunn, justert lys."
+  },
+  "polaris-noirlab": {
+    "subject": "Stjernespor rundt Polaris over teleskopet Gemini North, Hawaii",
+    "title": "Star Trails Above Gemini North",
+    "creator": "International Gemini Observatory/NOIRLab/NSF/AURA/T. Matsopoulos",
+    "display": "Foto: International Gemini Observatory/NOIRLab/NSF/AURA/T. Matsopoulos, CC BY 4.0",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://noirlab.edu/public/images/iotw2506a/",
+    "changes": "Beskåret, tonet ut mot mørk bakgrunn, justert lys."
+  },
+  "betelgeuse-alma": {
+    "subject": "Stjernen Betelgeuse, målt med radioteleskop",
+    "title": "Betelgeuse captured by ALMA",
+    "creator": "ALMA (ESO/NAOJ/NRAO)/E. O’Gorman/P. Kervella",
+    "display": "Radiobilde: ALMA (ESO/NAOJ/NRAO)/E. O’Gorman/P. Kervella, CC BY 4.0",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://www.eso.org/public/images/potw1726a/",
+    "changes": "Beskåret, tonet ut mot mørk bakgrunn, justert lys."
+  },
+  "oriontaka-hubble": {
+    "subject": "Oriontåka",
+    "title": "Hubble’s sharpest view of the Orion Nebula",
+    "creator": "NASA, ESA, M. Robberto (Space Telescope Science Institute/ESA) and the Hubble Space Telescope Orion Treasury Project Team",
+    "display": "Foto: NASA, ESA, M. Robberto (STScI/ESA) and the Orion Treasury Project Team, CC BY 4.0",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://esahubble.org/images/heic0601a/",
+    "changes": "Beskåret, tonet ut mot mørk bakgrunn, justert lys."
+  },
+  "ringtaka-hubble": {
+    "subject": "Ringtåka",
+    "title": "Hubble image of the Ring Nebula (Messier 57)",
+    "creator": "NASA, ESA, and C. Robert O’Dell (Vanderbilt University)",
+    "display": "Foto: NASA, ESA, and C. Robert O’Dell (Vanderbilt University), CC BY 4.0",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://esahubble.org/images/heic1310a/",
+    "changes": "Beskåret, tonet ut mot mørk bakgrunn, justert lys."
+  },
+  "krabbetaka-hubble": {
+    "subject": "Krabbetåka",
+    "title": "Most detailed image of the Crab Nebula",
+    "creator": "NASA, ESA and Allison Loll/Jeff Hester (Arizona State University). Acknowledgement: Davide De Martin (ESA/Hubble)",
+    "display": "Foto: NASA, ESA and Allison Loll/Jeff Hester (Arizona State University), CC BY 4.0",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://esahubble.org/images/heic0515a/",
+    "changes": "Beskåret, tonet ut mot mørk bakgrunn, justert lys."
+  },
+  "ornetaka-hubble": {
+    "subject": "Skapelsens søyler i Ørnetåka",
+    "title": "New view of the Pillars of Creation — visible",
+    "creator": "NASA, ESA/Hubble and the Hubble Heritage Team",
+    "display": "Foto: NASA, ESA/Hubble and the Hubble Heritage Team, CC BY 4.0",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://esahubble.org/images/heic1501a/",
+    "changes": "Beskåret, tonet ut mot mørk bakgrunn, justert lys."
+  },
+  "sagittarius-a-eht": {
+    "subject": "Det svarte hullet Sagittarius A*, målt med radioteleskoper",
+    "title": "First image of our black hole",
+    "creator": "EHT Collaboration",
+    "display": "Radiobilde: EHT Collaboration, CC BY 4.0",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://www.eso.org/public/images/eso2208-eht-mwa/",
+    "changes": "Beskåret, tonet ut mot mørk bakgrunn, justert lys."
+  },
+  "melkeveien-tegning": {
+    "subject": "Melkeveien sett utenfra, illustrasjon",
+    "title": "Our Milky Way Gets a Makeover Artist Concept (PIA10748)",
+    "creator": "NASA/JPL-Caltech",
+    "display": "Illustrasjon: NASA/JPL-Caltech",
+    "license": "Offentlig eie (NASA)",
+    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "sourceUrl": "https://images.nasa.gov/details/PIA10748",
+    "changes": "Beskåret og skalert på ny bakgrunn, justert lys."
+  },
+  "magellanske-sky-vista": {
+    "subject": "Den store magellanske sky i infrarødt lys",
+    "title": "The Large Magellanic Cloud revealed by VISTA",
+    "creator": "ESO/VMC Survey",
+    "display": "Foto: ESO/VMC Survey, CC BY 4.0",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://www.eso.org/public/images/eso1914a/",
+    "changes": "Beskåret, tonet ut mot mørk bakgrunn, justert lys."
+  },
+  "m87-eht": {
+    "subject": "Det svarte hullet i galaksen M87, målt med radioteleskoper",
+    "title": "First Image of a Black Hole",
+    "creator": "EHT Collaboration",
+    "display": "Radiobilde: EHT Collaboration, CC BY 4.0",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://www.eso.org/public/images/eso1907a/",
+    "changes": "Beskåret, tonet ut mot mørk bakgrunn, justert lys."
+  },
+  "bakgrunnsstralingen-planck": {
+    "subject": "Den kosmiske bakgrunnsstrålingen over hele himmelen",
+    "title": "Best Map Ever of the Universe (PIA16873)",
+    "creator": "ESA and the Planck Collaboration",
+    "display": "Kart: ESA and the Planck Collaboration",
+    "license": "Offentlig eie (NASA)",
+    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "sourceUrl": "https://images.nasa.gov/details/PIA16873",
+    "changes": "Beskåret og skalert på ny bakgrunn, justert lys."
   }
 }

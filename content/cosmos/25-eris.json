@@ -1,0 +1,137 @@
+{
+  "id": "eris",
+  "order": 25,
+  "name": "Eris",
+  "label": "Den fjerneste av de fem dvergplanetene",
+  "place": "eris",
+  "status": "published",
+  "accent": "#dee6f4",
+  "background": "#08090d",
+  "properties": [
+    {
+      "label": "Diameter",
+      "value": "2326 km",
+      "sources": [
+        "snl-eris"
+      ]
+    },
+    {
+      "label": "Avstand fra sola",
+      "value": "10 milliarder km",
+      "sources": [
+        "nasa-eris",
+        "nasa-iau"
+      ]
+    },
+    {
+      "label": "Et døgn",
+      "value": "15,8 jorddøgn",
+      "sources": [
+        "arxiv-eris"
+      ]
+    },
+    {
+      "label": "Et år",
+      "value": "557 jordår",
+      "sources": [
+        "nasa-eris",
+        "snl-eris"
+      ]
+    },
+    {
+      "label": "Temperatur",
+      "value": "−243 til −217 °C",
+      "sources": [
+        "nasa-eris"
+      ]
+    }
+  ],
+  "image": {
+    "file": "cosmos-eris.webp",
+    "caption": "Slik kan Eris se ut. Dette er en tegning, for ingen romsonde har vært der.",
+    "credit": "eris-eso"
+  },
+  "facts": [
+    {
+      "id": "eris-1",
+      "title": "Kloden som veltet Pluto",
+      "text": "Da Eris ble funnet i 2005, trodde forskerne at den var større enn Pluto. Var den da planet nummer ti? Året etter ble svaret nei, og både Eris og Pluto ble dvergplaneter.",
+      "sources": [
+        "nasa-eris",
+        "snl-eris"
+      ]
+    },
+    {
+      "id": "eris-2",
+      "title": "Oppkalt etter krangel",
+      "text": "Eris er gudinnen for krangel i de greske sagnene. Navnet passer godt, for kloden startet en stor krangel om hva en planet er. Månen Dysnomia har navn etter datteren.",
+      "sources": [
+        "nasa-eris",
+        "snl-eris"
+      ]
+    },
+    {
+      "id": "eris-3",
+      "title": "Prinsesse fra TV",
+      "text": "Før Eris fikk navnet sitt, kalte oppdagerne den Xena, etter krigerprinsessen i en TV-serie. Da de fant månen, fikk den kallenavnet Gabrielle, som vennen hennes i serien.",
+      "sources": [
+        "nasa-eris",
+        "snl-eris"
+      ],
+      "note": "NASA skriver Gabriella. Figuren i serien heter Gabrielle."
+    },
+    {
+      "id": "eris-4",
+      "title": "Lenger enn en skoledag",
+      "text": "Fra sola til jorda bruker lyset åtte minutter. Til Eris bruker det over ni timer. Hvis lyset starter når du går til skolen, er det framme ved Eris først etter middag.",
+      "sources": [
+        "nasa-eris",
+        "snl-sola"
+      ]
+    },
+    {
+      "id": "eris-5",
+      "title": "Mindre, men tyngre enn Pluto",
+      "text": "Eris er omtrent 50 kilometer smalere enn Pluto, men 27 prosent tyngre. Den er altså tettere pakket. Trolig har den mer stein og mindre is inni seg enn Pluto.",
+      "sources": [
+        "snl-eris"
+      ],
+      "note": "Tetthet 2,5 tonn per kubikkmeter."
+    },
+    {
+      "id": "eris-6",
+      "title": "Når lufta snør ned",
+      "text": "Når Eris er langt fra sola, fryser hele atmosfæren og faller ned som snø. Når den kommer nærmere igjen, tiner snøen og blir til luft.",
+      "sources": [
+        "nasa-eris"
+      ]
+    },
+    {
+      "id": "eris-7",
+      "title": "To som følger hverandre",
+      "text": "Eris bruker nesten 16 døgn på å snurre rundt seg selv. Månen Dysnomia går én runde på akkurat samme tid. Derfor viser de to trolig alltid samme side til hverandre, akkurat som Pluto og Charon.",
+      "sources": [
+        "arxiv-eris",
+        "nasa-pluto"
+      ],
+      "note": "NASA oppgir 25,9 timer. Målinger fra 2022 (Szakáts m.fl.) viser 15,8 døgn."
+    },
+    {
+      "id": "eris-8",
+      "title": "Kanskje hundre til",
+      "text": "Fem dvergplaneter er offisielt godkjent: Ceres, Pluto, Haumea, Makemake og Eris. Forskerne tror det kan finnes over hundre til der ute, som ingen har funnet ennå.",
+      "sources": [
+        "nasa-iau"
+      ]
+    },
+    {
+      "id": "eris-9",
+      "title": "Gjemt på et gammelt bilde",
+      "text": "Eris var med på et bilde fra oktober 2003, men ingen la merke til den. Den beveger seg så sakte. Først i januar 2005 så forskerne at den lille prikken hadde flyttet seg.",
+      "sources": [
+        "nasa-eris",
+        "nasa-iau"
+      ]
+    }
+  ]
+}

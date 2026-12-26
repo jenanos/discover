@@ -1,0 +1,134 @@
+{
+  "id": "sola",
+  "order": 1,
+  "name": "Sola",
+  "label": "Stjernen midt i solsystemet",
+  "place": "sola",
+  "status": "published",
+  "accent": "#ffcf70",
+  "background": "#0e0804",
+  "properties": [
+    {
+      "label": "Diameter",
+      "value": "1,4 millioner km",
+      "sources": [
+        "nasa-sola"
+      ]
+    },
+    {
+      "label": "Avstand fra jorda",
+      "value": "150 millioner km",
+      "sources": [
+        "nasa-sola",
+        "snl-sola"
+      ]
+    },
+    {
+      "label": "Alder",
+      "value": "4,6 milliarder år",
+      "sources": [
+        "nasa-sola"
+      ]
+    },
+    {
+      "label": "Overflaten",
+      "value": "5500 °C",
+      "sources": [
+        "nasa-sola",
+        "snl-sola"
+      ]
+    },
+    {
+      "label": "Kjernen",
+      "value": "15 millioner °C",
+      "sources": [
+        "nasa-sola",
+        "snl-sola"
+      ]
+    }
+  ],
+  "image": {
+    "file": "cosmos-sola.webp",
+    "caption": "Sola i ultrafiolett lys, sett av solsonden SDO i 2025. Fargen er lagt til etterpå.",
+    "credit": "sola-sdo"
+  },
+  "facts": [
+    {
+      "id": "sola-1",
+      "title": "Åtte minutter gammelt sollys",
+      "text": "Lyset bruker 8 minutter og 20 sekunder fra sola til jorda. Når sola varmer deg i ansiktet, har strålene altså reist 150 millioner kilometer på den tida det tar å koke et egg.",
+      "sources": [
+        "snl-sola"
+      ]
+    },
+    {
+      "id": "sola-2",
+      "title": "En stjerne på nært hold",
+      "text": "Sola er en stjerne, akkurat som prikkene på nattehimmelen. Den ser bare så stor ut fordi den er nær oss. Lyset fra den neste stjernen bruker over fire år hit.",
+      "sources": [
+        "nasa-sola"
+      ],
+      "note": "Proxima Centauri er 4,24 lysår unna."
+    },
+    {
+      "id": "sola-3",
+      "title": "Plass til over en million jordkloder",
+      "text": "Det trengs 1,3 millioner jordkloder for å fylle sola. Nesten alt stoffet i solsystemet er samlet der: 99,8 prosent. Planeter, måner og kometer deler på resten.",
+      "sources": [
+        "nasa-sola"
+      ]
+    },
+    {
+      "id": "sola-4",
+      "title": "Varmere et stykke unna",
+      "text": "Overflaten på sola holder rundt 5500 grader. Men i den tynne gassen utenfor kan det være 2 millioner grader. Det er som om det ble varmere jo lenger du gikk fra bålet. Ingen vet helt hvorfor.",
+      "sources": [
+        "nasa-sola"
+      ]
+    },
+    {
+      "id": "sola-5",
+      "title": "Natta da folk leste avis i nordlyset",
+      "text": "I 1859 traff en kraftig solstorm jorda. Nordlyset ble sett så langt sør som på Cuba og Hawaii, og det skal ha vært så sterkt at folk kunne lese avisa. Telegrafene slo gnister.",
+      "sources": [
+        "nasa-sola"
+      ]
+    },
+    {
+      "id": "sola-6",
+      "title": "Sonden som streifet sola",
+      "text": "Julaften 2024 fløy sonden Parker 6,1 millioner kilometer fra sola, i 690 000 kilometer i timen. Ingenting mennesker har laget, har gått fortere. Så fort er du jorda rundt på tre og et halvt minutt.",
+      "sources": [
+        "nasa-parker-rekord",
+        "nasa-planettabell"
+      ],
+      "note": "3,8 millioner miles = 6,1 mill. km, 430 000 mph = 692 000 km/t. Omkrets 12 756 km × π = 40 074 km / 692 000 km/t = 3,5 min."
+    },
+    {
+      "id": "sola-7",
+      "title": "Flekker så store som jorda",
+      "text": "Solflekker er områder som er kjøligere enn resten av overflaten. En middels stor flekk er like bred som jorda. Omtrent hvert ellevte år er det mange av dem, og da er det også flest solstormer.",
+      "sources": [
+        "snl-sola",
+        "nasa-sola"
+      ]
+    },
+    {
+      "id": "sola-8",
+      "title": "Halvveis i livet",
+      "text": "Om rundt 5 milliarder år begynner sola å gå tom for brensel. Da eser den ut til en rød kjempestjerne som sluker Merkur og Venus, og kanskje jorda også.",
+      "sources": [
+        "nasa-sola",
+        "snl-sola"
+      ]
+    },
+    {
+      "id": "sola-9",
+      "title": "Kula som snurrer i utakt",
+      "text": "Sola er en kule av glødende gass og har ingen fast overflate. Derfor snurrer den ikke likt overalt. Ved ekvator tar én runde 25 døgn. Ved polene tar den 36.",
+      "sources": [
+        "nasa-sola"
+      ]
+    }
+  ]
+}

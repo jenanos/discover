@@ -61,6 +61,7 @@ export function createView(drawMap: (entry: Identity & Outlined, side: Side) => 
     root.setAttribute('data-side', side);
     byId('name').textContent = e.name;
     byId('name').classList.toggle('is-long', e.name.length > 9);
+    byId('name').classList.toggle('is-longer', e.name.length > 11);
     byId('symbol').textContent = e.symbol;
     byId('label').textContent = e.label;
     byId('map').innerHTML = drawMap(e, side);

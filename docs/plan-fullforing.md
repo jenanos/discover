@@ -7,10 +7,10 @@ Les [`AGENTS.md`](../AGENTS.md) først. Den har reglene og erfaringene. Denne fi
 | Samling | Nå | Ferdig | Nye |
 | --- | --- | --- | --- |
 | Elements | 10 | 118 | 108 |
-| Cosmos | 10 | 40 | 30 |
+| Cosmos | 40 | 40 | 0 |
 | Atlas | 10 | 196 | 186 |
 
-Det er 324 nye oppslag og rundt 2600 faktatekster, fordelt på elleve puljer med omtrent 30 oppslag i hver.
+Planen begynte med 324 nye oppslag og rundt 2600 faktatekster, fordelt på elleve puljer med omtrent 30 oppslag i hver. Etter pulje 1 gjenstår 294.
 
 ## Valg som ligger til grunn
 
@@ -38,7 +38,7 @@ Nettlesertestene er ikke delt opp i GitHub Actions. De tok 20 sekunder for 30 op
 
 Hver pulje begynner med de vanskeligste oppslagene. Da kommer problemene fram før resten lages.
 
-- [ ] **1. Cosmos, alle 30.** Sola, Ceres, Pluto, Eris, Haumea, Makemake, Io, Europa, Ganymedes, Callisto, Titan, Enceladus, Triton, Bennu, 67P, Halley, Proxima Centauri, Sirius, Betelgeuse, Polaris, TRAPPIST-1, Oriontåka, Krabbetåka, Ørnetåka, Ringtåka, Melkeveien, Sagittarius A*, M87*, Den store magellanske sky og bakgrunnsstrålingen.
+- [x] **1. Cosmos, alle 30** (ferdig 26. desember 2026)**.** Sola, Ceres, Pluto, Eris, Haumea, Makemake, Io, Europa, Ganymedes, Callisto, Titan, Enceladus, Triton, Bennu, 67P, Halley, Proxima Centauri, Sirius, Betelgeuse, Polaris, TRAPPIST-1, Oriontåka, Krabbetåka, Ørnetåka, Ringtåka, Melkeveien, Sagittarius A*, M87*, Den store magellanske sky og bakgrunnsstrålingen.
   - Kartet må få et ekstra nivå for steder utenfor solsystemet. Gjør det først.
   - Eris, Haumea og Makemake finnes ikke på nære bilder. Bruk illustrasjoner fra NASA eller ESA, og si det i bildeteksten.
   - Skal rekkefølgen bli en reise utover, må `order` og filnavnene på de ti første endres.

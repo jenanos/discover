@@ -1,0 +1,140 @@
+{
+  "id": "pluto",
+  "order": 22,
+  "name": "Pluto",
+  "label": "Den største dvergplaneten",
+  "place": "pluto",
+  "status": "published",
+  "accent": "#eccba6",
+  "background": "#0b0907",
+  "properties": [
+    {
+      "label": "Diameter",
+      "value": "2377 km",
+      "sources": [
+        "nasa-pluto",
+        "snl-pluto"
+      ]
+    },
+    {
+      "label": "Avstand fra sola",
+      "value": "5,9 milliarder km",
+      "sources": [
+        "nasa-pluto"
+      ]
+    },
+    {
+      "label": "Et døgn",
+      "value": "6,4 jorddøgn",
+      "sources": [
+        "snl-pluto",
+        "nasa-pluto"
+      ]
+    },
+    {
+      "label": "Et år",
+      "value": "248 jordår",
+      "sources": [
+        "snl-pluto",
+        "nasa-pluto"
+      ]
+    },
+    {
+      "label": "Temperatur",
+      "value": "−232 °C",
+      "sources": [
+        "nasa-pluto",
+        "snl-pluto"
+      ]
+    }
+  ],
+  "image": {
+    "file": "cosmos-pluto.webp",
+    "caption": "Pluto fotografert av romsonden New Horizons i juli 2015, omtrent i riktige farger.",
+    "credit": "pluto-newhorizons"
+  },
+  "facts": [
+    {
+      "id": "pluto-1",
+      "title": "Planeten som mistet tittelen",
+      "text": "I 76 år var Pluto den niende planeten. Så fant forskerne flere kloder av samme slag. I 2006 stemte de over saken, og Pluto ble dvergplanet. Ikke alle er enige ennå.",
+      "sources": [
+        "snl-pluto",
+        "nasa-pluto"
+      ],
+      "note": "2006 − 1930 = 76."
+    },
+    {
+      "id": "pluto-2",
+      "title": "Navnet som kom til frokost",
+      "text": "Venetia Burney fra England var elleve år da hun hørte om den nye planeten i 1930. Ved frokostbordet foreslo hun Pluto, etter romernes gud for dødsriket. Slik ble det.",
+      "sources": [
+        "nasa-pluto"
+      ]
+    },
+    {
+      "id": "pluto-3",
+      "title": "Hjertet på Pluto",
+      "text": "Da romsonden kom nær nok, så alle det samme: et stort, lyst hjerte. Slettene der er av frossent nitrogen. De har ingen kratre, så isen er trolig ganske ung.",
+      "sources": [
+        "nasa-pluto"
+      ]
+    },
+    {
+      "id": "pluto-4",
+      "title": "Ni år for ett besøk",
+      "text": "Romsonden New Horizons reiste i over ni år for å nå Pluto. I juli 2015 suste den forbi, 12 500 kilometer unna. Ingen andre romsonder har vært der.",
+      "sources": [
+        "nasa-newhorizons",
+        "nasa-pluto",
+        "snl-pluto"
+      ]
+    },
+    {
+      "id": "pluto-5",
+      "title": "Fjell av is, høyere enn våre",
+      "text": "De høyeste fjellene på Pluto er rundt 3 kilometer, høyere enn Galdhøpiggen. Men de er laget av frosset vann. Isen er så kald at den er hard som stein.",
+      "sources": [
+        "nasa-pluto",
+        "snl-pluto"
+      ],
+      "note": "Galdhøpiggen er 2469 moh. SNL har opptil 3500 m, NASA 2–3 km."
+    },
+    {
+      "id": "pluto-6",
+      "title": "To som alltid ser på hverandre",
+      "text": "Månen Charon er halvparten så stor som Pluto. De to snurrer i takt og viser alltid samme side til hverandre. Fra Pluto står Charon helt stille på himmelen.",
+      "sources": [
+        "nasa-pluto",
+        "snl-pluto"
+      ]
+    },
+    {
+      "id": "pluto-7",
+      "title": "Fyller ett år i 2178",
+      "text": "Pluto bruker 248 år på én runde rundt sola. Den har ikke rukket en hel runde siden den ble oppdaget i 1930. Det skjer først i 2178.",
+      "sources": [
+        "snl-pluto",
+        "nasa-pluto"
+      ],
+      "note": "1930 + 248 = 2178."
+    },
+    {
+      "id": "pluto-8",
+      "title": "Da Neptun var ytterst",
+      "text": "Banen til Pluto er så avlang at den iblant er nærmere sola enn Neptun. Fra 1979 til 1999 var det slik. Da var Neptun den planeten som lå lengst ute.",
+      "sources": [
+        "snl-pluto",
+        "nasa-pluto"
+      ]
+    },
+    {
+      "id": "pluto-9",
+      "title": "Fem måner fra dødsriket",
+      "text": "Alle månene til Pluto har navn fra mytene om dødsriket: Charon, Nix, Hydra, Kerberos og Styx. Charon var fergemannen, og Kerberos en hund med tre hoder.",
+      "sources": [
+        "nasa-pluto"
+      ]
+    }
+  ]
+}

@@ -74,6 +74,7 @@ h1, h2 { font-family: Marcellus, Georgia, 'Noto Serif', serif; font-weight: 400;
 h1 { font-size: 5.4rem; line-height: 1; letter-spacing: -.01em; white-space: nowrap; margin-left: -.02em; }
 /* Lange navn, som New Zealand, får mindre skrift i samme høyde. */
 h1.is-long { font-size: 4.7rem; line-height: 5.4rem; }
+h1.is-longer { font-size: 3.4rem; line-height: 5.4rem; }
 .identity { display: flex; align-items: baseline; margin-top: .5rem; height: 2.6rem; color: var(--accent); }
 .symbol:empty { display: none; }
 .symbol:empty + .label { margin-top: .85rem; }
@@ -115,6 +116,9 @@ h1.is-long { font-size: 4.7rem; line-height: 5.4rem; }
 /* Cosmos: reisekartet fra sola og utover */
 .orbit { fill: none; stroke: rgba(255, 255, 255, .16); stroke-width: 2; }
 .route { stroke: rgba(255, 255, 255, .3); stroke-width: 3; stroke-dasharray: 3 11; stroke-linecap: round; }
+.belt { stroke-width: 9; stroke-dasharray: 2 7; }
+.crossing { fill: none; stroke: var(--accent); stroke-opacity: .6; stroke-width: 3; stroke-dasharray: 10 8; }
+.tail { fill: #dfe6ea; fill-opacity: .4; }
 .stop-name, .stop-light, .stop-current text { font-family: 'Source Sans 3', Roboto, Arial, sans-serif; text-anchor: middle; }
 .stop-name { font-size: 44px; fill: #c9c3b8; }
 .stop-light { font-size: 38px; fill: #a09a8f; }

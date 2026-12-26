@@ -1,0 +1,139 @@
+{
+  "id": "haumea",
+  "order": 23,
+  "name": "Haumea",
+  "label": "Avlang dvergplanet bortenfor Neptun",
+  "place": "haumea",
+  "status": "published",
+  "accent": "#d9dee6",
+  "background": "#09090b",
+  "properties": [
+    {
+      "label": "Lengde",
+      "value": "nesten 2000 km",
+      "sources": [
+        "snl-haumea"
+      ]
+    },
+    {
+      "label": "Avstand fra sola",
+      "value": "6,5 milliarder km",
+      "sources": [
+        "nasa-haumea",
+        "nasa-iau"
+      ]
+    },
+    {
+      "label": "Et døgn",
+      "value": "4 timer",
+      "sources": [
+        "nasa-haumea",
+        "snl-haumea"
+      ]
+    },
+    {
+      "label": "Et år",
+      "value": "285 jordår",
+      "sources": [
+        "nasa-haumea",
+        "snl-haumea"
+      ]
+    },
+    {
+      "label": "Måner",
+      "value": "2",
+      "sources": [
+        "nasa-haumea",
+        "snl-haumea"
+      ]
+    }
+  ],
+  "image": {
+    "file": "cosmos-haumea.webp",
+    "caption": "Tegning av Haumea og de to månene, laget før ringen ble oppdaget i 2017.",
+    "credit": "haumea-stsci"
+  },
+  "facts": [
+    {
+      "id": "haumea-1",
+      "title": "Klemt til et egg av farten",
+      "text": "Haumea snurrer rundt på bare fire timer. Få store kloder i solsystemet går fortere rundt. Farten har strukket den ut, så den er avlang som et egg eller en rugbyball.",
+      "sources": [
+        "nasa-haumea",
+        "snl-haumea"
+      ]
+    },
+    {
+      "id": "haumea-2",
+      "title": "Først het den Julenissen",
+      "text": "Amerikanerne som fant Haumea, oppdaget den i romjula. Derfor kalte de den Santa, som betyr julenissen. Senere fikk den et mer høytidelig navn.",
+      "sources": [
+        "snl-haumea",
+        "nasa-haumea"
+      ]
+    },
+    {
+      "id": "haumea-3",
+      "title": "En gudinne fra Hawaii",
+      "text": "Haumea er oppkalt etter gudinnen for fødsel og fruktbarhet på Hawaii. De to månene har navn etter døtrene hennes. Hi’iaka vokter huladanserne, og Namaka er en vannånd.",
+      "sources": [
+        "nasa-haumea",
+        "snl-haumea"
+      ]
+    },
+    {
+      "id": "haumea-4",
+      "title": "Dvergplanet med ring",
+      "text": "I 2017 gled Haumea foran en stjerne. Rett før og etter ble stjernen litt svakere, og slik oppdaget forskerne at dvergplaneten har en ring. Ingen hadde sett det så langt ute før.",
+      "sources": [
+        "nasa-haumea",
+        "snl-haumea"
+      ]
+    },
+    {
+      "id": "haumea-5",
+      "title": "Dyttet i gang av et smell",
+      "text": "Hvorfor snurrer Haumea så fort? Trolig ble den truffet av noe stort for milliarder av år siden. Smellet kan ha satt fart på den, og bitene kan ha blitt til månene.",
+      "sources": [
+        "nasa-haumea",
+        "snl-haumea"
+      ]
+    },
+    {
+      "id": "haumea-6",
+      "title": "Stein med glasur",
+      "text": "Forskerne tror at Haumea er stein innerst og har et lag is utenpå, omtrent som en bolle med glasur. Vi vet lite om overflaten, for den er veldig langt borte.",
+      "sources": [
+        "nasa-haumea",
+        "snl-haumea"
+      ]
+    },
+    {
+      "id": "haumea-7",
+      "title": "To lag ville ha æren",
+      "text": "Både spanske og amerikanske forskere sier at de fant Haumea først. Spanjolene hadde bilder fra 2003, men trengte amerikanernes målinger for å regne ut banen. Den var også med på et bilde fra 1955.",
+      "sources": [
+        "snl-haumea",
+        "nasa-haumea"
+      ]
+    },
+    {
+      "id": "haumea-8",
+      "title": "Bare en prikk for Hubble",
+      "text": "Haumea er 43 ganger lenger fra sola enn jorda er. Selv romteleskopet Hubble ser bare en lys flekk med to små prikker ved siden av. Derfor ser du en tegning her.",
+      "sources": [
+        "nasa-haumea",
+        "snl-haumea"
+      ]
+    },
+    {
+      "id": "haumea-9",
+      "title": "Seks timer gammelt sollys",
+      "text": "Til jorda bruker sollyset åtte minutter. Til Haumea bruker det seks timer. Skrur du på en lampe når du står opp, kunne lyset vært framme ved lunsjtid.",
+      "sources": [
+        "nasa-haumea",
+        "snl-sola"
+      ]
+    }
+  ]
+}

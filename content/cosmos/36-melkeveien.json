@@ -1,0 +1,139 @@
+{
+  "id": "melkeveien",
+  "order": 36,
+  "name": "Melkeveien",
+  "label": "Galaksen vi bor i",
+  "place": "melkeveien",
+  "status": "published",
+  "accent": "#d6d4f4",
+  "background": "#07070d",
+  "properties": [
+    {
+      "label": "Bredde",
+      "value": "100 000 lysår",
+      "sources": [
+        "snl-melkeveien",
+        "nasa-melkeveien"
+      ]
+    },
+    {
+      "label": "Stjerner",
+      "value": "100–300 milliarder",
+      "sources": [
+        "nasa-melkeveien",
+        "snl-melkeveien"
+      ]
+    },
+    {
+      "label": "Alder",
+      "value": "over 10 milliarder år",
+      "sources": [
+        "snl-melkeveien"
+      ]
+    },
+    {
+      "label": "Type",
+      "value": "stavspiralgalakse",
+      "sources": [
+        "snl-melkeveien",
+        "nasa-melkeveien"
+      ]
+    },
+    {
+      "label": "Solas runde",
+      "value": "250 millioner år",
+      "sources": [
+        "snl-melkeveien",
+        "nasa-melkeveien"
+      ]
+    }
+  ],
+  "image": {
+    "file": "cosmos-melkeveien.webp",
+    "caption": "Slik kan Melkeveien se ut utenfra. Tegning, for ingen kan ta et slikt bilde.",
+    "credit": "melkeveien-tegning"
+  },
+  "facts": [
+    {
+      "id": "melkeveien-1",
+      "title": "Vi har ikke noe ekte bilde",
+      "text": "Ingen har sett Melkeveien utenfra, for vi er midt inne i den. Bildet er en tegning som bygger på målinger. Det er som å tegne huset sitt uten å kunne gå ut av det.",
+      "sources": [
+        "nasa-melkeveien"
+      ]
+    },
+    {
+      "id": "melkeveien-2",
+      "title": "Hjemme i en forstad",
+      "text": "Sola ligger ikke i midten av Melkeveien. Vi bor omtrent halvveis ut mot kanten, i en liten arm som heter Orionarmen.",
+      "sources": [
+        "esa-gaia-melkeveien",
+        "snl-melkeveien",
+        "nasa-melkeveien"
+      ]
+    },
+    {
+      "id": "melkeveien-3",
+      "title": "Hvorfor heter det Melkeveien?",
+      "text": "På en mørk natt går det et svakt, hvitt bånd over himmelen. Folk syntes det lignet på melk. Båndet er lyset fra alle stjernene i galaksen vår, sett fra innsiden.",
+      "sources": [
+        "nasa-melkeveien",
+        "snl-melkeveien"
+      ]
+    },
+    {
+      "id": "melkeveien-4",
+      "title": "Alle stjernene du ser",
+      "text": "Hver eneste stjerne du kan se på himmelen uten kikkert, hører til i Melkeveien. Likevel er det bare en ørliten del. Det finnes minst hundre milliarder av dem.",
+      "sources": [
+        "nasa-melkeveien",
+        "snl-melkeveien"
+      ]
+    },
+    {
+      "id": "melkeveien-5",
+      "title": "Atten runder på 4,5 milliarder år",
+      "text": "Sola bruker 250 millioner år på én runde i Melkeveien. Hvis du teller slike runder i stedet for år, er sola bare atten år gammel.",
+      "sources": [
+        "snl-melkeveien",
+        "nasa-melkeveien",
+        "nasa-sola"
+      ],
+      "note": "4500 / 250 = 18."
+    },
+    {
+      "id": "melkeveien-6",
+      "title": "Flat som en pannekake",
+      "text": "Melkeveien er 100 000 lysår bred, men bare rundt 1000 lysår tykk. Var den så stor som en pannekake på 30 centimeter, ville den vært 3 millimeter tykk.",
+      "sources": [
+        "snl-melkeveien"
+      ],
+      "note": "30 cm / 100 = 3 mm."
+    },
+    {
+      "id": "melkeveien-7",
+      "title": "Vi suser av gårde",
+      "text": "Mens du sitter stille, farer hele solsystemet rundt i Melkeveien med 900 000 kilometer i timen. Vi merker det ikke, for alt rundt oss er med på ferden.",
+      "sources": [
+        "snl-melkeveien"
+      ]
+    },
+    {
+      "id": "melkeveien-8",
+      "title": "En peanøtt i midten",
+      "text": "Midt i Melkeveien ligger rundt ti milliarder stjerner tett sammen. De fleste er gamle og røde. Klumpen er lang og formet som en peanøtt med skall.",
+      "sources": [
+        "esa-gaia-melkeveien"
+      ]
+    },
+    {
+      "id": "melkeveien-9",
+      "title": "Størst i nabolaget, nesten",
+      "text": "Melkeveien hører til Den lokale gruppen, et nabolag med rundt 50 galakser. Andromeda er også med, og den er enda større enn Melkeveien.",
+      "sources": [
+        "snl-melkeveien",
+        "nasa-melkeveien"
+      ]
+    }
+  ]
+}

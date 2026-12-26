@@ -166,7 +166,7 @@ test('Cosmos reiser videre utover hver time', async ({ page }) => {
 });
 
 test('Cosmos klarer seg uten innholdsfil', async ({ page }) => {
-  await page.route('**/07-saturn-*.json', (r) => r.fulfill({ status: 404 }));
+  await page.route('**/*-saturn-*.json', (r) => r.fulfill({ status: 404 }));
   await open(page, 'cosmos/?id=saturn');
   await expect(page.locator('#name')).toHaveText('Saturn');
   await expect(page.locator('.stop-current text')).toHaveText('Saturn');

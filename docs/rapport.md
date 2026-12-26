@@ -1,5 +1,39 @@
 # Rapport
 
+## Cosmos er fullført, 26. desember 2026
+
+Cosmos har fått 30 nye oppslag og er ferdig med 40. Rekkefølgen er en reise utover, fra sola til den kosmiske bakgrunnsstrålingen. Kartet har tre nivåer: solsystemet, stjernene og tåkene i Melkeveien, og galaksene utenfor.
+
+| Kontroll | Resultat |
+| --- | --- |
+| Innholdskontroll | 60 oppslag og 511 faktatekster til sammen, 350 av dem i Cosmos |
+| Enhetstester | 163 bestått |
+| Nettlesertester mot produksjonsbygget | 271 bestått. Alle tekster er målt på begge sider i 720p og 1080p |
+| Eldre nettleser | Sju av de nye oppslagene vist i Chromium 61 fra 2017, uten feil |
+| Skjermbilder sett på | Alle 30 nye oppslag, med ett faktum hver |
+| Faktakontroll | Tre agenter uten forhistorie sjekket 270 fakta, 150 egenskaper og 30 bildetekster mot kildene. Rundt 50 punkter ble rettet eller presisert |
+
+Alt er testet i nettleser på PC. **Ikke testet på Chromecast.**
+
+### Der kildene er uenige eller tar feil
+
+- **Bennu:** NASAs omtale sier at asteroiden kommer innenfor 299 000 km hvert sjette år. JPLs banedata viser at den nesten alltid er millioner av kilometer unna, og først kommer nærmere enn månen i 2135. Vi bruker JPL.
+- **Titan:** NASA sammenligner lufttrykket med 15 meters dykking. 1,6 atmosfærer svarer til rundt 6 meter, og det er brukt.
+- **Eris:** NASA oppgir et døgn på 25,9 timer. Nyere målinger viser 15,8 døgn, i takt med månen, og det er brukt.
+- **Betelgeuse:** NASA skriver at stjernen ville nådd forbi Jupiter. Store norske leksikons mål når ikke så langt. Teksten sier «langt forbi Mars», som passer med begge. Avstanden er satt til 600 lysår, men kildene spriker fra 500 til 725.
+- **Ceres:** NASA antyder at den kan ha mer ferskvann enn jorda. Det går ikke opp med massen og er utelatt.
+- **Haumea:** Tallene spriker fordi den er avlang. Vi oppgir lengden, nesten 2000 km. NASAs 1740 km er ikke brukt.
+- **Avstander i lysår:** Polaris 430 (SNL 385), Oriontåka 1500 (ESA 1350), Ringtåka 2000 (ESA 2500), Ørnetåka 7000 (ESA 6500), M87 55 millioner (NASA 54).
+- **Andre tall:** Melkeveien har 100 milliarder stjerner ifølge NASA og 300 ifølge SNL, så vi skriver 100–300. Fjellene på Pluto er 2–3 km hos NASA og opptil 3,5 hos SNL. Solas alder er 4,5 eller 4,6 milliarder år.
+- **Utelatt på grunn av uenighet:** bredden på Krabbetåka og Den store magellanske sky, og hvor mye svakere Sirius B er enn Sirius A.
+
+### Verdt å vite
+
+- Haumea, Makemake, Eris, TRAPPIST-1 og Melkeveien vises med illustrasjoner, og bildetekstene sier det. Tegningen av Haumea er eldre enn oppdagelsen av ringen.
+- Io, Callisto, Titan og Ceres er lyst opp fra alle kanter i originalen. Skyggen på den ene siden er lagt til. Ganymedes er dreid en kvart runde, fordi originalen er kuttet på høyre side.
+- Navnefeltet har plass til omtrent 17 tegn. Derfor heter oppslagene «Magellanske sky» og «Bakgrunnsstråling», med fullt navn i linja under.
+- Bennu, Halley, Eris og TRAPPIST-1 omtaler tall og ferder som kan endre seg. Dragonfly til Titan skal etter planen skytes opp i 2028.
+
 ## Klart for flere oppslag, 26. desember 2026
 
 Grunnarbeidet for å fullføre samlingene er gjort. Innholdet er det samme, men hver dag starter nå minst fem oppslag lenger ut enn dagen før. Skriptet er halvert, fra 112 til 54 kB, fordi omrisset av et land følger med landets egen fil.

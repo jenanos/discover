@@ -1,0 +1,135 @@
+{
+  "id": "polaris",
+  "order": 29,
+  "name": "Polaris",
+  "label": "Polarstjernen, også kalt Nordstjernen",
+  "place": "polaris",
+  "status": "published",
+  "accent": "#f7e6bf",
+  "background": "#07080e",
+  "properties": [
+    {
+      "label": "Avstand",
+      "value": "rundt 430 lysår",
+      "sources": [
+        "nasa-polaris-hubble"
+      ]
+    },
+    {
+      "label": "Lysstyrke",
+      "value": "over 2000 ganger sola",
+      "sources": [
+        "nasa-polaris-hubble"
+      ]
+    },
+    {
+      "label": "Type",
+      "value": "kjempestjerne",
+      "sources": [
+        "snl-polarstjernen",
+        "nasa-polaris-hubble"
+      ]
+    },
+    {
+      "label": "Stjerner i systemet",
+      "value": "3",
+      "sources": [
+        "snl-polarstjernen",
+        "nasa-polaris-hubble"
+      ]
+    },
+    {
+      "label": "Stjernebilde",
+      "value": "Lille bjørn",
+      "sources": [
+        "snl-polarstjernen",
+        "nasa-nordstjernen"
+      ]
+    }
+  ],
+  "image": {
+    "file": "cosmos-polaris.webp",
+    "caption": "Stjernehimmelen snurrer rundt Polaris. Bildet er tatt over lang tid på Hawaii.",
+    "credit": "polaris-noirlab"
+  },
+  "facts": [
+    {
+      "id": "polaris-1",
+      "title": "Stjernen som viser nord",
+      "text": "Polaris står nesten rett over Nordpolen. Ser du mot den, ser du mot nord. Sjøfolk har funnet veien med den i hundrevis av år.",
+      "sources": [
+        "nasa-nordstjernen",
+        "nasa-polaris-hubble"
+      ]
+    },
+    {
+      "id": "polaris-2",
+      "title": "Slik finner du den",
+      "text": "Finn Karlsvogna på himmelen. Se på de to bakerste stjernene i vogna. Følg linja fra bunnen mot kanten, og fortsett rett fram. Den første klare stjernen du møter, er Polarstjernen.",
+      "sources": [
+        "nasa-nordstjernen",
+        "snl-polarstjernen"
+      ]
+    },
+    {
+      "id": "polaris-3",
+      "title": "Ikke den klareste",
+      "text": "Mange tror at Polarstjernen lyser sterkest av alle. Det gjør den ikke. Den er berømt fordi den står nesten stille, mens de andre stjernene flytter seg gjennom natta.",
+      "sources": [
+        "nasa-nordstjernen"
+      ]
+    },
+    {
+      "id": "polaris-4",
+      "title": "Hvorfor snurrer himmelen?",
+      "text": "Det er ikke stjernene som går rundt, men jorda. Aksen peker nesten rett på Polaris. Derfor ser det ut som om alle de andre stjernene går i ring rundt den.",
+      "sources": [
+        "nasa-nordstjernen"
+      ]
+    },
+    {
+      "id": "polaris-5",
+      "title": "Rett over hodet på Nordpolen",
+      "text": "På Nordpolen står Polaris rett over hodet på deg. Reiser du sørover, synker den lavere og lavere. Sør for ekvator er den borte bak horisonten.",
+      "sources": [
+        "nasa-nordstjernen"
+      ]
+    },
+    {
+      "id": "polaris-6",
+      "title": "Tre stjerner i én",
+      "text": "Polaris ser ut som én stjerne, men er tre. Den ene kan du se i et lite teleskop. Den andre er så nær at ingen så den før Hubble tok bilde av den.",
+      "sources": [
+        "nasa-polaris-hubble",
+        "snl-polarstjernen"
+      ]
+    },
+    {
+      "id": "polaris-7",
+      "title": "Lyset som går opp og ned",
+      "text": "Polaris blir litt sterkere og litt svakere hver fjerde dag. Slike stjerner bruker forskerne som målestokk når de skal finne ut hvor langt det er til andre galakser.",
+      "sources": [
+        "snl-polarstjernen",
+        "nasa-polaris-hubble"
+      ],
+      "note": "3,97 døgn."
+    },
+    {
+      "id": "polaris-8",
+      "title": "Nordstjernen byttes ut",
+      "text": "Jorda slingrer som en snurrebass, én runde på 26 000 år. Derfor peker aksen sakte mot nye stjerner. Om 5300 år er det Alderamin som viser nord, og om rundt 12 000 år er det Vega.",
+      "sources": [
+        "nasa-nordstjernen",
+        "snl-polarstjernen"
+      ]
+    },
+    {
+      "id": "polaris-9",
+      "title": "Et navn på latin og et på samisk",
+      "text": "Navnet Polaris kommer av latin «stella polaris», som betyr polstjerne. På nordsamisk heter den Boahji. På norsk sier vi Polarstjernen eller Nordstjernen.",
+      "sources": [
+        "snl-polarstjernen"
+      ]
+    }
+  ]
+}

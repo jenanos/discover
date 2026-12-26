@@ -1,0 +1,135 @@
+{
+  "id": "oriontaka",
+  "order": 31,
+  "name": "Oriontåka",
+  "label": "Stjernetåke der nye stjerner blir til",
+  "place": "orion",
+  "status": "published",
+  "accent": "#f3bfb4",
+  "background": "#0c0708",
+  "properties": [
+    {
+      "label": "Avstand",
+      "value": "1500 lysår",
+      "sources": [
+        "snl-orion",
+        "nasa-m42"
+      ]
+    },
+    {
+      "label": "Bredde",
+      "value": "rundt 30 lysår",
+      "sources": [
+        "snl-orion"
+      ]
+    },
+    {
+      "label": "Type",
+      "value": "stjernetåke",
+      "sources": [
+        "snl-orion",
+        "nasa-m42"
+      ]
+    },
+    {
+      "label": "Best synlig",
+      "value": "i januar",
+      "sources": [
+        "nasa-m42"
+      ]
+    },
+    {
+      "label": "Stjernebilde",
+      "value": "Orion",
+      "sources": [
+        "snl-orion",
+        "nasa-m42"
+      ]
+    }
+  ],
+  "image": {
+    "file": "cosmos-oriontaka.webp",
+    "caption": "Oriontåka satt sammen av over 500 bilder, de fleste fra Hubble. Fargene er kunstige.",
+    "credit": "oriontaka-hubble"
+  },
+  "facts": [
+    {
+      "id": "oriontaka-1",
+      "title": "Fødestue for stjerner",
+      "text": "I Oriontåka blir nye stjerner til akkurat nå. Tyngdekraften drar gass og støv sammen til klumper, som blir varme og begynner å lyse. Hubble har telt 3000 stjerner der.",
+      "sources": [
+        "nasa-hubble-orion",
+        "nasa-m42",
+        "esa-webb-ornetaka"
+      ]
+    },
+    {
+      "id": "oriontaka-2",
+      "title": "Se den uten kikkert",
+      "text": "Oriontåka kan du se selv en mørk vinterkveld. Finn de tre stjernene i Orions belte. Under dem henger sverdet, og den litt uklare flekken midt i det er tåka.",
+      "sources": [
+        "snl-orion",
+        "nasa-m42"
+      ]
+    },
+    {
+      "id": "oriontaka-3",
+      "title": "Slik ble kanskje sola til",
+      "text": "Sola ble trolig født i en sky som ligner på Oriontåka, for 4,5 milliarder år siden. Ser du på tåka, ser du kanskje hvordan det var her før jorda fantes.",
+      "sources": [
+        "nasa-hubble-orion",
+        "nasa-sola"
+      ]
+    },
+    {
+      "id": "oriontaka-4",
+      "title": "Planeter under bygging",
+      "text": "Rundt noen av de nyfødte stjernene i Oriontåka ligger det flate skiver av støv. De kan bli til planeter. Vårt eget solsystem kom trolig fra en slik skive.",
+      "sources": [
+        "nasa-m42"
+      ]
+    },
+    {
+      "id": "oriontaka-5",
+      "title": "Fire stjerner lyser opp alt",
+      "text": "Midt i tåka står fire store, unge stjerner tett sammen. De kalles Trapeset. Lyset deres er så sterkt at det har blåst et stort hull i skyen, og derfor kan vi se inn.",
+      "sources": [
+        "nasa-m42",
+        "snl-orion",
+        "nasa-hubble-orion"
+      ]
+    },
+    {
+      "id": "oriontaka-6",
+      "title": "Større enn månen på himmelen",
+      "text": "På himmelen er Oriontåka bredere enn fullmånen. Likevel ser den mindre ut, fordi månen lyser så mye sterkere. Med bare øynene ser du så vidt en liten, uklar flekk.",
+      "sources": [
+        "snl-orion"
+      ]
+    },
+    {
+      "id": "oriontaka-7",
+      "title": "Mayaenes ild",
+      "text": "Mayafolket i Mellom-Amerika så på Oriontåka som skapelsens ild. Det var godt tenkt, for i dag vet vi at det virkelig blir skapt noe der: tusenvis av stjerner.",
+      "sources": [
+        "nasa-m42"
+      ]
+    },
+    {
+      "id": "oriontaka-8",
+      "title": "En milliard bildepunkter",
+      "text": "Romteleskopet Hubble gikk 105 ganger rundt jorda mens det tok bilder av Oriontåka. Til sammen har bildet en milliard bildepunkter. Her ser du det i liten utgave.",
+      "sources": [
+        "nasa-hubble-orion"
+      ]
+    },
+    {
+      "id": "oriontaka-9",
+      "title": "Stjerner som ikke fikk det til",
+      "text": "I Oriontåka fant Hubble brune dverger. De er for små til å tenne som sola og kalles mislykkede stjerner. Slike hadde ingen sett i synlig lys der før.",
+      "sources": [
+        "nasa-hubble-orion"
+      ]
+    }
+  ]
+}

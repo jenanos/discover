@@ -1,0 +1,136 @@
+{
+  "id": "sirius",
+  "order": 27,
+  "name": "Sirius",
+  "label": "Den klareste stjernen på nattehimmelen",
+  "place": "sirius",
+  "status": "published",
+  "accent": "#c0d6ff",
+  "background": "#06080f",
+  "properties": [
+    {
+      "label": "Avstand",
+      "value": "8,6 lysår",
+      "sources": [
+        "snl-sirius",
+        "nasa-sirius"
+      ]
+    },
+    {
+      "label": "Overflaten",
+      "value": "rundt 10 000 °C",
+      "sources": [
+        "snl-sirius",
+        "nasa-sirius-veid"
+      ]
+    },
+    {
+      "label": "Størrelse",
+      "value": "1,7 ganger sola",
+      "sources": [
+        "snl-sirius"
+      ]
+    },
+    {
+      "label": "Masse",
+      "value": "2 ganger sola",
+      "sources": [
+        "snl-sirius",
+        "nasa-sirius-veid"
+      ]
+    },
+    {
+      "label": "Følgestjerne",
+      "value": "Sirius B",
+      "sources": [
+        "snl-sirius",
+        "nasa-sirius"
+      ]
+    }
+  ],
+  "image": {
+    "file": "cosmos-sirius.webp",
+    "caption": "Sirius sett av romteleskopet Hubble. Prikken nede til venstre er Sirius B.",
+    "credit": "sirius-hubble"
+  },
+  "facts": [
+    {
+      "id": "sirius-1",
+      "title": "Klarest av alle",
+      "text": "Ingen stjerne på nattehimmelen lyser sterkere enn Sirius. Den er både større og varmere enn sola. Men det som betyr mest, er at den er nær: bare 8,6 lysår unna.",
+      "sources": [
+        "snl-sirius",
+        "nasa-sirius"
+      ]
+    },
+    {
+      "id": "sirius-2",
+      "title": "Lokes fakkel",
+      "text": "Fra Norge står Sirius alltid lavt på himmelen. Da blinker den kraftig, fordi lyset må gjennom mye urolig luft. I gamle dager kalte folk i Norden den Lokabrenna, Lokes fakkel.",
+      "sources": [
+        "snl-sirius"
+      ]
+    },
+    {
+      "id": "sirius-3",
+      "title": "Gubben på samisk",
+      "text": "På samisk heter Sirius Gállá, som betyr «gubben». De tre stjernene på rad i Orions belte er sønnene hans, Gállábártnit.",
+      "sources": [
+        "snl-sirius"
+      ]
+    },
+    {
+      "id": "sirius-4",
+      "title": "Hundestjernen",
+      "text": "Sirius ligger i stjernebildet Store hund og kalles Hundestjernen. Derfor heter de varmeste sommerdagene hundedager. I oldtiden kom Sirius til syne om morgenen akkurat da.",
+      "sources": [
+        "snl-sirius"
+      ]
+    },
+    {
+      "id": "sirius-5",
+      "title": "Den lille følgesvennen",
+      "text": "Sirius er egentlig to stjerner. Den lille, Sirius B, er ikke større enn jorda, men den veier nesten like mye som hele sola. Den er en utbrent stjerne som sakte blir kald.",
+      "sources": [
+        "snl-sirius",
+        "nasa-sirius",
+        "nasa-sirius-veid"
+      ]
+    },
+    {
+      "id": "sirius-6",
+      "title": "Hva ville du veid der?",
+      "text": "På Sirius B er tyngdekraften 350 000 ganger sterkere enn på jorda. Et barn på 30 kilo ville veid over 10 000 tonn.",
+      "sources": [
+        "nasa-sirius-veid"
+      ],
+      "note": "30 kg × 350 000 = 10 500 000 kg."
+    },
+    {
+      "id": "sirius-7",
+      "title": "Stjernen som varslet flommen",
+      "text": "I det gamle Egypt dukket Sirius opp på morgenhimmelen hvert år da Nilen begynte å stige. Folk trodde stjernen laget flommen, og kalenderen deres startet på den dagen.",
+      "sources": [
+        "snl-sirius"
+      ]
+    },
+    {
+      "id": "sirius-8",
+      "title": "Skjult i lyset",
+      "text": "Folk har sett på Sirius i tusenvis av år. Først i 1862 oppdaget noen at den har en følgesvenn. Sirius B er så svak at den drukner i lyset fra den store.",
+      "sources": [
+        "nasa-sirius-veid",
+        "snl-sirius"
+      ]
+    },
+    {
+      "id": "sirius-9",
+      "title": "Lyser sterkt, men kort",
+      "text": "Sirius bruker opp brenselet mye raskere enn sola. Den varer bare i rundt en milliard år. Sola er allerede over fire ganger så gammel som det.",
+      "sources": [
+        "snl-sirius",
+        "nasa-sola"
+      ]
+    }
+  ]
+}

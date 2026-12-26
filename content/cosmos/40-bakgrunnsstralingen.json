@@ -1,0 +1,139 @@
+{
+  "id": "bakgrunnsstralingen",
+  "order": 40,
+  "name": "Bakgrunnsstråling",
+  "label": "Den kosmiske, det eldste lyset som finnes",
+  "place": "bakgrunn",
+  "status": "published",
+  "accent": "#f6cd9a",
+  "background": "#070a10",
+  "properties": [
+    {
+      "label": "Alder",
+      "value": "13,8 milliarder år",
+      "sources": [
+        "nasa-wmap",
+        "esa-planck"
+      ]
+    },
+    {
+      "label": "Sendt ut",
+      "value": "380 000 år etter start",
+      "sources": [
+        "snl-cmb",
+        "esa-planck"
+      ]
+    },
+    {
+      "label": "Temperatur nå",
+      "value": "−270 °C",
+      "sources": [
+        "snl-cmb",
+        "esa-planck"
+      ]
+    },
+    {
+      "label": "Temperatur da",
+      "value": "rundt 2700 °C",
+      "sources": [
+        "esa-planck"
+      ]
+    },
+    {
+      "label": "Oppdaget",
+      "value": "1964",
+      "sources": [
+        "esa-planck"
+      ]
+    }
+  ],
+  "image": {
+    "file": "cosmos-bakgrunnsstralingen.webp",
+    "caption": "Kart over hele himmelen fra romteleskopet Planck. Fargene er kunstige.",
+    "credit": "bakgrunnsstralingen-planck"
+  },
+  "facts": [
+    {
+      "id": "bakgrunnsstralingen-1",
+      "title": "Det eldste lyset som finnes",
+      "text": "Dette er et kart over det eldste lyset vi kan se. Det ble sendt ut da universet var nesten nytt, og det har vært på vei i 13,8 milliarder år.",
+      "sources": [
+        "snl-cmb",
+        "esa-planck",
+        "nasa-wmap"
+      ]
+    },
+    {
+      "id": "bakgrunnsstralingen-2",
+      "title": "Da tåka lettet",
+      "text": "I starten var universet som en tett tåke. Lyset kom ingen vei. Etter 380 000 år var det blitt kjølig nok til at tåka lettet, og lyset slapp fri.",
+      "sources": [
+        "esa-planck",
+        "snl-cmb"
+      ]
+    },
+    {
+      "id": "bakgrunnsstralingen-3",
+      "title": "Funnet ved et uhell",
+      "text": "I 1964 fanget to forskere i USA opp en merkelig stråling med antennen sin. De trodde det var noe feil. Men den kom fra alle kanter av rommet, og den ga dem Nobelprisen.",
+      "sources": [
+        "esa-planck",
+        "nobel-1978"
+      ]
+    },
+    {
+      "id": "bakgrunnsstralingen-4",
+      "title": "400 i hver sukkerbit",
+      "text": "Lyset fra universets begynnelse er overalt i verdensrommet. I hver kubikkcentimeter, et rom på størrelse med en sukkerbit, er det rundt 400 lyspartikler fra den gangen.",
+      "sources": [
+        "esa-planck"
+      ]
+    },
+    {
+      "id": "bakgrunnsstralingen-5",
+      "title": "Nesten så kaldt som det går an",
+      "text": "Da lyset ble sendt ut, var universet 2700 grader varmt. Siden har det vokst og blitt kaldere. Nå er strålingen på 270 kuldegrader, bare tre grader over det kaldeste som er mulig.",
+      "sources": [
+        "esa-planck",
+        "snl-cmb"
+      ]
+    },
+    {
+      "id": "bakgrunnsstralingen-6",
+      "title": "Flekkene som ble til oss",
+      "text": "Flekkene på kartet viser bitte små forskjeller i temperatur. Der det var litt tettere, samlet stoffet seg. Slik ble det til galakser, stjerner og til slutt oss.",
+      "sources": [
+        "esa-planck",
+        "snl-cmb",
+        "nasa-wmap"
+      ]
+    },
+    {
+      "id": "bakgrunnsstralingen-7",
+      "title": "Babybilde av universet",
+      "text": "Kartet viser universet da det var 380 000 år. Var universet et menneske på 80 år, ville bildet vært tatt da det var under ett døgn gammelt.",
+      "sources": [
+        "nasa-wmap",
+        "snl-cmb"
+      ],
+      "note": "380 000 / 13,8 mrd. × 80 år = 0,0022 år = 19 timer."
+    },
+    {
+      "id": "bakgrunnsstralingen-8",
+      "title": "Et lys vi ikke kan se",
+      "text": "Lyset er blitt strukket ut mens universet har vokst. Nå er det mikrobølger, samme slags stråling som i en mikrobølgeovn. Øynene våre ser det ikke, men antenner gjør det.",
+      "sources": [
+        "snl-cmb",
+        "esa-planck"
+      ]
+    },
+    {
+      "id": "bakgrunnsstralingen-9",
+      "title": "Bare 5 prosent er vanlig stoff",
+      "text": "Slike kart har lært oss hva universet er laget av. Alt vi kan se og ta på, er bare 5 prosent. Resten er mørk materie og mørk energi, og ingen vet helt hva det er.",
+      "sources": [
+        "nasa-wmap"
+      ]
+    }
+  ]
+}

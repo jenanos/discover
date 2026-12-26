@@ -1,0 +1,133 @@
+{
+  "id": "67p",
+  "order": 14,
+  "name": "67P",
+  "label": "Kometen Tsjurjumov–Gerasimenko",
+  "place": "67p",
+  "status": "published",
+  "accent": "#cbd3da",
+  "background": "#08090b",
+  "properties": [
+    {
+      "label": "Bredde",
+      "value": "rundt 4 km",
+      "sources": [
+        "esa-rosetta"
+      ]
+    },
+    {
+      "label": "Et døgn",
+      "value": "12,4 timer",
+      "sources": [
+        "esa-philae-sprett"
+      ]
+    },
+    {
+      "label": "Et år",
+      "value": "6,5 jordår",
+      "sources": [
+        "esa-rosetta",
+        "esa-67p-tall"
+      ]
+    },
+    {
+      "label": "Nærmest sola",
+      "value": "186 millioner km",
+      "sources": [
+        "esa-rosetta"
+      ]
+    },
+    {
+      "label": "Oppdaget",
+      "value": "1969",
+      "sources": [
+        "nasa-67p",
+        "esa-67p-tall"
+      ]
+    }
+  ],
+  "image": {
+    "file": "cosmos-67p.webp",
+    "caption": "Komet 67P sett av romsonden Rosetta i september 2014, 28,6 kilometer unna.",
+    "credit": "67p-rosetta"
+  },
+  "facts": [
+    {
+      "id": "67p-1",
+      "title": "Den første landingen på en komet",
+      "text": "I 2014 slapp romsonden Rosetta den lille landeren Philae ned mot 67P. Den falt i sju timer og traff i gangfart. Aldri før hadde noe fra jorda landet mykt på en komet.",
+      "sources": [
+        "esa-philae",
+        "esa-rosetta"
+      ]
+    },
+    {
+      "id": "67p-2",
+      "title": "Landet tre ganger",
+      "text": "Philae skulle skyte harpuner i bakken for å holde seg fast, men de virket ikke. Landeren spratt opp igjen og svevde i nesten to timer. Først tredje gang ble den liggende.",
+      "sources": [
+        "esa-philae-sprett"
+      ]
+    },
+    {
+      "id": "67p-3",
+      "title": "Funnet i en sprekk",
+      "text": "I nesten to år visste ingen nøyaktig hvor Philae var blitt av. Så, i september 2016, dukket den opp på et bilde. Den sto fastklemt i en mørk sprekk.",
+      "sources": [
+        "esa-philae-funnet"
+      ]
+    },
+    {
+      "id": "67p-4",
+      "title": "Kometen lukter vondt",
+      "text": "Rosetta målte gassene rundt 67P. Forskerne sier det ville luktet av råtne egg, hestestall og bitre mandler, med litt sprit attåt. Heldigvis er gassen så tynn at du ikke hadde merket noe.",
+      "sources": [
+        "esa-67p-lukt"
+      ],
+      "note": "Hydrogensulfid, ammoniakk, hydrogencyanid og metanol."
+    },
+    {
+      "id": "67p-5",
+      "title": "To klumper som ble én",
+      "text": "Kometen ligner en badeand, med hode og kropp. Forskerne tror det var to klumper som dultet forsiktig borti hverandre da solsystemet var ungt, og ble hengende sammen.",
+      "sources": [
+        "esa-rosetta-slutt"
+      ]
+    },
+    {
+      "id": "67p-6",
+      "title": "Ti år på veien",
+      "text": "Rosetta brukte ti år på å nå kometen og reiste 6,4 milliarder kilometer. Underveis svingte den tre ganger om jorda og én gang om Mars for å få nok fart.",
+      "sources": [
+        "esa-rosetta",
+        "esa-philae"
+      ]
+    },
+    {
+      "id": "67p-7",
+      "title": "Svartere enn kull",
+      "text": "På bildene ser kometen lysegrå ut. Men i virkeligheten er overflaten mørkere enn kull. Den er dekket av en skorpe med mye karbon.",
+      "sources": [
+        "esa-67p-tall"
+      ]
+    },
+    {
+      "id": "67p-8",
+      "title": "Jupiter dyttet den hit",
+      "text": "Før var kometen så langt fra sola at ingen kunne se den. I 1840 og i 1959 kom den nær Jupiter, og begge ganger ble banen dyttet innover. Ti år senere ble den oppdaget.",
+      "sources": [
+        "nasa-67p",
+        "esa-67p-tall"
+      ]
+    },
+    {
+      "id": "67p-9",
+      "title": "Så lett at du kunne hoppe vekk",
+      "text": "Tyngdekraften på 67P er flere hundre tusen ganger svakere enn på jorda. Et hopp kunne sendt deg rett ut i verdensrommet, og du ville aldri ha falt ned igjen.",
+      "sources": [
+        "esa-rosetta"
+      ],
+      "note": "Philae trengte harpun for ikke å sprette tilbake i rommet. Unnslipningsfarten er omtrent 1 m/s."
+    }
+  ]
+}

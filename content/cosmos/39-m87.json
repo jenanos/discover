@@ -1,0 +1,134 @@
+{
+  "id": "m87",
+  "order": 39,
+  "name": "M87",
+  "label": "Kjempegalakse med et enormt svart hull",
+  "place": "m87",
+  "status": "published",
+  "accent": "#ffbd85",
+  "background": "#0b0603",
+  "properties": [
+    {
+      "label": "Avstand",
+      "value": "55 millioner lysår",
+      "sources": [
+        "eso-m87"
+      ]
+    },
+    {
+      "label": "Svart hull",
+      "value": "6,5 milliarder soler",
+      "sources": [
+        "eso-m87"
+      ]
+    },
+    {
+      "label": "Stjerner",
+      "value": "flere tusen milliarder",
+      "sources": [
+        "nasa-m87"
+      ]
+    },
+    {
+      "label": "Oppdaget",
+      "value": "1781",
+      "sources": [
+        "nasa-m87"
+      ]
+    },
+    {
+      "label": "Stjernebilde",
+      "value": "Jomfruen",
+      "sources": [
+        "nasa-m87"
+      ]
+    }
+  ],
+  "image": {
+    "file": "cosmos-m87.webp",
+    "caption": "Det svarte hullet i M87, målt med radioteleskoper. Fargene er kunstige.",
+    "credit": "m87-eht"
+  },
+  "facts": [
+    {
+      "id": "m87-1",
+      "title": "Det første bildet av et svart hull",
+      "text": "I april 2019 fikk verden se det første bildet av et svart hull. Det ligger midt i galaksen M87. Den lyse ringen er glovarm gass, og det mørke er skyggen av hullet.",
+      "sources": [
+        "eso-m87"
+      ]
+    },
+    {
+      "id": "m87-2",
+      "title": "Tyngre enn du kan forestille deg",
+      "text": "Det svarte hullet i M87 veier like mye som 6,5 milliarder soler. Det er over tusen ganger mer enn det svarte hullet midt i Melkeveien.",
+      "sources": [
+        "eso-m87",
+        "eso-sgra"
+      ],
+      "note": "6,5 mrd. / 4 mill. = 1625."
+    },
+    {
+      "id": "m87-3",
+      "title": "Hele solsystemet får plass",
+      "text": "Hullet er nesten 40 milliarder kilometer bredt. Banen til Neptun er bare 9 milliarder. Alle planetene våre kunne altså gått i ring inni det.",
+      "sources": [
+        "eso-m87",
+        "nasa-planettabell"
+      ],
+      "note": "Neptun 4,5 mrd. km fra sola, så banen er 9 mrd. km tvers over."
+    },
+    {
+      "id": "m87-4",
+      "title": "Lese avis i New York fra Paris",
+      "text": "For å ta bildet måtte teleskoper i Europa, Amerika og på Sørpolen jobbe som ett. Synet ble så skarpt at det kunne lest en avis i New York fra en kafé i Paris.",
+      "sources": [
+        "eso-m87"
+      ]
+    },
+    {
+      "id": "m87-5",
+      "title": "Sendt med fly",
+      "text": "Hvert teleskop samlet 350 terabyte om dagen, mer enn det er plass til på tusen vanlige mobiler. Harddiskene ble sendt med fly til Tyskland og USA.",
+      "sources": [
+        "eso-m87"
+      ],
+      "note": "350 TB / 1000 = 350 GB, mer enn en telefon med 256 GB."
+    },
+    {
+      "id": "m87-6",
+      "title": "Strålen fra midten",
+      "text": "Ikke alt faller ned i det svarte hullet. Noe blir skutt ut i en lang stråle med nesten samme fart som lyset. Strålen skinner blått på bildene fra Hubble.",
+      "sources": [
+        "nasa-m87"
+      ]
+    },
+    {
+      "id": "m87-7",
+      "title": "Rund og full av stjerner",
+      "text": "M87 har ingen spiralarmer. Den er en rund kjempe med flere tusen milliarder stjerner. Det er mange ganger flere enn i Melkeveien.",
+      "sources": [
+        "nasa-m87",
+        "nasa-melkeveien"
+      ]
+    },
+    {
+      "id": "m87-8",
+      "title": "Lys fra etter dinosaurene",
+      "text": "Lyset vi ser fra M87 i dag, har reist i 55 millioner år. Da det dro, var dinosaurene borte, men det skulle gå veldig lenge før det fantes mennesker.",
+      "sources": [
+        "eso-m87",
+        "snl-dinosaurer"
+      ]
+    },
+    {
+      "id": "m87-9",
+      "title": "Nummer 87 på lista",
+      "text": "Navnet M87 kommer fra Charles Messier. Han laget en liste over ting på himmelen som lett kunne forveksles med kometer. Denne fant han i 1781, og den ble nummer 87.",
+      "sources": [
+        "nasa-m87",
+        "nasa-m1"
+      ]
+    }
+  ]
+}

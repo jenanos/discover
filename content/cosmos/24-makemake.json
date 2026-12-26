@@ -1,0 +1,137 @@
+{
+  "id": "makemake",
+  "order": 24,
+  "name": "Makemake",
+  "label": "Rødbrun dvergplanet bortenfor Pluto",
+  "place": "makemake",
+  "status": "published",
+  "accent": "#e6b496",
+  "background": "#0b0807",
+  "properties": [
+    {
+      "label": "Diameter",
+      "value": "1430 km",
+      "sources": [
+        "snl-makemake",
+        "nasa-makemake"
+      ]
+    },
+    {
+      "label": "Avstand fra sola",
+      "value": "6,8 milliarder km",
+      "sources": [
+        "nasa-makemake",
+        "nasa-iau"
+      ]
+    },
+    {
+      "label": "Et døgn",
+      "value": "22,5 timer",
+      "sources": [
+        "snl-makemake",
+        "nasa-makemake"
+      ]
+    },
+    {
+      "label": "Et år",
+      "value": "305 jordår",
+      "sources": [
+        "snl-makemake",
+        "nasa-makemake"
+      ]
+    },
+    {
+      "label": "Oppdaget",
+      "value": "2005",
+      "sources": [
+        "snl-makemake",
+        "nasa-makemake"
+      ]
+    }
+  ],
+  "image": {
+    "file": "cosmos-makemake.webp",
+    "caption": "Slik kan overflaten på Makemake se ut. Tegning, for ingen romsonde har vært der.",
+    "credit": "makemake-eso"
+  },
+  "facts": [
+    {
+      "id": "makemake-1",
+      "title": "Kalt opp etter påskeharen",
+      "text": "Makemake ble funnet noen dager etter påske i 2005. Derfor kalte oppdagerne den Easterbunny, påskeharen. Det høytidelige navnet kom først senere.",
+      "sources": [
+        "nasa-makemake"
+      ]
+    },
+    {
+      "id": "makemake-2",
+      "title": "Guden fra Påskeøya",
+      "text": "Makemake er en gud på Påskeøya, eller Rapa Nui, som øya heter på det lokale språket. Der er han guden for fruktbarhet. Navnet passet bra, for kloden ble funnet ved påsketider.",
+      "sources": [
+        "snl-makemake",
+        "nasa-makemake"
+      ]
+    },
+    {
+      "id": "makemake-3",
+      "title": "Månen som gjemte seg",
+      "text": "Forskerne lette etter en måne flere ganger uten å finne noe. I 2015 fikk Hubble øye på den. Den er 1300 ganger svakere enn Makemake og drukner lett i lyset.",
+      "sources": [
+        "nasa-makemake-mane",
+        "nasa-makemake"
+      ]
+    },
+    {
+      "id": "makemake-4",
+      "title": "Lys som snø, svart som kull",
+      "text": "Makemake er lys som nysnø. Månen er mørk som trekull. Kanskje er månen så liten at den ikke klarer å holde på isen, så bare det svarte er igjen.",
+      "sources": [
+        "nasa-makemake-mane"
+      ]
+    },
+    {
+      "id": "makemake-5",
+      "title": "Perler av frossen gass",
+      "text": "På Makemake er det så kaldt at metan fryser. Det er den samme gassen som i naturgass. Den kan ligge som små perler på bakken, opptil én centimeter store.",
+      "sources": [
+        "nasa-makemake"
+      ]
+    },
+    {
+      "id": "makemake-6",
+      "title": "Nummer to etter Pluto",
+      "text": "Bortenfor Neptun ligger Kuiperbeltet, med tusenvis av kloder av is. Sett fra jorda lyser Pluto sterkest av dem alle. Makemake er nummer to.",
+      "sources": [
+        "nasa-makemake",
+        "nasa-iau"
+      ]
+    },
+    {
+      "id": "makemake-7",
+      "title": "Med på å velte Pluto",
+      "text": "Da Makemake og Eris ble funnet, måtte forskerne tenke nytt. Enten fikk vi mange flere planeter, eller så måtte vi lage en ny gruppe. Slik ble ordet dvergplanet til.",
+      "sources": [
+        "nasa-makemake"
+      ]
+    },
+    {
+      "id": "makemake-8",
+      "title": "Aldri ett år gammel",
+      "text": "Makemake bruker 305 år på én runde rundt sola. Kunne du flyttet dit, ville du aldri rukket å feire ettårsdagen din. Døgnet er derimot nesten som vårt, 22 og en halv time.",
+      "sources": [
+        "nasa-makemake",
+        "snl-makemake"
+      ]
+    },
+    {
+      "id": "makemake-9",
+      "title": "Ni på rad",
+      "text": "Makemake er 1430 kilometer tvers over. Det trengs ni av dem på rad for å nå fra den ene siden av jorda til den andre.",
+      "sources": [
+        "nasa-makemake",
+        "snl-makemake"
+      ],
+      "note": "12 756 / 1430 = 8,9."
+    }
+  ]
+}

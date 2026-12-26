@@ -1,8 +1,44 @@
 {
+  "arxiv-eris": {
+    "title": "Tidally locked rotation of the dwarf planet (136199) Eris",
+    "publisher": "Szakáts m.fl., arXiv",
+    "url": "https://arxiv.org/abs/2211.07987",
+    "checked": "2026-12-26"
+  },
+  "esa-67p-lukt": {
+    "title": "The 'perfume' of 67P/C-G",
+    "publisher": "ESA",
+    "url": "https://blogs.esa.int/rosetta/2014/10/23/the-perfume-of-67pc-g/",
+    "checked": "2026-12-26"
+  },
+  "esa-67p-tall": {
+    "title": "Rosetta's target: comet 67P/Churyumov-Gerasimenko",
+    "publisher": "ESA",
+    "url": "https://sci.esa.int/web/rosetta/-/14615-comet-67p",
+    "checked": "2026-12-26"
+  },
   "esa-bepicolombo": {
     "title": "BepiColombo",
     "publisher": "ESA",
     "url": "https://www.esa.int/Science_Exploration/Space_Science/BepiColombo",
+    "checked": "2026-12-26"
+  },
+  "esa-gaia-melkeveien": {
+    "title": "Anatomy of the Milky Way",
+    "publisher": "ESA",
+    "url": "https://sci.esa.int/web/gaia/-/58206-anatomy-of-the-milky-way",
+    "checked": "2026-12-26"
+  },
+  "esa-giotto": {
+    "title": "Giotto overview",
+    "publisher": "ESA",
+    "url": "https://www.esa.int/missions/about-us/directorates/science/giotto-overview",
+    "checked": "2026-12-26"
+  },
+  "esa-juice": {
+    "title": "Juice",
+    "publisher": "ESA",
+    "url": "https://www.esa.int/missions/about-us/directorates/science/juice",
     "checked": "2026-12-26"
   },
   "esa-olympus": {
@@ -11,10 +47,184 @@
     "url": "https://www.esa.int/Our_Activities/Space_Science/Mars_Express/At_the_foot_of_the_Red_Planet_s_giant_volcano",
     "checked": "2026-12-26"
   },
+  "esa-philae": {
+    "title": "Touchdown! Rosetta's Philae probe lands on comet",
+    "publisher": "ESA",
+    "url": "https://www.esa.int/articles/about-us/directorates/science/rosetta/touchdown-rosetta-s-philae-probe-lands-on-comet",
+    "checked": "2026-12-26"
+  },
+  "esa-philae-funnet": {
+    "title": "Philae found!",
+    "publisher": "ESA",
+    "url": "https://www.esa.int/articles/about-us/directorates/science/rosetta/philae-found",
+    "checked": "2026-12-26"
+  },
+  "esa-philae-sprett": {
+    "title": "Three touchdowns for Rosetta's lander",
+    "publisher": "ESA",
+    "url": "https://www.esa.int/articles/about-us/directorates/science/rosetta/three-touchdowns-for-rosetta-s-lander",
+    "checked": "2026-12-26"
+  },
+  "esa-planck": {
+    "title": "Planck and the cosmic microwave background",
+    "publisher": "ESA",
+    "url": "https://www.esa.int/articles/about-us/directorates/science/planck/planck-and-the-cosmic-microwave-background",
+    "checked": "2026-12-26"
+  },
+  "esa-rosetta": {
+    "title": "Rosetta's frequently asked questions",
+    "publisher": "ESA",
+    "url": "https://www.esa.int/articles/about-us/directorates/science/rosetta/rosetta-s-frequently-asked-questions",
+    "checked": "2026-12-26"
+  },
+  "esa-rosetta-slutt": {
+    "title": "Mission complete: Rosetta's journey ends in daring descent to comet",
+    "publisher": "ESA",
+    "url": "https://www.esa.int/articles/about-us/directorates/science/rosetta/mission-complete-rosetta-s-journey-ends-in-daring-descent-to-comet",
+    "checked": "2026-12-26"
+  },
+  "esa-webb-ornetaka": {
+    "title": "Webb Takes a Stunning, Star-Filled Portrait of the Pillars of Creation",
+    "publisher": "ESA",
+    "url": "https://esawebb.org/images/weic2216b/",
+    "checked": "2026-12-26"
+  },
+  "esa-webb-ring": {
+    "title": "Webb captures detailed beauty of Ring Nebula",
+    "publisher": "ESA",
+    "url": "https://esawebb.org/images/weic2320a/",
+    "checked": "2026-12-26"
+  },
+  "eso-betelgeuse": {
+    "title": "Mystery of Betelgeuse’s dip in brightness solved",
+    "publisher": "ESO",
+    "url": "https://www.eso.org/public/news/eso2109/",
+    "checked": "2026-12-26"
+  },
+  "eso-betelgeuse-alma": {
+    "title": "Betelgeuse captured by ALMA",
+    "publisher": "ESO",
+    "url": "https://www.eso.org/public/images/potw1726a/",
+    "checked": "2026-12-26"
+  },
+  "eso-lmc": {
+    "title": "A Cosmic Zoo in the Large Magellanic Cloud",
+    "publisher": "ESO",
+    "url": "https://www.eso.org/public/news/eso1021/",
+    "checked": "2026-12-26"
+  },
+  "eso-m87": {
+    "title": "Astronomers Capture First Image of a Black Hole",
+    "publisher": "ESO",
+    "url": "https://www.eso.org/public/news/eso1907/",
+    "checked": "2026-12-26"
+  },
+  "eso-proxima": {
+    "title": "Planet Found in Habitable Zone Around Nearest Star",
+    "publisher": "ESO",
+    "url": "https://www.eso.org/public/news/eso1629/",
+    "checked": "2026-12-26"
+  },
+  "eso-r136": {
+    "title": "A 300 Solar Mass Star Uncovered",
+    "publisher": "ESO",
+    "url": "https://www.eso.org/public/news/eso1030/",
+    "checked": "2026-12-26"
+  },
+  "eso-sgra": {
+    "title": "Astronomers reveal first image of the black hole at the heart of our galaxy",
+    "publisher": "ESO",
+    "url": "https://www.eso.org/public/news/eso2208-eht-mw/",
+    "checked": "2026-12-26"
+  },
+  "eso-sgra-magnet": {
+    "title": "Astronomers unveil strong magnetic fields spiraling at the edge of Milky Way’s central black hole",
+    "publisher": "ESO",
+    "url": "https://www.eso.org/public/news/eso2406/",
+    "checked": "2026-12-26"
+  },
+  "eso-trappist": {
+    "title": "Ultracool Dwarf and the Seven Planets",
+    "publisher": "ESO",
+    "url": "https://www.eso.org/public/news/eso1706/",
+    "checked": "2026-12-26"
+  },
+  "eso-trappist-2016": {
+    "title": "Three Potentially Habitable Worlds Found Around Nearby Ultracool Dwarf Star",
+    "publisher": "ESO",
+    "url": "https://www.eso.org/public/news/eso1615/",
+    "checked": "2026-12-26"
+  },
+  "jpl-bennu": {
+    "title": "Close approaches to Earth, 101955 Bennu",
+    "publisher": "NASA JPL",
+    "url": "https://ssd-api.jpl.nasa.gov/cad.api?des=101955&date-min=1950-01-01&date-max=2140-12-31&dist-max=0.1",
+    "checked": "2026-12-26"
+  },
+  "nasa-67p": {
+    "title": "67P/Churyumov-Gerasimenko",
+    "publisher": "NASA",
+    "url": "https://science.nasa.gov/solar-system/comets/67p-churyumov-gerasimenko/",
+    "checked": "2026-12-26"
+  },
   "nasa-artemis2": {
     "title": "NASA Welcomes Record-Setting Artemis II Moonfarers Back to Earth",
     "publisher": "NASA",
     "url": "https://www.nasa.gov/news-release/nasa-welcomes-record-setting-artemis-ii-moonfarers-back-to-earth/",
+    "checked": "2026-12-26"
+  },
+  "nasa-bennu": {
+    "title": "101955 Bennu",
+    "publisher": "NASA",
+    "url": "https://science.nasa.gov/solar-system/asteroids/101955-bennu/",
+    "checked": "2026-12-26"
+  },
+  "nasa-bennu-fakta": {
+    "title": "101955 Bennu: Facts",
+    "publisher": "NASA",
+    "url": "https://science.nasa.gov/solar-system/asteroids/101955-bennu/facts/",
+    "checked": "2026-12-26"
+  },
+  "nasa-bennu-prove": {
+    "title": "NASA's Asteroid Bennu Sample Reveals Mix of Life's Ingredients",
+    "publisher": "NASA",
+    "url": "https://www.nasa.gov/news-release/nasas-asteroid-bennu-sample-reveals-mix-of-lifes-ingredients/",
+    "checked": "2026-12-26"
+  },
+  "nasa-betelgeuse": {
+    "title": "Hubble Finds that Betelgeuse's Mysterious Dimming Is Due to a Traumatic Outburst",
+    "publisher": "NASA",
+    "url": "https://science.nasa.gov/missions/hubble/hubble-finds-that-betelgeuses-mysterious-dimming-is-due-to-a-traumatic-outburst/",
+    "checked": "2026-12-26"
+  },
+  "nasa-callisto": {
+    "title": "Callisto",
+    "publisher": "NASA",
+    "url": "https://science.nasa.gov/jupiter/jupiter-moons/callisto/",
+    "checked": "2026-12-26"
+  },
+  "nasa-callisto-fakta": {
+    "title": "Callisto: Facts",
+    "publisher": "NASA",
+    "url": "https://science.nasa.gov/jupiter/jupiter-moons/callisto/facts/",
+    "checked": "2026-12-26"
+  },
+  "nasa-ceres": {
+    "title": "Ceres: Facts",
+    "publisher": "NASA",
+    "url": "https://science.nasa.gov/dwarf-planets/ceres/facts/",
+    "checked": "2026-12-26"
+  },
+  "nasa-clipper": {
+    "title": "Europa Clipper",
+    "publisher": "NASA",
+    "url": "https://science.nasa.gov/mission/europa-clipper/",
+    "checked": "2026-12-26"
+  },
+  "nasa-dragonfly": {
+    "title": "Dragonfly",
+    "publisher": "NASA",
+    "url": "https://science.nasa.gov/mission/dragonfly/",
     "checked": "2026-12-26"
   },
   "nasa-enceladus": {
@@ -23,16 +233,70 @@
     "url": "https://science.nasa.gov/saturn/moons/enceladus/",
     "checked": "2026-12-26"
   },
+  "nasa-eris": {
+    "title": "Eris",
+    "publisher": "NASA",
+    "url": "https://science.nasa.gov/dwarf-planets/eris/",
+    "checked": "2026-12-26"
+  },
   "nasa-europa": {
     "title": "Europa",
     "publisher": "NASA",
     "url": "https://science.nasa.gov/jupiter/jupiter-moons/europa/",
     "checked": "2026-12-26"
   },
+  "nasa-europa-fakta": {
+    "title": "Europa: Facts",
+    "publisher": "NASA",
+    "url": "https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/",
+    "checked": "2026-12-26"
+  },
   "nasa-ganymedes": {
     "title": "Ganymede",
     "publisher": "NASA",
     "url": "https://science.nasa.gov/jupiter/jupiter-moons/ganymede/",
+    "checked": "2026-12-26"
+  },
+  "nasa-ganymedes-fakta": {
+    "title": "Ganymede: Facts",
+    "publisher": "NASA",
+    "url": "https://science.nasa.gov/jupiter/jupiter-moons/ganymede/facts/",
+    "checked": "2026-12-26"
+  },
+  "nasa-ganymedes-hubble": {
+    "title": "NASA's Hubble Observations Suggest Underground Ocean on Jupiter's Largest Moon",
+    "publisher": "NASA",
+    "url": "https://www.nasa.gov/news-release/nasas-hubble-observations-suggest-underground-ocean-on-jupiters-largest-moon/",
+    "checked": "2026-12-26"
+  },
+  "nasa-halley": {
+    "title": "1P/Halley",
+    "publisher": "NASA",
+    "url": "https://science.nasa.gov/solar-system/comets/1p-halley/",
+    "checked": "2026-12-26"
+  },
+  "nasa-haumea": {
+    "title": "Haumea",
+    "publisher": "NASA",
+    "url": "https://science.nasa.gov/dwarf-planets/haumea/",
+    "checked": "2026-12-26"
+  },
+  "nasa-hubble-orion": {
+    "title": "Hubble Panoramic View of Orion Nebula Reveals Thousands of Stars",
+    "publisher": "NASA",
+    "url": "https://science.nasa.gov/missions/hubble/hubble-panoramic-view-of-orion-nebula-reveals-thousands-of-stars/",
+    "checked": "2026-12-26"
+  },
+  "nasa-huygens": {
+    "title": "Huygens Probe",
+    "publisher": "NASA",
+    "url": "https://science.nasa.gov/mission/cassini/spacecraft/huygens-probe/",
+    "checked": "2026-12-26"
+  },
+  "nasa-iau": {
+    "title": "Dwarf Planets",
+    "publisher": "NASA",
+    "url": "https://science.nasa.gov/dwarf-planets/",
     "checked": "2026-12-26"
   },
   "nasa-ingenuity": {
@@ -47,6 +311,12 @@
     "url": "https://science.nasa.gov/jupiter/jupiter-moons/io/",
     "checked": "2026-12-26"
   },
+  "nasa-io-fakta": {
+    "title": "Io: Facts",
+    "publisher": "NASA",
+    "url": "https://science.nasa.gov/jupiter/jupiter-moons/io/facts/",
+    "checked": "2026-12-26"
+  },
   "nasa-iss": {
     "title": "Space Station Facts and Figures",
     "publisher": "NASA",
@@ -59,10 +329,28 @@
     "url": "https://science.nasa.gov/earth/facts/",
     "checked": "2026-12-26"
   },
+  "nasa-lmc-hubble": {
+    "title": "NASA's Hubble Sees Aftermath of Galaxy's Scrape with Milky Way",
+    "publisher": "NASA",
+    "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-sees-aftermath-of-galaxys-scrape-with-milky-way/",
+    "checked": "2026-12-26"
+  },
   "nasa-lysebla-prikk": {
     "title": "Voyager 1's Pale Blue Dot",
     "publisher": "NASA",
     "url": "https://science.nasa.gov/mission/voyager/voyager-1s-pale-blue-dot/",
+    "checked": "2026-12-26"
+  },
+  "nasa-m1": {
+    "title": "Messier 1 (The Crab Nebula)",
+    "publisher": "NASA",
+    "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-1/",
+    "checked": "2026-12-26"
+  },
+  "nasa-m16": {
+    "title": "Messier 16 (The Eagle Nebula)",
+    "publisher": "NASA",
+    "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-16/",
     "checked": "2026-12-26"
   },
   "nasa-m31": {
@@ -83,6 +371,36 @@
     "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-traces-hidden-history-of-andromeda-galaxy/",
     "checked": "2026-12-26"
   },
+  "nasa-m42": {
+    "title": "Messier 42 (The Orion Nebula)",
+    "publisher": "NASA",
+    "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-42/",
+    "checked": "2026-12-26"
+  },
+  "nasa-m57": {
+    "title": "Messier 57 (The Ring Nebula)",
+    "publisher": "NASA",
+    "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-57/",
+    "checked": "2026-12-26"
+  },
+  "nasa-m87": {
+    "title": "Messier 87",
+    "publisher": "NASA",
+    "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-87/",
+    "checked": "2026-12-26"
+  },
+  "nasa-makemake": {
+    "title": "Makemake",
+    "publisher": "NASA",
+    "url": "https://science.nasa.gov/dwarf-planets/makemake/",
+    "checked": "2026-12-26"
+  },
+  "nasa-makemake-mane": {
+    "title": "Hubble Discovers Moon Orbiting the Dwarf Planet Makemake",
+    "publisher": "NASA",
+    "url": "https://science.nasa.gov/missions/hubble/hubble-discovers-moon-orbiting-the-dwarf-planet-makemake/",
+    "checked": "2026-12-26"
+  },
   "nasa-manen": {
     "title": "Moon: Facts",
     "publisher": "NASA",
@@ -93,6 +411,12 @@
     "title": "Sunset at Mars' Gale Crater (Curiosity)",
     "publisher": "NASA",
     "url": "https://science.nasa.gov/resource/sunset-at-mars-gale-crater-curiosity/",
+    "checked": "2026-12-26"
+  },
+  "nasa-melkeveien": {
+    "title": "The Milky Way Galaxy",
+    "publisher": "NASA",
+    "url": "https://imagine.gsfc.nasa.gov/science/objects/milkyway1.html",
     "checked": "2026-12-26"
   },
   "nasa-merkur": {
@@ -113,10 +437,52 @@
     "url": "https://science.nasa.gov/neptune/facts/",
     "checked": "2026-12-26"
   },
+  "nasa-newhorizons": {
+    "title": "New Horizons",
+    "publisher": "NASA",
+    "url": "https://science.nasa.gov/mission/new-horizons/",
+    "checked": "2026-12-26"
+  },
+  "nasa-nordstjernen": {
+    "title": "What is the North Star and How Do You Find It?",
+    "publisher": "NASA",
+    "url": "https://science.nasa.gov/solar-system/skywatching/what-is-the-north-star-and-how-do-you-find-it/",
+    "checked": "2026-12-26"
+  },
+  "nasa-osiris": {
+    "title": "OSIRIS-REx",
+    "publisher": "NASA",
+    "url": "https://science.nasa.gov/mission/osiris-rex/",
+    "checked": "2026-12-26"
+  },
+  "nasa-parker-rekord": {
+    "title": "NASA's Parker Solar Probe Makes History With Closest Pass to Sun",
+    "publisher": "NASA",
+    "url": "https://science.nasa.gov/science-research/heliophysics/nasas-parker-solar-probe-makes-history-with-closest-pass-to-sun/",
+    "checked": "2026-12-26"
+  },
   "nasa-planettabell": {
     "title": "Planetary Fact Sheet - Metric",
     "publisher": "NASA Goddard / NSSDCA",
     "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+    "checked": "2026-12-26"
+  },
+  "nasa-pluto": {
+    "title": "Pluto: Facts",
+    "publisher": "NASA",
+    "url": "https://science.nasa.gov/dwarf-planets/pluto/facts/",
+    "checked": "2026-12-26"
+  },
+  "nasa-polaris-hubble": {
+    "title": "There's More to the North Star Than Meets the Eye",
+    "publisher": "NASA",
+    "url": "https://science.nasa.gov/missions/hubble/theres-more-to-the-north-star-than-meets-the-eye/",
+    "checked": "2026-12-26"
+  },
+  "nasa-proxima": {
+    "title": "Proxima Centauri",
+    "publisher": "NASA",
+    "url": "https://science.nasa.gov/asset/hubble/proxima-centauri/",
     "checked": "2026-12-26"
   },
   "nasa-ringregn": {
@@ -143,10 +509,52 @@
     "url": "https://science.nasa.gov/photojournal/in-full-view-saturns-streaming-hexagon/",
     "checked": "2026-12-26"
   },
+  "nasa-sirius": {
+    "title": "The Dog Star, Sirius, and its Tiny Companion",
+    "publisher": "NASA",
+    "url": "https://science.nasa.gov/asset/hubble/the-dog-star-sirius-and-its-tiny-companion/",
+    "checked": "2026-12-26"
+  },
+  "nasa-sirius-veid": {
+    "title": "Astronomers Use Hubble to 'Weigh' Dog Star's Companion",
+    "publisher": "NASA",
+    "url": "https://science.nasa.gov/missions/hubble/astronomers-use-hubble-to-weigh-dog-stars-companion/",
+    "checked": "2026-12-26"
+  },
+  "nasa-sn1987a": {
+    "title": "Webb Reveals New Structures Within Iconic Supernova",
+    "publisher": "NASA",
+    "url": "https://science.nasa.gov/missions/webb/webb-reveals-new-structures-within-iconic-supernova/",
+    "checked": "2026-12-26"
+  },
+  "nasa-tarantula": {
+    "title": "A Cosmic Tarantula, Caught by NASA's Webb",
+    "publisher": "NASA",
+    "url": "https://science.nasa.gov/missions/webb/a-cosmic-tarantula-caught-by-nasas-webb/",
+    "checked": "2026-12-26"
+  },
   "nasa-titan": {
     "title": "Titan",
     "publisher": "NASA",
     "url": "https://science.nasa.gov/saturn/moons/titan/",
+    "checked": "2026-12-26"
+  },
+  "nasa-titan-fakta": {
+    "title": "Titan: Facts",
+    "publisher": "NASA",
+    "url": "https://science.nasa.gov/saturn/moons/titan/facts/",
+    "checked": "2026-12-26"
+  },
+  "nasa-trappist": {
+    "title": "Largest Batch of Earth-size Habitable Zone Planets Found Orbiting TRAPPIST-1",
+    "publisher": "NASA",
+    "url": "https://science.nasa.gov/exoplanets/trappist1/",
+    "checked": "2026-12-26"
+  },
+  "nasa-triton": {
+    "title": "Triton",
+    "publisher": "NASA",
+    "url": "https://science.nasa.gov/neptune/moons/triton/",
     "checked": "2026-12-26"
   },
   "nasa-uranus": {
@@ -173,10 +581,28 @@
     "url": "https://science.nasa.gov/venus/facts/",
     "checked": "2026-12-26"
   },
+  "nasa-wmap": {
+    "title": "Wilkinson Microwave Anisotropy Probe (WMAP)",
+    "publisher": "NASA",
+    "url": "https://map.gsfc.nasa.gov/universe/bb_tests_cmb.html",
+    "checked": "2026-12-26"
+  },
   "noaa-midthavsrygg": {
     "title": "What is the mid-ocean ridge?",
     "publisher": "NOAA Ocean Exploration",
     "url": "https://oceanexplorer.noaa.gov/ocean-fact/mid-ocean-ridge/",
+    "checked": "2026-12-26"
+  },
+  "nobel-1978": {
+    "title": "Press release: The 1978 Nobel Prize in Physics",
+    "publisher": "Nobelprisen",
+    "url": "https://www.nobelprize.org/prizes/physics/1978/press-release/",
+    "checked": "2026-12-26"
+  },
+  "nobel-2020": {
+    "title": "Press release: The Nobel Prize in Physics 2020",
+    "publisher": "Nobelprisen",
+    "url": "https://www.nobelprize.org/prizes/physics/2020/press-release/",
     "checked": "2026-12-26"
   },
   "snl-andromeda": {
@@ -185,16 +611,172 @@
     "url": "https://snl.no/Andromedagalaksen",
     "checked": "2026-12-26"
   },
+  "snl-betelgeuse": {
+    "title": "Betelgeuse",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Betelgeuse",
+    "checked": "2026-12-26"
+  },
+  "snl-callisto": {
+    "title": "Callisto (måne)",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Callisto_-_måne",
+    "checked": "2026-12-26"
+  },
+  "snl-ceres": {
+    "title": "Ceres (dvergplanet)",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Ceres_-_dvergplanet",
+    "checked": "2026-12-26"
+  },
+  "snl-cmb": {
+    "title": "kosmisk bakgrunnsstråling",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/kosmisk_bakgrunnsstråling",
+    "checked": "2026-12-26"
+  },
+  "snl-dinosaurer": {
+    "title": "dinosaurer",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/dinosaurer",
+    "checked": "2026-12-26"
+  },
+  "snl-enceladus": {
+    "title": "Enceladus",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Enceladus",
+    "checked": "2026-12-26"
+  },
+  "snl-eris": {
+    "title": "Eris (dvergplanet)",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Eris_-_dvergplanet",
+    "checked": "2026-12-26"
+  },
+  "snl-europa": {
+    "title": "Europa (måne)",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Europa_-_måne",
+    "checked": "2026-12-26"
+  },
+  "snl-ganymedes": {
+    "title": "Ganymedes (måne)",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Ganymedes_-_måne",
+    "checked": "2026-12-26"
+  },
+  "snl-halley": {
+    "title": "Halleys komet",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Halleys_komet",
+    "checked": "2026-12-26"
+  },
+  "snl-haumea": {
+    "title": "Haumea",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Haumea",
+    "checked": "2026-12-26"
+  },
+  "snl-io": {
+    "title": "Io (måne)",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Io_-_måne",
+    "checked": "2026-12-26"
+  },
+  "snl-krabbe": {
+    "title": "Krabbetåken",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Krabbetåken",
+    "checked": "2026-12-26"
+  },
+  "snl-magellan": {
+    "title": "Magellanske skyer",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Magellanske_skyer",
+    "checked": "2026-12-26"
+  },
+  "snl-makemake": {
+    "title": "Makemake",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Makemake",
+    "checked": "2026-12-26"
+  },
   "snl-manen": {
     "title": "Månen",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/M%C3%A5nen",
     "checked": "2026-12-26"
   },
+  "snl-melkeveien": {
+    "title": "Melkeveien",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Melkeveien",
+    "checked": "2026-12-26"
+  },
   "snl-neptun": {
     "title": "Neptun (planet)",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Neptun_-_planet",
+    "checked": "2026-12-26"
+  },
+  "snl-orion": {
+    "title": "Oriontåken",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Oriontåken",
+    "checked": "2026-12-26"
+  },
+  "snl-pluto": {
+    "title": "Pluto",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Pluto",
+    "checked": "2026-12-26"
+  },
+  "snl-polarstjernen": {
+    "title": "Polarstjernen",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Polarstjernen",
+    "checked": "2026-12-26"
+  },
+  "snl-proxima": {
+    "title": "Proxima Centauri",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Proxima_Centauri",
+    "checked": "2026-12-26"
+  },
+  "snl-ringtaka": {
+    "title": "Ringtåken",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Ringtåken",
+    "checked": "2026-12-26"
+  },
+  "snl-sirius": {
+    "title": "Sirius (stjerne)",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Sirius_-_stjerne",
+    "checked": "2026-12-26"
+  },
+  "snl-sola": {
+    "title": "Sola",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Solen",
+    "checked": "2026-12-26"
+  },
+  "snl-titan": {
+    "title": "Titan (måne)",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Titan_-_måne",
+    "checked": "2026-12-26"
+  },
+  "snl-triton": {
+    "title": "Triton (måne)",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Triton_-_måne",
+    "checked": "2026-12-26"
+  },
+  "snl-valhall": {
+    "title": "Valhall",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Valhall",
     "checked": "2026-12-26"
   },
   "snl-venus": {

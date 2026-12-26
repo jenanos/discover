@@ -1,0 +1,137 @@
+{
+  "id": "magellanske-sky",
+  "order": 37,
+  "name": "Magellanske sky",
+  "label": "Den store magellanske sky, en nabogalakse",
+  "place": "magellan",
+  "status": "published",
+  "accent": "#f0cbb8",
+  "background": "#090709",
+  "properties": [
+    {
+      "label": "Avstand",
+      "value": "160 000 lysår",
+      "sources": [
+        "snl-magellan",
+        "eso-lmc"
+      ]
+    },
+    {
+      "label": "Type",
+      "value": "uregelmessig galakse",
+      "sources": [
+        "snl-magellan",
+        "eso-lmc"
+      ]
+    },
+    {
+      "label": "Masse",
+      "value": "en tidel av Melkeveien",
+      "sources": [
+        "nasa-lmc-hubble",
+        "eso-lmc"
+      ]
+    },
+    {
+      "label": "Stjernebilde",
+      "value": "Gullfisken",
+      "sources": [
+        "snl-magellan",
+        "eso-lmc"
+      ]
+    },
+    {
+      "label": "Synlig fra",
+      "value": "den sørlige halvkula",
+      "sources": [
+        "nasa-melkeveien",
+        "snl-magellan"
+      ]
+    }
+  ],
+  "image": {
+    "file": "cosmos-magellanske-sky.webp",
+    "caption": "Skyen i infrarødt lys, sett av et teleskop i Chile. Fargene er kunstige.",
+    "credit": "magellanske-sky-vista"
+  },
+  "facts": [
+    {
+      "id": "magellanske-sky-1",
+      "title": "En sky som ikke er en sky",
+      "text": "Sør på kloden kan du se en lys flekk på nattehimmelen. Den ligner på en sky, men den driver aldri bort. Det er en egen galakse, full av stjerner.",
+      "sources": [
+        "snl-magellan",
+        "nasa-melkeveien"
+      ]
+    },
+    {
+      "id": "magellanske-sky-2",
+      "title": "Aldri å se fra Norge",
+      "text": "Den store magellanske sky ligger nær den sørlige himmelpolen. Derfor kommer den aldri opp over horisonten i Norge. Du må reise langt sørover for å se den.",
+      "sources": [
+        "snl-magellan",
+        "nasa-melkeveien"
+      ]
+    },
+    {
+      "id": "magellanske-sky-3",
+      "title": "Kalt opp etter en sjøfarer",
+      "text": "Skyen er oppkalt etter Ferdinand Magellan. Den ble beskrevet på reisen hans i 1521. Men araberne kjente til den allerede på 900-tallet.",
+      "sources": [
+        "snl-magellan"
+      ]
+    },
+    {
+      "id": "magellanske-sky-4",
+      "title": "En eksplosjon uten teleskop",
+      "text": "I februar 1987 så folk på den sørlige halvkula en stjerne i skyen eksplodere. Det var første gang på nesten 400 år at noen kunne se en supernova uten teleskop. Forskerne følger fortsatt med på restene.",
+      "sources": [
+        "snl-magellan",
+        "nasa-sn1987a"
+      ],
+      "note": "Keplers nova var i 1604: 1987 − 1604 = 383 år."
+    },
+    {
+      "id": "magellanske-sky-5",
+      "title": "Tyngre enn noen hadde trodd",
+      "text": "I 2010 fant forskerne en stjerne i skyen som de regnet ut var 265 ganger så tung som sola. Det var rekord. Hadde den stått på solas plass, ville den strålt så sterkt at ingen kunne levd her.",
+      "sources": [
+        "eso-r136"
+      ]
+    },
+    {
+      "id": "magellanske-sky-6",
+      "title": "En edderkopp i galaksen",
+      "text": "Tarantelltåka i skyen har fått navn etter en edderkopp, for den er full av trådete støv. Den er det største stedet i nabolaget vårt der det blir født nye stjerner.",
+      "sources": [
+        "nasa-tarantula"
+      ]
+    },
+    {
+      "id": "magellanske-sky-7",
+      "title": "Blåst på av Melkeveien",
+      "text": "Skyen har nettopp passert oss på sitt nærmeste. Gassen i Melkeveien har blåst bort det meste av gassen rundt den, som en enorm hårføner.",
+      "sources": [
+        "nasa-lmc-hubble"
+      ]
+    },
+    {
+      "id": "magellanske-sky-8",
+      "title": "Tjue måner bred",
+      "text": "På himmelen er skyen tjue ganger så bred som fullmånen. Den er blant galaksene som er nærmest oss, og derfor ser den så stor ut.",
+      "sources": [
+        "nasa-lmc-hubble",
+        "snl-magellan"
+      ]
+    },
+    {
+      "id": "magellanske-sky-9",
+      "title": "Kanskje bare på besøk",
+      "text": "Lenge trodde forskerne at skyen gikk i bane rundt Melkeveien, som en måne. Nye målinger tyder på at den kanskje bare farer forbi.",
+      "sources": [
+        "snl-magellan",
+        "nasa-lmc-hubble"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "id": "titan",
+  "order": 16,
+  "name": "Titan",
+  "label": "Saturns største måne",
+  "place": "titan",
+  "status": "published",
+  "accent": "#f2bd66",
+  "background": "#0c0804",
+  "properties": [
+    {
+      "label": "Diameter",
+      "value": "5150 km",
+      "sources": [
+        "snl-titan",
+        "nasa-titan-fakta"
+      ]
+    },
+    {
+      "label": "Avstand fra Saturn",
+      "value": "1,2 millioner km",
+      "sources": [
+        "snl-titan",
+        "nasa-titan-fakta"
+      ]
+    },
+    {
+      "label": "En runde",
+      "value": "16 døgn",
+      "sources": [
+        "snl-titan",
+        "nasa-titan-fakta"
+      ]
+    },
+    {
+      "label": "Overflaten",
+      "value": "−179 °C",
+      "sources": [
+        "nasa-titan-fakta"
+      ]
+    },
+    {
+      "label": "Lufttrykk",
+      "value": "1,6 ganger jordas",
+      "sources": [
+        "snl-titan",
+        "nasa-titan-fakta"
+      ]
+    }
+  ],
+  "image": {
+    "file": "cosmos-titan.webp",
+    "caption": "Titan sett i infrarødt lys fra romsonden Cassini i 2015. Fargene er kunstige.",
+    "credit": "titan-cassini"
+  },
+  "facts": [
+    {
+      "id": "titan-1",
+      "title": "Den eneste månen med skikkelig luft",
+      "text": "Titan er den eneste månen med en tykk atmosfære. Den er mest nitrogen, akkurat som lufta vår. På bakken er trykket 1,6 ganger så høyt som hos oss, omtrent som når du dykker seks meter ned i havet.",
+      "sources": [
+        "nasa-titan-fakta",
+        "snl-titan"
+      ],
+      "note": "0,6 × 101 325 / (1025 × 9,81) = 6 m. NASA skriver 15 meter, men det gir rundt 2,5 atmosfærer."
+    },
+    {
+      "id": "titan-2",
+      "title": "Innsjøer fulle av naturgass",
+      "text": "Bortsett fra jorda er Titan det eneste stedet vi vet om med sjøer og elver på overflaten. Men det er 179 kuldegrader, så sjøene er ikke vann. De er flytende naturgass.",
+      "sources": [
+        "nasa-titan-fakta",
+        "nasa-titan"
+      ]
+    },
+    {
+      "id": "titan-3",
+      "title": "Der is er stein",
+      "text": "På Titan er det så kaldt at isen er hard som stein. Fjell og bakke er laget av is. Finnes det vulkaner der, spruter de kanskje ut vann i stedet for lava.",
+      "sources": [
+        "nasa-titan-fakta"
+      ]
+    },
+    {
+      "id": "titan-4",
+      "title": "Sanddyner av kaffegrut",
+      "text": "Rundt ekvator på Titan ligger det store områder med mørke sanddyner. Sanden er ikke stein, men korn av stoffer som har drysset ned fra lufta. Den ligner trolig på kaffegrut.",
+      "sources": [
+        "nasa-titan-fakta"
+      ]
+    },
+    {
+      "id": "titan-5",
+      "title": "Den fjerneste landingen",
+      "text": "I januar 2005 dalte sonden Huygens ned på Titan i fallskjerm. Turen tok to og en halv time, og sonden virket i 72 minutter på bakken. Ingenting har landet lenger borte.",
+      "sources": [
+        "nasa-huygens"
+      ]
+    },
+    {
+      "id": "titan-6",
+      "title": "Et helikopter skal til Titan",
+      "text": "NASA bygger Dragonfly, et stort helikopter med instrumenter. Det skal skytes opp i 2028. På Titan skal det fly fra sted til sted i over tre år og undersøke bakken.",
+      "sources": [
+        "nasa-titan",
+        "nasa-dragonfly"
+      ]
+    },
+    {
+      "id": "titan-7",
+      "title": "Sju år med vinter",
+      "text": "Titan følger Saturn på den lange turen rundt sola, og ett år der er 29 jordår. Hver årstid varer derfor i mer enn sju år. Én eneste vinter der er like lang som hele barneskolen.",
+      "sources": [
+        "nasa-titan-fakta"
+      ],
+      "note": "29 / 4 = 7,25 år. Barneskolen i Norge er sju år."
+    },
+    {
+      "id": "titan-8",
+      "title": "Et vannhav langt nede",
+      "text": "Dypt under den iskalde overflaten på Titan er det trolig et hav av vann, blandet med salt og ammoniakk. Det kan ligge 55 til 80 kilometer ned.",
+      "sources": [
+        "nasa-titan-fakta"
+      ]
+    },
+    {
+      "id": "titan-9",
+      "title": "Nederlenderen som så den først",
+      "text": "Christiaan Huygens oppdaget Titan i 1655, og kalte den bare «Saturns måne». 350 år senere landet en romsonde der. Den hadde fått navnet hans.",
+      "sources": [
+        "nasa-titan-fakta",
+        "nasa-huygens"
+      ],
+      "note": "2005 − 1655 = 350."
+    }
+  ]
+}

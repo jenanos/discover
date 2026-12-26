@@ -5,7 +5,7 @@ En illustrert faktabok for TV. Den viser ett tema i en time, med et stort motiv,
 Den har tre samlinger, med ti oppslag i hver og minst åtte faktatekster per oppslag:
 
 - **Elements**: grunnstoffene H, He, C, O, Al, Si, Fe, Cu, Ag og Au, med hele periodesystemet.
-- **Cosmos**: en reise fra Merkur til Andromedagalaksen, med et kart som viser hvor vi er.
+- **Cosmos**: en reise fra sola til det eldste lyset i universet, med et kart som viser hvor vi er.
 - **Atlas**: Chile, Japan, Kenya, Island, Mexico, India, Nederland, New Zealand, Egypt og Brasil, med relieffkart og en sammenligning med Norge i samme målestokk.
 
 **Nettsted:** <https://jenanos.github.io/discover/>
@@ -45,7 +45,7 @@ Legg til valg etter `?`, og skill dem med `&`. De virker på alle sidene:
 | Navn | Verdier | Standard | Grenser |
 | --- | --- | --- | --- |
 | `order` | `sequential`, `shuffle`, `random` | `sequential` | |
-| `id` | atomnummeret for grunnstoffer. For Cosmos: `merkur`, `venus`, `jorda`, `manen`, `mars`, `jupiter`, `saturn`, `uranus`, `neptun` eller `andromeda`. For Atlas: `chile`, `japan`, `kenya`, `island`, `mexico`, `india`, `nederland`, `new-zealand`, `egypt` eller `brasil` | dagens | |
+| `id` | atomnummeret for grunnstoffer. For Cosmos: det som står etter tallet i filnavnene i [`content/cosmos/`](content/cosmos/), for eksempel `saturn`, `67p`, `sirius` eller `krabbetaka`. For Atlas: `chile`, `japan`, `kenya`, `island`, `mexico`, `india`, `nederland`, `new-zealand`, `egypt` eller `brasil` | dagens | |
 | `facts` | sekunder per faktatekst | 30 | 10–3600 |
 | `interval` | sekunder per oppslag | 3600 (en time) | 60–86 400. Største verdi gir ett per kalenderdag |
 | `motion` | `off` slår av all animasjon | på | |
@@ -63,8 +63,8 @@ Legg til valg etter `?`, og skill dem med `&`. De virker på alle sidene:
 - Hver gang teksten byttes, flytter alt seg én piksel, høyst en halv rem (8 piksler i 720p) fra midten. Sammen med sidebyttet skal det minske faren for innbrenning. Reglene står i `src/core/placement.ts`.
 - Siden starter på dagens oppslag og går til det neste etter en time, regnet fra den ble åpnet. Hver ny dag starter minst fem oppslag lenger ut, så den som ser på noen timer hver morgen, får noe nytt. Regelen står i `strideOf` i `src/core/selection.ts`. Åpnes den på nytt, begynner den på dagens oppslag igjen.
 - Ved midnatt begynner den på det nye døgnets oppslag. Datoen er alltid kalenderdatoen i Oslo, også når enheten bruker en annen tidssone.
-- Sekvensene starter 1. januar 2027 med hydrogen, Merkur og Chile. Datoen settes i [`src/config.ts`](src/config.ts). Tidligere datoer teller bakover.
-- Forsiden tar ett oppslag fra hver samling etter tur: hydrogen, Merkur, Chile, helium, Venus, Japan og så videre.
+- Sekvensene starter 1. januar 2027 med hydrogen, sola og Chile. Datoen settes i [`src/config.ts`](src/config.ts). Tidligere datoer teller bakover.
+- Forsiden tar ett oppslag fra hver samling etter tur: hydrogen, sola, Chile, helium, Merkur, Japan og så videre.
 - Valget regnes ut fra dato, rekkefølge og lista over ferdige oppslag. Ingenting lagres på enheten.
 - **Når du legger til et oppslag, endres rekkefølgen.** Plassen regnes som «dager siden start» delt på antall oppslag, så dagens oppslag kan hoppe den dagen du publiserer. Etterpå er alt stabilt igjen.
 
@@ -100,16 +100,16 @@ Navn og symbol hentes fra `content/periodic-table.json`. Sett `"status": "draft"
 
 ## Legge til et sted i Cosmos
 
-Framgangsmåten er den samme, men fila heter for eksempel `content/cosmos/11-titan.json`. Den har noen egne felter:
+Framgangsmåten er den samme, men fila heter for eksempel `content/cosmos/16-titan.json`. Den har noen egne felter:
 
 | Felt | Innhold |
 | --- | --- |
 | `id` | Kort navn til lenken, bare a–z, tall og bindestrek |
-| `order` | Plassen i rekkefølgen. Filnavnet begynner med samme tall |
+| `order` | Plassen i rekkefølgen, som er en reise utover. Filnavnet begynner med samme tall, så filene etterpå må få nye tall når noe settes inn |
 | `name` og `label` | Navnet og linja under det |
-| `place` | Hvor på kartet oppslaget hører til: en planet, `månen` eller `andromeda`. Titan bruker `saturn` |
+| `place` | Hvor på kartet oppslaget hører til, for eksempel `titan` eller `ørn`. Kontrollen skriver ut alle stedene hvis navnet er feil |
 
-Nye steder på selve kartet legges til i `src/cosmos/map.ts`.
+Kartet har tre nivåer: solsystemet, stjernene og tåkene i Melkeveien, og galaksene utenfor. Nye steder legges til i `src/cosmos/map.ts`.
 
 ## Legge til et land i Atlas
 

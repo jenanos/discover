@@ -1,0 +1,135 @@
+{
+  "id": "ringtaka",
+  "order": 32,
+  "name": "Ringtåka",
+  "label": "Restene av en stjerne som lignet på sola",
+  "place": "ring",
+  "status": "published",
+  "accent": "#a9e0dc",
+  "background": "#06090b",
+  "properties": [
+    {
+      "label": "Avstand",
+      "value": "2000 lysår",
+      "sources": [
+        "snl-ringtaka",
+        "nasa-m57"
+      ]
+    },
+    {
+      "label": "Bredde",
+      "value": "rundt 1 lysår",
+      "sources": [
+        "snl-ringtaka"
+      ]
+    },
+    {
+      "label": "Vokser med",
+      "value": "70 000 km/t",
+      "sources": [
+        "snl-ringtaka"
+      ]
+    },
+    {
+      "label": "Oppdaget",
+      "value": "1779",
+      "sources": [
+        "snl-ringtaka",
+        "nasa-m57"
+      ]
+    },
+    {
+      "label": "Stjernebilde",
+      "value": "Lyren",
+      "sources": [
+        "snl-ringtaka",
+        "nasa-m57"
+      ]
+    }
+  ],
+  "image": {
+    "file": "cosmos-ringtaka.webp",
+    "caption": "Ringtåka sett av romteleskopet Hubble. Fargene viser hvilke gasser som lyser.",
+    "credit": "ringtaka-hubble"
+  },
+  "facts": [
+    {
+      "id": "ringtaka-1",
+      "title": "Slik slutter det for sola",
+      "text": "Ringtåka var en gang en stjerne som sola. Da brenselet tok slutt, kastet den av seg de ytterste lagene. Om fem milliarder år eller så er det solas tur.",
+      "sources": [
+        "nasa-m57",
+        "snl-ringtaka",
+        "nasa-sola"
+      ]
+    },
+    {
+      "id": "ringtaka-2",
+      "title": "Prikken i midten",
+      "text": "Midt i ringen er det en liten prikk. Det er alt som er igjen av stjernen, en hvit dverg. Selv om den er så liten, får den hele tåka til å lyse.",
+      "sources": [
+        "snl-ringtaka",
+        "nasa-m57"
+      ]
+    },
+    {
+      "id": "ringtaka-3",
+      "title": "Smultring med fyll",
+      "text": "Ringtåka er ikke bare en ring. I hullet ligger det blå gass, formet omtrent som en rugbyball. Vi ser den rett på enden, og rundt ligger den røde smultringen.",
+      "sources": [
+        "nasa-m57"
+      ]
+    },
+    {
+      "id": "ringtaka-4",
+      "title": "Fargene er en oppskrift",
+      "text": "Hver gass lyser i sin egen farge. Det blå i midten er helium. Det blågrønne er hydrogen og oksygen, og det røde ytterst er nitrogen og svovel.",
+      "sources": [
+        "nasa-m57",
+        "snl-ringtaka"
+      ]
+    },
+    {
+      "id": "ringtaka-5",
+      "title": "Fortere enn et jetfly",
+      "text": "Ringen blir større for hver time. Den vokser med 70 000 kilometer i timen. Det er som å reise nesten to ganger rundt jorda på en time.",
+      "sources": [
+        "snl-ringtaka"
+      ],
+      "note": "70 000 / 40 000 = 1,75."
+    },
+    {
+      "id": "ringtaka-6",
+      "title": "Eiker som i et sykkelhjul",
+      "text": "I ringen er det mørke klumper av tett gass med lange haler. De peker utover som eikene i et sykkelhjul. Romteleskopet Webb har funnet rundt 20 000 klumper.",
+      "sources": [
+        "nasa-m57",
+        "esa-webb-ring"
+      ]
+    },
+    {
+      "id": "ringtaka-7",
+      "title": "Har ingenting med planeter å gjøre",
+      "text": "Ringtåka er en planetarisk tåke. Navnet er villedende, for tåka er ikke en planet, men gass fra en døende stjerne. Da den ble oppdaget i 1779, syntes en astronom at den lignet på en planet.",
+      "sources": [
+        "snl-ringtaka"
+      ]
+    },
+    {
+      "id": "ringtaka-8",
+      "title": "Lett å finne, vanskelig å se",
+      "text": "Tåka ligger i stjernebildet Lyren, midt mellom to stjerner som er lette å se. Men du må ha et middels stort teleskop for å se at det er en ring.",
+      "sources": [
+        "nasa-m57"
+      ]
+    },
+    {
+      "id": "ringtaka-9",
+      "title": "Ti svake buer",
+      "text": "Utenfor ringen har Webb sett rundt ti svake buer. Kanskje kommer de fra en liten stjerne som gikk rundt den store, omtrent like langt ute som Pluto går hos oss.",
+      "sources": [
+        "esa-webb-ring"
+      ]
+    }
+  ]
+}

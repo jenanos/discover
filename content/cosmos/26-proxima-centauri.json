@@ -1,0 +1,139 @@
+{
+  "id": "proxima-centauri",
+  "order": 26,
+  "name": "Proxima Centauri",
+  "label": "Stjernen som ligger nærmest sola",
+  "place": "proxima",
+  "status": "published",
+  "accent": "#ffb08c",
+  "background": "#0e0705",
+  "properties": [
+    {
+      "label": "Avstand",
+      "value": "4,2 lysår",
+      "sources": [
+        "snl-proxima",
+        "nasa-sola"
+      ]
+    },
+    {
+      "label": "Type",
+      "value": "rød dvergstjerne",
+      "sources": [
+        "snl-proxima",
+        "eso-proxima"
+      ]
+    },
+    {
+      "label": "Masse",
+      "value": "en åttedel av sola",
+      "sources": [
+        "nasa-proxima"
+      ]
+    },
+    {
+      "label": "Kjente planeter",
+      "value": "3",
+      "sources": [
+        "snl-proxima"
+      ]
+    },
+    {
+      "label": "Oppdaget",
+      "value": "1915",
+      "sources": [
+        "snl-proxima"
+      ]
+    }
+  ],
+  "image": {
+    "file": "cosmos-proxima-centauri.webp",
+    "caption": "Proxima Centauri sett av romteleskopet Hubble. Strålene lages inne i teleskopet.",
+    "credit": "proxima-hubble"
+  },
+  "facts": [
+    {
+      "id": "proxima-centauri-1",
+      "title": "Den nærmeste naboen",
+      "text": "Proxima Centauri er den stjernen som ligger nærmest sola. Likevel er det 40 000 milliarder kilometer dit. Lyset du ville sett i kveld, startet for over fire år siden.",
+      "sources": [
+        "snl-proxima",
+        "nasa-sola"
+      ],
+      "note": "4,24 lysår × 9,5 billioner km = 40 billioner km."
+    },
+    {
+      "id": "proxima-centauri-2",
+      "title": "6600 år med den raskeste sonden",
+      "text": "Den raskeste romsonden vi har, Parker, kom opp i 690 000 kilometer i timen. Holdt den farten hele veien til Proxima, ville turen tatt rundt 6600 år.",
+      "sources": [
+        "nasa-parker-rekord",
+        "nasa-sola"
+      ],
+      "note": "40,1 billioner km / 692 000 km/t = 58 mill. timer = 6600 år."
+    },
+    {
+      "id": "proxima-centauri-3",
+      "title": "Nærmest, men usynlig",
+      "text": "Du kan ikke se Proxima Centauri uten teleskop, selv om den er den nærmeste. Den er en liten, svak stjerne. Ingen visste om den før i 1915.",
+      "sources": [
+        "nasa-proxima",
+        "eso-proxima",
+        "snl-proxima"
+      ]
+    },
+    {
+      "id": "proxima-centauri-4",
+      "title": "En planet på passe avstand",
+      "text": "I 2016 fant forskere en planet ved Proxima. Den er litt tyngre enn jorda og kanskje passe varm for flytende vann. Et år der varer bare i 11 døgn.",
+      "sources": [
+        "eso-proxima",
+        "snl-proxima"
+      ]
+    },
+    {
+      "id": "proxima-centauri-5",
+      "title": "Avslørt av litt vugging",
+      "text": "Ingen har sett planeten ved Proxima. Men den drar i stjernen, som vugger fram og tilbake i gangfart, 5 kilometer i timen. Det klarte teleskoper i Chile å måle.",
+      "sources": [
+        "eso-proxima"
+      ]
+    },
+    {
+      "id": "proxima-centauri-6",
+      "title": "Stjernen med dårlig temperament",
+      "text": "Iblant blusser Proxima plutselig opp og sender ut kraftig stråling. Det kan være farlig for planetene rundt. Ingen vet om de har klart å holde på lufta.",
+      "sources": [
+        "nasa-proxima",
+        "eso-proxima"
+      ]
+    },
+    {
+      "id": "proxima-centauri-7",
+      "title": "Stjernen som nesten aldri slukner",
+      "text": "Små stjerner sparer på brenselet. Proxima kan lyse i 4000 milliarder år til, 300 ganger så lenge som universet har vart. Sola har bare rundt 5 milliarder igjen.",
+      "sources": [
+        "nasa-proxima",
+        "nasa-sola"
+      ]
+    },
+    {
+      "id": "proxima-centauri-8",
+      "title": "En av tre",
+      "text": "Proxima hører sammen med to andre stjerner, Alfa Centauri A og B. De to går rundt hverandre og ligner på sola. Proxima er den lille som går langt utenfor.",
+      "sources": [
+        "nasa-proxima",
+        "nasa-sola",
+        "snl-proxima"
+      ]
+    },
+    {
+      "id": "proxima-centauri-9",
+      "title": "Evig dag og evig natt",
+      "text": "Kanskje viser planeten ved Proxima alltid samme side til stjernen. Da er det evig dag på den ene siden og evig natt på den andre. Midt imellom er det alltid solnedgang.",
+      "sources": [
+        "eso-proxima"
+      ]
+    }
+  ]
+}

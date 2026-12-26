@@ -4,7 +4,7 @@ import { withCredits } from '../../build/credits.ts';
 import { buildContent, COLLECTIONS, readContent, validate, type RawContent } from '../../build/content.ts';
 import type { Entry } from '../../src/collections/types.ts';
 import { atlasMapSvg } from '../../src/atlas/map.ts';
-import { cosmosMapSvg, PLACES, STATIONS } from '../../src/cosmos/map.ts';
+import { cosmosMapSvg, DWARFS, GALAXY, PLACES, STATIONS, UNIVERSE } from '../../src/cosmos/map.ts';
 import { periodicTableSvg, positionOf } from '../../src/elements/periodicTable.ts';
 
 const content = readContent('content');
@@ -102,7 +102,18 @@ describe('kartet i Cosmos', () => {
     const svg = cosmosMapSvg(place);
     expect(svg.match(/stop-current/g)).toHaveLength(1);
     expect(svg.match(/stop-halo/g)).toHaveLength(1);
-    expect(svg.match(/stop-name/g)).toHaveLength(PLACES.length - 1);
+    expect(svg).not.toMatch(/NaN|undefined/);
+    const name = /class="stop-current">.*?<text[^>]*>([^<]+)</.exec(svg)![1]!;
+    expect(svg).toContain(`. ${name} er markert.`);
+    expect(svg).not.toMatch(new RegExp(`stop-name[^>]*>${name}<`));
+  });
+  it('viser hvert sted på riktig nivå', () => {
+    const level = (place: string) => /aria-label="([^."]+)/.exec(cosmosMapSvg(place))![1];
+    const far = [...GALAXY, ...UNIVERSE].map((s) => s.place);
+    expect(new Set(PLACES.filter((p) => far.indexOf(p) < 0).map(level))).toEqual(new Set(['Kart fra sola og utover']));
+    expect(new Set(GALAXY.filter((s) => s.place).map((s) => level(s.place)))).toEqual(new Set(['Kart over steder i Melkeveien']));
+    expect(new Set(UNIVERSE.map((s) => level(s.place)))).toEqual(new Set(['Kart fra Melkeveien og ut i universet']));
+    expect(new Set(PLACES).size).toBe(PLACES.length);
   });
   it('kan ha sola til høyre, med de samme navnene i motsatt rekkefølge', () => {
     const order = (svg: string) => [...svg.matchAll(/<text[^>]* x="([\d.]+)" y="326">([^<]+)</g)].sort((p, q) => Number(p[1]) - Number(q[1])).map((m) => m[2]);
@@ -111,12 +122,14 @@ describe('kartet i Cosmos', () => {
     expect(order(cosmosMapSvg('månen', true))).toEqual(left.reverse());
   });
   it('har reisetider for lyset som stemmer med NASAs middelavstander', () => {
-    const million = { merkur: 57.9, venus: 108.2, jorda: 149.6, mars: 228, jupiter: 778.5, saturn: 1432, uranus: 2867, neptun: 4515 };
+    const million = { merkur: 57.9, venus: 108.2, jorda: 149.6, mars: 228, jupiter: 778.5, saturn: 1432, uranus: 2867, neptun: 4515,
+      // Dvergplanetene: 39,5, 43, 45,8 og 68 ganger så langt fra sola som jorda.
+      pluto: 5906, haumea: 6433, makemake: 6852, eris: 10_173 };
     const minutes = (text: string): number => {
       const [h, m] = [/(\d+) t/.exec(text), /(\d+) min/.exec(text)];
       return Number(h?.[1] ?? 0) * 60 + Number(m?.[1] ?? 0);
     };
-    for (const s of STATIONS) {
+    for (const s of [...STATIONS, ...DWARFS]) {
       const real = (million[s.place as keyof typeof million] * 1e6) / 299_792.458 / 60;
       expect(Math.abs(minutes(s.light) - real) / real, s.name).toBeLessThan(0.08);
     }

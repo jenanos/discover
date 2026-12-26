@@ -7,7 +7,7 @@ Skriptene som lagde bildene i `content/images/`. De er ikke en del av bygget, og
 | `scene.py` | Rendrer ballongen og folieballen i Blender 4.5: `blender -b -P scene.py -- folie ut.png 1300 140` |
 | `cut.py` | Frilegger fotografier med `rembg` og modellen `isnet-general-use`: `python cut.py inn.jpg=ut.png` |
 | `compose.py` | Setter motivene inn i den felles bakgrunnen og lagrer 1920 × 1080 WebP: `python compose.py <kilder> ../../content/images 079` |
-| `cosmos.py` | Setter planetbildene inn i et mørkt rom: `python cosmos.py <kilder> ../../content/images saturn`. `<kilder>` har `<navn>.jpg` |
+| `cosmos.py` | Setter planeter, stjerner og galakser inn i et mørkt rom. Hele, runde kloder står i `PLANETS`, alt annet i `FIELDS`: `python cosmos.py <kilder> ../../content/images saturn`. `<kilder>` har `<navn>.jpg` |
 | `atlas.py` | Tegner relieffkartene: `python atlas.py <data> ../../content/images chile`. Landene står i `atlas_land.py` |
 | `verden.py` | Lager verdenskartet og omrissene i Atlas: `python verden.py <data> ../../content chile`. Uten id lages alt på nytt |
 | `hent.py` | Henter Natural Earth og høydene rundt et land: `python hent.py <data> chile`. Landet må stå i `atlas_land.py` først |

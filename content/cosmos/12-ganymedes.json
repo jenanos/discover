@@ -1,0 +1,136 @@
+{
+  "id": "ganymedes",
+  "order": 12,
+  "name": "Ganymedes",
+  "label": "Solsystemets største måne",
+  "place": "ganymedes",
+  "status": "published",
+  "accent": "#d9cdb8",
+  "background": "#0a0908",
+  "properties": [
+    {
+      "label": "Diameter",
+      "value": "5262 km",
+      "sources": [
+        "snl-ganymedes",
+        "nasa-ganymedes-fakta"
+      ]
+    },
+    {
+      "label": "Avstand fra Jupiter",
+      "value": "1,07 millioner km",
+      "sources": [
+        "snl-ganymedes",
+        "nasa-ganymedes-fakta"
+      ]
+    },
+    {
+      "label": "En runde",
+      "value": "7,2 døgn",
+      "sources": [
+        "snl-ganymedes",
+        "nasa-ganymedes-fakta"
+      ]
+    },
+    {
+      "label": "Om dagen",
+      "value": "−183 til −113 °C",
+      "sources": [
+        "nasa-ganymedes-fakta"
+      ]
+    },
+    {
+      "label": "Oppdaget",
+      "value": "1610",
+      "sources": [
+        "snl-ganymedes",
+        "nasa-ganymedes-fakta"
+      ]
+    }
+  ],
+  "image": {
+    "file": "cosmos-ganymedes.webp",
+    "caption": "Ganymedes fotografert av romsonden Juno i 2021, fra under 1100 kilometers høyde.",
+    "credit": "ganymedes-juno"
+  },
+  "facts": [
+    {
+      "id": "ganymedes-1",
+      "title": "Størst av alle måner",
+      "text": "Ganymedes er 5262 kilometer tvers over. Det er halvannen gang så mye som månen vår, og mer enn planeten Merkur. Likevel er den en måne, fordi den går rundt Jupiter og ikke rundt sola.",
+      "sources": [
+        "snl-ganymedes",
+        "nasa-ganymedes-fakta",
+        "nasa-planettabell"
+      ],
+      "note": "5262 / 3475 = 1,51. Merkur: 4879 km."
+    },
+    {
+      "id": "ganymedes-2",
+      "title": "Den eneste månen med kompass",
+      "text": "Ganymedes er den eneste månen vi vet om som har sitt eget magnetfelt. Det blir til i en kjerne av jern. Romsonden Galileo oppdaget det i 1996.",
+      "sources": [
+        "nasa-ganymedes",
+        "nasa-ganymedes-fakta"
+      ]
+    },
+    {
+      "id": "ganymedes-3",
+      "title": "Polarlyset som avslørte et hav",
+      "text": "Rundt polene på Ganymedes lyser det polarlys. Romteleskopet Hubble så at lyset vugger mindre enn ventet, og det tyder på at et salt hav ligger under isen og bremser.",
+      "sources": [
+        "nasa-ganymedes-fakta",
+        "nasa-ganymedes-hubble"
+      ]
+    },
+    {
+      "id": "ganymedes-4",
+      "title": "Ti ganger dypere enn havet vårt",
+      "text": "Havet på Ganymedes er trolig 100 kilometer dypt, ti ganger dypere enn på jorda. Men å bade er vanskelig: Det ligger under et lokk av is som er 150 kilometer tykt.",
+      "sources": [
+        "nasa-ganymedes-fakta"
+      ]
+    },
+    {
+      "id": "ganymedes-5",
+      "title": "En måne som et lagdelt smørbrød",
+      "text": "Inne i Ganymedes kan det ligge flere hav oppå hverandre, med is imellom. Forskerne sammenligner det med en klubbsandwich, der brødskivene er is og pålegget er vann.",
+      "sources": [
+        "nasa-ganymedes",
+        "nasa-ganymedes-fakta"
+      ]
+    },
+    {
+      "id": "ganymedes-6",
+      "title": "Månene som går i takt",
+      "text": "For hver runde Ganymedes går rundt Jupiter, rekker Europa akkurat to og Io akkurat fire. Månene møtes på de samme stedene hver gang, og drar litt i hverandre.",
+      "sources": [
+        "nasa-ganymedes-fakta"
+      ]
+    },
+    {
+      "id": "ganymedes-7",
+      "title": "Juice skal til Jupiter",
+      "text": "Den europeiske romsonden Juice er på vei for å studere Ganymedes. I september 2026 strøk den tett forbi jorda for å endre kurs. I januar 2029 kommer den innom igjen.",
+      "sources": [
+        "esa-juice"
+      ]
+    },
+    {
+      "id": "ganymedes-8",
+      "title": "Furer på kryss og tvers",
+      "text": "Mer enn halvparten av Ganymedes er dekket av lange, lyse furer. Ryggene mellom dem kan være 700 meter høye, og de strekker seg flere tusen kilometer over isen.",
+      "sources": [
+        "nasa-ganymedes-fakta"
+      ]
+    },
+    {
+      "id": "ganymedes-9",
+      "title": "Gutten som skjenket for gudene",
+      "text": "I de greske sagnene var Ganymedes en vakker, ung gutt. Guden Zevs gjorde seg om til en ørn og fløy av sted med ham. Etterpå fikk han jobb med å skjenke for gudene på Olympos.",
+      "sources": [
+        "nasa-ganymedes-fakta"
+      ]
+    }
+  ]
+}

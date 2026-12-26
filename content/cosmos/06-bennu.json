@@ -1,0 +1,134 @@
+{
+  "id": "bennu",
+  "order": 6,
+  "name": "Bennu",
+  "label": "Asteroide i nærheten av jorda",
+  "place": "bennu",
+  "status": "published",
+  "accent": "#cfd2cd",
+  "background": "#0a0a0a",
+  "properties": [
+    {
+      "label": "Bredde",
+      "value": "rundt 500 m",
+      "sources": [
+        "nasa-bennu-fakta"
+      ]
+    },
+    {
+      "label": "Et døgn",
+      "value": "4,3 timer",
+      "sources": [
+        "nasa-bennu-fakta"
+      ]
+    },
+    {
+      "label": "Et år",
+      "value": "1,2 jordår",
+      "sources": [
+        "nasa-bennu-fakta"
+      ]
+    },
+    {
+      "label": "Kommer nær jorda",
+      "value": "omtrent hvert 6. år",
+      "sources": [
+        "nasa-bennu",
+        "nasa-bennu-fakta"
+      ]
+    },
+    {
+      "label": "Temperatur",
+      "value": "−73 til 116 °C",
+      "sources": [
+        "nasa-bennu-fakta"
+      ]
+    }
+  ],
+  "image": {
+    "file": "cosmos-bennu.webp",
+    "caption": "Bennu satt sammen av tolv bilder fra romsonden OSIRIS-REx i desember 2018.",
+    "credit": "bennu-osiris"
+  },
+  "facts": [
+    {
+      "id": "bennu-1",
+      "title": "Steiner i posten",
+      "text": "I 2020 snappet romsonden OSIRIS-REx med seg stein og støv fra Bennu. Tre år senere dalte prøven ned i en ørken i USA, i fallskjerm. Den veide 121,6 gram, og er den største hentet fra en asteroide.",
+      "sources": [
+        "nasa-osiris",
+        "nasa-bennu-fakta"
+      ]
+    },
+    {
+      "id": "bennu-2",
+      "title": "Ingrediensene til liv",
+      "text": "I prøven fra Bennu fant forskerne 14 av de 20 aminosyrene som livet på jorda bruker, og alle de fem basene i DNA og RNA. Det er ikke spor av liv, men av ingrediensene.",
+      "sources": [
+        "nasa-bennu-prove"
+      ]
+    },
+    {
+      "id": "bennu-3",
+      "title": "Som å hoppe i et ballbasseng",
+      "text": "Steinene på Bennu ligger så løst at du ville sunket rett ned, som i et ballbasseng. Romsonden måtte fyre av motorene og rygge ut med en gang, ellers hadde den også sunket.",
+      "sources": [
+        "nasa-bennu-fakta"
+      ]
+    },
+    {
+      "id": "bennu-4",
+      "title": "Navnet kom fra en niåring",
+      "text": "Først het asteroiden 1999 RQ36. Så ble det navnekonkurranse, og i 2013 vant ni år gamle Michael Puzio fra USA. Forslaget hans var Bennu, etter en gud i det gamle Egypt.",
+      "sources": [
+        "nasa-bennu-fakta"
+      ]
+    },
+    {
+      "id": "bennu-5",
+      "title": "Nærmere enn månen",
+      "text": "Omtrent hvert sjette år er Bennu i nabolaget, men som regel flere millioner kilometer unna. I september 2135 kan den passere rundt 200 000 kilometer fra jorda. Det er nærmere enn månen, som er 384 000 kilometer unna.",
+      "sources": [
+        "nasa-bennu",
+        "nasa-manen",
+        "jpl-bennu"
+      ],
+      "note": "JPL: 0,00136 AU = 204 000 km den 25. september 2135. NASAs omtale sier 299 000 km hvert sjette år, og det stemmer ikke med banedataene."
+    },
+    {
+      "id": "bennu-6",
+      "title": "Asteroiden som kaster stein",
+      "text": "Forskerne fikk en overraskelse da de så Bennu på nært hold. Over 300 ganger spratt småstein ut fra overflaten. Noen forsvant ut i rommet, men de fleste falt ned igjen.",
+      "sources": [
+        "nasa-bennu-fakta"
+      ]
+    },
+    {
+      "id": "bennu-7",
+      "title": "En haug med rester",
+      "text": "For lenge siden ble en stor asteroide knust i en kollisjon. Noen av bitene samlet seg til en løs haug, og den kaller vi Bennu. Den største steinen er 22 meter bred.",
+      "sources": [
+        "nasa-bennu",
+        "nasa-bennu-fakta"
+      ]
+    },
+    {
+      "id": "bennu-8",
+      "title": "Rekord i små runder",
+      "text": "Da OSIRIS-REx gikk i bane rundt Bennu, var det rekord. Aldri før hadde en romsonde kretset rundt noe så lite. Asteroiden er bare en halv kilometer bred.",
+      "sources": [
+        "nasa-osiris",
+        "nasa-bennu-fakta"
+      ]
+    },
+    {
+      "id": "bennu-9",
+      "title": "Salt fra et forsvunnet hav",
+      "text": "Prøven fra Bennu inneholder salter som blir igjen når saltvann tørker inn. Kanskje kommer steinene fra en liten verden med hav, som gikk i stykker for lenge siden.",
+      "sources": [
+        "nasa-bennu-prove",
+        "nasa-bennu-fakta"
+      ]
+    }
+  ]
+}

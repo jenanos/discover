@@ -1,0 +1,137 @@
+{
+  "id": "callisto",
+  "order": 13,
+  "name": "Callisto",
+  "label": "Jupiters nest største måne",
+  "place": "callisto",
+  "status": "published",
+  "accent": "#dcc4a8",
+  "background": "#0a0807",
+  "properties": [
+    {
+      "label": "Diameter",
+      "value": "4820 km",
+      "sources": [
+        "snl-callisto"
+      ]
+    },
+    {
+      "label": "Avstand fra Jupiter",
+      "value": "1,9 millioner km",
+      "sources": [
+        "snl-callisto",
+        "nasa-callisto-fakta"
+      ]
+    },
+    {
+      "label": "En runde",
+      "value": "16,7 døgn",
+      "sources": [
+        "snl-callisto",
+        "nasa-callisto-fakta"
+      ]
+    },
+    {
+      "label": "Alder på overflaten",
+      "value": "rundt 4 milliarder år",
+      "sources": [
+        "nasa-callisto-fakta"
+      ]
+    },
+    {
+      "label": "Oppdaget",
+      "value": "1610",
+      "sources": [
+        "snl-callisto",
+        "nasa-callisto-fakta"
+      ]
+    }
+  ],
+  "image": {
+    "file": "cosmos-callisto.webp",
+    "caption": "Callisto fotografert av romsonden Galileo. De lyse prikkene er is ved kratrene.",
+    "credit": "callisto-galileo"
+  },
+  "facts": [
+    {
+      "id": "callisto-1",
+      "title": "Rekord i kratre",
+      "text": "Ingen kjent klode i solsystemet har så mange kratre som Callisto. De ligger tett i tett, i alle størrelser. Hvert av dem er merket etter en stein eller en komet som traff.",
+      "sources": [
+        "nasa-callisto",
+        "nasa-callisto-fakta"
+      ]
+    },
+    {
+      "id": "callisto-2",
+      "title": "Den eldste overflaten",
+      "text": "På Callisto finnes ingen vulkaner som kan dekke gamle spor. Derfor ligger alt der ennå. Overflaten er rundt 4 milliarder år gammel, den eldste i solsystemet.",
+      "sources": [
+        "nasa-callisto-fakta"
+      ]
+    },
+    {
+      "id": "callisto-3",
+      "title": "Valhall ligger på en måne",
+      "text": "Det mest iøynefallende merket på Callisto er minst 15 ringer rundt en lys flekk, som når du kaster en stein i vannet. Det heter Valhalla, etter hallen til Odin i de norrøne mytene.",
+      "sources": [
+        "snl-callisto",
+        "snl-valhall"
+      ]
+    },
+    {
+      "id": "callisto-4",
+      "title": "Den stygge andungen",
+      "text": "Noen forskere kalte Callisto en stygg andunge og syntes den var kjedelig. Så fant romsonden Galileo tegn til et salt hav under isen. Da ble den plutselig spennende.",
+      "sources": [
+        "nasa-callisto-fakta"
+      ]
+    },
+    {
+      "id": "callisto-5",
+      "title": "Kanskje et hav",
+      "text": "Dypt inne i Callisto, 250 kilometer ned, kan det være et salt hav. Men forskerne er ikke sikre. Det kan ligge enda dypere, eller det finnes kanskje ikke i det hele tatt.",
+      "sources": [
+        "nasa-callisto-fakta"
+      ]
+    },
+    {
+      "id": "callisto-6",
+      "title": "Månen som ikke er med på leken",
+      "text": "De tre andre store månene til Jupiter går i takt med hverandre. Callisto er ikke med. Den ligger lengst ute og bruker nesten 17 døgn på én runde.",
+      "sources": [
+        "nasa-ganymedes-fakta",
+        "nasa-callisto-fakta"
+      ]
+    },
+    {
+      "id": "callisto-7",
+      "title": "Nesten tvilling med Merkur",
+      "text": "Callisto er 4820 kilometer tvers over, bare 59 kilometer mindre enn planeten Merkur. Bare to måner i solsystemet er større: Ganymedes og Titan.",
+      "sources": [
+        "snl-callisto",
+        "nasa-callisto-fakta",
+        "nasa-titan-fakta",
+        "nasa-planettabell"
+      ],
+      "note": "Merkur: 4879 km. 4879 − 4820 = 59."
+    },
+    {
+      "id": "callisto-8",
+      "title": "Hun som ble til en bjørn",
+      "text": "Callisto har navn etter Kallisto i de greske sagnene. Guden Zevs gjorde henne om til en bjørn. Zevs er den samme guden som romerne kalte Jupiter.",
+      "sources": [
+        "nasa-callisto-fakta",
+        "snl-callisto"
+      ]
+    },
+    {
+      "id": "callisto-9",
+      "title": "Hvite topper av is",
+      "text": "Callisto ser ut som om noen har drysset melis over den. Forskerne tror de hvite prikkene er is som ligger på de høyeste kantene av kratrene.",
+      "sources": [
+        "nasa-callisto-fakta"
+      ]
+    }
+  ]
+}

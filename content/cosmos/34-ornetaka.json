@@ -1,0 +1,130 @@
+{
+  "id": "ornetaka",
+  "order": 34,
+  "name": "Ørnetåka",
+  "label": "Stjernetåke med Skapelsens søyler",
+  "place": "ørn",
+  "status": "published",
+  "accent": "#e6cf9e",
+  "background": "#080a09",
+  "properties": [
+    {
+      "label": "Avstand",
+      "value": "7000 lysår",
+      "sources": [
+        "nasa-m16"
+      ]
+    },
+    {
+      "label": "Størrelse",
+      "value": "70 × 55 lysår",
+      "sources": [
+        "nasa-m16"
+      ]
+    },
+    {
+      "label": "Høyden på søylene",
+      "value": "4–5 lysår",
+      "sources": [
+        "nasa-m16"
+      ]
+    },
+    {
+      "label": "Oppdaget",
+      "value": "1745",
+      "sources": [
+        "nasa-m16"
+      ]
+    },
+    {
+      "label": "Stjernebilde",
+      "value": "Slangen",
+      "sources": [
+        "nasa-m16"
+      ]
+    }
+  ],
+  "image": {
+    "file": "cosmos-ornetaka.webp",
+    "caption": "Skapelsens søyler i Ørnetåka, sett av Hubble. Fargene viser ulike gasser.",
+    "credit": "ornetaka-hubble"
+  },
+  "facts": [
+    {
+      "id": "ornetaka-1",
+      "title": "Skapelsens søyler",
+      "text": "De høye tårnene i Ørnetåka kalles Skapelsens søyler. De er laget av kald gass og støv. Inni dem blir nye stjerner til, godt gjemt for vanlige teleskoper.",
+      "sources": [
+        "nasa-m16",
+        "esa-webb-ornetaka"
+      ]
+    },
+    {
+      "id": "ornetaka-2",
+      "title": "Høyere enn du kan tenke deg",
+      "text": "Søylene er 4 til 5 lysår høye. Fra bunn til topp er det altså omtrent like langt som fra sola til den nærmeste stjernen.",
+      "sources": [
+        "nasa-m16",
+        "snl-proxima"
+      ]
+    },
+    {
+      "id": "ornetaka-3",
+      "title": "Webb ser det som er gjemt",
+      "text": "Romteleskopet James Webb ser infrarødt lys, som lettere slipper gjennom støvet. Da dukket det opp massevis av røde, nyfødte stjerner som er skjult i vanlig lys.",
+      "sources": [
+        "esa-webb-ornetaka"
+      ]
+    },
+    {
+      "id": "ornetaka-4",
+      "title": "Nyfødt på stjernevis",
+      "text": "De yngste stjernene i søylene er bare noen hundre tusen år gamle. Det er lenge for oss. Men hvis sola var en voksen på 45 år, ville de vært omtrent ett døgn gamle.",
+      "sources": [
+        "esa-webb-ornetaka",
+        "nasa-sola"
+      ],
+      "note": "45 år ↔ 4,5 mrd. år, så 1 år ↔ 100 mill. år. 300 000 år ↔ 0,003 år = 26 timer."
+    },
+    {
+      "id": "ornetaka-5",
+      "title": "Søylene slites ned",
+      "text": "Rett utenfor bildet står en gruppe unge, varme stjerner. Vinden og lyset fra dem tærer sakte på søylene, slik bølger sliter på en klippe ved havet.",
+      "sources": [
+        "nasa-m16"
+      ]
+    },
+    {
+      "id": "ornetaka-6",
+      "title": "En bitteliten del",
+      "text": "Skapelsens søyler er bare en liten del av Ørnetåka. Hele tåka er 70 lysår lang. Lyset som drar fra den ene siden når du blir født, er framme når du er 70 år.",
+      "sources": [
+        "nasa-m16"
+      ]
+    },
+    {
+      "id": "ornetaka-7",
+      "title": "Fargene er et kart",
+      "text": "Bildet viser ikke fargene slik øynene våre ville sett dem. Blått er oksygen og rødt er svovel. Grønt er hydrogen og nitrogen. Slik ser forskerne hvor gassene er.",
+      "sources": [
+        "nasa-m16"
+      ]
+    },
+    {
+      "id": "ornetaka-8",
+      "title": "Best i august",
+      "text": "En stjernehop hører til i Ørnetåka. Den kan du se med et lite teleskop, helst i august. Men skal du se søylene, må du ha et stort teleskop og en helt mørk himmel.",
+      "sources": [
+        "nasa-m16"
+      ]
+    },
+    {
+      "id": "ornetaka-9",
+      "title": "Bølger i skyen",
+      "text": "Nyfødte stjerner spruter ut stråler av gass. Når strålene treffer skyen rundt, lager de bølger som foran en båt. Det er de røde, lavalignende kantene på bildene fra Webb.",
+      "sources": [
+        "esa-webb-ornetaka"
+      ]
+    }
+  ]
+}

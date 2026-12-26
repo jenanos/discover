@@ -1,0 +1,136 @@
+{
+  "id": "ceres",
+  "order": 8,
+  "name": "Ceres",
+  "label": "Dvergplanet i asteroidebeltet",
+  "place": "ceres",
+  "status": "published",
+  "accent": "#c6d2de",
+  "background": "#08090c",
+  "properties": [
+    {
+      "label": "Diameter",
+      "value": "952 km",
+      "sources": [
+        "snl-ceres",
+        "nasa-ceres"
+      ]
+    },
+    {
+      "label": "Avstand fra sola",
+      "value": "413 millioner km",
+      "sources": [
+        "snl-ceres",
+        "nasa-ceres"
+      ]
+    },
+    {
+      "label": "Et døgn",
+      "value": "9 timer",
+      "sources": [
+        "snl-ceres",
+        "nasa-ceres"
+      ]
+    },
+    {
+      "label": "Et år",
+      "value": "4,6 jordår",
+      "sources": [
+        "snl-ceres",
+        "nasa-ceres"
+      ]
+    },
+    {
+      "label": "Oppdaget",
+      "value": "1801",
+      "sources": [
+        "snl-ceres",
+        "nasa-ceres"
+      ]
+    }
+  ],
+  "image": {
+    "file": "cosmos-ceres.webp",
+    "caption": "Ceres sett av romsonden Dawn. De lyse prikkene i midten ligger i krateret Occator.",
+    "credit": "ceres-dawn"
+  },
+  "facts": [
+    {
+      "id": "ceres-1",
+      "title": "Asteroiden som ble forfremmet",
+      "text": "Da italieneren Giuseppe Piazzi oppdaget Ceres i 1801, var den den første asteroiden noen hadde funnet. I 2006 bestemte forskerne at den er stor nok til å kalles dvergplanet.",
+      "sources": [
+        "snl-ceres",
+        "nasa-ceres"
+      ]
+    },
+    {
+      "id": "ceres-2",
+      "title": "Størst i beltet",
+      "text": "Mellom Mars og Jupiter ligger asteroidebeltet, fullt av steiner i alle størrelser. Ceres er den aller største, og veier alene en firedel av alt i hele beltet.",
+      "sources": [
+        "nasa-ceres"
+      ]
+    },
+    {
+      "id": "ceres-3",
+      "title": "Den første dvergplaneten med besøk",
+      "text": "I 2015 gikk romsonden Dawn i bane rundt Ceres. Ingen dvergplanet hadde fått besøk før. Dawn studerte den i tre år, til drivstoffet tok slutt.",
+      "sources": [
+        "snl-ceres",
+        "nasa-ceres"
+      ]
+    },
+    {
+      "id": "ceres-4",
+      "title": "Kanskje en firedel vann",
+      "text": "Under det støvete skallet er Ceres trolig full av is. Så mye som en firedel av dvergplaneten kan være vann. Derfor vil forskerne gjerne lete etter spor av liv der.",
+      "sources": [
+        "nasa-ceres"
+      ]
+    },
+    {
+      "id": "ceres-5",
+      "title": "Tretten på rad",
+      "text": "Ceres er 952 kilometer tvers over. Du må legge litt over tretten av dem på rad for å nå fra den ene siden av jorda til den andre. Dvergplaneten er altså mye mindre enn planeten vår.",
+      "sources": [
+        "snl-ceres",
+        "nasa-ceres"
+      ],
+      "note": "12 756 / 952 = 13,4. Begge kildene skriver 1/13."
+    },
+    {
+      "id": "ceres-6",
+      "title": "Gudinnen i frokostblandingen",
+      "text": "Ceres er oppkalt etter romernes gudinne for korn og innhøsting. På engelsk heter frokostblanding «cereal», og det ordet kommer fra det samme navnet.",
+      "sources": [
+        "nasa-ceres"
+      ]
+    },
+    {
+      "id": "ceres-7",
+      "title": "Planeten som aldri ble ferdig",
+      "text": "Ceres begynte å vokse til en planet da solsystemet var ungt. Men tyngdekraften fra naboen Jupiter forstyrret, og den ble aldri ferdig. Den er en planet som stoppet i startgropa.",
+      "sources": [
+        "nasa-ceres"
+      ]
+    },
+    {
+      "id": "ceres-8",
+      "title": "Hvor ble de store kratrene av?",
+      "text": "Ceres har vært bombardert i 4,5 milliarder år. Likevel er ingen kratre bredere enn 280 kilometer. Kanskje har isen under overflaten seget sakte og glattet ut de største.",
+      "sources": [
+        "nasa-ceres"
+      ]
+    },
+    {
+      "id": "ceres-9",
+      "title": "Dvergplaneten uten årstider",
+      "text": "Ceres står nesten rett opp og ned mens den går rundt sola. Den heller bare 4 grader. Derfor finnes det verken sommer eller vinter der. Jorda heller over 23 grader.",
+      "sources": [
+        "nasa-ceres",
+        "nasa-planettabell"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "id": "krabbetaka",
+  "order": 33,
+  "name": "Krabbetåka",
+  "label": "Restene etter en stjerne som eksploderte",
+  "place": "krabbe",
+  "status": "published",
+  "accent": "#f5c79c",
+  "background": "#080a0c",
+  "properties": [
+    {
+      "label": "Avstand",
+      "value": "6500 lysår",
+      "sources": [
+        "snl-krabbe",
+        "nasa-m1"
+      ]
+    },
+    {
+      "label": "Eksploderte",
+      "value": "sett i år 1054",
+      "sources": [
+        "snl-krabbe",
+        "nasa-m1"
+      ]
+    },
+    {
+      "label": "Type",
+      "value": "supernovarest",
+      "sources": [
+        "snl-krabbe",
+        "nasa-m1"
+      ]
+    },
+    {
+      "label": "Vokser med",
+      "value": "1500 km i sekundet",
+      "sources": [
+        "snl-krabbe"
+      ]
+    },
+    {
+      "label": "Stjernebilde",
+      "value": "Tyren",
+      "sources": [
+        "snl-krabbe",
+        "nasa-m1"
+      ]
+    }
+  ],
+  "image": {
+    "file": "cosmos-krabbetaka.webp",
+    "caption": "Krabbetåka satt sammen av 24 bilder fra Hubble. Fargene viser ulike stoffer.",
+    "credit": "krabbetaka-hubble"
+  },
+  "facts": [
+    {
+      "id": "krabbetaka-1",
+      "title": "Gjestestjernen i 1054",
+      "text": "I år 1054 så kinesiske stjernekikkere en ny stjerne. Den var så sterk at den kunne sees om dagen i nesten en måned. Det var stjernen som eksploderte og ble til Krabbetåka.",
+      "sources": [
+        "nasa-m1",
+        "snl-krabbe"
+      ]
+    },
+    {
+      "id": "krabbetaka-2",
+      "title": "Store stjerner går av med et smell",
+      "text": "Stjernen som ble til Krabbetåka, var minst åtte ganger så tung som sola. Så store stjerner sovner ikke stille inn. De eksploderer, og nesten alt stoffet blir slynget ut i rommet.",
+      "sources": [
+        "snl-krabbe"
+      ]
+    },
+    {
+      "id": "krabbetaka-3",
+      "title": "Så tung som sola, så liten som en by",
+      "text": "Midt i Krabbetåka ligger kjernen av den døde stjernen. Den veier like mye som hele sola, men er klemt sammen til en kule på størrelse med en liten by.",
+      "sources": [
+        "snl-krabbe"
+      ]
+    },
+    {
+      "id": "krabbetaka-4",
+      "title": "Snurrer 30 ganger i sekundet",
+      "text": "Resten av stjernen snurrer rundt 30 ganger hvert sekund. To stråler feier rundt som lyset fra et fyrtårn. Fra jorda ser det ut som om den blinker.",
+      "sources": [
+        "nasa-m1",
+        "snl-krabbe"
+      ]
+    },
+    {
+      "id": "krabbetaka-5",
+      "title": "Oslo til Bergen på et blunk",
+      "text": "Gassen i Krabbetåka farer fortsatt utover etter smellet. Farten er 1500 kilometer i sekundet. Du hadde kommet fra Oslo til Bergen på mye mindre enn ett sekund.",
+      "sources": [
+        "snl-krabbe"
+      ],
+      "note": "Rundt 300 km i luftlinje / 1500 = 0,2 s."
+    },
+    {
+      "id": "krabbetaka-6",
+      "title": "Forvekslet med en komet",
+      "text": "Franskmannen Charles Messier trodde først at tåka var Halleys komet. For at andre ikke skulle gjøre samme feil, laget han en berømt liste. Krabbetåka er nummer én.",
+      "sources": [
+        "nasa-m1"
+      ]
+    },
+    {
+      "id": "krabbetaka-7",
+      "title": "Hvor er krabben?",
+      "text": "Tåka fikk navnet sitt i 1848 av William Parsons Rosse. Synes du det er vanskelig å se en krabbe? Da er du neppe den eneste.",
+      "sources": [
+        "snl-krabbe"
+      ]
+    },
+    {
+      "id": "krabbetaka-8",
+      "title": "Blått lys fra lynraske partikler",
+      "text": "Det blå lyset inne i tåka kommer fra elektroner. De suser rundt med nesten samme fart som lyset, i magnetfeltet til den døde stjernen.",
+      "sources": [
+        "nasa-m1",
+        "snl-krabbe"
+      ]
+    },
+    {
+      "id": "krabbetaka-9",
+      "title": "Eksplosjonen er eldre enn du tror",
+      "text": "Tåka ligger 6500 lysår unna. Da kineserne så smellet i 1054, hadde lyset alt reist i 6500 år. Stjernen eksploderte altså i steinalderen.",
+      "sources": [
+        "nasa-m1",
+        "snl-krabbe"
+      ],
+      "note": "6500 − 1054 = rundt 5400 fvt."
+    }
+  ]
+}

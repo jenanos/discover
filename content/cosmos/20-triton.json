@@ -1,0 +1,140 @@
+{
+  "id": "triton",
+  "order": 20,
+  "name": "Triton",
+  "label": "Neptuns største måne",
+  "place": "triton",
+  "status": "published",
+  "accent": "#e0cac3",
+  "background": "#0a090b",
+  "properties": [
+    {
+      "label": "Diameter",
+      "value": "2707 km",
+      "sources": [
+        "snl-triton",
+        "nasa-triton"
+      ]
+    },
+    {
+      "label": "Avstand fra Neptun",
+      "value": "355 000 km",
+      "sources": [
+        "snl-triton"
+      ]
+    },
+    {
+      "label": "En runde",
+      "value": "5,9 døgn",
+      "sources": [
+        "snl-triton"
+      ]
+    },
+    {
+      "label": "Overflaten",
+      "value": "−235 °C",
+      "sources": [
+        "nasa-triton",
+        "snl-triton"
+      ]
+    },
+    {
+      "label": "Oppdaget",
+      "value": "1846",
+      "sources": [
+        "snl-triton",
+        "nasa-triton"
+      ]
+    }
+  ],
+  "image": {
+    "file": "cosmos-triton.webp",
+    "caption": "Triton sett av Voyager 2 i 1989. Bildet er satt sammen, og fargene er kunstige.",
+    "credit": "triton-voyager"
+  },
+  "facts": [
+    {
+      "id": "triton-1",
+      "title": "Går mot strømmen",
+      "text": "Neptun snurrer den ene veien, og Triton går den andre veien rundt. Ingen annen stor måne i solsystemet gjør det. Det er et spor etter at den kom utenfra.",
+      "sources": [
+        "nasa-triton",
+        "snl-triton"
+      ]
+    },
+    {
+      "id": "triton-2",
+      "title": "Måne på rømmen, fanget av Neptun",
+      "text": "Triton var trolig en egen liten klode i Kuiperbeltet, der Pluto holder til. For mange millioner år siden kom den for nær Neptun, og tyngdekraften fanget den.",
+      "sources": [
+        "nasa-triton",
+        "snl-triton"
+      ]
+    },
+    {
+      "id": "triton-3",
+      "title": "Lufta ligger som rim på bakken",
+      "text": "På Triton er det 235 kuldegrader. Da fryser til og med nitrogen, gassen vi har mest av i lufta. Den ligger som rim over månen og kaster tilbake 70 prosent av sollyset.",
+      "sources": [
+        "nasa-triton"
+      ]
+    },
+    {
+      "id": "triton-4",
+      "title": "Geysirer i ekstrem kulde",
+      "text": "Selv om Triton er iskald, spruter det geysirer nær sørpolen. Voyager 2 oppdaget dem i 1989. Bare noen få måner i solsystemet er aktive på den måten.",
+      "sources": [
+        "nasa-triton",
+        "snl-triton"
+      ]
+    },
+    {
+      "id": "triton-5",
+      "title": "Bare 17 dager etterpå",
+      "text": "Neptun ble oppdaget i september 1846. Bare 17 dager senere fant briten William Lassell den største månen. Mer enn hundre år gikk før noen fant den neste.",
+      "sources": [
+        "nasa-triton",
+        "snl-triton"
+      ],
+      "note": "Triton 10. oktober, 17 dager etter 23. september. Nereid ble oppdaget i 1949: 1949 − 1846 = 103 år."
+    },
+    {
+      "id": "triton-6",
+      "title": "Voyager 2 kom og gikk",
+      "text": "Bare én romsonde har vært i nærheten av Triton. Voyager 2 suste forbi i 1989. Nesten alt vi vet om sprekkene, haugene og slettene der, kommer fra det ene besøket.",
+      "sources": [
+        "nasa-triton",
+        "snl-triton"
+      ]
+    },
+    {
+      "id": "triton-7",
+      "title": "Slektning av Pluto",
+      "text": "Triton og Pluto ligner på hverandre og kommer trolig fra samme strøk. Triton er størst, med 2707 kilometer mot 2377. Den ene ble måne, den andre dvergplanet.",
+      "sources": [
+        "nasa-triton",
+        "snl-triton",
+        "nasa-pluto"
+      ]
+    },
+    {
+      "id": "triton-8",
+      "title": "Sønn av havguden",
+      "text": "Månen er oppkalt etter Triton, sønnen til havguden Poseidon. Poseidon er grekernes navn på Neptun. I over hundre år kalte folk den som regel bare «Neptuns måne».",
+      "sources": [
+        "nasa-triton",
+        "snl-triton"
+      ]
+    },
+    {
+      "id": "triton-9",
+      "title": "Luft som nesten ikke finnes",
+      "text": "Triton har faktisk litt luft, mest nitrogen og litt metan. Men den er tynn. Trykket er hundre tusen ganger lavere enn der du sitter nå.",
+      "sources": [
+        "snl-triton",
+        "nasa-triton"
+      ],
+      "note": "0,00001 atmosfærer."
+    }
+  ]
+}
