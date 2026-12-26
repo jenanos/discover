@@ -14,12 +14,13 @@ Det er 324 nye oppslag og rundt 2600 faktatekster, fordelt på elleve puljer med
 
 ## Valg som ligger til grunn
 
-Eieren har fått forslagene, men ikke svart på hvert av dem. Sier eieren noe annet, gjelder det.
+Eieren godkjente disse 26. desember 2026.
 
 - **Cosmos stopper på 40.** Samlingen har ingen naturlig slutt, så lista under er et utvalg.
 - **Grunnstoff 104–118 kan ha fem fakta.** De andre skal ha minst åtte. Kontrollen er satt opp slik.
 - **De 50 amerikanske delstatene venter.** De blir eventuelt en egen samling etterpå.
 - **Ferdige puljer publiseres rett til `main`.**
+- **Atlas venter på TV-prøven.** Pulje 6–11 skal ikke startes før eieren har sett på kartene på TV-en og sagt at skriften er stor nok. Cosmos og Elements, pulje 1–5, kan gjøres nå.
 
 ## Fase 0: grunnarbeid (ferdig 26. desember 2026)
 
@@ -29,7 +30,7 @@ Eieren har fått forslagene, men ikke svart på hvert av dem. Sier eieren noe an
 - [x] Kilder og krediteringer er delt per samling. Bildelista i `KREDITERING.md` lages med `npm run kreditering`.
 - [x] Testene regner ut rekkefølgen selv og tåler at samlingene vokser. `OPPSLAG=10,japan npm run test:e2e` tester bare noen oppslag.
 - [x] Kontrollen godtar tresifret `order` og fem fakta for 104–118. Norge kan være et oppslag og sammenlignes da med Sverige.
-- [ ] **TV-prøve, gjøres av eieren:** se på Japan, Saturn og gull fra spiseplassen. Må skriften på kartene bli større, bør det skje før pulje 6.
+- [ ] **TV-prøve, gjøres av eieren:** se på Japan, Saturn og gull fra spiseplassen. Må skriften på kartene i Atlas bli større, endres den i `tools/images/atlas.py`, og de ti første kartene tegnes på nytt før pulje 6.
 
 Nettlesertestene er ikke delt opp i GitHub Actions. De tok 20 sekunder for 30 oppslag, så 354 oppslag bør ta rundt fire minutter. Grensen er 15.
 
@@ -46,6 +47,9 @@ Hver pulje begynner med de vanskeligste oppslagene. Da kommer problemene fram f�
 - [ ] **4. Elements 63–91**, 28 nye. Begynn med kvikksølv, astat og francium.
 - [ ] **5. Elements 92–118**, 27 nye. Begynn med uran, einsteinium og oganesson.
   - Mange av disse finnes det ikke foto av. Vis noe ekte som hører til, for eksempel laboratoriet, en partikkelakselerator eller personen stoffet er oppkalt etter.
+
+**Stopp her til TV-prøven i fase 0 er krysset av.**
+
 - [ ] **6. Atlas: Norden og resten av Europa, del 1.** Begynn med Sverige og Norge, så Vatikanet, Kosovo og Russland.
 - [ ] **7. Atlas: Europa del 2 og Vest-Asia.**
 - [ ] **8. Atlas: resten av Asia.** Begynn med Nord-Korea og Maldivene.
