@@ -48,8 +48,8 @@ describe('innhold', () => {
 
   it('godtar fem fakta bare for grunnstoffene fra 104', () => {
     const cut = (number: number) => broken((c) => {
-      const e = c.entries.elements[0]!;
-      Object.assign(e, { file: `${number}-prove.json` }); Object.assign(e.entry, { number, id: String(number), facts: e.entry.facts.slice(0, 5) });
+      const { entry } = c.entries.elements.find((e) => e.entry.number === number)!;
+      entry.facts = entry.facts.slice(0, 5);
     });
     expect(cut(104)).toBe('');
     expect(cut(103)).toContain('trenger minst 8');

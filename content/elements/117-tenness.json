@@ -1,7 +1,7 @@
 {
   "id": "117",
   "number": 117,
-  "status": "draft",
+  "status": "published",
   "accent": "#ffc061",
   "background": "#100b05",
   "properties": [
@@ -22,7 +22,7 @@
     },
     {
       "label": "Halveringstid",
-      "value": "Rundt 0,1 sekund",
+      "value": "Under ett sekund",
       "sources": [
         "snl-tenness"
       ]
@@ -37,7 +37,7 @@
   ],
   "image": {
     "file": "117-tenness.webp",
-    "caption": "Bilde kommer.",
+    "caption": "Reaktoren i Oak Ridge i Tennessee, der berkelium til tenness ble laget.",
     "credit": "tenness"
   },
   "facts": [
@@ -53,7 +53,7 @@
     {
       "id": "tenness-2",
       "title": "Det siste som ble oppdaget",
-      "text": "Tenness ble laget i 2010 og er det nyeste grunnstoffet. Nummer 118 var allerede funnet. 117 kom sist, fordi det var vanskelig å skaffe nok berkelium.",
+      "text": "Oppdagelsen av tenness ble kunngjort i 2010, og det er det nyeste grunnstoffet. Nummer 118 var allerede funnet. 117 kom sist, fordi det var vanskelig å skaffe nok berkelium.",
       "sources": [
         "snl-tenness",
         "doe-117"
@@ -70,7 +70,7 @@
     {
       "id": "tenness-4",
       "title": "To år for seks atomer",
-      "text": "Først lå råstoffet 250 dager i en reaktor. Så ble det renset i 90 dager og beskutt med kalsium i 150. Resultatet var seks atomer av tenness.",
+      "text": "Forsøket tok to år. Råstoffet lå 250 dager i en reaktor. Så ble det renset i 90 dager og beskutt med kalsium i 150. Resultatet var seks atomer av tenness.",
       "sources": [
         "doe-117",
         "snl-tenness"

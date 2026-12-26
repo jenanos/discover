@@ -1,7 +1,7 @@
 {
   "id": "106",
   "number": 106,
-  "status": "draft",
+  "status": "published",
   "accent": "#86e5a2",
   "background": "#070d08",
   "properties": [
@@ -38,7 +38,7 @@
   ],
   "image": {
     "file": "106-seaborgium.webp",
-    "caption": "Bilde kommer.",
+    "caption": "Kjemikeren Glenn Seaborg rundt 1964.",
     "credit": "seaborgium"
   },
   "facts": [
@@ -53,16 +53,17 @@
     {
       "id": "seaborgium-2",
       "title": "Et brev med bare grunnstoffer",
-      "text": "Brev til Glenn Seaborg kunne adresseres med Sg, Bk, Cf, Am: seaborgium, berkelium, californium og americium. Noen få kom faktisk fram.",
+      "text": "Brev til Glenn Seaborg kunne adresseres med Sg, Bk, Cf, Am. Det står for grunnstoffene oppkalt etter ham selv, Berkeley, California og Amerika. Noen få kom faktisk fram.",
       "sources": [
         "rsc-97"
       ]
     },
     {
       "id": "seaborgium-3",
-      "title": "Reglene måtte endres",
-      "text": "Det var ikke lov å gi et grunnstoff navn etter en som levde. Amerikanske kjemikere brukte navnet seaborgium likevel, og til slutt ble regelen endret.",
+      "title": "Først sa de nei",
+      "text": "I 1994 sa en navnekomité nei til å kalle opp et grunnstoff etter en som levde. Amerikanske kjemikere brukte navnet seaborgium likevel, og i 1997 ble det godkjent.",
       "sources": [
+        "sh-wars",
         "snl-seaborgium",
         "rsc-106"
       ]

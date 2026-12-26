@@ -1,7 +1,7 @@
 {
   "id": "107",
   "number": 107,
-  "status": "draft",
+  "status": "published",
   "accent": "#f4ba78",
   "background": "#0f0a06",
   "properties": [
@@ -37,7 +37,7 @@
   ],
   "image": {
     "file": "107-bohrium.webp",
-    "caption": "Bilde kommer.",
+    "caption": "Fysikeren Niels Bohr i 1922, året da han fikk Nobelprisen.",
     "credit": "bohrium"
   },
   "facts": [
@@ -61,8 +61,8 @@
     },
     {
       "id": "bohrium-3",
-      "title": "Kjedelig, sa forskerne",
-      "text": "En artikkel om stoffet hadde tittelen «Boring bohrium», altså «kjedelig bohrium». Det oppførte seg akkurat slik plassen i periodesystemet tilsa.",
+      "title": "Kjedelig bohrium",
+      "text": "En artikkel om stoffet hadde tittelen «Boring bohrium», altså «kjedelig bohrium». Det oppførte seg nemlig nesten akkurat slik plassen i periodesystemet tilsa.",
       "sources": [
         "rsc-107"
       ]
@@ -86,8 +86,8 @@
     },
     {
       "id": "bohrium-6",
-      "title": "Spurte rivalene om lov",
-      "text": "Tyske forskere fikk æren for grunnstoff 107. Før de foreslo navn, spurte de russerne i Dubna, som hadde kommet på metoden. De syntes navnet var fint.",
+      "title": "Spurte rivalene først",
+      "text": "Tyske forskere fikk æren for grunnstoff 107. De ville kalle det nielsbohrium, men spurte først russerne i Dubna, som hadde kommet på metoden. Russerne støttet forslaget.",
       "sources": [
         "snl-bohrium"
       ]

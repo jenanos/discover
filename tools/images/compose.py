@@ -94,6 +94,8 @@ SCENES = {
     '085-astat': dict(src='cut/astat.png', bg=(8, 7, 15), glow=(34, 30, 72), box=(300, 680), pos=(565, 712), gain=1.1, gamma=1.0, sat=1.0, tint=(1, 1, 1), light=0),
     '087-francium': dict(src='cut/francium.png', bg=(14, 9, 5), glow=(64, 42, 24), box=(860, 620), pos=(565, 705), gain=1.0, gamma=1.05, sat=0.9, tint=(1, 1, 1)),
     '090-thorium': dict(src='cut/thorium.png', bg=(12, 10, 6), glow=(58, 48, 28), box=(820, 600), pos=(565, 705), gain=1.45, gamma=0.85, sat=0.9, tint=(1, 1, 1)),
+    '095-americium': dict(src='cut/americium.png', bg=(14, 7, 8), glow=(60, 32, 34), box=(560, 560), pos=(565, 690), gain=1.0, gamma=1.0, sat=.8, tint=(1, 1, 1), light=.6),
+    '106-seaborgium': dict(src='cut/seaborgium.png', bg=(6, 12, 8), glow=(28, 56, 38), box=(760, 740), pos=(560, 745), gain=1.0, gamma=1.0, sat=0, tint=(.97, 1.0, .97), light=.6, floor=False),
 }
 
 # Lysende gass i rør på svart bakgrunn. Bildet legges oppå lyset bak, uten frilegging.
@@ -113,6 +115,31 @@ PHOTOS = {
     '088-radium':       dict(src='orig/radium.jpg', bg=(5, 12, 7), glow=(22, 50, 30), utsnitt=(0, 0, 1, 1), plass=(565, 372, 680, 680), gain=1.35, sat=1, lys=True, skarp=True),
     '089-actinium':     dict(src='orig/actinium.jpg', bg=(12, 7, 5), glow=(58, 26, 12), utsnitt=(.05, .1, .95, .82), plass=(565, 375, 860, 860), gain=1.25, sat=1),
     '091-protactinium': dict(src='orig/protactinium.jpg', bg=(10, 9, 8), glow=(44, 38, 30), utsnitt=(.08, .05, .85, .97), plass=(565, 372, 740, 704), gain=.98, sat=0, lys=True, skarp=True, svart=44),
+    '092-uran':         dict(src='orig/uran.jpg', bg=(6, 12, 8), glow=(20, 44, 24), utsnitt=(.06, 0, .94, .86), plass=(585, 365, 1080, 760), gain=.95, sat=.95, tone=.6),
+    '093-neptunium':    dict(src='orig/neptunium.jpg', bg=(7, 10, 16), glow=(26, 36, 56), utsnitt=(0, .08, 1, .97), plass=(600, 370, 1120, 800), gain=.85, sat=0, tone=.62),
+    '094-plutonium':    dict(src='orig/plutonium.jpg', bg=(13, 8, 6), glow=(54, 34, 24), utsnitt=(.05, .02, 1, 1), plass=(580, 370, 1020, 800), gain=1.05, sat=0, tone=.6),
+    '096-curium':       dict(src='orig/curium.jpg', bg=(9, 7, 13), glow=(36, 26, 50), utsnitt=(.12, .02, .96, .8), plass=(585, 370, 1060, 780), gain=1.25, sat=1, lys=True),
+    '097-berkelium':    dict(src='orig/berkelium.jpg', bg=(7, 12, 10), glow=(30, 46, 38), utsnitt=(.05, 0, .92, .8), plass=(570, 365, 940, 790), gain=.9, sat=.75, tone=.6),
+    '098-californium':  dict(src='orig/californium.jpg', bg=(12, 10, 6), glow=(56, 46, 26), utsnitt=(.05, .14, .98, .84), plass=(570, 370, 980, 800), gain=.95, sat=0, tone=.6),
+    '099-einsteinium':  dict(src='orig/einsteinium.jpg', bg=(5, 8, 13), glow=(16, 34, 58), utsnitt=(.03, 0, .97, 1), plass=(565, 365, 760, 780), gain=1.05, sat=1, lys=True),
+    '100-fermium':      dict(src='orig/fermium.jpg', bg=(11, 8, 7), glow=(44, 30, 22), utsnitt=(.05, .08, .95, .95), plass=(590, 365, 1100, 790), gain=.95, sat=.9, tone=.6),
+    '101-mendelevium':  dict(src='orig/mendelevium.jpg', bg=(7, 10, 14), glow=(30, 40, 54), utsnitt=(0, .1, 1, .82), plass=(570, 370, 920, 860), gain=1.0, sat=0, tone=.6),
+    '102-nobelium':     dict(src='orig/nobelium.jpg', bg=(12, 10, 6), glow=(62, 52, 30), utsnitt=(0, 0, 1, .96), plass=(565, 372, 600, 740), gain=.8, sat=0, tone=.7),
+    '103-lawrencium':   dict(src='orig/lawrencium.jpg', bg=(9, 8, 14), glow=(36, 32, 54), utsnitt=(.05, .05, .95, .95), plass=(590, 370, 1100, 800), gain=.85, sat=0, tone=.62),
+    '104-rutherfordium': dict(src='orig/rutherfordium.jpg', bg=(13, 7, 10), glow=(62, 34, 46), utsnitt=(0, 0, 1, .92), plass=(565, 372, 610, 740), gain=.8, sat=0, tone=.7),
+    '105-dubnium':      dict(src='orig/dubnium.jpg', bg=(7, 11, 14), glow=(26, 42, 52), utsnitt=(0, .04, 1, .94), plass=(575, 370, 900, 860), gain=.88, sat=.85, tone=.6),
+    '107-bohrium':      dict(src='orig/bohrium.jpg', bg=(13, 9, 5), glow=(62, 44, 24), utsnitt=(0, 0, 1, .9), plass=(565, 372, 600, 740), gain=.9, sat=0, tone=.7),
+    '108-hassium':      dict(src='orig/hassium.jpg', bg=(13, 8, 7), glow=(54, 32, 26), utsnitt=(0, .1, .96, 1), plass=(600, 370, 1140, 800), gain=1.15, sat=.95, tone=.6),
+    '109-meitnerium':   dict(src='orig/meitnerium.jpg', bg=(10, 8, 14), glow=(42, 34, 56), utsnitt=(.05, .08, 1, .8), plass=(570, 370, 860, 860), gain=.95, sat=0, tone=.6),
+    '110-darmstadtium': dict(src='orig/darmstadtium.jpg', bg=(9, 9, 14), glow=(38, 36, 56), utsnitt=(0, 0, .92, .96), plass=(600, 370, 1140, 800), gain=.85, sat=.9, tone=.6),
+    '111-rontgenium':   dict(src='orig/rontgenium.jpg', bg=(12, 10, 6), glow=(52, 42, 22), utsnitt=(.02, .03, .98, .9), plass=(565, 370, 580, 800), gain=.78, sat=0, tone=.72),
+    '112-copernicium':  dict(src='orig/copernicium.jpg', bg=(7, 11, 12), glow=(28, 44, 48), utsnitt=(.08, 0, .95, .98), plass=(570, 370, 860, 860), gain=1.05, sat=.95, tone=.6),
+    '113-nihonium':     dict(src='orig/nihonium.jpg', bg=(13, 8, 9), glow=(54, 32, 36), utsnitt=(.24, .235, .93, .84), plass=(580, 372, 960, 760), gain=.95, sat=.8, tone=.62),
+    '114-flerovium':    dict(src='orig/flerovium.jpg', bg=(8, 12, 7), glow=(32, 46, 24), utsnitt=(0, .3, .72, 1), plass=(600, 370, 1140, 800), gain=.82, sat=.8, tone=.6),
+    '115-moscovium':    dict(src='orig/moscovium.jpg', bg=(12, 8, 11), glow=(48, 32, 44), utsnitt=(.04, .08, .98, .96), plass=(600, 370, 1140, 800), gain=.85, sat=.9, tone=.62),
+    '116-livermorium':  dict(src='orig/livermorium.jpg', bg=(11, 9, 7), glow=(44, 36, 26), utsnitt=(.02, .1, .98, .86), plass=(600, 372, 1140, 790), gain=.9, sat=0, tone=.62),
+    '117-tenness':      dict(src='orig/tenness.jpg', bg=(12, 9, 5), glow=(44, 34, 18), utsnitt=(.08, .3, 1, 1), plass=(580, 370, 1000, 830), gain=1.15, sat=1, tone=.6),
+    '118-oganesson':    dict(src='orig/oganesson.jpg', bg=(8, 9, 14), glow=(32, 36, 56), utsnitt=(.08, .05, 1, .92), plass=(600, 370, 1140, 800), gain=.82, sat=.85, tone=.62),
 }
 
 def smooth(a, b, x):

@@ -108,7 +108,7 @@
     "checked": "2026-12-26"
   },
   "mainz-fl": {
-    "title": "Properties of heaviest element studied so far measured at GSI/FAIR",
+    "title": "Pushing the boundaries of chemistry: Properties of heaviest element studied so far measured at GSI/FAIR",
     "publisher": "Johannes Gutenberg-Universität Mainz",
     "url": "https://press.uni-mainz.de/pushing-the-boundaries-of-chemistry-properties-of-heaviest-element-studied-so-far-measured-at-gsi-fair/",
     "checked": "2026-12-26"
@@ -185,6 +185,12 @@
     "url": "https://www.nobelprize.org/prizes/chemistry/2023/press-release/",
     "checked": "2026-12-26"
   },
+  "nobel-meitner": {
+    "title": "Nomination Archive: Lise Meitner",
+    "publisher": "The Nobel Foundation",
+    "url": "https://www.nobelprize.org/nomination/archive/show_people.php?id=6097",
+    "checked": "2026-12-26"
+  },
   "nps-frihetsgudinnen": {
     "title": "Statue Statistics",
     "publisher": "U.S. National Park Service",
@@ -204,7 +210,7 @@
     "checked": "2026-12-26"
   },
   "riken-113": {
-    "title": "Element 113 has an official name!",
+    "title": "Element 113 has an official name! The name is nihonium, and the chemical symbol Nh",
     "publisher": "RIKEN",
     "url": "https://www.riken.jp/en/news_pubs/news/2016/20161130_1/",
     "checked": "2026-12-26"
@@ -918,7 +924,7 @@
     "checked": "2026-12-26"
   },
   "sciam-116": {
-    "title": "New Superheavy Element Synthesis Points to Long-Sought ‘Island of Stability’",
+    "title": "New Way of Making Superheavy Elements May Bring ‘Island of Stability’ within Reach",
     "publisher": "Scientific American",
     "url": "https://www.scientificamerican.com/article/new-way-of-making-superheavy-elements-may-bring-island-of-stability-within/",
     "checked": "2026-12-26"
@@ -1428,9 +1434,9 @@
     "checked": "2026-12-26"
   },
   "snl-hiroshima": {
-    "title": "hiroshima",
+    "title": "Hiroshima",
     "publisher": "Store norske leksikon",
-    "url": "https://snl.no/hiroshima",
+    "url": "https://snl.no/Hiroshima",
     "checked": "2026-12-26"
   },
   "snl-hofteprotese": {
@@ -2021,7 +2027,7 @@
     "url": "https://snl.no/rhodium",
     "checked": "2026-12-26"
   },
-  "snl-roentgenium": {
+  "snl-rontgenium": {
     "title": "røntgenium",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/r%C3%B8ntgenium",

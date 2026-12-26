@@ -1,7 +1,7 @@
 {
   "id": "97",
   "number": 97,
-  "status": "draft",
+  "status": "published",
   "accent": "#8fe3c2",
   "background": "#060d0a",
   "properties": [
@@ -43,14 +43,14 @@
   ],
   "image": {
     "file": "097-berkelium.webp",
-    "caption": "Bilde kommer.",
+    "caption": "Den grønne dråpen inneholder berkelium som ble brukt til å lage tenness.",
     "credit": "berkelium"
   },
   "facts": [
     {
       "id": "berkelium-1",
       "title": "En by i periodesystemet",
-      "text": "Berkelium er oppkalt etter byen Berkeley i California. Ved universitetet der ble mange av de tyngste grunnstoffene laget for første gang.",
+      "text": "Berkelium er oppkalt etter byen Berkeley i California. Ved universitetet der ble mange av grunnstoffene som er tyngre enn uran, laget for første gang.",
       "sources": [
         "snl-berkelium",
         "rsc-97"
@@ -110,7 +110,7 @@
     },
     {
       "id": "berkelium-8",
-      "title": "Navnebror i Sverige",
+      "title": "Et svensk forbilde",
       "text": "Over berkelium i periodesystemet står terbium, som har navn etter den svenske bygda Ytterby. Derfor ble også berkelium oppkalt etter et sted.",
       "sources": [
         "rsc-98"

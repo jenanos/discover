@@ -109,7 +109,7 @@
   {"number": 108, "symbol": "Hs", "name": "hassium", "period": 7, "group": 8},
   {"number": 109, "symbol": "Mt", "name": "meitnerium", "period": 7, "group": 9},
   {"number": 110, "symbol": "Ds", "name": "darmstadtium", "period": 7, "group": 10},
-  {"number": 111, "symbol": "Rg", "name": "roentgenium", "period": 7, "group": 11},
+  {"number": 111, "symbol": "Rg", "name": "røntgenium", "period": 7, "group": 11},
   {"number": 112, "symbol": "Cn", "name": "copernicium", "period": 7, "group": 12},
   {"number": 113, "symbol": "Nh", "name": "nihonium", "period": 7, "group": 13},
   {"number": 114, "symbol": "Fl", "name": "flerovium", "period": 7, "group": 14},

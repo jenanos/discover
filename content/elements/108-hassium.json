@@ -1,7 +1,7 @@
 {
   "id": "108",
   "number": 108,
-  "status": "draft",
+  "status": "published",
   "accent": "#ff9488",
   "background": "#100707",
   "properties": [
@@ -38,7 +38,7 @@
   ],
   "image": {
     "file": "108-hassium.webp",
-    "caption": "Bilde kommer.",
+    "caption": "Utstyr ved laboratoriet GSI i Hessen, der hassium ble laget for første gang.",
     "credit": "hassium"
   },
   "facts": [

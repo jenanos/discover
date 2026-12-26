@@ -1,7 +1,7 @@
 {
   "id": "110",
   "number": 110,
-  "status": "draft",
+  "status": "published",
   "accent": "#93bcfb",
   "background": "#070a10",
   "properties": [
@@ -37,7 +37,7 @@
   ],
   "image": {
     "file": "110-darmstadtium.webp",
-    "caption": "Bilde kommer.",
+    "caption": "Et anlegg ved GSI i Darmstadt, laboratoriet der darmstadtium ble laget.",
     "credit": "darmstadtium"
   },
   "facts": [
@@ -52,7 +52,7 @@
     {
       "id": "darmstadtium-2",
       "title": "Et møtested med grunnstoffnavn",
-      "text": "I Darmstadt kan man gå på konferanse i darmstadtium. Byen ga nemlig det samme navnet til kongressenteret sitt, som åpnet i 2008.",
+      "text": "I Darmstadt kan man gå på konferanse i darmstadtium. Byen ga nemlig det samme navnet til kongressenteret sitt, og bygningen heter altså det samme som et grunnstoff.",
       "sources": [
         "rsc-110"
       ]
@@ -68,7 +68,7 @@
     {
       "id": "darmstadtium-4",
       "title": "Skutt ut i en tidel av lysfarten",
-      "text": "Atomkjerner frastøter hverandre. For at de skal smelte sammen, må den ene skytes av sted i omtrent en tidel av lysets fart. Det er rundt 30 000 kilometer i sekundet.",
+      "text": "Atomkjerner frastøter hverandre. For å lage darmstadtium må nikkelkjernene skytes av sted i omtrent en tidel av lysets fart. Det er rundt 30 000 kilometer i sekundet.",
       "sources": [
         "rsc-110",
         "rsc-112"
@@ -78,7 +78,7 @@
     {
       "id": "darmstadtium-5",
       "title": "En rett bane på 120 meter",
-      "text": "I Darmstadt får atomene fart i en akselerator som er 120 meter lang og helt rett. Farten øker hele veien fram til målet, der de treffer andre atomer.",
+      "text": "I Darmstadt får atomene fart i en akselerator som er 120 meter lang og helt rett. Farten øker mer og mer på veien. Til slutt treffer de andre atomer.",
       "sources": [
         "rsc-110"
       ]
@@ -86,7 +86,7 @@
     {
       "id": "darmstadtium-6",
       "title": "Borte før du får sagt navnet",
-      "text": "Den første typen darmstadtium halveres på 0,27 millisekunder. På tiden det tar å si «darmstadtium», blir den halvert flere tusen ganger.",
+      "text": "De første atomene av darmstadtium hadde en halveringstid på 0,27 millisekunder. Det er mye kortere tid enn et blunk. Lenge før du har sagt «darmstadtium», er slike atomer borte.",
       "sources": [
         "rsc-110"
       ],

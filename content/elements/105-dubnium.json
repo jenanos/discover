@@ -1,7 +1,7 @@
 {
   "id": "105",
   "number": 105,
-  "status": "draft",
+  "status": "published",
   "accent": "#8edbea",
   "background": "#060c0e",
   "properties": [
@@ -38,7 +38,7 @@
   ],
   "image": {
     "file": "105-dubnium.webp",
-    "caption": "Bilde kommer.",
+    "caption": "Skiltet ved byen Dubna i Russland. «Dubna» står med russiske bokstaver.",
     "credit": "dubnium"
   },
   "facts": [
@@ -80,7 +80,7 @@
     {
       "id": "dubnium-5",
       "title": "Lever lenge til å være så tungt",
-      "text": "En type dubnium halveres først etter rundt ett døgn. De aller fleste atomer som er så tunge, er borte etter sekunder eller mindre.",
+      "text": "Hos én type dubnium tar det rundt ett døgn før halvparten av atomene er borte. Så lenge varer ingen andre kjente grunnstoffer med nummer over 103.",
       "sources": [
         "snl-dubnium",
         "rsc-105"
@@ -89,7 +89,7 @@
     {
       "id": "dubnium-6",
       "title": "Kommer fra tyngre atomer",
-      "text": "Grunnstoff 115, moscovium, brytes ned i fem steg. Hver gang mister atomet to protoner. Da ender det som grunnstoff 105, altså dubnium.",
+      "text": "Grunnstoff 115, moscovium, kan brytes ned i fem steg. Hver gang mister atomet to protoner. Etter fem steg har det blitt til grunnstoff 105, altså dubnium.",
       "sources": [
         "snl-dubnium"
       ],

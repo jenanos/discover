@@ -1,7 +1,7 @@
 {
   "id": "109",
   "number": 109,
-  "status": "draft",
+  "status": "published",
   "accent": "#cdbcff",
   "background": "#0a0810",
   "properties": [
@@ -37,7 +37,7 @@
   ],
   "image": {
     "file": "109-meitnerium.webp",
-    "caption": "Bilde kommer.",
+    "caption": "Fysikeren Lise Meitner var med på å forklare hvordan atomer kan deles.",
     "credit": "meitnerium"
   },
   "facts": [
@@ -52,16 +52,17 @@
     {
       "id": "meitnerium-2",
       "title": "Skjønte at atomet var delt",
-      "text": "Julen 1938 fikk Lise Meitner et brev om et forsøk ingen forstod. Hun skjønte at kjernen i uranatomer var blitt delt, og at det frigjorde store mengder energi.",
+      "text": "Julen 1938 fikk Lise Meitner et brev om et forsøk Otto Hahn ikke forstod. Sammen med nevøen Otto Frisch skjønte hun at kjernen i uranatomer var blitt delt.",
       "sources": [
         "snl-lise-meitner"
       ]
     },
     {
       "id": "meitnerium-3",
-      "title": "Nominert tolv ganger",
-      "text": "Lise Meitner ble nominert til Nobelprisen tolv ganger, men fikk den aldri. I 1944 gikk prisen bare til Otto Hahn. Nesten 30 år etter sin død fikk hun et grunnstoff.",
+      "title": "Nominert 49 ganger",
+      "text": "Lise Meitner ble nominert til Nobelprisen 49 ganger, men fikk den aldri. I 1944 gikk prisen bare til Otto Hahn. Nesten 30 år etter sin død fikk hun et grunnstoff.",
       "sources": [
+        "nobel-meitner",
         "snl-lise-meitner",
         "rsc-109"
       ],
@@ -79,11 +80,10 @@
     {
       "id": "meitnerium-5",
       "title": "Måtte vente på universitetet",
-      "text": "Da Lise Meitner vokste opp i Wien, fikk ikke jenter studere. Universitetet åpnet for kvinner i 1899. Sju år senere hadde hun doktorgrad i fysikk.",
+      "text": "Da Lise Meitner vokste opp i Wien, fikk ikke jenter studere. Først i slutten av 1890-årene slapp kvinner inn på universitetet der. I 1906 tok hun doktorgraden i fysikk.",
       "sources": [
         "snl-lise-meitner"
-      ],
-      "note": "1906 − 1899 = 7."
+      ]
     },
     {
       "id": "meitnerium-6",

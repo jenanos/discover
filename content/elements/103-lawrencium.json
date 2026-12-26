@@ -1,7 +1,7 @@
 {
   "id": "103",
   "number": 103,
-  "status": "draft",
+  "status": "published",
   "accent": "#bba9ff",
   "background": "#080710",
   "properties": [
@@ -38,7 +38,7 @@
   ],
   "image": {
     "file": "103-lawrencium.webp",
-    "caption": "Bilde kommer.",
+    "caption": "Ernest Lawrence (til høyre) og Stanley Livingston ved en syklotron i Berkeley.",
     "credit": "lawrencium"
   },
   "facts": [
@@ -72,7 +72,7 @@
     {
       "id": "lawrencium-4",
       "title": "Fanget på et kobberbånd",
-      "text": "De nye atomene landet på et bånd av kobberfolie og ble ført til måleinstrumentene. Det hastet, for halvparten av atomene forsvant på åtte sekunder.",
+      "text": "De nye atomene landet på et bånd av kobberfolie og ble målt med detektorer. Det hastet, for forskerne målte at halvparten forsvant på rundt åtte sekunder.",
       "sources": [
         "snl-lawrencium"
       ]

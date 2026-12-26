@@ -1,7 +1,7 @@
 {
   "id": "114",
   "number": 114,
-  "status": "draft",
+  "status": "published",
   "accent": "#bfe676",
   "background": "#090d05",
   "properties": [
@@ -9,15 +9,15 @@
       "label": "Stoffgruppe",
       "value": "Metall",
       "sources": [
-        "snl-flerovium",
-        "rsc-114"
+        "mainz-fl",
+        "mainz-mc"
       ]
     },
     {
       "label": "Ved 20 °C",
       "value": "Usikkert",
       "sources": [
-        "rsc-114"
+        "mainz-fl"
       ]
     },
     {
@@ -30,7 +30,7 @@
   ],
   "image": {
     "file": "114-flerovium.webp",
-    "caption": "Bilde kommer.",
+    "caption": "Gata i Dubna som er oppkalt etter fysikeren Georgij Fljorov.",
     "credit": "flerovium"
   },
   "facts": [
@@ -46,7 +46,7 @@
     {
       "id": "flerovium-2",
       "title": "Fem milliarder milliarder skudd",
-      "text": "For å lage ett eneste atom av flerovium skjøt forskere fem milliarder milliarder kalsiumatomer mot plutonium. Forsøket varte i 40 dager.",
+      "text": "I 1998 skjøt forskere fem milliarder milliarder kalsiumatomer mot plutonium. Etter 40 dager hadde de funnet ett eneste atom som de mente var flerovium.",
       "sources": [
         "rsc-114"
       ],
@@ -54,8 +54,8 @@
     },
     {
       "id": "flerovium-3",
-      "title": "Metallet som helst vil være gass",
-      "text": "I 2022 viste forsøk i Darmstadt at flerovium er det mest flyktige metallet i periodesystemet. Det betyr at det lettere enn alle andre metaller blir til gass.",
+      "title": "Det mest flyktige metallet",
+      "text": "I 2022 kom resultater fra forsøk i Darmstadt. De viste at flerovium er det mest flyktige metallet i periodesystemet. Det betyr at det lettere enn alle andre metaller blir til gass.",
       "sources": [
         "mainz-fl"
       ]
@@ -72,7 +72,7 @@
     {
       "id": "flerovium-5",
       "title": "Et laboratorium og en mann",
-      "text": "Flerovium har navn etter Flerov-laboratoriet i Dubna i Russland. Det er oppkalt etter fysikeren Georgij Fljorov, som var med på å oppdage at uran kan dele seg av seg selv.",
+      "text": "Flerovium har navn etter Flerov-laboratoriet i Dubna i Russland. Laboratoriet er oppkalt etter fysikeren Georgij Fljorov. Han var med på å oppdage at uran kan dele seg av seg selv.",
       "sources": [
         "snl-flerovium",
         "rsc-114"

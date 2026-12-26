@@ -73,7 +73,7 @@ body { font-family: 'Source Sans 3', Roboto, 'Noto Sans', Arial, sans-serif; }
 h1, h2 { font-family: Marcellus, Georgia, 'Noto Serif', serif; font-weight: 400; }
 h1 { font-size: 5.4rem; line-height: 1; letter-spacing: -.01em; white-space: nowrap; margin-left: -.02em; }
 /* Lange navn, som New Zealand, får mindre skrift i samme høyde. */
-h1.is-long { font-size: 4.7rem; line-height: 5.4rem; }
+h1.is-long { font-size: 4.65rem; line-height: 5.4rem; }
 h1.is-longer { font-size: 3.4rem; line-height: 5.4rem; }
 .identity { display: flex; align-items: baseline; margin-top: .5rem; height: 2.6rem; color: var(--accent); }
 .symbol:empty { display: none; }

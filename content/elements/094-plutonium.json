@@ -1,7 +1,7 @@
 {
   "id": "94",
   "number": 94,
-  "status": "draft",
+  "status": "published",
   "accent": "#ffa066",
   "background": "#120906",
   "properties": [
@@ -23,8 +23,7 @@
       "label": "Halveringstid",
       "value": "24 100 år",
       "sources": [
-        "rsc-94",
-        "snl-plutonium"
+        "rsc-94"
       ]
     },
     {
@@ -44,7 +43,7 @@
   ],
   "image": {
     "file": "094-plutonium.webp",
-    "caption": "Bilde kommer.",
+    "caption": "En beholder med plutonium-238, laget ved et anlegg i Sør-Carolina i USA.",
     "credit": "plutonium"
   },
   "facts": [
@@ -94,7 +93,7 @@
     {
       "id": "plutonium-6",
       "title": "Seks utgaver av metallet",
-      "text": "Plutonium finnes i seks former, alt etter hvor varmt det er. Ved romtemperatur er det sprøtt. Varmes det til rundt 100 grader, blir det mye lettere å forme.",
+      "text": "Plutonium finnes i seks former, alt etter hvor varmt det er. Ved romtemperatur er det sprøtt. Varmes det til litt over 100 grader, blir det mye lettere å forme.",
       "sources": [
         "rsc-94",
         "snl-plutonium"

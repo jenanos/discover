@@ -1190,6 +1190,249 @@ Samme opplysninger følger med nettstedet i `kreditering.txt`. Kilden er `conten
 - Kilde: <https://commons.wikimedia.org/wiki/File:Protactinium-233.jpg>
 - Endringer: Beskåret og tonet ut i kantene.
 
+### Uranglass i ultrafiolett lys
+
+- Fil: `content/images/092-uran.webp`
+- Tittel: Luminescence of various kinds of uranium glass
+- Opphav: Łukasz Karolewski
+- Lisens: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+- Kilde: <https://commons.wikimedia.org/wiki/File:Luminescence_of_various_kinds_of_uranium_glass.JPG>
+- Endringer: Beskåret og tonet ut i kantene, justert lys og farge. Den bearbeidede versjonen deles under samme lisens.
+
+### 60-tommers syklotron i Berkeley
+
+- Fil: `content/images/093-neptunium.webp`
+- Tittel: 60-inch cyclotron, Lawrence Radiation Lab, mid-1939
+- Opphav: U.S. Department of Energy
+- Lisens: Offentlig eie (USAs energidepartement)
+- Kilde: <https://commons.wikimedia.org/wiki/File:HD.1A.012_%2812662190635%29.jpg>
+- Endringer: Beskåret og tonet ut i kantene, justert lys og farge.
+
+### Plutonium-238
+
+- Fil: `content/images/094-plutonium.webp`
+- Tittel: Plutonium 238 from the Savannah River Plant
+- Opphav: U.S. Department of Energy
+- Lisens: Offentlig eie (USAs energidepartement)
+- Kilde: <https://commons.wikimedia.org/wiki/File:HD.6D.256_%2810824213076%29.jpg>
+- Endringer: Beskåret og tonet ut i kantene, justert lys og farge.
+
+### Americium-241
+
+- Fil: `content/images/095-americium.webp`
+- Tittel: A small disc of americium 241
+- Opphav: Bionerd
+- Lisens: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+- Kilde: <https://images-of-elements.com/americium.php>
+- Endringer: Frilagt på ny bakgrunn, justert lys og farge.
+
+### Curium i laserlys
+
+- Fil: `content/images/096-curium.webp`
+- Tittel: Laser-induced Cm(III) fluorescence in solution
+- Opphav: Eschenmoser + Kollegen
+- Lisens: Fri bruk (public domain)
+- Kilde: <https://commons.wikimedia.org/wiki/File:Cm-Fluoreszenz.png>
+- Endringer: Beskåret og tonet ut i kantene, justert lys og farge.
+
+### Berkelium i oppløsning
+
+- Fil: `content/images/097-berkelium.webp`
+- Tittel: Berkelium in dissolved state
+- Opphav: Oak Ridge National Laboratory
+- Lisens: Offentlig eie (USAs energidepartement)
+- Kilde: <https://commons.wikimedia.org/wiki/File:Berkelium.jpg>
+- Endringer: Beskåret og tonet ut i kantene, justert lys og farge.
+
+### Kapsler med californium-252
+
+- Fil: `content/images/098-californium.webp`
+- Tittel: Californium-252 isotope neutron sources
+- Opphav: U.S. Department of Energy
+- Lisens: Offentlig eie (USAs energidepartement)
+- Kilde: <https://commons.wikimedia.org/wiki/File:HD.5A.048_%2810348254595%29.jpg>
+- Endringer: Beskåret og tonet ut i kantene, justert lys og farge.
+
+### Einsteinium-253
+
+- Fil: `content/images/099-einsteinium.webp`
+- Tittel: 300 micrograms of Einsteinium 253
+- Opphav: U.S. Department of Energy
+- Lisens: Offentlig eie (USAs energidepartement)
+- Kilde: <https://images-of-elements.com/einsteinium.php>
+- Endringer: Tonet ut i kantene, justert lys og farge.
+
+### Hydrogenbomben Ivy Mike
+
+- Fil: `content/images/100-fermium.webp`
+- Tittel: Nuclear weapon test Mike on Enewetak Atoll
+- Opphav: U.S. Department of Defense
+- Lisens: Fri bruk (public domain)
+- Kilde: <https://commons.wikimedia.org/wiki/File:IvyMike2_HR.jpg>
+- Endringer: Beskåret og tonet ut i kantene, justert lys og farge.
+
+### Dmitrij Mendelejev
+
+- Fil: `content/images/101-mendelevium.webp`
+- Tittel: Dmitri Mendeleev, 1897
+- Opphav: Ukjent fotograf
+- Lisens: Fri bruk (public domain)
+- Kilde: <https://commons.wikimedia.org/wiki/File:DIMendeleevCab.jpg>
+- Endringer: Beskåret og tonet ut i kantene, justert lys og farge.
+
+### Alfred Nobel
+
+- Fil: `content/images/102-nobelium.webp`
+- Tittel: Alfred Nobel
+- Opphav: Ukjent fotograf
+- Lisens: Fri bruk (public domain)
+- Kilde: <https://commons.wikimedia.org/wiki/File:Alfred_Nobel3.jpg>
+- Endringer: Beskåret og tonet ut i kantene, justert lys og farge.
+
+### Ernest Lawrence ved en syklotron
+
+- Fil: `content/images/103-lawrencium.webp`
+- Tittel: M. Stanley Livingston and Ernest O. Lawrence in front of 27-inch cyclotron
+- Opphav: U.S. Department of Energy
+- Lisens: Offentlig eie (USAs energidepartement)
+- Kilde: <https://commons.wikimedia.org/wiki/File:27-inch_cyclotron.jpg>
+- Endringer: Beskåret og tonet ut i kantene, justert lys og farge.
+
+### Ernest Rutherford
+
+- Fil: `content/images/104-rutherfordium.webp`
+- Tittel: Ernest Rutherford, 1908
+- Opphav: Bain News Service
+- Lisens: Fri bruk (public domain)
+- Kilde: <https://commons.wikimedia.org/wiki/File:Ernest_Rutherford_1908.jpg>
+- Endringer: Beskåret og tonet ut i kantene, justert lys og farge.
+
+### Byskiltet i Dubna
+
+- Fil: `content/images/105-dubnium.webp`
+- Tittel: Stele Dubna
+- Opphav: Pankratov-p
+- Lisens: [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+- Kilde: <https://commons.wikimedia.org/wiki/File:SteleDubna.jpg>
+- Endringer: Beskåret og tonet ut i kantene, justert lys og farge. Den bearbeidede versjonen deles under samme lisens.
+
+### Glenn Seaborg
+
+- Fil: `content/images/106-seaborgium.webp`
+- Tittel: Glenn Seaborg, ca. 1964
+- Opphav: Atomic Energy Commission
+- Lisens: Offentlig eie (USAs energidepartement)
+- Kilde: <https://commons.wikimedia.org/wiki/File:Glenn_Seaborg_-_1964.jpg>
+- Endringer: Frilagt på ny bakgrunn, justert lys og farge.
+
+### Niels Bohr
+
+- Fil: `content/images/107-bohrium.webp`
+- Tittel: Niels Bohr, 1922
+- Opphav: AB Lagrelius & Westphal
+- Lisens: Fri bruk (public domain)
+- Kilde: <https://commons.wikimedia.org/wiki/File:Niels_Bohr.jpg>
+- Endringer: Beskåret og tonet ut i kantene, justert lys og farge.
+
+### Laboratoriet GSI i Darmstadt
+
+- Fil: `content/images/108-hassium.webp`
+- Tittel: GSI, Darmstadt, Juli 2015 (5)
+- Opphav: Alexander Blecher, blecher.info
+- Lisens: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+- Kilde: <https://commons.wikimedia.org/wiki/File:GSI%2C_Darmstadt%2C_Juli_2015_%285%29.JPG>
+- Endringer: Beskåret og tonet ut i kantene, justert lys og farge. Den bearbeidede versjonen deles under samme lisens.
+
+### Lise Meitner
+
+- Fil: `content/images/109-meitnerium.webp`
+- Tittel: Dr. Lise Meitner, Austrian physicist
+- Opphav: Harris & Ewing
+- Lisens: Fri bruk (public domain)
+- Kilde: <https://commons.wikimedia.org/wiki/File:Lise_Meitner_NatGeo.jpg>
+- Endringer: Beskåret og tonet ut i kantene, justert lys og farge.
+
+### Laboratoriet GSI i Darmstadt
+
+- Fil: `content/images/110-darmstadtium.webp`
+- Tittel: GSI, Darmstadt, Juli 2015 (2)
+- Opphav: Alexander Blecher, blecher.info
+- Lisens: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+- Kilde: <https://commons.wikimedia.org/wiki/File:GSI%2C_Darmstadt%2C_Juli_2015_%282%29.JPG>
+- Endringer: Beskåret og tonet ut i kantene, justert lys og farge. Den bearbeidede versjonen deles under samme lisens.
+
+### Nikolaus Kopernikus
+
+- Fil: `content/images/112-copernicium.webp`
+- Tittel: Nicolaus Copernicus portrait from Town Hall in Toruń
+- Opphav: Ukjent maler
+- Lisens: Fri bruk (public domain)
+- Kilde: <https://commons.wikimedia.org/wiki/File:Nikolaus_Kopernikus.jpg>
+- Endringer: Beskåret og tonet ut i kantene, justert lys og farge.
+
+### Dreieskive fra forsøkene med nihonium
+
+- Fil: `content/images/113-nihonium.webp`
+- Tittel: At Tokyo 2024 135
+- Opphav: Mike Peel (www.mikepeel.net)
+- Lisens: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+- Kilde: <https://commons.wikimedia.org/wiki/File:At_Tokyo_2024_135.jpg>
+- Endringer: Beskåret og tonet ut i kantene, justert lys og farge. Den bearbeidede versjonen deles under samme lisens.
+
+### Georgij Fljorov-gata i Dubna
+
+- Fil: `content/images/114-flerovium.webp`
+- Tittel: Georgy Flyorov street in Dubna
+- Opphav: Yokki
+- Lisens: [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+- Kilde: <https://commons.wikimedia.org/wiki/File:Georgy_Flyorov_Street_Dubna.JPG>
+- Endringer: Beskåret og tonet ut i kantene, justert lys og farge. Den bearbeidede versjonen deles under samme lisens.
+
+### Den røde plass i Moskva
+
+- Fil: `content/images/115-moscovium.webp`
+- Tittel: Moscow July 2011-16
+- Opphav: Alvesgaspar
+- Lisens: [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+- Kilde: <https://commons.wikimedia.org/wiki/File:Moscow_July_2011-16.jpg>
+- Endringer: Beskåret og tonet ut i kantene, justert lys og farge. Den bearbeidede versjonen deles under samme lisens.
+
+### Laboratoriet i Livermore
+
+- Fil: `content/images/116-livermorium.webp`
+- Tittel: Ground view of the E.O. Lawrence Radiation Laboratory, Livermore
+- Opphav: U.S. Department of Energy
+- Lisens: Offentlig eie (USAs energidepartement)
+- Kilde: <https://commons.wikimedia.org/wiki/File:HD.6B.476_%2811325669266%29.jpg>
+- Endringer: Beskåret og tonet ut i kantene, justert lys og farge.
+
+### Reaktorbassenget i Oak Ridge
+
+- Fil: `content/images/117-tenness.webp`
+- Tittel: HFIR reactor pool
+- Opphav: Oak Ridge National Laboratory
+- Lisens: [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)
+- Kilde: <https://commons.wikimedia.org/wiki/File:HFIR_reactor_pool_%289066658789%29.jpg>
+- Endringer: Beskåret og tonet ut i kantene, justert lys og farge.
+
+### Jurij Oganessian
+
+- Fil: `content/images/118-oganesson.webp`
+- Tittel: Юрий Оганесян
+- Opphav: Yury Sinodov
+- Lisens: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- Kilde: <https://commons.wikimedia.org/wiki/File:%D0%AE%D1%80%D0%B8%D0%B9_%D0%9E%D0%B3%D0%B0%D0%BD%D0%B5%D1%81%D1%8F%D0%BD.jpg>
+- Endringer: Beskåret og tonet ut i kantene, justert lys og farge.
+
+### Røntgenbilde av en hånd
+
+- Fil: `content/images/111-rontgenium.webp`
+- Tittel: X-ray by Wilhelm Röntgen of Albert von Kölliker's hand
+- Opphav: Wilhelm Conrad Röntgen
+- Lisens: Fri bruk (public domain)
+- Kilde: <https://commons.wikimedia.org/wiki/File:X-ray_by_Wilhelm_R%C3%B6ntgen_of_Albert_von_K%C3%B6lliker%27s_hand_-_18960123-02.jpg>
+- Endringer: Beskåret og tonet ut i kantene, justert lys og farge.
+
 NASA og ESA har ikke godkjent eller støttet dette prosjektet.
 
 ## Fonter

@@ -1,7 +1,7 @@
 {
   "id": "113",
   "number": 113,
-  "status": "draft",
+  "status": "published",
   "accent": "#ff8f9c",
   "background": "#100709",
   "properties": [
@@ -37,7 +37,7 @@
   ],
   "image": {
     "file": "113-nihonium.webp",
-    "caption": "Bilde kommer.",
+    "caption": "En slik skive snurret for at vismuten ikke skulle smelte.",
     "credit": "nihonium"
   },
   "facts": [
@@ -87,7 +87,7 @@
     {
       "id": "nihonium-6",
       "title": "14 atomer ga svar",
-      "text": "I 2024 fortalte forskere at de hadde undersøkt 14 atomer nihonium. Atomene festet seg på en flate av kvarts. Det betyr at stoffet reagerer lettere enn naboen flerovium.",
+      "text": "I 2024 fortalte forskere at de hadde undersøkt 14 atomer nihonium. De fleste festet seg på en flate av kvarts. Det tyder på at stoffet reagerer lettere enn naboen flerovium.",
       "sources": [
         "mainz-mc"
       ],

@@ -1,5 +1,58 @@
 # Rapport
 
+## Elements 92–118, 26. desember 2026
+
+Elements har fått de 27 siste oppslagene, fra uran til oganesson, og er nå komplett med alle 118 grunnstoffene.
+
+| Kontroll | Resultat |
+| --- | --- |
+| Innholdskontroll | 168 oppslag og 1373 faktatekster til sammen, 942 av dem i Elements |
+| Enhetstester | 163 bestått |
+| Nettlesertester mot produksjonsbygget | 703 bestått. Alle tekster er målt på begge sider i 720p og 1080p |
+| Eldre nettleser | Åtte av de nye oppslagene vist i Chromium 61 fra 2017, uten feil |
+| Skjermbilder sett på | Alle 27 nye oppslag, med ett faktum hver, og tolv av dem på nytt etter rettingene |
+| Faktakontroll | Tre agenter uten forhistorie sjekket 214 fakta, 115 egenskaper og bildetekstene mot kildene. Rundt 60 punkter ble rettet eller presisert |
+
+Alt er testet i nettleser på PC. **De nye oppslagene er ikke testet på Chromecast.**
+
+### Der kildene er uenige eller tar feil
+
+- **Halveringstidene fra nummer 104** spriker mye, for de bygger på få atomer. Tallene gjelder den typen som varer lengst, og bør sees på igjen om noen år:
+
+| Stoff | Vi skriver | Andre tall i kildene |
+| --- | --- | --- |
+| Rutherfordium | rundt 1 time (RSC) | SNL 10 minutter |
+| Dubnium | rundt ett døgn (RSC 1,2 døgn) | SNL 32 timer |
+| Bohrium | rundt 1 minutt (RSC) | SNL 17 sekunder og 1,5 time |
+| Hassium | rundt 10 sekunder (SNL, RSC) | Begge nevner også rundt en time for hassium-276 |
+| Meitnerium | noen sekunder (RSC) | SNL 30 minutter |
+| Darmstadtium | rundt 13 sekunder (RSC) | 11 sekunder og 4 minutter andre steder |
+| Røntgenium | rundt 23 sekunder (RSC) | SNL 3,6 sekunder. Nyere tall kan være 11 sekunder |
+| Oganesson | rundt 1 millisekund (SNL) | RSC 0,9 «s», trolig trykkfeil for millisekunder |
+
+- **Plutonium:** Halveringstiden på 24 100 år gjelder plutonium-239, som er det vanligste. Plutonium-244 har 80 millioner år.
+- **Lawrencium:** 3,6 timer (SNL) eller 11 timer. Oppslaget sier «noen timer».
+- **Californium:** SNL oppgir 170 millioner nøytroner i minuttet per mikrogram ett sted. Et annet tall hos SNL gir 144, og halveringstiden gir 138. Vi skriver rundt 140.
+- **Meitnerium:** SNL sier at Lise Meitner ble nominert til Nobelprisen tolv ganger. Nobelstiftelsens arkiv har 49. SNL sier også at universitetet i Wien åpnet for kvinner i 1899, andre sier 1897. Teksten sier «i slutten av 1890-årene».
+- **Seaborgium:** SNL sier at reglene forbød å kalle opp grunnstoff etter levende. Science History Institute sier at det ikke fantes noe forbud før 1994.
+- **Fermium:** Oppdaget i 1952 (SNL) eller 1953 (RSC). Svenskene ville kalle det centurium (RSC) eller nobelium (SNL).
+- **Berkelium:** Synlig mengde etter ni år (RSC), eller først i 1962 (SNL).
+- **Copernicium:** Forsøket varte én, to eller tre uker. Vi bruker tre (SNL). RSC har «Solid» i tabellen, men skriver at stoffet trolig er flytende.
+- **Flerovium:** SNL og RSC sier at stoffet ligner en edelgass. Målinger fra 2022 viser et svært flyktig metall. Det første forsøket varte i 40 døgn (RSC) eller 32 (SNL).
+- **Moscovium:** Laget i 2003 (SNL). RSC oppgir 2010.
+- **Livermorium:** Oppkalt etter laboratoriet (RSC, GSI) eller byen (SNL).
+- **Oganesson:** Først laget i 2002, og kunngjort i 2006.
+- **Nobelium:** Joliotium var etter Frédéric Joliot-Curie i tre kilder, etter Irène i én.
+
+### Verdt å vite
+
+- Uran vises som uranglass. Plutonium, americium, curium, berkelium, californium og einsteinium er vist med ekte foto av stoffet eller kapselen det ligger i.
+- Resten er ikke fotografert på egen hånd. De har fått personen, laboratoriet eller stedet de er oppkalt etter. Fermium viser bombeprøven der det ble funnet, og nihonium en skive av typen som ble brukt i forsøkene.
+- Atombombene over Hiroshima og Nagasaki er nevnt kort og nøkternt under uran og plutonium.
+- Nummer 111 heter nå røntgenium i periodesystemet, som i SNL. Adressen er fortsatt `?id=111`.
+- Lange navn på 10 og 11 bokstaver er én prosent mindre enn før, for at «Mendelevium» skal få plass.
+- Testen som prøvde regelen om fem fakta, lånte nummer 104 fra et annet stoff. Den bruker nå det ekte oppslaget.
+
 ## Elements 63–91, 26. desember 2026
 
 Elements har fått 28 nye oppslag, fra europium til protactinium, og har nå 91: alle grunnstoffene til og med 91.

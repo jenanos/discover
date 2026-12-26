@@ -1,7 +1,7 @@
 {
   "id": "100",
   "number": 100,
-  "status": "draft",
+  "status": "published",
   "accent": "#ffb884",
   "background": "#100a06",
   "properties": [
@@ -31,13 +31,13 @@
       "label": "Oppdaget",
       "value": "1952",
       "sources": [
-        "rsc-100"
+        "snl-fermium"
       ]
     }
   ],
   "image": {
     "file": "100-fermium.webp",
-    "caption": "Bilde kommer.",
+    "caption": "Prøvesprengningen «Mike» i 1952. Fermium ble funnet i restene etter bomben.",
     "credit": "fermium"
   },
   "facts": [
@@ -61,7 +61,7 @@
     {
       "id": "fermium-3",
       "title": "Reaktoren under tribunen",
-      "text": "Enrico Fermi ledet byggingen av den første kjernereaktoren. Den startet i desember 1942 på en gammel squashbane under tribunen på et stadion i Chicago.",
+      "text": "Enrico Fermi ledet byggingen av den første kjernereaktoren laget av mennesker. Den startet i desember 1942 på en gammel squashbane under tribunen på et stadion i Chicago.",
       "sources": [
         "rsc-100",
         "snl-uran"
@@ -70,7 +70,7 @@
     {
       "id": "fermium-4",
       "title": "Nesten centurium",
-      "text": "I Stockholm lagde forskere fermium på en annen måte like etter amerikanerne. De vurderte navnet centurium, fordi stoffet er nummer hundre.",
+      "text": "Rundt et år etter amerikanerne lagde forskere i Stockholm fermium på en annen måte. Et av navnene som ble foreslått, var centurium, fordi stoffet er nummer hundre.",
       "sources": [
         "rsc-100",
         "snl-fermium"
@@ -113,7 +113,7 @@
     {
       "id": "fermium-9",
       "title": "20 timer kan være akkurat passe",
-      "text": "Fermium-255 sender ut stråling som kanskje kan brukes mot kreft. Halveringstiden er rundt 20 timer. Det er lenge nok til å gjøre nytte, men kort nok til at avfallet ikke varer.",
+      "text": "Fermium-255 sender ut stråling som kanskje kan brukes mot kreft. Halveringstiden er rundt 20 timer. Det er lenge nok til å gjøre nytte, men kort nok til at strålingen raskt blir svakere.",
       "sources": [
         "rsc-100"
       ]

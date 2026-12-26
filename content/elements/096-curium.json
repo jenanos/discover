@@ -1,7 +1,7 @@
 {
   "id": "96",
   "number": 96,
-  "status": "draft",
+  "status": "published",
   "accent": "#dba8ff",
   "background": "#0b0710",
   "properties": [
@@ -44,7 +44,7 @@
   ],
   "image": {
     "file": "096-curium.webp",
-    "caption": "Bilde kommer.",
+    "caption": "En væske med curium lyser oransje når den treffes av laserlys.",
     "credit": "curium"
   },
   "facts": [
@@ -79,7 +79,7 @@
     {
       "id": "curium-4",
       "title": "Med til Mars",
-      "text": "Roverne på Mars har hatt med litt curium. Strålingen fra stoffet treffer steinene, og et instrument kan da måle hvilke grunnstoffer de inneholder.",
+      "text": "Flere rovere på Mars har hatt med litt curium. Strålingen fra stoffet treffer steinene, og et instrument kan da måle hvilke grunnstoffer de inneholder.",
       "sources": [
         "rsc-96",
         "ioe-curium"
@@ -97,7 +97,7 @@
     {
       "id": "curium-6",
       "title": "Spor etter atomprøvene",
-      "text": "Det meste av curiumet i naturen kommer fra atombomber som ble prøvesprengt i lufta. Slike sprengninger tok slutt over hele verden innen 1980.",
+      "text": "Det meste av curiumet i naturen kommer fra atombomber som ble prøvesprengt i lufta. Slike sprengninger tok slutt over hele verden rundt 1980.",
       "sources": [
         "rsc-96"
       ]
@@ -113,8 +113,8 @@
     },
     {
       "id": "curium-8",
-      "title": "Fra et minutt til evigheter",
-      "text": "Curium finnes i mange varianter. Den mest kortlivede halveres på cirka ett minutt. Den mest langlivede bruker 15,6 millioner år.",
+      "title": "Fra ett minutt til millioner av år",
+      "text": "Curium finnes i mange varianter. Noen av dem halveres på rundt ett minutt eller mindre. Den mest langlivede bruker 15,6 millioner år.",
       "sources": [
         "snl-curium"
       ]
@@ -130,7 +130,7 @@
     {
       "id": "curium-10",
       "title": "Noen få gram i året",
-      "text": "Det lages bare noen få gram curium i året, og stoffet har få bruksområder. Det dannes i kjernereaktorer når nøytroner treffer plutonium.",
+      "text": "Det utvinnes bare noen få gram curium i året, og stoffet har få bruksområder. Det dannes i kjernereaktorer når nøytroner treffer plutonium.",
       "sources": [
         "rsc-96",
         "snl-curium"

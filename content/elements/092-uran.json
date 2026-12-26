@@ -1,7 +1,7 @@
 {
   "id": "92",
   "number": 92,
-  "status": "draft",
+  "status": "published",
   "accent": "#c8ee62",
   "background": "#090c05",
   "properties": [
@@ -43,7 +43,7 @@
   ],
   "image": {
     "file": "092-uran.webp",
-    "caption": "Bilde kommer.",
+    "caption": "Glass med uran i lyser grønt når det treffes av ultrafiolett lys.",
     "credit": "uran"
   },
   "facts": [

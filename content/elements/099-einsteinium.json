@@ -1,7 +1,7 @@
 {
   "id": "99",
   "number": 99,
-  "status": "draft",
+  "status": "published",
   "accent": "#7cc8ff",
   "background": "#050a10",
   "properties": [
@@ -43,7 +43,7 @@
   ],
   "image": {
     "file": "099-einsteinium.webp",
-    "caption": "Bilde kommer.",
+    "caption": "Et rør med 0,3 milligram einsteinium. Lyset kommer av stoffets egen stråling.",
     "credit": "einsteinium"
   },
   "facts": [
@@ -102,7 +102,7 @@
     {
       "id": "einsteinium-7",
       "title": "Pandemien spiste prøven",
-      "text": "Da pandemien stengte laboratoriet i Berkeley, måtte forsøk med einsteinium vente. Stoffet halveres på 276 dager. Da forskerne kom tilbake, var det meste borte.",
+      "text": "Da pandemien stengte laboratoriet i Berkeley, måtte forsøk med einsteinium-254 vente. Denne varianten halveres på 276 dager. Da forskerne kom tilbake, var det meste borte.",
       "sources": [
         "bk-es"
       ]
@@ -126,12 +126,13 @@
     },
     {
       "id": "einsteinium-10",
-      "title": "Fra 92 til 99 på et blunk",
-      "text": "I eksplosjonen ble uranatomer truffet av svært mange nøytroner. Noen av nøytronene ble til protoner. Slik ble uran, med 92 protoner, til einsteinium med 99.",
+      "title": "Fra 92 til 99 protoner",
+      "text": "I eksplosjonen ble uranatomer truffet av svært mange nøytroner. Etterpå ble sju av nøytronene i noen av atomene til protoner, ett etter ett. Slik ble uran, med 92 protoner, til einsteinium med 99.",
       "sources": [
         "rsc-99",
         "snl-einsteinium"
-      ]
+      ],
+      "note": "92 + 7 = 99."
     },
     {
       "id": "einsteinium-11",

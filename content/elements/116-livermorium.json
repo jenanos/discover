@@ -1,7 +1,7 @@
 {
   "id": "116",
   "number": 116,
-  "status": "draft",
+  "status": "published",
   "accent": "#e6c893",
   "background": "#0d0a07",
   "properties": [
@@ -37,23 +37,24 @@
   ],
   "image": {
     "file": "116-livermorium.webp",
-    "caption": "Bilde kommer.",
+    "caption": "Et eldre bilde av laboratoriet i Livermore i California.",
     "credit": "livermorium"
   },
   "facts": [
     {
       "id": "livermorium-1",
-      "title": "En by i California",
-      "text": "Livermorium har navn etter byen Livermore i California. Forskere derfra samarbeidet med russiske forskere i Dubna da stoffet ble oppdaget i 2000.",
+      "title": "Et laboratorium i California",
+      "text": "Livermorium har navn etter laboratoriet i byen Livermore i California. Forskere derfra samarbeidet med russiske forskere i Dubna da stoffet ble oppdaget i 2000.",
       "sources": [
-        "snl-livermorium",
-        "rsc-116"
+        "rsc-116",
+        "gsi-elem",
+        "snl-livermorium"
       ]
     },
     {
       "id": "livermorium-2",
       "title": "Jukset ble avslørt",
-      "text": "I 1999 meldte forskere i Berkeley at de hadde laget grunnstoff 116 og 118. Ingen klarte å gjenta det. En i gruppa hadde diktet opp tallene, og alt ble trukket tilbake.",
+      "text": "I 1999 meldte forskere i Berkeley at de hadde laget grunnstoff 116 og 118. Ingen klarte å gjenta det. En gransking viste at målingene var diktet opp, og alt ble trukket tilbake.",
       "sources": [
         "rsc-116"
       ]

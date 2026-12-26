@@ -1,7 +1,7 @@
 {
   "id": "115",
   "number": 115,
-  "status": "draft",
+  "status": "published",
   "accent": "#f5add6",
   "background": "#0f080c",
   "properties": [
@@ -31,13 +31,13 @@
       "label": "Først laget",
       "value": "2003",
       "sources": [
-        "rsc-115"
+        "snl-moscovium"
       ]
     }
   ],
   "image": {
     "file": "115-moscovium.webp",
-    "caption": "Bilde kommer.",
+    "caption": "Den røde plass i Moskva. Stoffet har navn etter området rundt byen.",
     "credit": "moscovium"
   },
   "facts": [
@@ -68,7 +68,7 @@
     },
     {
       "id": "moscovium-4",
-      "title": "Naboen under bly er roligere",
+      "title": "Reagerer lettere enn naboen",
       "text": "Moscovium og nihonium reagerer lettere med andre stoffer enn flerovium, som står mellom dem. Det samme mønsteret finnes hos bly og naboene, men der er det svakere.",
       "sources": [
         "mainz-mc"
@@ -76,8 +76,8 @@
     },
     {
       "id": "moscovium-5",
-      "title": "Tok med stoffet fra USA",
-      "text": "Amerikanske forskere samlet americium over lang tid og tok det med til Russland. Der ble det skutt på med kalsium, og grunnstoff 115 ble laget i fellesskap.",
+      "title": "Råstoffet kom fra USA",
+      "text": "Amerikanske forskere framstilte americium over lang tid og tok det med til Russland. Der ble det skutt på med kalsium. Slik lagde de to landene grunnstoff 115 sammen.",
       "sources": [
         "snl-moscovium"
       ]

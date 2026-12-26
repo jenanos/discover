@@ -1,7 +1,7 @@
 {
   "id": "104",
   "number": 104,
-  "status": "draft",
+  "status": "published",
   "accent": "#f7afc9",
   "background": "#0f080b",
   "properties": [
@@ -22,14 +22,14 @@
     },
     {
       "label": "Halveringstid",
-      "value": "Trolig 1 time",
+      "value": "Rundt 1 time",
       "sources": [
         "rsc-104"
       ]
     },
     {
       "label": "Først laget",
-      "value": "1964",
+      "value": "1964–1969",
       "sources": [
         "rsc-104"
       ]
@@ -37,7 +37,7 @@
   ],
   "image": {
     "file": "104-rutherfordium.webp",
-    "caption": "Bilde kommer.",
+    "caption": "Ernest Rutherford kom fra New Zealand og oppdaget atomkjernen.",
     "credit": "rutherfordium"
   },
   "facts": [
@@ -53,7 +53,7 @@
     {
       "id": "rutherfordium-2",
       "title": "Undersøkt av norske forskere",
-      "text": "Jon Petter Omtvedt og kollegaer fra Oslo har vært med på å undersøke rutherfordium i Berkeley. Atomene de studerte, ble halvert på under fem sekunder.",
+      "text": "Jon Petter Omtvedt og kollegaer fra Oslo har vært med på å undersøke rutherfordium i Berkeley. Halvparten av atomene de lagde, var borte på under fem sekunder.",
       "sources": [
         "snl-rutherfordium"
       ],
@@ -70,15 +70,15 @@
     {
       "id": "rutherfordium-4",
       "title": "Går i stykker før neste er klart",
-      "text": "Rutherfordium kan bare lages ett atom av gangen. Ett atom går i stykker før forskerne rekker å lage det neste. Derfor må de undersøke dem enkeltvis.",
+      "text": "Rutherfordium lages ett atom av gangen. Atomene forskerne bruker, går som regel i stykker før det neste er klart. Derfor må de undersøkes enkeltvis.",
       "sources": [
         "snl-rutherfordium"
       ]
     },
     {
       "id": "rutherfordium-5",
-      "title": "Ny rad, ny familie",
-      "text": "Med rutherfordium er forskerne ferdige med aktinoidene. Stoffet står under hafnium i periodesystemet, og forsøk viser at de to ligner på hverandre.",
+      "title": "Først etter aktinoidene",
+      "text": "Rutherfordium er det første grunnstoffet etter aktinoidene. Det står under hafnium i periodesystemet, og forsøk viser at de to ligner på hverandre.",
       "sources": [
         "snl-rutherfordium",
         "rsc-104"
@@ -86,7 +86,7 @@
     },
     {
       "id": "rutherfordium-6",
-      "title": "Skjøt i stykker nitrogen",
+      "title": "Den første menneskelagde kjernereaksjonen",
       "text": "I 1919 skjøt Ernest Rutherford alfapartikler mot nitrogen og fikk ut protoner. Det var den første kjernereaksjonen som mennesker hadde satt i gang.",
       "sources": [
         "snl-rutherford"

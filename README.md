@@ -2,9 +2,9 @@
 
 En illustrert faktabok for TV. Den viser ett tema i en time, med et stort motiv, noen nøkkeltall og korte faktatekster som byttes av seg selv. Så kommer det neste. Siden er laget for å åpnes på en Chromecast fra Homey og trenger verken klikk, lyd eller innlogging.
 
-Den har tre samlinger, med minst åtte faktatekster per oppslag:
+Den har tre samlinger, med minst åtte faktatekster per oppslag. De tyngste grunnstoffene har minst fem:
 
-- **Elements**: de 91 første grunnstoffene, med hele periodesystemet.
+- **Elements**: alle de 118 grunnstoffene, med hele periodesystemet.
 - **Cosmos**: en reise fra sola til det eldste lyset i universet, med et kart som viser hvor vi er.
 - **Atlas**: Chile, Japan, Kenya, Island, Mexico, India, Nederland, New Zealand, Egypt og Brasil, med relieffkart og en sammenligning med Norge i samme målestokk.
 
@@ -84,13 +84,13 @@ npm run test:e2e     # nettlesertester mot det ferdige bygget
 
 Mangler nettleseren systembiblioteker på Linux, kjør `npx playwright install --with-deps chromium`.
 
-## Legge til et grunnstoff
+## Endre et grunnstoff
 
-Eksempel: uran, atomnummer 92. Visningskoden skal ikke endres.
+Alle de 118 grunnstoffene er med. Visningskoden skal ikke endres når innholdet rettes. Eksempel: uran, atomnummer 92.
 
-1. Legg et bilde på 1920 × 1080 i `content/images/092-uran.webp`. Motivet skal ligge til venstre, over periodesystemet, og tone ut i mørk bakgrunn mot høyre. Største størrelse er 300 kB. Se [`tools/images/`](tools/images/README.md).
-2. Legg inn opphav og lisens i `content/credits/elements.json`.
-3. Kopier `content/elements/079-gull.json` til `content/elements/092-uran.json`. Endre `id`, `number`, farger, 3–5 egenskaper, bilde og minst åtte faktatekster.
+1. Teksten ligger i `content/elements/092-uran.json`: farger, 3–5 egenskaper, bilde og faktatekster. Grunnstoffene til og med 103 skal ha minst åtte faktatekster, de tyngre minst fem.
+2. Bildet ligger i `content/images/092-uran.webp` og er 1920 × 1080. Motivet skal ligge til venstre, over periodesystemet, og tone ut i mørk bakgrunn mot høyre. Største størrelse er 300 kB. Se [`tools/images/`](tools/images/README.md).
+3. Opphav og lisens står i `content/credits/elements.json`. Oppdater dem hvis bildet byttes.
 4. Hver egenskap og faktatekst må vise til minst én kilde i `content/sources/`. Hver samling har sin egen fil, og kilder som flere samlinger bruker, ligger i `felles.json`.
 5. Kjør `npm run kreditering`, `npm run check` og `OPPSLAG=92 npm run test:e2e`, og se på `/elements/?id=92`. Uten `OPPSLAG` testes alle oppslagene.
 
@@ -100,7 +100,7 @@ Navn og symbol hentes fra `content/periodic-table.json`. Sett `"status": "draft"
 
 ## Legge til et sted i Cosmos
 
-Framgangsmåten er den samme, men fila heter for eksempel `content/cosmos/16-titan.json`. Den har noen egne felter:
+Et nytt sted trenger bilde, kreditering og kilder på samme måte. Fila heter for eksempel `content/cosmos/16-titan.json`. Den har noen egne felter:
 
 | Felt | Innhold |
 | --- | --- |

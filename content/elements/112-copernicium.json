@@ -1,7 +1,7 @@
 {
   "id": "112",
   "number": 112,
-  "status": "draft",
+  "status": "published",
   "accent": "#86d3da",
   "background": "#060c0d",
   "properties": [
@@ -38,7 +38,7 @@
   ],
   "image": {
     "file": "112-copernicium.webp",
-    "caption": "Bilde kommer.",
+    "caption": "Nikolaus Kopernikus på et maleri fra rådhuset i Toruń i Polen.",
     "credit": "copernicium"
   },
   "facts": [

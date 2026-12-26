@@ -1,7 +1,7 @@
 {
   "id": "95",
   "number": 95,
-  "status": "draft",
+  "status": "published",
   "accent": "#ff9a9a",
   "background": "#100708",
   "properties": [
@@ -44,7 +44,7 @@
   ],
   "image": {
     "file": "095-americium.webp",
-    "caption": "Bilde kommer.",
+    "caption": "En liten skive med det radioaktive stoffet americium-241.",
     "credit": "americium"
   },
   "facts": [

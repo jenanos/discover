@@ -1,13 +1,13 @@
 {
   "id": "118",
   "number": 118,
-  "status": "draft",
+  "status": "published",
   "accent": "#a5bfff",
   "background": "#070910",
   "properties": [
     {
       "label": "Stoffgruppe",
-      "value": "Edelgass",
+      "value": "Trolig edelgass",
       "sources": [
         "snl-oganesson",
         "rsc-118"
@@ -22,7 +22,7 @@
     },
     {
       "label": "Halveringstid",
-      "value": "Ett millisekund",
+      "value": "Rundt 1 millisekund",
       "sources": [
         "snl-supertunge"
       ]
@@ -31,13 +31,14 @@
       "label": "Først laget",
       "value": "2002",
       "sources": [
+        "snl-oganesson",
         "rsc-118"
       ]
     }
   ],
   "image": {
     "file": "118-oganesson.webp",
-    "caption": "Bilde kommer.",
+    "caption": "Jurij Oganessian foran en tavle med grunnstoffet som har navnet hans.",
     "credit": "oganesson"
   },
   "facts": [
@@ -106,7 +107,7 @@
     {
       "id": "oganesson-8",
       "title": "Het ununoctium",
-      "text": "Før 2016 het grunnstoff 118 ununoctium. Navnet betydde rett og slett én-én-åtte. Tyngre stoffer får slike navn fram til de er godkjent.",
+      "text": "Fram til 2016 het grunnstoff 118 ununoctium. Navnet betydde rett og slett én-én-åtte. Nye grunnstoffer får slike navn mens de venter på det endelige navnet.",
       "sources": [
         "snl-oganesson"
       ]

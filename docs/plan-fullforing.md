@@ -6,11 +6,11 @@ Les [`AGENTS.md`](../AGENTS.md) først. Den har reglene og erfaringene. Denne fi
 
 | Samling | Nå | Ferdig | Nye |
 | --- | --- | --- | --- |
-| Elements | 91 | 118 | 27 |
+| Elements | 118 | 118 | 0 |
 | Cosmos | 40 | 40 | 0 |
 | Atlas | 10 | 196 | 186 |
 
-Planen begynte med 324 nye oppslag og rundt 2600 faktatekster, fordelt på elleve puljer med omtrent 30 oppslag i hver. Etter pulje 1–4 gjenstår 213.
+Planen begynte med 324 nye oppslag og rundt 2600 faktatekster, fordelt på elleve puljer med omtrent 30 oppslag i hver. Etter pulje 1–5 gjenstår 186.
 
 ## Valg som ligger til grunn
 
@@ -46,7 +46,7 @@ Hver pulje begynner med de vanskeligste oppslagene. Da kommer problemene fram f�
 - [x] **3. Elements 35–62**, 27 nye (ferdig 26. desember 2026).
 - [x] **4. Elements 63–91**, 28 nye (ferdig 26. desember 2026).
   - Astat, actinium, protactinium og radon er vist med ekte foto. Francium er vist med uranmalm.
-- [ ] **5. Elements 92–118**, 27 nye. Begynn med uran, einsteinium og oganesson.
+- [x] **5. Elements 92–118**, 27 nye (ferdig 26. desember 2026).
   - Mange av disse finnes det ikke foto av. Vis noe ekte som hører til, for eksempel laboratoriet, en partikkelakselerator eller personen stoffet er oppkalt etter.
 
 **Stopp her til TV-prøven i fase 0 er krysset av.**

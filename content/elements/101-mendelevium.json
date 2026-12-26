@@ -1,7 +1,7 @@
 {
   "id": "101",
   "number": 101,
-  "status": "draft",
+  "status": "published",
   "accent": "#a3d3ff",
   "background": "#060a10",
   "properties": [
@@ -37,7 +37,7 @@
   ],
   "image": {
     "file": "101-mendelevium.webp",
-    "caption": "Bilde kommer.",
+    "caption": "Kjemikeren Dmitrij Mendelejev i 1897.",
     "credit": "mendelevium"
   },
   "facts": [
@@ -103,7 +103,7 @@
     {
       "id": "mendelevium-8",
       "title": "Skulle ha sett på ost",
-      "text": "Det sies at Mendelejev fikk ideen til periodesystemet samme dag som han egentlig skulle ha inspisert et osteri. Han var også opptatt av olje, gass og målenheter.",
+      "text": "Det sies at Mendelejev fikk ideen til periodesystemet samme dag som han egentlig skulle ha inspisert et osteri. Han var også opptatt av olje, gasser og målenheter.",
       "sources": [
         "rsc-101",
         "snl-mendelejev"

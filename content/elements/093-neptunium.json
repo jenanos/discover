@@ -1,7 +1,7 @@
 {
   "id": "93",
   "number": 93,
-  "status": "draft",
+  "status": "published",
   "accent": "#84b6ff",
   "background": "#060a12",
   "properties": [
@@ -44,7 +44,7 @@
   ],
   "image": {
     "file": "093-neptunium.webp",
-    "caption": "Bilde kommer.",
+    "caption": "Edwin McMillan er nummer to fra høyre, ved syklotronen i Berkeley i 1939.",
     "credit": "neptunium"
   },
   "facts": [
@@ -68,7 +68,7 @@
     },
     {
       "id": "neptunium-3",
-      "title": "Navnet ble brukt tre ganger",
+      "title": "Tredje gang ble det riktig",
       "text": "I 1877 mente en tysk kjemiker å ha funnet et stoff han kalte neptunium, men det var feil. I 1886 ble navnet nesten brukt på germanium. Først i 1940-årene fikk det sin plass.",
       "sources": [
         "rsc-93"
@@ -127,7 +127,7 @@
     {
       "id": "neptunium-10",
       "title": "Blir værende lenge",
-      "text": "Neptunium dannes av uran i kjernereaktorer. Halveringstiden er over to millioner år, og stoffet er et av de vanskeligste å ta hånd om i brukt brensel.",
+      "text": "Neptunium dannes av uran i kjernereaktorer. Halveringstiden er over to millioner år, og stoffet regnes som et av de farligste i brukt brensel.",
       "sources": [
         "snl-neptunium",
         "rsc-93"

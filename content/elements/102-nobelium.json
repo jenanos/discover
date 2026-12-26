@@ -1,7 +1,7 @@
 {
   "id": "102",
   "number": 102,
-  "status": "draft",
+  "status": "published",
   "accent": "#f2d684",
   "background": "#0e0b06",
   "properties": [
@@ -38,7 +38,7 @@
   ],
   "image": {
     "file": "102-nobelium.webp",
-    "caption": "Bilde kommer.",
+    "caption": "Alfred Nobel fant opp dynamitten og ga navn til Nobelprisen.",
     "credit": "nobelium"
   },
   "facts": [
@@ -62,7 +62,7 @@
     },
     {
       "id": "nobelium-3",
-      "title": "Oppkalt etter en feil",
+      "title": "Et navn som bygger på en feil",
       "text": "I 1957 mente forskere i Stockholm at de hadde laget grunnstoff 102, og foreslo navnet nobelium. Ingen klarte å gjenta forsøket, men navnet ble værende.",
       "sources": [
         "snl-nobelium",
@@ -80,7 +80,7 @@
     {
       "id": "nobelium-5",
       "title": "Avgjort etter mange år",
-      "text": "Forskere i både USA og Sovjetunionen mente at de var først med grunnstoff 102. Først i 1990-årene ble det avgjort at æren gikk til gruppa i Dubna ved Moskva.",
+      "text": "Forskere i både USA og Sovjetunionen mente at de var først med grunnstoff 102. Først i 1990-årene ble det avgjort at æren gikk til gruppa i Dubna, nord for Moskva.",
       "sources": [
         "rsc-102"
       ]
@@ -88,14 +88,14 @@
     {
       "id": "nobelium-6",
       "title": "Ville heller ha joliotium",
-      "text": "De sovjetiske forskerne ønsket å kalle grunnstoffet joliotium, etter den franske fysikeren Frédéric Joliot-Curie. Forslaget ble avvist, og nobelium beholdt navnet.",
+      "text": "De sovjetiske forskerne ønsket å kalle grunnstoffet joliotium, etter den franske fysikeren Frédéric Joliot-Curie. Forslaget ble avvist, og stoffet heter fortsatt nobelium.",
       "sources": [
         "sh-wars"
       ]
     },
     {
       "id": "nobelium-7",
-      "title": "Det tyngste i et kjent molekyl",
+      "title": "Tyngst som er målt direkte i et molekyl",
       "text": "I 2025 meldte forskere at de hadde målt molekyler med nobelium direkte. Aldri før hadde noen gjort det med et så tungt grunnstoff.",
       "sources": [
         "pw-no"
@@ -113,7 +113,7 @@
     {
       "id": "nobelium-9",
       "title": "Nesten borte på et døgn",
-      "text": "Nobelium halveres på 58 minutter. Etter ett døgn er bare rundt 1 av 30 millioner atomer igjen. Resten har blitt til andre grunnstoffer.",
+      "text": "Halvparten av nobeliumet er borte etter 58 minutter. Etter ett døgn er bare rundt 1 av 30 millioner atomer igjen. Resten har blitt til andre grunnstoffer.",
       "sources": [
         "snl-nobelium",
         "rsc-102"

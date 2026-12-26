@@ -1,7 +1,7 @@
 {
   "id": "98",
   "number": 98,
-  "status": "draft",
+  "status": "published",
   "accent": "#ffd166",
   "background": "#100c05",
   "properties": [
@@ -44,17 +44,19 @@
   ],
   "image": {
     "file": "098-californium.webp",
-    "caption": "Bilde kommer.",
+    "caption": "Kapsler med californium-252 sender ut nøytroner. Frimerket viser størrelsen.",
     "credit": "californium"
   },
   "facts": [
     {
       "id": "californium-1",
       "title": "En storm av nøytroner",
-      "text": "Et milliondels gram californium-252 sender ut 170 millioner nøytroner i minuttet. Derfor må stoffet pakkes godt inn når det skal brukes eller flyttes.",
+      "text": "Et milliondels gram californium-252 sender ut rundt 140 millioner nøytroner i minuttet. Derfor må stoffet pakkes godt inn når det skal brukes eller flyttes.",
       "sources": [
+        "snl-transuraner",
         "snl-californium"
-      ]
+      ],
+      "note": "2,4·10¹² nøytroner per gram og sekund × 60 / 10⁶ = 144 millioner. SNLs egen artikkel sier 170."
     },
     {
       "id": "californium-2",
@@ -94,7 +96,7 @@
     {
       "id": "californium-6",
       "title": "Kan koste millioner",
-      "text": "Californium kalles ofte verdens dyreste grunnstoff. Et milliondels gram er anslått til 27 dollar. Med den prisen ville ett gram kostet 27 millioner dollar.",
+      "text": "Californium kalles ofte verdens dyreste grunnstoff. I 2019 ble et milliondels gram anslått til 27 dollar. Med den prisen ville ett gram kostet 27 millioner dollar.",
       "sources": [
         "pt-makers"
       ],
@@ -128,7 +130,7 @@
     {
       "id": "californium-10",
       "title": "Kanskje i eksploderende stjerner",
-      "text": "Lyset fra supernovaer kan bli halvert på 55 dager. Det passer med halveringstiden til en type californium. Om stoffet virkelig dannes der, vet vi ikke.",
+      "text": "Noen forskere har foreslått at californium kan bli til når stjerner eksploderer som supernovaer. Om det virkelig skjer, vet vi ikke. På jorda må stoffet lages av mennesker.",
       "sources": [
         "snl-californium"
       ]
