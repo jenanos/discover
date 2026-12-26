@@ -1,0 +1,139 @@
+{
+  "id": "95",
+  "number": 95,
+  "status": "draft",
+  "accent": "#ff9a9a",
+  "background": "#100708",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Aktinoid",
+      "sources": [
+        "snl-americium"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Fast stoff",
+      "sources": [
+        "rsc-95"
+      ]
+    },
+    {
+      "label": "Halveringstid",
+      "value": "7370 år",
+      "sources": [
+        "rsc-95",
+        "snl-americium"
+      ]
+    },
+    {
+      "label": "Smeltepunkt",
+      "value": "1176 °C",
+      "sources": [
+        "rsc-95"
+      ]
+    },
+    {
+      "label": "Først laget",
+      "value": "1944",
+      "sources": [
+        "rsc-95"
+      ]
+    }
+  ],
+  "image": {
+    "file": "095-americium.webp",
+    "caption": "Bilde kommer.",
+    "credit": "americium"
+  },
+  "facts": [
+    {
+      "id": "americium-1",
+      "title": "Radioaktivt i taket",
+      "text": "Noen røykvarslere har litt americium i seg. Strålingen gjør at det går en svak strøm gjennom lufta i varsleren. Røyk gjør strømmen svakere, og da går alarmen.",
+      "sources": [
+        "snl-americium",
+        "rsc-95"
+      ]
+    },
+    {
+      "id": "americium-2",
+      "title": "Ikke kast røykvarsleren i søpla",
+      "text": "Americiumet i én røykvarsler er for lite til å skade deg. Mange varslere på samme sted kan til sammen bli farlige. Derfor skal de leveres som spesialavfall.",
+      "sources": [
+        "snl-americium"
+      ]
+    },
+    {
+      "id": "americium-3",
+      "title": "Røpet på barneradio",
+      "text": "I 1945 var kjemikeren Glenn Seaborg med i en radioquiz for barn. Et av barna spurte om nye grunnstoffer. Da røpet han 95 og 96, fem dager før nyheten skulle ut.",
+      "sources": [
+        "rsc-95",
+        "rsc-96"
+      ]
+    },
+    {
+      "id": "americium-4",
+      "title": "Amerika under Europa",
+      "text": "I periodesystemet står americium rett under europium. Europium er oppkalt etter Europa, og derfor fikk stoffet under navn etter Amerika.",
+      "sources": [
+        "snl-americium",
+        "rsc-95"
+      ]
+    },
+    {
+      "id": "americium-5",
+      "title": "Kaos og villelse",
+      "text": "Americium og curium ligner så mye at de var vanskelige å skille. Før de fikk ordentlige navn, ble de kalt pandemonium og delirium.",
+      "sources": [
+        "snl-americium",
+        "rsc-95"
+      ]
+    },
+    {
+      "id": "americium-6",
+      "title": "96 kom før 95",
+      "text": "Grunnstoff 96, curium, ble påvist noen måneder før americium, som er nummer 95. Begge ble laget i USA i 1944 av Glenn Seaborg og kollegene hans.",
+      "sources": [
+        "snl-americium",
+        "rsc-95"
+      ]
+    },
+    {
+      "id": "americium-7",
+      "title": "Måler bensinen i fly",
+      "text": "Strålingen fra americium kan brukes til å måle hvor mye drivstoff det er i flytanker. Jo mer drivstoff det er i tanken, desto mindre stråling slipper gjennom.",
+      "sources": [
+        "snl-americium"
+      ]
+    },
+    {
+      "id": "americium-8",
+      "title": "Halvert siden 1500-tallet",
+      "text": "Americiumet i røykvarslere halveres på rundt 433 år. Hadde en varsler hengt i taket siden slutten av 1500-tallet, ville halvparten fortsatt vært igjen.",
+      "sources": [
+        "rsc-95",
+        "snl-americium"
+      ],
+      "note": "2026 − 433 = 1593."
+    },
+    {
+      "id": "americium-9",
+      "title": "Naturens egen reaktor",
+      "text": "I Oklo i Gabon gikk kjernereaktorer i bakken helt av seg selv for over en milliard år siden. Der ble det også dannet americium, men alt er borte for lenge siden.",
+      "sources": [
+        "rsc-95"
+      ]
+    },
+    {
+      "id": "americium-10",
+      "title": "Kan drive nye romsonder",
+      "text": "Mange romsonder får strøm fra plutonium, men det er vanskelig å skaffe nok. Derfor vurderer forskere om americium kan brukes i stedet.",
+      "sources": [
+        "rsc-95"
+      ]
+    }
+  ]
+}

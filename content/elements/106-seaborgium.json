@@ -1,0 +1,106 @@
+{
+  "id": "106",
+  "number": 106,
+  "status": "draft",
+  "accent": "#86e5a2",
+  "background": "#070d08",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Overgangsmetall",
+      "sources": [
+        "snl-innskuddsmetallene",
+        "snl-seaborgium"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Trolig fast stoff",
+      "sources": [
+        "rsc-106"
+      ]
+    },
+    {
+      "label": "Halveringstid",
+      "value": "Noen minutter",
+      "sources": [
+        "rsc-106",
+        "snl-seaborgium"
+      ]
+    },
+    {
+      "label": "Først laget",
+      "value": "1974",
+      "sources": [
+        "rsc-106"
+      ]
+    }
+  ],
+  "image": {
+    "file": "106-seaborgium.webp",
+    "caption": "Bilde kommer.",
+    "credit": "seaborgium"
+  },
+  "facts": [
+    {
+      "id": "seaborgium-1",
+      "title": "Oppkalt mens han levde",
+      "text": "Seaborgium er oppkalt etter den amerikanske kjemikeren Glenn Seaborg. Han levde da navnet ble godkjent. Det har bare hendt én gang til, med oganesson.",
+      "sources": [
+        "snl-seaborgium"
+      ]
+    },
+    {
+      "id": "seaborgium-2",
+      "title": "Et brev med bare grunnstoffer",
+      "text": "Brev til Glenn Seaborg kunne adresseres med Sg, Bk, Cf, Am: seaborgium, berkelium, californium og americium. Noen få kom faktisk fram.",
+      "sources": [
+        "rsc-97"
+      ]
+    },
+    {
+      "id": "seaborgium-3",
+      "title": "Reglene måtte endres",
+      "text": "Det var ikke lov å gi et grunnstoff navn etter en som levde. Amerikanske kjemikere brukte navnet seaborgium likevel, og til slutt ble regelen endret.",
+      "sources": [
+        "snl-seaborgium",
+        "rsc-106"
+      ]
+    },
+    {
+      "id": "seaborgium-4",
+      "title": "Var med på ti grunnstoffer",
+      "text": "Glenn Seaborg var med på å oppdage ti grunnstoffer, blant dem plutonium, americium og curium. I 1951 delte han Nobelprisen i kjemi.",
+      "sources": [
+        "snl-seaborgium",
+        "snl-seaborg",
+        "rsc-106"
+      ]
+    },
+    {
+      "id": "seaborgium-5",
+      "title": "Sju atomer var nok",
+      "text": "I 1997 undersøkte forskere bare sju atomer av seaborgium. Det var nok til å se at stoffet ligner på molybden og wolfram, som står over det i periodesystemet.",
+      "sources": [
+        "rsc-106"
+      ]
+    },
+    {
+      "id": "seaborgium-6",
+      "title": "Ryddet i periodesystemet",
+      "text": "I 1945 foreslo Glenn Seaborg at stoffene etter actinium hørte sammen i en egen rad. Flere kollegaer tvilte, men han fikk rett. Raden heter aktinoidene.",
+      "sources": [
+        "rsc-106"
+      ]
+    },
+    {
+      "id": "seaborgium-7",
+      "title": "Traff Einstein som student",
+      "text": "I 1933 møtte studenten Glenn Seaborg den berømte Albert Einstein. Senere var Seaborg selv med på å oppdage einsteinium, og han fikk også et eget grunnstoff.",
+      "sources": [
+        "rsc-101",
+        "snl-seaborg"
+      ]
+    }
+  ]
+}

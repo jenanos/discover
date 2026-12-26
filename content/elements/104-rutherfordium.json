@@ -1,0 +1,96 @@
+{
+  "id": "104",
+  "number": 104,
+  "status": "draft",
+  "accent": "#f7afc9",
+  "background": "#0f080b",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Overgangsmetall",
+      "sources": [
+        "snl-innskuddsmetallene",
+        "snl-rutherfordium"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Trolig fast stoff",
+      "sources": [
+        "rsc-104"
+      ]
+    },
+    {
+      "label": "Halveringstid",
+      "value": "Trolig 1 time",
+      "sources": [
+        "rsc-104"
+      ]
+    },
+    {
+      "label": "Først laget",
+      "value": "1964",
+      "sources": [
+        "rsc-104"
+      ]
+    }
+  ],
+  "image": {
+    "file": "104-rutherfordium.webp",
+    "caption": "Bilde kommer.",
+    "credit": "rutherfordium"
+  },
+  "facts": [
+    {
+      "id": "rutherfordium-1",
+      "title": "Han fant atomkjernen",
+      "text": "Rutherfordium er oppkalt etter Ernest Rutherford. I 1911 forklarte han at atomet har en tung kjerne i midten, med lette elektroner et godt stykke unna.",
+      "sources": [
+        "snl-rutherford",
+        "snl-rutherfordium"
+      ]
+    },
+    {
+      "id": "rutherfordium-2",
+      "title": "Undersøkt av norske forskere",
+      "text": "Jon Petter Omtvedt og kollegaer fra Oslo har vært med på å undersøke rutherfordium i Berkeley. Atomene de studerte, ble halvert på under fem sekunder.",
+      "sources": [
+        "snl-rutherfordium"
+      ],
+      "note": "257Rf: 4,7 sekunder."
+    },
+    {
+      "id": "rutherfordium-3",
+      "title": "To navn på samme stoff",
+      "text": "I Dubna i Sovjetunionen kalte de grunnstoff 104 kurchatovium. I Berkeley i USA kalte de det rutherfordium. Først i 1997 ble det amerikanske navnet godkjent.",
+      "sources": [
+        "snl-rutherfordium"
+      ]
+    },
+    {
+      "id": "rutherfordium-4",
+      "title": "Går i stykker før neste er klart",
+      "text": "Rutherfordium kan bare lages ett atom av gangen. Ett atom går i stykker før forskerne rekker å lage det neste. Derfor må de undersøke dem enkeltvis.",
+      "sources": [
+        "snl-rutherfordium"
+      ]
+    },
+    {
+      "id": "rutherfordium-5",
+      "title": "Ny rad, ny familie",
+      "text": "Med rutherfordium er forskerne ferdige med aktinoidene. Stoffet står under hafnium i periodesystemet, og forsøk viser at de to ligner på hverandre.",
+      "sources": [
+        "snl-rutherfordium",
+        "rsc-104"
+      ]
+    },
+    {
+      "id": "rutherfordium-6",
+      "title": "Skjøt i stykker nitrogen",
+      "text": "I 1919 skjøt Ernest Rutherford alfapartikler mot nitrogen og fikk ut protoner. Det var den første kjernereaksjonen som mennesker hadde satt i gang.",
+      "sources": [
+        "snl-rutherford"
+      ]
+    }
+  ]
+}

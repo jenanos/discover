@@ -1,0 +1,96 @@
+{
+  "id": "107",
+  "number": 107,
+  "status": "draft",
+  "accent": "#f4ba78",
+  "background": "#0f0a06",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Overgangsmetall",
+      "sources": [
+        "snl-innskuddsmetallene",
+        "snl-bohrium"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Trolig fast stoff",
+      "sources": [
+        "rsc-107"
+      ]
+    },
+    {
+      "label": "Halveringstid",
+      "value": "Rundt 1 minutt",
+      "sources": [
+        "rsc-107"
+      ]
+    },
+    {
+      "label": "Først laget",
+      "value": "1981",
+      "sources": [
+        "rsc-107"
+      ]
+    }
+  ],
+  "image": {
+    "file": "107-bohrium.webp",
+    "caption": "Bilde kommer.",
+    "credit": "bohrium"
+  },
+  "facts": [
+    {
+      "id": "bohrium-1",
+      "title": "Fornavnet måtte strykes",
+      "text": "Forskerne ville kalle stoffet nielsbohrium, etter den danske fysikeren Niels Bohr. Men et grunnstoff får ikke ha både fornavn og etternavn. Det ble bohrium.",
+      "sources": [
+        "snl-bohrium",
+        "rsc-107"
+      ]
+    },
+    {
+      "id": "bohrium-2",
+      "title": "Elektroner i faste baner",
+      "text": "I 1913 foreslo Niels Bohr at elektronene går i bestemte baner rundt atomkjernen. For arbeidet med atomene fikk han Nobelprisen i fysikk i 1922.",
+      "sources": [
+        "snl-niels-bohr",
+        "rsc-107"
+      ]
+    },
+    {
+      "id": "bohrium-3",
+      "title": "Kjedelig, sa forskerne",
+      "text": "En artikkel om stoffet hadde tittelen «Boring bohrium», altså «kjedelig bohrium». Det oppførte seg akkurat slik plassen i periodesystemet tilsa.",
+      "sources": [
+        "rsc-107"
+      ]
+    },
+    {
+      "id": "bohrium-4",
+      "title": "83 pluss 24 er 107",
+      "text": "Bohrium lages av vismut, som har 83 protoner, og krom, som har 24. Forskerne skyter krom mot vismut og håper at to atomkjerner smelter sammen.",
+      "sources": [
+        "snl-bohrium",
+        "rsc-107"
+      ]
+    },
+    {
+      "id": "bohrium-5",
+      "title": "Ett eller to i døgnet",
+      "text": "Forskerne klarer å lage ett eller to atomer bohrium i døgnet. De lever så kort at det aldri blir en haug av dem.",
+      "sources": [
+        "snl-bohrium"
+      ]
+    },
+    {
+      "id": "bohrium-6",
+      "title": "Spurte rivalene om lov",
+      "text": "Tyske forskere fikk æren for grunnstoff 107. Før de foreslo navn, spurte de russerne i Dubna, som hadde kommet på metoden. De syntes navnet var fint.",
+      "sources": [
+        "snl-bohrium"
+      ]
+    }
+  ]
+}

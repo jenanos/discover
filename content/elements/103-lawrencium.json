@@ -1,0 +1,124 @@
+{
+  "id": "103",
+  "number": 103,
+  "status": "draft",
+  "accent": "#bba9ff",
+  "background": "#080710",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Aktinoid",
+      "sources": [
+        "snl-lawrencium"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Trolig fast stoff",
+      "sources": [
+        "rsc-103"
+      ]
+    },
+    {
+      "label": "Halveringstid",
+      "value": "Noen timer",
+      "sources": [
+        "rsc-103",
+        "snl-lawrencium",
+        "ioe-lawrencium"
+      ]
+    },
+    {
+      "label": "Først laget",
+      "value": "1961",
+      "sources": [
+        "rsc-103"
+      ]
+    }
+  ],
+  "image": {
+    "file": "103-lawrencium.webp",
+    "caption": "Bilde kommer.",
+    "credit": "lawrencium"
+  },
+  "facts": [
+    {
+      "id": "lawrencium-1",
+      "title": "Slekt fra Seljord",
+      "text": "Lawrencium er oppkalt etter den amerikanske fysikeren Ernest Lawrence. Han hadde norske aner. Slekta kom fra Lavrants i Seljord i Telemark.",
+      "sources": [
+        "snl-lawrence",
+        "snl-lawrencium"
+      ]
+    },
+    {
+      "id": "lawrencium-2",
+      "title": "Karusellen for atomer",
+      "text": "Ernest Lawrence fant opp syklotronen. Den får små partikler til å gå rundt og rundt, raskere og raskere, til de er kraftige nok til å lage nye grunnstoffer.",
+      "sources": [
+        "snl-lawrence",
+        "snl-syklotron",
+        "rsc-103"
+      ]
+    },
+    {
+      "id": "lawrencium-3",
+      "title": "Fire forskere og tre milligram",
+      "text": "I 1961 skjøt fire forskere i Berkeley bor mot tre milligram californium. Da dannet det seg lawrencium. En av de fire var nordmannen Torbjørn Sikkeland.",
+      "sources": [
+        "snl-lawrencium"
+      ]
+    },
+    {
+      "id": "lawrencium-4",
+      "title": "Fanget på et kobberbånd",
+      "text": "De nye atomene landet på et bånd av kobberfolie og ble ført til måleinstrumentene. Det hastet, for halvparten av atomene forsvant på åtte sekunder.",
+      "sources": [
+        "snl-lawrencium"
+      ]
+    },
+    {
+      "id": "lawrencium-5",
+      "title": "98 pluss 5 er 103",
+      "text": "Et atom av californium har 98 protoner i kjernen, og et atom av bor har 5. Når de to smelter sammen, får det nye atomet 103 protoner. Det er lawrencium.",
+      "sources": [
+        "snl-lawrencium",
+        "rsc-103"
+      ]
+    },
+    {
+      "id": "lawrencium-6",
+      "title": "Den siste aktinoiden",
+      "text": "Lawrencium er nummer 15 av 15 aktinoider. Det er en familie av grunnstoffer som ofte står i en egen rad nederst i periodesystemet.",
+      "sources": [
+        "snl-lawrencium",
+        "snl-actinoider"
+      ]
+    },
+    {
+      "id": "lawrencium-7",
+      "title": "Hvor hører det hjemme?",
+      "text": "Kjemikere er uenige om hvor lawrencium skal stå i periodesystemet. Noen setter det sist blant aktinoidene, andre under scandium og yttrium i gruppe 3.",
+      "sources": [
+        "rsc-103"
+      ]
+    },
+    {
+      "id": "lawrencium-8",
+      "title": "Nobelpris for en maskin",
+      "text": "Ernest Lawrence fikk Nobelprisen i fysikk i 1939 for syklotronen. Med slike maskiner har forskere laget mange av de tyngste grunnstoffene.",
+      "sources": [
+        "snl-lawrence",
+        "rsc-103"
+      ]
+    },
+    {
+      "id": "lawrencium-9",
+      "title": "Delte æren",
+      "text": "Både Berkeley i USA og Dubna i Sovjetunionen mente de hadde funnet grunnstoff 103. En komité foreslo til slutt at de to laboratoriene skulle dele æren.",
+      "sources": [
+        "snl-lawrencium"
+      ]
+    }
+  ]
+}

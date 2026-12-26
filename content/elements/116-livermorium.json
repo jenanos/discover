@@ -1,0 +1,96 @@
+{
+  "id": "116",
+  "number": 116,
+  "status": "draft",
+  "accent": "#e6c893",
+  "background": "#0d0a07",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Ukjent",
+      "sources": [
+        "snl-livermorium",
+        "rsc-116"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Trolig fast stoff",
+      "sources": [
+        "rsc-116"
+      ]
+    },
+    {
+      "label": "Halveringstid",
+      "value": "0,06 sekund",
+      "sources": [
+        "rsc-116"
+      ]
+    },
+    {
+      "label": "Først laget",
+      "value": "2000",
+      "sources": [
+        "rsc-116"
+      ]
+    }
+  ],
+  "image": {
+    "file": "116-livermorium.webp",
+    "caption": "Bilde kommer.",
+    "credit": "livermorium"
+  },
+  "facts": [
+    {
+      "id": "livermorium-1",
+      "title": "En by i California",
+      "text": "Livermorium har navn etter byen Livermore i California. Forskere derfra samarbeidet med russiske forskere i Dubna da stoffet ble oppdaget i 2000.",
+      "sources": [
+        "snl-livermorium",
+        "rsc-116"
+      ]
+    },
+    {
+      "id": "livermorium-2",
+      "title": "Jukset ble avslørt",
+      "text": "I 1999 meldte forskere i Berkeley at de hadde laget grunnstoff 116 og 118. Ingen klarte å gjenta det. En i gruppa hadde diktet opp tallene, og alt ble trukket tilbake.",
+      "sources": [
+        "rsc-116"
+      ]
+    },
+    {
+      "id": "livermorium-3",
+      "title": "Ny oppskrift med titan",
+      "text": "I 2024 lagde forskere livermorium på en ny måte. De skjøt titan mot plutonium i 22 døgn og fikk to atomer. Metoden kan brukes til å lage enda tyngre stoffer.",
+      "sources": [
+        "doe-116",
+        "sciam-116"
+      ]
+    },
+    {
+      "id": "livermorium-4",
+      "title": "En ert på fotballbanen",
+      "text": "Tenk deg et atom så stort som en fotballbane. Da er kjernen på størrelse med en ert. Derfor bommer nesten alle skuddene når forskere vil treffe en kjerne.",
+      "sources": [
+        "sciam-116"
+      ]
+    },
+    {
+      "id": "livermorium-5",
+      "title": "Neste mål er 120",
+      "text": "Forskere i Berkeley vil prøve å lage grunnstoff 120. Det ventes å være 10 til 20 ganger så vanskelig som å lage livermorium. Får de det til, begynner en ny rad.",
+      "sources": [
+        "doe-116"
+      ]
+    },
+    {
+      "id": "livermorium-6",
+      "title": "Borte på et øyeblikk",
+      "text": "Livermorium halveres på rundt seks hundredels sekund. Derfor har ingen fått undersøkt hvordan stoffet oppfører seg. Det står under polonium i periodesystemet.",
+      "sources": [
+        "rsc-116",
+        "snl-livermorium"
+      ]
+    }
+  ]
+}

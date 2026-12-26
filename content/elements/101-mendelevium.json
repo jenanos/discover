@@ -1,0 +1,130 @@
+{
+  "id": "101",
+  "number": 101,
+  "status": "draft",
+  "accent": "#a3d3ff",
+  "background": "#060a10",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Aktinoid",
+      "sources": [
+        "snl-mendelevium"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Trolig fast stoff",
+      "sources": [
+        "rsc-101"
+      ]
+    },
+    {
+      "label": "Halveringstid",
+      "value": "51,5 døgn",
+      "sources": [
+        "snl-mendelevium",
+        "rsc-101"
+      ]
+    },
+    {
+      "label": "Først laget",
+      "value": "1955",
+      "sources": [
+        "rsc-101"
+      ]
+    }
+  ],
+  "image": {
+    "file": "101-mendelevium.webp",
+    "caption": "Bilde kommer.",
+    "credit": "mendelevium"
+  },
+  "facts": [
+    {
+      "id": "mendelevium-1",
+      "title": "Oppdaget med 17 atomer",
+      "text": "I 1955 lagde forskere i Berkeley 17 atomer av et nytt grunnstoff. Det var nok til å bevise at mendelevium fantes. Alle atomene ble snart til andre stoffer.",
+      "sources": [
+        "rsc-101",
+        "ahf-md"
+      ]
+    },
+    {
+      "id": "mendelevium-2",
+      "title": "Oppkalt etter tabellens far",
+      "text": "Mendelevium er oppkalt etter den russiske kjemikeren Dmitrij Mendelejev. Han regnes som opphavsmannen til periodesystemet, den store tabellen over alle grunnstoffene.",
+      "sources": [
+        "snl-mendelevium",
+        "snl-mendelejev"
+      ]
+    },
+    {
+      "id": "mendelevium-3",
+      "title": "Russisk navn midt i den kalde krigen",
+      "text": "USA og Sovjetunionen var bitre rivaler i 1955. Likevel ga de amerikanske forskerne grunnstoff 101 navn etter en russer. Det ble oppfattet som en vennlig gest.",
+      "sources": [
+        "sh-wars"
+      ]
+    },
+    {
+      "id": "mendelevium-4",
+      "title": "Ett atom av gangen",
+      "text": "Mendelevium var det første grunnstoffet som ble laget og påvist ett atom av gangen. Slik har forskere laget de tyngste grunnstoffene siden.",
+      "sources": [
+        "ahf-md",
+        "snl-mendelevium"
+      ]
+    },
+    {
+      "id": "mendelevium-5",
+      "title": "Kappløp opp bakken",
+      "text": "De nye atomene ble fanget i en tynn gullfolie. Så ble folien fraktet i all hast opp bakken til laboratoriet, før atomene rakk å forsvinne.",
+      "sources": [
+        "ahf-md"
+      ]
+    },
+    {
+      "id": "mendelevium-6",
+      "title": "Tre timer per atom",
+      "text": "Albert Ghiorso regnet ut hvor mye mendelevium forsøket ville gi. Svaret var nedslående: bare rundt ett atom for hver tredje time med bestråling.",
+      "sources": [
+        "ahf-md"
+      ]
+    },
+    {
+      "id": "mendelevium-7",
+      "title": "Lot plasser stå tomme",
+      "text": "I tabellen fra 1869 lot Mendelejev noen plasser stå tomme. Han mente at det fantes stoffer som ikke var oppdaget. Senere passet scandium, gallium og germanium rett inn.",
+      "sources": [
+        "snl-mendelejev"
+      ]
+    },
+    {
+      "id": "mendelevium-8",
+      "title": "Skulle ha sett på ost",
+      "text": "Det sies at Mendelejev fikk ideen til periodesystemet samme dag som han egentlig skulle ha inspisert et osteri. Han var også opptatt av olje, gass og målenheter.",
+      "sources": [
+        "rsc-101",
+        "snl-mendelejev"
+      ]
+    },
+    {
+      "id": "mendelevium-9",
+      "title": "En milliard atomer på gull",
+      "text": "Forskerne hadde rundt en milliard atomer einsteinium, altså nesten ingenting. De la dem på en tynn gullfolie og skjøt heliumkjerner mot dem.",
+      "sources": [
+        "ahf-md"
+      ]
+    },
+    {
+      "id": "mendelevium-10",
+      "title": "Ingen vet hva det kan brukes til",
+      "text": "Det er laget så lite mendelevium at ingen har funnet noe å bruke det til, bortsett fra forskning på de aller tyngste grunnstoffene.",
+      "sources": [
+        "snl-mendelevium",
+        "rsc-101"
+      ]
+    }
+  ]
+}

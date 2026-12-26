@@ -1,0 +1,122 @@
+{
+  "id": "100",
+  "number": 100,
+  "status": "draft",
+  "accent": "#ffb884",
+  "background": "#100a06",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Aktinoid",
+      "sources": [
+        "snl-fermium"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Trolig fast stoff",
+      "sources": [
+        "rsc-100"
+      ]
+    },
+    {
+      "label": "Halveringstid",
+      "value": "100 døgn",
+      "sources": [
+        "snl-fermium",
+        "rsc-100"
+      ]
+    },
+    {
+      "label": "Oppdaget",
+      "value": "1952",
+      "sources": [
+        "rsc-100"
+      ]
+    }
+  ],
+  "image": {
+    "file": "100-fermium.webp",
+    "caption": "Bilde kommer.",
+    "credit": "fermium"
+  },
+  "facts": [
+    {
+      "id": "fermium-1",
+      "title": "Nummer hundre",
+      "text": "Fermium har akkurat 100 protoner i kjernen. For kjemien betyr ikke det runde tallet noe spesielt, men mennesker liker å telle i tiere og hundrere.",
+      "sources": [
+        "rsc-100"
+      ]
+    },
+    {
+      "id": "fermium-2",
+      "title": "Tvilling fra bombeprøven",
+      "text": "Fermium ble funnet i restene av den samme bomben som einsteinium. Uranatomer hadde fanget 17 nøytroner hver, og åtte av dem ble etter hvert til protoner.",
+      "sources": [
+        "snl-fermium"
+      ],
+      "note": "92 + 8 = 100. 238 + 17 = 255."
+    },
+    {
+      "id": "fermium-3",
+      "title": "Reaktoren under tribunen",
+      "text": "Enrico Fermi ledet byggingen av den første kjernereaktoren. Den startet i desember 1942 på en gammel squashbane under tribunen på et stadion i Chicago.",
+      "sources": [
+        "rsc-100",
+        "snl-uran"
+      ]
+    },
+    {
+      "id": "fermium-4",
+      "title": "Nesten centurium",
+      "text": "I Stockholm lagde forskere fermium på en annen måte like etter amerikanerne. De vurderte navnet centurium, fordi stoffet er nummer hundre.",
+      "sources": [
+        "rsc-100",
+        "snl-fermium"
+      ]
+    },
+    {
+      "id": "fermium-5",
+      "title": "Så langt rekker en reaktor",
+      "text": "Fermium er det tyngste grunnstoffet som kan lages i en kjernereaktor. For å lage tyngre stoffer må forskerne skyte atomer mot hverandre i en akselerator.",
+      "sources": [
+        "rsc-100"
+      ]
+    },
+    {
+      "id": "fermium-6",
+      "title": "For lite til å se",
+      "text": "Det er aldri laget så mye fermium på én gang at noen har kunnet se det. Forskerne regner med at det er et sølvgrått metall, slik som stoffene ved siden av.",
+      "sources": [
+        "rsc-100"
+      ]
+    },
+    {
+      "id": "fermium-7",
+      "title": "En milliard er nesten ingenting",
+      "text": "Det lages rundt en milliard atomer fermium-257 i året. Det høres mye ut, men til sammen veier de mindre enn en milliarddels milligram.",
+      "sources": [
+        "snl-fermium"
+      ],
+      "note": "10⁹ × 257 / 6,022·10²³ = 4,3·10⁻¹³ g."
+    },
+    {
+      "id": "fermium-8",
+      "title": "Navnet kom året etter",
+      "text": "Enrico Fermi døde i 1954. Året etter ble oppdagelsen av fermium kunngjort, og stoffet fikk navn etter den italiensk-amerikanske fysikeren.",
+      "sources": [
+        "snl-fermium",
+        "snl-fermi"
+      ]
+    },
+    {
+      "id": "fermium-9",
+      "title": "20 timer kan være akkurat passe",
+      "text": "Fermium-255 sender ut stråling som kanskje kan brukes mot kreft. Halveringstiden er rundt 20 timer. Det er lenge nok til å gjøre nytte, men kort nok til at avfallet ikke varer.",
+      "sources": [
+        "rsc-100"
+      ]
+    }
+  ]
+}

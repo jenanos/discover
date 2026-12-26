@@ -1,0 +1,137 @@
+{
+  "id": "98",
+  "number": 98,
+  "status": "draft",
+  "accent": "#ffd166",
+  "background": "#100c05",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Aktinoid",
+      "sources": [
+        "snl-californium"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Fast stoff",
+      "sources": [
+        "rsc-98"
+      ]
+    },
+    {
+      "label": "Halveringstid",
+      "value": "898 år",
+      "sources": [
+        "snl-californium",
+        "rsc-98"
+      ]
+    },
+    {
+      "label": "Tetthet",
+      "value": "15,1 g/cm³",
+      "sources": [
+        "rsc-98"
+      ]
+    },
+    {
+      "label": "Smeltepunkt",
+      "value": "900 °C",
+      "sources": [
+        "rsc-98"
+      ]
+    }
+  ],
+  "image": {
+    "file": "098-californium.webp",
+    "caption": "Bilde kommer.",
+    "credit": "californium"
+  },
+  "facts": [
+    {
+      "id": "californium-1",
+      "title": "En storm av nøytroner",
+      "text": "Et milliondels gram californium-252 sender ut 170 millioner nøytroner i minuttet. Derfor må stoffet pakkes godt inn når det skal brukes eller flyttes.",
+      "sources": [
+        "snl-californium"
+      ]
+    },
+    {
+      "id": "californium-2",
+      "title": "Setter i gang reaktorer",
+      "text": "Når en kjernereaktor skal startes, trengs det nøytroner for å få i gang reaksjonen. De kan komme fra litt californium.",
+      "sources": [
+        "rsc-98",
+        "pt-makers"
+      ]
+    },
+    {
+      "id": "californium-3",
+      "title": "Leter etter gull",
+      "text": "Californium kan brukes til å lete etter gull og sølv. Nøytronene treffer berget, og stoffene der sender ut stråling som avslører hva de er.",
+      "sources": [
+        "rsc-98",
+        "snl-californium"
+      ]
+    },
+    {
+      "id": "californium-4",
+      "title": "Finner vann og olje i dypet",
+      "text": "Nøytroner fra californium bremses av hydrogen, som det er mye av i både vann og olje. Slik kan forskere finne lag med vann eller olje i en brønn.",
+      "sources": [
+        "rsc-98",
+        "snl-californium"
+      ]
+    },
+    {
+      "id": "californium-5",
+      "title": "5000 atomer var nok",
+      "text": "I 1950 lagde forskere i Berkeley rundt 5000 atomer av californium. Det var så lite at ingen kunne se det, men nok til å vise at det var et nytt grunnstoff.",
+      "sources": [
+        "rsc-98"
+      ]
+    },
+    {
+      "id": "californium-6",
+      "title": "Kan koste millioner",
+      "text": "Californium kalles ofte verdens dyreste grunnstoff. Et milliondels gram er anslått til 27 dollar. Med den prisen ville ett gram kostet 27 millioner dollar.",
+      "sources": [
+        "pt-makers"
+      ],
+      "note": "27 × 1 000 000."
+    },
+    {
+      "id": "californium-7",
+      "title": "Spøken om newium og yorkium",
+      "text": "Bladet The New Yorker spøkte med navnet californium. Forskerne svarte at de var redde for at en fra New York skulle finne de neste to og kalle dem newium og yorkium.",
+      "sources": [
+        "rsc-98"
+      ]
+    },
+    {
+      "id": "californium-8",
+      "title": "Tre år for å samle nok",
+      "text": "For å lage californium trengtes curium. Forskerne brukte tre år på å samle noen få milligram. Så skjøt de heliumkjerner mot litt av det.",
+      "sources": [
+        "rsc-98"
+      ]
+    },
+    {
+      "id": "californium-9",
+      "title": "Hjelp mot kreft",
+      "text": "Nøytroner fra californium kan brukes i behandling av kreft. Det har vært en siste utvei når mildere former for stråling ikke har virket.",
+      "sources": [
+        "rsc-98",
+        "snl-californium"
+      ]
+    },
+    {
+      "id": "californium-10",
+      "title": "Kanskje i eksploderende stjerner",
+      "text": "Lyset fra supernovaer kan bli halvert på 55 dager. Det passer med halveringstiden til en type californium. Om stoffet virkelig dannes der, vet vi ikke.",
+      "sources": [
+        "snl-californium"
+      ]
+    }
+  ]
+}

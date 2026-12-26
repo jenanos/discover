@@ -1,0 +1,140 @@
+{
+  "id": "94",
+  "number": 94,
+  "status": "draft",
+  "accent": "#ffa066",
+  "background": "#120906",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Aktinoid",
+      "sources": [
+        "snl-plutonium"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Fast stoff",
+      "sources": [
+        "rsc-94"
+      ]
+    },
+    {
+      "label": "Halveringstid",
+      "value": "24 100 år",
+      "sources": [
+        "rsc-94",
+        "snl-plutonium"
+      ]
+    },
+    {
+      "label": "Tetthet",
+      "value": "19,7 g/cm³",
+      "sources": [
+        "rsc-94"
+      ]
+    },
+    {
+      "label": "Smeltepunkt",
+      "value": "640 °C",
+      "sources": [
+        "rsc-94"
+      ]
+    }
+  ],
+  "image": {
+    "file": "094-plutonium.webp",
+    "caption": "Bilde kommer.",
+    "credit": "plutonium"
+  },
+  "facts": [
+    {
+      "id": "plutonium-1",
+      "title": "Pluto ble degradert",
+      "text": "Plutonium er oppkalt etter Pluto, som var regnet som en planet da stoffet fikk navn. I dag kalles Pluto en dvergplanet, men plutonium heter det samme som før.",
+      "sources": [
+        "snl-plutonium",
+        "rsc-93"
+      ]
+    },
+    {
+      "id": "plutonium-2",
+      "title": "Strøm til roveren på Mars",
+      "text": "Roveren Curiosity på Mars får strøm fra plutonium-238. Stoffet blir varmt av sin egen stråling, og varmen gjøres om til strøm. Slike kilder har ingen bevegelige deler som kan slites ut.",
+      "sources": [
+        "rsc-94",
+        "nasa-rtg"
+      ]
+    },
+    {
+      "id": "plutonium-3",
+      "title": "Hemmelig i flere år",
+      "text": "Plutonium ble laget i Berkeley i USA i 1940. Oppdagelsen ble holdt hemmelig til andre verdenskrig var over, fordi stoffet kunne brukes i våpen.",
+      "sources": [
+        "snl-plutonium"
+      ]
+    },
+    {
+      "id": "plutonium-4",
+      "title": "Fra usynlig til kilovis",
+      "text": "I august 1942 hadde forskerne for første gang nok plutonium til å se det: tre milliondels gram. I 1945 hadde USA laget flere kilogram.",
+      "sources": [
+        "rsc-94"
+      ]
+    },
+    {
+      "id": "plutonium-5",
+      "title": "Bomben over Nagasaki",
+      "text": "9. august 1945 slapp USA en plutoniumbombe over Nagasaki i Japan. Det var tre dager etter Hiroshima. Skyen fra eksplosjonen nådde over 18 kilometer opp.",
+      "sources": [
+        "snl-plutonium",
+        "snl-hiroshima"
+      ]
+    },
+    {
+      "id": "plutonium-6",
+      "title": "Seks utgaver av metallet",
+      "text": "Plutonium finnes i seks former, alt etter hvor varmt det er. Ved romtemperatur er det sprøtt. Varmes det til rundt 100 grader, blir det mye lettere å forme.",
+      "sources": [
+        "rsc-94",
+        "snl-plutonium"
+      ]
+    },
+    {
+      "id": "plutonium-7",
+      "title": "Hjalp hjertet å slå",
+      "text": "Noen tidlige pacemakere fikk strøm fra litt plutonium-238 i stedet for et vanlig batteri. Nå er de stort sett erstattet av pacemakere med litiumbatteri.",
+      "sources": [
+        "snl-plutonium",
+        "rsc-94"
+      ]
+    },
+    {
+      "id": "plutonium-8",
+      "title": "Plutonium på vei til Pluto",
+      "text": "Romsonden New Horizons ble sendt til Pluto med strøm fra plutonium. Den hadde altså med seg stoffet som er oppkalt etter stedet den skulle besøke.",
+      "sources": [
+        "rsc-94",
+        "nasa-rps"
+      ]
+    },
+    {
+      "id": "plutonium-9",
+      "title": "Et papirark er nok",
+      "text": "Alfastrålingen fra plutonium kan stoppes av et papirark. Stoffet er likevel farlig hvis det kommer inn i kroppen, særlig hvis man puster inn støv med plutonium.",
+      "sources": [
+        "nasa-rps",
+        "snl-plutonium"
+      ]
+    },
+    {
+      "id": "plutonium-10",
+      "title": "Nesten alt er laget av oss",
+      "text": "I naturen finnes plutonium bare i svært små mengder i uranmalm. Det meste av plutoniumet på jorda kommer fra kjernereaktorer og atomprøver.",
+      "sources": [
+        "snl-plutonium",
+        "rsc-94"
+      ]
+    }
+  ]
+}

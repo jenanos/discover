@@ -1,0 +1,140 @@
+{
+  "id": "96",
+  "number": 96,
+  "status": "draft",
+  "accent": "#dba8ff",
+  "background": "#0b0710",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Aktinoid",
+      "sources": [
+        "snl-curium"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Fast stoff",
+      "sources": [
+        "rsc-96"
+      ]
+    },
+    {
+      "label": "Halveringstid",
+      "value": "15,6 millioner år",
+      "sources": [
+        "rsc-96",
+        "snl-curium"
+      ]
+    },
+    {
+      "label": "Tetthet",
+      "value": "13,5 g/cm³",
+      "sources": [
+        "rsc-96"
+      ]
+    },
+    {
+      "label": "Smeltepunkt",
+      "value": "1345 °C",
+      "sources": [
+        "rsc-96"
+      ]
+    }
+  ],
+  "image": {
+    "file": "096-curium.webp",
+    "caption": "Bilde kommer.",
+    "credit": "curium"
+  },
+  "facts": [
+    {
+      "id": "curium-1",
+      "title": "Gløder av egen kraft",
+      "text": "Curium avgir så sterk stråling at metallbiter kan bli glødende varme helt av seg selv. Ett gram kan gi rundt tre watt varme.",
+      "sources": [
+        "snl-curium"
+      ],
+      "note": "Gjelder curium-244 (2,8 W per gram)."
+    },
+    {
+      "id": "curium-2",
+      "title": "Oppkalt etter et ektepar",
+      "text": "Curium har navn etter Marie og Pierre Curie. De var blant de første som forsket på radioaktivitet, helt på slutten av 1800-tallet.",
+      "sources": [
+        "snl-curium",
+        "rsc-96"
+      ]
+    },
+    {
+      "id": "curium-3",
+      "title": "Undersøkte månesteinene",
+      "text": "Før de første menneskene landet på månen, sendte USA dit ubemannede sonder. Noen av dem brukte stråling fra curium til å finne ut hva bakken bestod av.",
+      "sources": [
+        "rsc-96",
+        "snl-curium"
+      ],
+      "note": "Surveyor 5–7."
+    },
+    {
+      "id": "curium-4",
+      "title": "Med til Mars",
+      "text": "Roverne på Mars har hatt med litt curium. Strålingen fra stoffet treffer steinene, og et instrument kan da måle hvilke grunnstoffer de inneholder.",
+      "sources": [
+        "rsc-96",
+        "ioe-curium"
+      ]
+    },
+    {
+      "id": "curium-5",
+      "title": "En usynlig oppdagelse",
+      "text": "Curium ble oppdaget i 1944. Først tre år senere hadde forskerne så mye at det kunne ses. Da hadde de rundt 30 milliondels gram.",
+      "sources": [
+        "snl-curium"
+      ],
+      "note": "1947: cirka 30 mikrogram."
+    },
+    {
+      "id": "curium-6",
+      "title": "Spor etter atomprøvene",
+      "text": "Det meste av curiumet i naturen kommer fra atombomber som ble prøvesprengt i lufta. Slike sprengninger tok slutt over hele verden innen 1980.",
+      "sources": [
+        "rsc-96"
+      ]
+    },
+    {
+      "id": "curium-7",
+      "title": "96 pluss 20 er 116",
+      "text": "Curium har 96 protoner, og kalsium har 20. Da forskere skjøt kalsium mot curium i 2000, smeltet noen få atomer sammen til grunnstoff 116, livermorium.",
+      "sources": [
+        "snl-livermorium",
+        "rsc-116"
+      ]
+    },
+    {
+      "id": "curium-8",
+      "title": "Fra et minutt til evigheter",
+      "text": "Curium finnes i mange varianter. Den mest kortlivede halveres på cirka ett minutt. Den mest langlivede bruker 15,6 millioner år.",
+      "sources": [
+        "snl-curium"
+      ]
+    },
+    {
+      "id": "curium-9",
+      "title": "Setter seg i skjelettet",
+      "text": "Kommer curium inn i kroppen, samler det seg i skjelettet. Der kan strålingen skade beinmargen, som lager de røde blodcellene. Derfor må stoffet håndteres forsiktig.",
+      "sources": [
+        "snl-curium"
+      ]
+    },
+    {
+      "id": "curium-10",
+      "title": "Noen få gram i året",
+      "text": "Det lages bare noen få gram curium i året, og stoffet har få bruksområder. Det dannes i kjernereaktorer når nøytroner treffer plutonium.",
+      "sources": [
+        "rsc-96",
+        "snl-curium"
+      ]
+    }
+  ]
+}

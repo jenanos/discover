@@ -1,0 +1,95 @@
+{
+  "id": "115",
+  "number": 115,
+  "status": "draft",
+  "accent": "#f5add6",
+  "background": "#0f080c",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Trolig metall",
+      "sources": [
+        "snl-moscovium",
+        "rsc-115"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Trolig fast stoff",
+      "sources": [
+        "rsc-115"
+      ]
+    },
+    {
+      "label": "Halveringstid",
+      "value": "Under ett sekund",
+      "sources": [
+        "snl-moscovium"
+      ]
+    },
+    {
+      "label": "Først laget",
+      "value": "2003",
+      "sources": [
+        "rsc-115"
+      ]
+    }
+  ],
+  "image": {
+    "file": "115-moscovium.webp",
+    "caption": "Bilde kommer.",
+    "credit": "moscovium"
+  },
+  "facts": [
+    {
+      "id": "moscovium-1",
+      "title": "Fire atomer på 27 døgn",
+      "text": "Sommeren 2003 skjøt forskere i Dubna kalsium mot americium i 27 døgn. Da de var ferdige, hadde de funnet fire atomer av grunnstoff 115.",
+      "sources": [
+        "snl-moscovium"
+      ]
+    },
+    {
+      "id": "moscovium-2",
+      "title": "Oppkalt etter Moskva-området",
+      "text": "Moscovium har navn etter Moskva oblast, området rundt den russiske hovedstaden. Der ligger byen Dubna, med laboratoriet der stoffet ble laget.",
+      "sources": [
+        "snl-moscovium",
+        "rsc-115"
+      ]
+    },
+    {
+      "id": "moscovium-3",
+      "title": "Det tyngste som er undersøkt",
+      "text": "I 2024 ble moscovium det tyngste grunnstoffet som noen har undersøkt kjemisk. Forskerne arbeidet i to måneder, døgnet rundt, og fant fire atomer.",
+      "sources": [
+        "mainz-mc"
+      ]
+    },
+    {
+      "id": "moscovium-4",
+      "title": "Naboen under bly er roligere",
+      "text": "Moscovium og nihonium reagerer lettere med andre stoffer enn flerovium, som står mellom dem. Det samme mønsteret finnes hos bly og naboene, men der er det svakere.",
+      "sources": [
+        "mainz-mc"
+      ]
+    },
+    {
+      "id": "moscovium-5",
+      "title": "Tok med stoffet fra USA",
+      "text": "Amerikanske forskere samlet americium over lang tid og tok det med til Russland. Der ble det skutt på med kalsium, og grunnstoff 115 ble laget i fellesskap.",
+      "sources": [
+        "snl-moscovium"
+      ]
+    },
+    {
+      "id": "moscovium-6",
+      "title": "Mister to og blir nihonium",
+      "text": "Et atom av moscovium varer bare i en brøkdel av et sekund. Så sender det ut to protoner og to nøytroner og blir til grunnstoff 113, nihonium.",
+      "sources": [
+        "snl-moscovium",
+        "snl-nihonium"
+      ]
+    }
+  ]
+}

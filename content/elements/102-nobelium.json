@@ -1,0 +1,124 @@
+{
+  "id": "102",
+  "number": 102,
+  "status": "draft",
+  "accent": "#f2d684",
+  "background": "#0e0b06",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Aktinoid",
+      "sources": [
+        "snl-nobelium"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Trolig fast stoff",
+      "sources": [
+        "rsc-102"
+      ]
+    },
+    {
+      "label": "Halveringstid",
+      "value": "58 minutter",
+      "sources": [
+        "snl-nobelium",
+        "rsc-102"
+      ]
+    },
+    {
+      "label": "Oppkalt etter",
+      "value": "Alfred Nobel",
+      "sources": [
+        "snl-nobelium",
+        "rsc-102"
+      ]
+    }
+  ],
+  "image": {
+    "file": "102-nobelium.webp",
+    "caption": "Bilde kommer.",
+    "credit": "nobelium"
+  },
+  "facts": [
+    {
+      "id": "nobelium-1",
+      "title": "Nordmannen i Berkeley",
+      "text": "Norske Torbjørn Sikkeland var med i gruppa som i 1958 meldte at de hadde laget grunnstoff 102 i Berkeley. Tre år senere var han med på å lage nummer 103.",
+      "sources": [
+        "snl-nobelium",
+        "snl-lawrencium"
+      ]
+    },
+    {
+      "id": "nobelium-2",
+      "title": "Mannen bak dynamitten",
+      "text": "Nobelium er oppkalt etter svenske Alfred Nobel. Han fant opp dynamitten og ble rik. Mesteparten av formuen gikk til prisene som har navnet hans.",
+      "sources": [
+        "snl-nobel",
+        "snl-nobelium"
+      ]
+    },
+    {
+      "id": "nobelium-3",
+      "title": "Oppkalt etter en feil",
+      "text": "I 1957 mente forskere i Stockholm at de hadde laget grunnstoff 102, og foreslo navnet nobelium. Ingen klarte å gjenta forsøket, men navnet ble værende.",
+      "sources": [
+        "snl-nobelium",
+        "rsc-102"
+      ]
+    },
+    {
+      "id": "nobelium-4",
+      "title": "Ingen-tror-det-ium",
+      "text": "Da forskerne i Berkeley ikke fikk til det samme som forskerne i Stockholm, lagde de et klengenavn på stoffet: «nobelievium», av «no believe», altså «ingen tror det».",
+      "sources": [
+        "snl-nobelium"
+      ]
+    },
+    {
+      "id": "nobelium-5",
+      "title": "Avgjort etter mange år",
+      "text": "Forskere i både USA og Sovjetunionen mente at de var først med grunnstoff 102. Først i 1990-årene ble det avgjort at æren gikk til gruppa i Dubna ved Moskva.",
+      "sources": [
+        "rsc-102"
+      ]
+    },
+    {
+      "id": "nobelium-6",
+      "title": "Ville heller ha joliotium",
+      "text": "De sovjetiske forskerne ønsket å kalle grunnstoffet joliotium, etter den franske fysikeren Frédéric Joliot-Curie. Forslaget ble avvist, og nobelium beholdt navnet.",
+      "sources": [
+        "sh-wars"
+      ]
+    },
+    {
+      "id": "nobelium-7",
+      "title": "Det tyngste i et kjent molekyl",
+      "text": "I 2025 meldte forskere at de hadde målt molekyler med nobelium direkte. Aldri før hadde noen gjort det med et så tungt grunnstoff.",
+      "sources": [
+        "pw-no"
+      ]
+    },
+    {
+      "id": "nobelium-8",
+      "title": "Gir fra seg to i stedet for tre",
+      "text": "Når aktinoider løses i vann, gir atomene ofte fra seg tre elektroner. Nobelium skiller seg ut og gir helst bare fra seg to.",
+      "sources": [
+        "rsc-102",
+        "snl-nobelium"
+      ]
+    },
+    {
+      "id": "nobelium-9",
+      "title": "Nesten borte på et døgn",
+      "text": "Nobelium halveres på 58 minutter. Etter ett døgn er bare rundt 1 av 30 millioner atomer igjen. Resten har blitt til andre grunnstoffer.",
+      "sources": [
+        "snl-nobelium",
+        "rsc-102"
+      ],
+      "note": "1440 / 58 = 24,8 halveringer. 2^24,8 = 30 millioner."
+    }
+  ]
+}

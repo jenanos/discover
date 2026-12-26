@@ -1,0 +1,155 @@
+{
+  "id": "92",
+  "number": 92,
+  "status": "draft",
+  "accent": "#c8ee62",
+  "background": "#090c05",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Aktinoid",
+      "sources": [
+        "snl-uran"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Fast stoff",
+      "sources": [
+        "rsc-92"
+      ]
+    },
+    {
+      "label": "Atommasse",
+      "value": "238,03 u",
+      "sources": [
+        "ciaaw"
+      ]
+    },
+    {
+      "label": "Tetthet",
+      "value": "19,1 g/cm³",
+      "sources": [
+        "rsc-92"
+      ]
+    },
+    {
+      "label": "Smeltepunkt",
+      "value": "1135 °C",
+      "sources": [
+        "rsc-92"
+      ]
+    }
+  ],
+  "image": {
+    "file": "092-uran.webp",
+    "caption": "Bilde kommer.",
+    "credit": "uran"
+  },
+  "facts": [
+    {
+      "id": "uran-1",
+      "title": "Naturens tyngste atomer",
+      "text": "Uran har de tyngste atomene som finnes i større mengder i naturen. De 26 grunnstoffene etter uran ble først laget av mennesker. Små spor av to av dem er senere funnet i uranmalm.",
+      "sources": [
+        "snl-uran",
+        "snl-transuraner"
+      ],
+      "note": "118 − 92 = 26. De to er neptunium og plutonium."
+    },
+    {
+      "id": "uran-2",
+      "title": "Glass som lyser grønt",
+      "text": "Glass med litt uran i lyser sterkt grønt når det treffes av ultrafiolett lys. Hadeland Glassverk begynte å bruke uranoksid i 1870-årene, særlig i vinglass.",
+      "sources": [
+        "snl-uranglass"
+      ]
+    },
+    {
+      "id": "uran-3",
+      "title": "Uranglass i Nidarosdomen",
+      "text": "Rundt 1970 lagde kunstneren Oddmund Kristiansen vinduer med uranglass. De finnes blant annet i Mariakapellet og Olavskapellet i Nidarosdomen i Trondheim.",
+      "sources": [
+        "snl-uranglass"
+      ]
+    },
+    {
+      "id": "uran-4",
+      "title": "Usynlige stråler på fotoplaten",
+      "text": "I 1896 la Henri Becquerel uran oppå en fotografisk plate som ikke var belyst. Platen ble likevel tåkete. Slik oppdaget han at uran sender ut usynlige stråler.",
+      "sources": [
+        "rsc-92",
+        "snl-uran"
+      ]
+    },
+    {
+      "id": "uran-5",
+      "title": "Oppkalt etter en ny planet",
+      "text": "Martin Heinrich Klaproth oppdaget uran i 1789. Han kalte det opp etter planeten Uranus, som var blitt oppdaget bare åtte år tidligere.",
+      "sources": [
+        "snl-uran",
+        "rsc-92"
+      ],
+      "note": "Uranus ble oppdaget i 1781. 1789 − 1781 = 8."
+    },
+    {
+      "id": "uran-6",
+      "title": "Halvparten er fortsatt her",
+      "text": "Det tar rundt 4,5 milliarder år før halvparten av uran-238 er borte. Det er omtrent like lenge som jorda har eksistert. Derfor er rundt halvparten fortsatt igjen.",
+      "sources": [
+        "snl-uran"
+      ]
+    },
+    {
+      "id": "uran-7",
+      "title": "Reaktoren i Halden",
+      "text": "Fra 1958 til 2018 gikk en forsøksreaktor med uran i Halden. Varmen fikk tungtvannet i reaktoren til å koke, og energien kunne brukes til å lage damp til fabrikken Saugbrugs.",
+      "sources": [
+        "snl-halden"
+      ]
+    },
+    {
+      "id": "uran-8",
+      "title": "Lette etter uran på Evje",
+      "text": "I 1948 begynte arbeidet med å hente ut uran på Evje i Agder. Det skulle brukes i reaktoren på Kjeller. Forekomsten var liten og fattig, og arbeidet stanset etter tre år.",
+      "sources": [
+        "snl-uran"
+      ]
+    },
+    {
+      "id": "uran-9",
+      "title": "Milliarder av tonn i havet",
+      "text": "Et tonn havvann inneholder bare rundt tre tusendels gram uran. Likevel er det til sammen 4,5 milliarder tonn uran i havet. Foreløpig er det for dyrt å hente det ut.",
+      "sources": [
+        "snl-uran"
+      ],
+      "note": "3,3 milligram per tonn."
+    },
+    {
+      "id": "uran-10",
+      "title": "Kasakhstan er størst",
+      "text": "I 2025 kom 39 prosent av uranet fra verdens gruver fra Kasakhstan. Canada var nummer to med 20 prosent, og Namibia nummer tre med 13 prosent.",
+      "sources": [
+        "wna-prod"
+      ]
+    },
+    {
+      "id": "uran-11",
+      "title": "Én type kan holde det gående",
+      "text": "Bare rundt 0,7 prosent av uranet i naturen er uran-235. Det kan holde en kjedereaksjon i gang. I brensel til kjernekraftverk økes andelen gjerne til noen få prosent.",
+      "sources": [
+        "snl-uran",
+        "rsc-92"
+      ]
+    },
+    {
+      "id": "uran-12",
+      "title": "Bomben over Hiroshima",
+      "text": "Atombomben som USA slapp over Hiroshima i Japan 6. august 1945, fikk kraften sin fra uran. 80 prosent av byen ble ødelagt, og svært mange mennesker ble drept.",
+      "sources": [
+        "snl-uran",
+        "snl-hiroshima"
+      ]
+    }
+  ]
+}

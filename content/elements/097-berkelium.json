@@ -1,0 +1,136 @@
+{
+  "id": "97",
+  "number": 97,
+  "status": "draft",
+  "accent": "#8fe3c2",
+  "background": "#060d0a",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Aktinoid",
+      "sources": [
+        "snl-berkelium"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Fast stoff",
+      "sources": [
+        "rsc-97"
+      ]
+    },
+    {
+      "label": "Halveringstid",
+      "value": "1380 år",
+      "sources": [
+        "snl-berkelium"
+      ]
+    },
+    {
+      "label": "Tetthet",
+      "value": "14,8 g/cm³",
+      "sources": [
+        "rsc-97"
+      ]
+    },
+    {
+      "label": "Smeltepunkt",
+      "value": "986 °C",
+      "sources": [
+        "rsc-97"
+      ]
+    }
+  ],
+  "image": {
+    "file": "097-berkelium.webp",
+    "caption": "Bilde kommer.",
+    "credit": "berkelium"
+  },
+  "facts": [
+    {
+      "id": "berkelium-1",
+      "title": "En by i periodesystemet",
+      "text": "Berkelium er oppkalt etter byen Berkeley i California. Ved universitetet der ble mange av de tyngste grunnstoffene laget for første gang.",
+      "sources": [
+        "snl-berkelium",
+        "rsc-97"
+      ]
+    },
+    {
+      "id": "berkelium-2",
+      "title": "Mindre enn ett gram i året",
+      "text": "Det lages mindre enn ett gram berkelium i året i hele verden. Arbeidet skjer i kjernereaktorer, der andre stoffer blir truffet av nøytroner.",
+      "sources": [
+        "rsc-97"
+      ]
+    },
+    {
+      "id": "berkelium-3",
+      "title": "22 milligram ble til seks atomer",
+      "text": "Forskere brukte 22 milligram berkelium for å lage grunnstoff 117. De skjøt kalsium mot det i 150 dager og fant seks atomer av det nye stoffet, som fikk navnet tenness.",
+      "sources": [
+        "doe-117",
+        "snl-tenness"
+      ]
+    },
+    {
+      "id": "berkelium-4",
+      "title": "Ni år før noen så det",
+      "text": "Berkelium ble laget for første gang i 1949. Det tok ni år til før det fantes nok til å se det med det blotte øye. Da var det bare noen få milliondels gram.",
+      "sources": [
+        "rsc-97"
+      ]
+    },
+    {
+      "id": "berkelium-5",
+      "title": "En bitte liten metallbit",
+      "text": "I 1968 ble det laget 1,7 mikrogram rent berkeliummetall. Det trengs nesten 600 like store biter for at de til sammen skal veie ett milligram.",
+      "sources": [
+        "snl-berkelium"
+      ],
+      "note": "1000 / 1,7 = 588."
+    },
+    {
+      "id": "berkelium-6",
+      "title": "Øver på hver bevegelse",
+      "text": "Teknikerne i Oak Ridge i USA øver på hver bevegelse før de renser berkelium. Stoffet er dyrt og svært radioaktivt, og de har bare rundt 20 milligram å arbeide med.",
+      "sources": [
+        "pt-makers"
+      ]
+    },
+    {
+      "id": "berkelium-7",
+      "title": "Det haster",
+      "text": "Berkeliumet som brukes i forskning, halveres på under ett år. Først må det ligge i måneder til strålingen avtar. Så må det renses i flere måneder til.",
+      "sources": [
+        "pt-makers",
+        "rsc-97"
+      ],
+      "note": "Berkelium-249: 320–340 døgn etter kilden."
+    },
+    {
+      "id": "berkelium-8",
+      "title": "Navnebror i Sverige",
+      "text": "Over berkelium i periodesystemet står terbium, som har navn etter den svenske bygda Ytterby. Derfor ble også berkelium oppkalt etter et sted.",
+      "sources": [
+        "rsc-98"
+      ]
+    },
+    {
+      "id": "berkelium-9",
+      "title": "Blir til californium",
+      "text": "Berkelium-249 sender ut elektroner og blir til californium. Ett av nøytronene i kjernen gjøres om til et proton, og grunnstoff 97 blir grunnstoff 98.",
+      "sources": [
+        "snl-berkelium"
+      ]
+    },
+    {
+      "id": "berkelium-10",
+      "title": "Et springbrett til tyngre stoffer",
+      "text": "Berkelium brukes ikke til annet enn forskning. Der er det nyttig, fordi forskere kan skyte lettere atomer mot det og lage enda tyngre grunnstoffer.",
+      "sources": [
+        "snl-berkelium"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "id": "111",
+  "number": 111,
+  "status": "draft",
+  "accent": "#f2d46c",
+  "background": "#0e0b05",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Trolig metall",
+      "sources": [
+        "snl-roentgenium",
+        "rsc-111"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Trolig fast stoff",
+      "sources": [
+        "rsc-111"
+      ]
+    },
+    {
+      "label": "Halveringstid",
+      "value": "Rundt 23 sekunder",
+      "sources": [
+        "rsc-111"
+      ]
+    },
+    {
+      "label": "Først laget",
+      "value": "1994",
+      "sources": [
+        "rsc-111"
+      ]
+    }
+  ],
+  "image": {
+    "file": "111-roentgenium.webp",
+    "caption": "Bilde kommer.",
+    "credit": "roentgenium"
+  },
+  "facts": [
+    {
+      "id": "roentgenium-1",
+      "title": "Hundre år etter røntgenstrålene",
+      "text": "Wilhelm Conrad Röntgen oppdaget røntgenstrålene i 1895. Nesten hundre år senere ble grunnstoff 111 laget i hjemlandet hans, og det fikk navn etter ham.",
+      "sources": [
+        "rsc-111",
+        "snl-roentgenium"
+      ],
+      "note": "1994 − 1895 = 99."
+    },
+    {
+      "id": "roentgenium-2",
+      "title": "Den aller første prisen",
+      "text": "I 1901 ble Nobelprisen i fysikk delt ut for første gang. Den gikk til Wilhelm Conrad Röntgen for oppdagelsen av strålene som kan vise skjelettet vårt.",
+      "sources": [
+        "snl-roentgenium",
+        "gsi-elem"
+      ]
+    },
+    {
+      "id": "roentgenium-3",
+      "title": "Rett under gull",
+      "text": "I periodesystemet står røntgenium under kobber, sølv og gull. Ingen har sett det, men beregninger tyder på at det ville vært sølvfarget og reagert lite med andre stoffer.",
+      "sources": [
+        "rsc-111"
+      ]
+    },
+    {
+      "id": "roentgenium-4",
+      "title": "Akkurat passe fart",
+      "text": "Forskerne skjøt nikkel mot vismut. Var farten for lav, spratt atomene bort. Var den for høy, gikk det nye atomet i stykker. Farten måtte være akkurat passe.",
+      "sources": [
+        "rsc-111"
+      ]
+    },
+    {
+      "id": "roentgenium-5",
+      "title": "Het en gang unununium",
+      "text": "Før det fikk navn, het grunnstoff 111 unununium. Det kommer av det latinske ordet for én, brukt tre ganger: un-un-un. Tegnet var Uuu.",
+      "sources": [
+        "rsc-111"
+      ]
+    },
+    {
+      "id": "roentgenium-6",
+      "title": "Tre år ble til ni",
+      "text": "Røntgenium ble laget i 1994, men det var ikke nok. Forskerne måtte gjenta forsøket, og oppdagelsen ble først godkjent i 2003.",
+      "sources": [
+        "snl-roentgenium"
+      ],
+      "note": "2003 − 1994 = 9."
+    }
+  ]
+}

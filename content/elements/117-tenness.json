@@ -1,0 +1,98 @@
+{
+  "id": "117",
+  "number": 117,
+  "status": "draft",
+  "accent": "#ffc061",
+  "background": "#100b05",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Trolig halogen",
+      "sources": [
+        "snl-tenness",
+        "rsc-117"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Trolig fast stoff",
+      "sources": [
+        "rsc-117"
+      ]
+    },
+    {
+      "label": "Halveringstid",
+      "value": "Rundt 0,1 sekund",
+      "sources": [
+        "snl-tenness"
+      ]
+    },
+    {
+      "label": "Først laget",
+      "value": "2010",
+      "sources": [
+        "rsc-117"
+      ]
+    }
+  ],
+  "image": {
+    "file": "117-tenness.webp",
+    "caption": "Bilde kommer.",
+    "credit": "tenness"
+  },
+  "facts": [
+    {
+      "id": "tenness-1",
+      "title": "Navn etter Tennessee",
+      "text": "Tenness har navn etter delstaten Tennessee i USA. Forskere derfra lagde det sjeldne berkeliumet som trengtes for å lage stoffet.",
+      "sources": [
+        "snl-tenness",
+        "doe-117"
+      ]
+    },
+    {
+      "id": "tenness-2",
+      "title": "Det siste som ble oppdaget",
+      "text": "Tenness ble laget i 2010 og er det nyeste grunnstoffet. Nummer 118 var allerede funnet. 117 kom sist, fordi det var vanskelig å skaffe nok berkelium.",
+      "sources": [
+        "snl-tenness",
+        "doe-117"
+      ]
+    },
+    {
+      "id": "tenness-3",
+      "title": "Siste brikke i puslespillet",
+      "text": "Da grunnstoff 117 ble funnet, var det den siste brikken som manglet i rad sju i periodesystemet. Nå er alle plassene fra 1 til 118 fylt.",
+      "sources": [
+        "doe-117"
+      ]
+    },
+    {
+      "id": "tenness-4",
+      "title": "To år for seks atomer",
+      "text": "Først lå råstoffet 250 dager i en reaktor. Så ble det renset i 90 dager og beskutt med kalsium i 150. Resultatet var seks atomer av tenness.",
+      "sources": [
+        "doe-117",
+        "snl-tenness"
+      ],
+      "note": "Hele forsøket varte i to år."
+    },
+    {
+      "id": "tenness-5",
+      "title": "Kappløp med tiden",
+      "text": "Stoffet som trengtes for å lage tenness, halveres på rundt 320 dager. Det måtte derfor renses, sendes fra USA til Russland og brukes før for mye var borte.",
+      "sources": [
+        "doe-117",
+        "snl-tenness"
+      ]
+    },
+    {
+      "id": "tenness-6",
+      "title": "Kanskje i slekt med klor",
+      "text": "Tenness står i samme gruppe som fluor, klor og jod. De kalles halogener. Ingen vet om tenness ligner på dem, for atomene forsvinner altfor fort.",
+      "sources": [
+        "snl-tenness"
+      ]
+    }
+  ]
+}

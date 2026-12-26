@@ -1,0 +1,97 @@
+{
+  "id": "113",
+  "number": 113,
+  "status": "draft",
+  "accent": "#ff8f9c",
+  "background": "#100709",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Trolig metall",
+      "sources": [
+        "snl-nihonium",
+        "rsc-113"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Trolig fast stoff",
+      "sources": [
+        "rsc-113"
+      ]
+    },
+    {
+      "label": "Oppkalt etter",
+      "value": "Japan (Nihon)",
+      "sources": [
+        "snl-nihonium"
+      ]
+    },
+    {
+      "label": "Først laget",
+      "value": "2004",
+      "sources": [
+        "rsc-113"
+      ]
+    }
+  ],
+  "image": {
+    "file": "113-nihonium.webp",
+    "caption": "Bilde kommer.",
+    "credit": "nihonium"
+  },
+  "facts": [
+    {
+      "id": "nihonium-1",
+      "title": "Soloppgangens land",
+      "text": "Nihonium har navn etter Japan. På japansk kan landet hete Nihon, som betyr «soloppgangens land». Navnet ble godkjent i 2016.",
+      "sources": [
+        "snl-nihonium",
+        "riken-113"
+      ]
+    },
+    {
+      "id": "nihonium-2",
+      "title": "Det første fra Asia",
+      "text": "Nihonium var det første grunnstoffet i periodesystemet som ble oppdaget i Asia. Æren gikk til en gruppe ved forskningssenteret RIKEN i Japan.",
+      "sources": [
+        "riken-113"
+      ]
+    },
+    {
+      "id": "nihonium-3",
+      "title": "Traff tre ganger på ni år",
+      "text": "Forskerne i Japan begynte å lete i 2003. De lagde grunnstoff 113 i juli 2004, i april 2005 og så ikke igjen før i august 2012.",
+      "sources": [
+        "riken-113"
+      ],
+      "note": "2003 til 2012."
+    },
+    {
+      "id": "nihonium-4",
+      "title": "30 pluss 83 er 113",
+      "text": "Sink har 30 protoner, og vismut har 83. Japanske forskere skjøt sink mot vismut i 80 døgn før to atomkjerner smeltet sammen til grunnstoff 113.",
+      "sources": [
+        "snl-nihonium"
+      ]
+    },
+    {
+      "id": "nihonium-5",
+      "title": "Samme oppskrift, null atomer",
+      "text": "Tyske forskere hadde prøvd den samme oppskriften i 1990-årene. De holdt på i til sammen 46 døgn uten å få et eneste atom av grunnstoff 113.",
+      "sources": [
+        "snl-nihonium"
+      ],
+      "note": "25 + 21 = 46."
+    },
+    {
+      "id": "nihonium-6",
+      "title": "14 atomer ga svar",
+      "text": "I 2024 fortalte forskere at de hadde undersøkt 14 atomer nihonium. Atomene festet seg på en flate av kvarts. Det betyr at stoffet reagerer lettere enn naboen flerovium.",
+      "sources": [
+        "mainz-mc"
+      ],
+      "note": "Publisert i 2024."
+    }
+  ]
+}

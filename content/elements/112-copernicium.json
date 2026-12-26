@@ -1,0 +1,98 @@
+{
+  "id": "112",
+  "number": 112,
+  "status": "draft",
+  "accent": "#86d3da",
+  "background": "#060c0d",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Trolig metall",
+      "sources": [
+        "snl-copernicium",
+        "rsc-112"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Trolig flytende",
+      "sources": [
+        "rsc-112"
+      ]
+    },
+    {
+      "label": "Halveringstid",
+      "value": "Rundt 30 sekunder",
+      "sources": [
+        "rsc-112",
+        "snl-copernicium"
+      ]
+    },
+    {
+      "label": "Først laget",
+      "value": "1996",
+      "sources": [
+        "rsc-112"
+      ]
+    }
+  ],
+  "image": {
+    "file": "112-copernicium.webp",
+    "caption": "Bilde kommer.",
+    "credit": "copernicium"
+  },
+  "facts": [
+    {
+      "id": "copernicium-1",
+      "title": "Flyttet sola til midten",
+      "text": "Copernicium er oppkalt etter Nikolaus Kopernikus. På 1500-tallet beskrev han hvordan jorda og de andre planetene går i bane rundt sola.",
+      "sources": [
+        "snl-copernicium",
+        "rsc-112",
+        "gsi-elem"
+      ]
+    },
+    {
+      "id": "copernicium-2",
+      "title": "Ett atom på tre uker",
+      "text": "I 1996 skjøt forskere sink mot bly i tre uker, døgnet rundt. De fant ett eneste atom av grunnstoff 112. Det var borte på et øyeblikk.",
+      "sources": [
+        "snl-copernicium"
+      ]
+    },
+    {
+      "id": "copernicium-3",
+      "title": "Kanskje et flytende metall",
+      "text": "Copernicium står under kvikksølv i periodesystemet. Forsøk med noen få atomer viser at de to ligner. Forskerne tror at også copernicium er flytende ved romtemperatur.",
+      "sources": [
+        "rsc-112",
+        "snl-copernicium"
+      ]
+    },
+    {
+      "id": "copernicium-4",
+      "title": "Valgte navn på e-post",
+      "text": "Det var 21 forskere fra fire land som skulle bli enige om et navn på grunnstoff 112. De diskuterte det på e-post og valgte copernicium.",
+      "sources": [
+        "rsc-112"
+      ]
+    },
+    {
+      "id": "copernicium-5",
+      "title": "Forkortelsen var opptatt",
+      "text": "Forskerne ville at copernicium skulle forkortes Cp. Det fikk de ikke, for bokstavene hadde tidligere vært brukt om lutetium. Derfor ble det Cn.",
+      "sources": [
+        "snl-copernicium"
+      ]
+    },
+    {
+      "id": "copernicium-6",
+      "title": "Til månen på 13 sekunder",
+      "text": "Sinkatomene ble skutt mot bly med en fart på 30 000 kilometer i sekundet. I den farten kunne de ha nådd månen på rundt 13 sekunder.",
+      "sources": [
+        "rsc-112"
+      ],
+      "note": "384 400 km / 30 000 = 12,8."
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "id": "108",
+  "number": 108,
+  "status": "draft",
+  "accent": "#ff9488",
+  "background": "#100707",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Overgangsmetall",
+      "sources": [
+        "snl-innskuddsmetallene",
+        "snl-hassium"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Trolig fast stoff",
+      "sources": [
+        "rsc-108"
+      ]
+    },
+    {
+      "label": "Halveringstid",
+      "value": "Rundt 10 sekunder",
+      "sources": [
+        "snl-hassium",
+        "rsc-108"
+      ]
+    },
+    {
+      "label": "Først laget",
+      "value": "1984",
+      "sources": [
+        "rsc-108"
+      ]
+    }
+  ],
+  "image": {
+    "file": "108-hassium.webp",
+    "caption": "Bilde kommer.",
+    "credit": "hassium"
+  },
+  "facts": [
+    {
+      "id": "hassium-1",
+      "title": "Oppkalt etter en delstat",
+      "text": "Hassium har navn etter Hessen i Tyskland. På latin heter delstaten Hassia. Der ligger laboratoriet der stoffet ble laget for første gang.",
+      "sources": [
+        "snl-hassium",
+        "rsc-108"
+      ]
+    },
+    {
+      "id": "hassium-2",
+      "title": "Tre atomer på ti døgn",
+      "text": "I 1984 skjøt forskere jern mot bly i ti døgn. Resultatet var tre atomer av hassium. Halvparten av slike atomer er borte etter to tusendels sekund.",
+      "sources": [
+        "snl-hassium"
+      ]
+    },
+    {
+      "id": "hassium-3",
+      "title": "Sju atomer, sju molekyler",
+      "text": "Forskere lagde sju atomer hassium og blandet dem med oksygen. Alle sju ble straks til hassiumtetroksid. Det samme gjør osmium, som står rett over.",
+      "sources": [
+        "rsc-108"
+      ]
+    },
+    {
+      "id": "hassium-4",
+      "title": "Naboene kom først",
+      "text": "Grunnstoff 107 kom i 1981 og 109 i 1982. Hassium, som er nummer 108, kom først i 1984. Forskerne hadde ventet at det ville være særlig ustabilt.",
+      "sources": [
+        "snl-hassium",
+        "rsc-107",
+        "rsc-109"
+      ]
+    },
+    {
+      "id": "hassium-5",
+      "title": "82 pluss 26 er 108",
+      "text": "Bly har 82 protoner, og jern har 26. Smelter de sammen, blir det 108. Problemet er at to atomkjerner frastøter hverandre kraftig når de kommer nær.",
+      "sources": [
+        "snl-hassium",
+        "rsc-108"
+      ]
+    },
+    {
+      "id": "hassium-6",
+      "title": "En kjerne som en pølse",
+      "text": "Én type hassium lever lenger enn ventet. Forskere tror at atomkjernen er formet som en pølse, og at det hjelper den å holde sammen.",
+      "sources": [
+        "snl-hassium"
+      ]
+    },
+    {
+      "id": "hassium-7",
+      "title": "Nesten hahnium",
+      "text": "I 1994 ble det bestemt at grunnstoff 108 skulle hete hahnium. Det kom en storm av protester. Tre år senere ble hassium godkjent likevel.",
+      "sources": [
+        "snl-hassium",
+        "rsc-108"
+      ],
+      "note": "1997 − 1994 = 3."
+    }
+  ]
+}

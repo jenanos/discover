@@ -1,0 +1,99 @@
+{
+  "id": "105",
+  "number": 105,
+  "status": "draft",
+  "accent": "#8edbea",
+  "background": "#060c0e",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Overgangsmetall",
+      "sources": [
+        "snl-innskuddsmetallene",
+        "snl-dubnium"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Trolig fast stoff",
+      "sources": [
+        "rsc-105"
+      ]
+    },
+    {
+      "label": "Halveringstid",
+      "value": "Rundt ett døgn",
+      "sources": [
+        "rsc-105",
+        "snl-dubnium"
+      ]
+    },
+    {
+      "label": "Først laget",
+      "value": "1968–1970",
+      "sources": [
+        "rsc-105"
+      ]
+    }
+  ],
+  "image": {
+    "file": "105-dubnium.webp",
+    "caption": "Bilde kommer.",
+    "credit": "dubnium"
+  },
+  "facts": [
+    {
+      "id": "dubnium-1",
+      "title": "Forskerbyen Dubna",
+      "text": "Dubnium har navn etter byen Dubna i Russland. Der ligger et stort forskningssenter som har vært med på å lage mange av de tyngste grunnstoffene.",
+      "sources": [
+        "snl-dubnium",
+        "rsc-105"
+      ]
+    },
+    {
+      "id": "dubnium-2",
+      "title": "Fem navn på ett stoff",
+      "text": "Grunnstoff 105 har hatt fem navn: hahnium, nielsbohrium, unnilpentium, joliotium og til slutt dubnium. Krangelen om navnet varte i nesten 30 år.",
+      "sources": [
+        "rsc-105",
+        "snl-dubnium"
+      ]
+    },
+    {
+      "id": "dubnium-3",
+      "title": "Kald krig om grunnstoffer",
+      "text": "Under den kalde krigen konkurrerte USA og Sovjetunionen også om å lage nye grunnstoffer. Begge sa at de var først med 104 og 105. Til slutt fikk begge æren.",
+      "sources": [
+        "rsc-105"
+      ]
+    },
+    {
+      "id": "dubnium-4",
+      "title": "Hahn mistet plassen",
+      "text": "Amerikanerne ville kalle stoffet hahnium, etter Otto Hahn. Slik ble det ikke. I stedet fikk hans tidligere kollega Lise Meitner et grunnstoff: meitnerium.",
+      "sources": [
+        "rsc-105",
+        "snl-dubnium"
+      ]
+    },
+    {
+      "id": "dubnium-5",
+      "title": "Lever lenge til å være så tungt",
+      "text": "En type dubnium halveres først etter rundt ett døgn. De aller fleste atomer som er så tunge, er borte etter sekunder eller mindre.",
+      "sources": [
+        "snl-dubnium",
+        "rsc-105"
+      ]
+    },
+    {
+      "id": "dubnium-6",
+      "title": "Kommer fra tyngre atomer",
+      "text": "Grunnstoff 115, moscovium, brytes ned i fem steg. Hver gang mister atomet to protoner. Da ender det som grunnstoff 105, altså dubnium.",
+      "sources": [
+        "snl-dubnium"
+      ],
+      "note": "115 − 5 × 2 = 105."
+    }
+  ]
+}

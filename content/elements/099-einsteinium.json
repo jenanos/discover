@@ -1,0 +1,146 @@
+{
+  "id": "99",
+  "number": 99,
+  "status": "draft",
+  "accent": "#7cc8ff",
+  "background": "#050a10",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Aktinoid",
+      "sources": [
+        "snl-einsteinium"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Fast stoff",
+      "sources": [
+        "rsc-99"
+      ]
+    },
+    {
+      "label": "Halveringstid",
+      "value": "472 døgn",
+      "sources": [
+        "snl-einsteinium"
+      ]
+    },
+    {
+      "label": "Smeltepunkt",
+      "value": "860 °C",
+      "sources": [
+        "rsc-99"
+      ]
+    },
+    {
+      "label": "Oppdaget",
+      "value": "1952",
+      "sources": [
+        "rsc-99"
+      ]
+    }
+  ],
+  "image": {
+    "file": "099-einsteinium.webp",
+    "caption": "Bilde kommer.",
+    "credit": "einsteinium"
+  },
+  "facts": [
+    {
+      "id": "einsteinium-1",
+      "title": "Funnet etter en bombe",
+      "text": "I november 1952 sprengte USA den første hydrogenbomben på en øy i Stillehavet. I restene fant forskere et helt nytt grunnstoff: einsteinium.",
+      "sources": [
+        "snl-einsteinium",
+        "rsc-99"
+      ]
+    },
+    {
+      "id": "einsteinium-2",
+      "title": "200 atomer i asken",
+      "text": "Etter bombeprøven ble det sendt tonnevis av materiale til Berkeley i California. Blant aske og rester av koraller fant forskerne rundt 200 atomer av einsteinium.",
+      "sources": [
+        "rsc-99"
+      ]
+    },
+    {
+      "id": "einsteinium-3",
+      "title": "Lyser blått",
+      "text": "Einsteinium er så radioaktivt at det lyser blått. En prøve på 0,3 milligram er nok til at lyset kan fotograferes.",
+      "sources": [
+        "snl-einsteinium",
+        "ioe-einsteinium"
+      ]
+    },
+    {
+      "id": "einsteinium-4",
+      "title": "Hemmelig i tre år",
+      "text": "Einsteinium ble oppdaget i 1952, men verden fikk ikke vite det før i 1955. USA ville ikke avsløre noe om hydrogenbomben under den kalde krigen.",
+      "sources": [
+        "snl-einsteinium",
+        "rsc-99"
+      ]
+    },
+    {
+      "id": "einsteinium-5",
+      "title": "Einstein fikk ikke se navnet",
+      "text": "Albert Einstein døde i april 1955. I august samme år foreslo forskerne i et tidsskrift at grunnstoff 99 skulle hete einsteinium.",
+      "sources": [
+        "rsc-99",
+        "rsc-101"
+      ]
+    },
+    {
+      "id": "einsteinium-6",
+      "title": "Nesten ikke noe å måle på",
+      "text": "I 2021 kunne forskere for første gang fortelle hvor langt det er fra et einsteiniumatom til naboatomene i et molekyl. De hadde mindre enn 250 milliarddels gram.",
+      "sources": [
+        "bk-es"
+      ]
+    },
+    {
+      "id": "einsteinium-7",
+      "title": "Pandemien spiste prøven",
+      "text": "Da pandemien stengte laboratoriet i Berkeley, måtte forsøk med einsteinium vente. Stoffet halveres på 276 dager. Da forskerne kom tilbake, var det meste borte.",
+      "sources": [
+        "bk-es"
+      ]
+    },
+    {
+      "id": "einsteinium-8",
+      "title": "Fra ett kilo til tre milligram",
+      "text": "I Oak Ridge i USA ble ett kilogram plutonium bestrålt med nøytroner i fire år. Ut av det kom rundt tre milligram einsteinium.",
+      "sources": [
+        "snl-einsteinium"
+      ]
+    },
+    {
+      "id": "einsteinium-9",
+      "title": "Først synlig i 1961",
+      "text": "Det tok ni år før noen kunne se einsteinium. I 1961 var det samlet ti milliondels gram, akkurat nok til at det kunne ses og veies.",
+      "sources": [
+        "rsc-99"
+      ],
+      "note": "1961 − 1952 = 9."
+    },
+    {
+      "id": "einsteinium-10",
+      "title": "Fra 92 til 99 på et blunk",
+      "text": "I eksplosjonen ble uranatomer truffet av svært mange nøytroner. Noen av nøytronene ble til protoner. Slik ble uran, med 92 protoner, til einsteinium med 99.",
+      "sources": [
+        "rsc-99",
+        "snl-einsteinium"
+      ]
+    },
+    {
+      "id": "einsteinium-11",
+      "title": "Skyteskive for neste stoff",
+      "text": "Einsteinium brukes bare til forskning. I 1955 skjøt forskere heliumkjerner mot litt av det og fikk 17 atomer av et nytt grunnstoff: mendelevium.",
+      "sources": [
+        "snl-einsteinium",
+        "rsc-101"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "id": "118",
+  "number": 118,
+  "status": "draft",
+  "accent": "#a5bfff",
+  "background": "#070910",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Edelgass",
+      "sources": [
+        "snl-oganesson",
+        "rsc-118"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Trolig fast stoff",
+      "sources": [
+        "rsc-118"
+      ]
+    },
+    {
+      "label": "Halveringstid",
+      "value": "Ett millisekund",
+      "sources": [
+        "snl-supertunge"
+      ]
+    },
+    {
+      "label": "Først laget",
+      "value": "2002",
+      "sources": [
+        "rsc-118"
+      ]
+    }
+  ],
+  "image": {
+    "file": "118-oganesson.webp",
+    "caption": "Bilde kommer.",
+    "credit": "oganesson"
+  },
+  "facts": [
+    {
+      "id": "oganesson-1",
+      "title": "Tyngst av alle",
+      "text": "Oganesson er det tyngste grunnstoffet som noen gang er laget. Kjernen har 118 protoner. Til sammenligning har jern 26 og gull 79.",
+      "sources": [
+        "snl-oganesson",
+        "rsc-118"
+      ]
+    },
+    {
+      "id": "oganesson-2",
+      "title": "Tre atomer på 45 døgn",
+      "text": "I 2005 skjøt forskere i Dubna kalsium mot californium i 1080 timer. Det tilsvarer 45 døgn. De fant tre atomer av oganesson.",
+      "sources": [
+        "snl-oganesson"
+      ],
+      "note": "1080 / 24 = 45."
+    },
+    {
+      "id": "oganesson-3",
+      "title": "Et millisekund, så er det over",
+      "text": "Et atom av oganesson lever i rundt et tusendels sekund. Så brytes det ned til lettere stoffer. Ingen har rukket å undersøke hvordan det oppfører seg.",
+      "sources": [
+        "snl-supertunge",
+        "snl-oganesson"
+      ]
+    },
+    {
+      "id": "oganesson-4",
+      "title": "En edelgass utenom det vanlige",
+      "text": "Oganesson står blant edelgassene, men er kanskje ikke lik dem. Beregninger tyder på at det i fast form kan lede litt strøm. De andre edelgassene gjør ikke det.",
+      "sources": [
+        "cw-og",
+        "snl-oganesson"
+      ]
+    },
+    {
+      "id": "oganesson-5",
+      "title": "Oppkalt etter en levende forsker",
+      "text": "Oganesson har navn etter den russiske fysikeren Jurij Oganessian. Han ble født i 1933 og levde da navnet ble vedtatt i 2016. Bare Glenn Seaborg har opplevd det samme.",
+      "sources": [
+        "snl-oganesson",
+        "snl-seaborgium"
+      ]
+    },
+    {
+      "id": "oganesson-6",
+      "title": "98 pluss 20 er 118",
+      "text": "Californium har 98 protoner, og kalsium har 20. Oganesson dannes når to slike atomkjerner treffer hverandre i stor fart og smelter sammen.",
+      "sources": [
+        "snl-oganesson"
+      ]
+    },
+    {
+      "id": "oganesson-7",
+      "title": "Slutten på tabellen, foreløpig",
+      "text": "Oganesson er det siste grunnstoffet i periodesystemet slik vi kjenner det. Forskere prøver å lage enda tyngre stoffer. Da må det en ny rad til.",
+      "sources": [
+        "snl-oganesson",
+        "doe-116"
+      ]
+    },
+    {
+      "id": "oganesson-8",
+      "title": "Het ununoctium",
+      "text": "Før 2016 het grunnstoff 118 ununoctium. Navnet betydde rett og slett én-én-åtte. Tyngre stoffer får slike navn fram til de er godkjent.",
+      "sources": [
+        "snl-oganesson"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "id": "114",
+  "number": 114,
+  "status": "draft",
+  "accent": "#bfe676",
+  "background": "#090d05",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Metall",
+      "sources": [
+        "snl-flerovium",
+        "rsc-114"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Usikkert",
+      "sources": [
+        "rsc-114"
+      ]
+    },
+    {
+      "label": "Halveringstid",
+      "value": "Rundt 2 sekunder",
+      "sources": [
+        "rsc-114"
+      ]
+    }
+  ],
+  "image": {
+    "file": "114-flerovium.webp",
+    "caption": "Bilde kommer.",
+    "credit": "flerovium"
+  },
+  "facts": [
+    {
+      "id": "flerovium-1",
+      "title": "Øya i havet av ustabile atomer",
+      "text": "Forskere tror at noen svært tunge atomer kan leve mye lenger enn de andre. De kaller det stabilitetsøya. Flerovium med 184 nøytroner skulle ligge midt på øya.",
+      "sources": [
+        "snl-flerovium",
+        "rsc-114"
+      ]
+    },
+    {
+      "id": "flerovium-2",
+      "title": "Fem milliarder milliarder skudd",
+      "text": "For å lage ett eneste atom av flerovium skjøt forskere fem milliarder milliarder kalsiumatomer mot plutonium. Forsøket varte i 40 dager.",
+      "sources": [
+        "rsc-114"
+      ],
+      "note": "5 · 10¹⁸."
+    },
+    {
+      "id": "flerovium-3",
+      "title": "Metallet som helst vil være gass",
+      "text": "I 2022 viste forsøk i Darmstadt at flerovium er det mest flyktige metallet i periodesystemet. Det betyr at det lettere enn alle andre metaller blir til gass.",
+      "sources": [
+        "mainz-fl"
+      ]
+    },
+    {
+      "id": "flerovium-4",
+      "title": "Ulikt bly",
+      "text": "Flerovium står rett under bly i periodesystemet, men oppfører seg annerledes. Det reagerer mindre med andre stoffer. Det kommer av at elektronene går så fort.",
+      "sources": [
+        "mainz-fl",
+        "mainz-mc"
+      ]
+    },
+    {
+      "id": "flerovium-5",
+      "title": "Et laboratorium og en mann",
+      "text": "Flerovium har navn etter Flerov-laboratoriet i Dubna i Russland. Det er oppkalt etter fysikeren Georgij Fljorov, som var med på å oppdage at uran kan dele seg av seg selv.",
+      "sources": [
+        "snl-flerovium",
+        "rsc-114"
+      ]
+    },
+    {
+      "id": "flerovium-6",
+      "title": "94 pluss 20 er 114",
+      "text": "Plutonium har 94 protoner, og kalsium har 20. Når to slike atomkjerner smelter sammen, får den nye kjernen 114 protoner. Da er det blitt flerovium.",
+      "sources": [
+        "snl-flerovium",
+        "rsc-114"
+      ]
+    }
+  ]
+}
