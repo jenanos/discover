@@ -1,20 +1,33 @@
 import * as generated from 'virtual:content';
+import type { Group } from '../core/selection';
 import { cosmosMapSvg } from '../cosmos/map';
 import { periodicTableSvg } from '../elements/periodicTable';
-import type { CollectionKey, Manifest, TableElement } from './types';
-
-export interface Collection {
-  key: CollectionKey;
-  /** Publiserte oppslag i den rekkefølgen de vises. */
-  manifest: Manifest;
-  /** Tegner samlingens kart som SVG, med ett sted markert. */
-  drawMap(place: string): string;
-}
+import type { CollectionKey, Identity, Manifest, ManifestItem, TableElement } from './types';
 
 const manifests = generated.manifests as Record<CollectionKey, Manifest>;
 const table = generated.table as TableElement[];
 
-export function collectionFor(key: string | null): Collection {
-  if (key === 'cosmos') return { key, manifest: manifests.cosmos, drawMap: cosmosMapSvg };
-  return { key: 'elements', manifest: manifests.elements, drawMap: (place) => periodicTableSvg(table, Number(place)) };
+export interface Page {
+  /** Samlingene siden viser, i den rekkefølgen de bytter på. */
+  groups: Group[];
+  /** Alle publiserte oppslag på siden. */
+  items: ManifestItem[];
+  version: string;
+}
+
+/** Forsiden viser alle samlingene. De andre sidene viser sin egen. */
+export function contentFor(page: string | null): Page {
+  const all: CollectionKey[] = ['elements', 'cosmos'];
+  const own = all.filter((key) => key === page);
+  const keys = own.length ? own : all;
+  return {
+    groups: keys.map((key) => ({ key, ids: manifests[key].items.map((item) => item.id) })),
+    items: keys.reduce<ManifestItem[]>((list, key) => list.concat(manifests[key].items), []),
+    version: keys.map((key) => manifests[key].version).join('-'),
+  };
+}
+
+/** Tegner kartet til samlingen oppslaget hører til, med stedet markert. */
+export function drawMap(entry: Identity): string {
+  return entry.collection === 'cosmos' ? cosmosMapSvg(entry.place) : periodicTableSvg(table, Number(entry.place));
 }

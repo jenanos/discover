@@ -16,7 +16,7 @@ export interface View {
   showFallback(identity: Identity): void;
 }
 
-export function createView(drawMap: (place: string) => string, animate: () => boolean): View {
+export function createView(drawMap: (entry: Identity) => string, animate: () => boolean): View {
   const root = document.documentElement;
   const scenes = byId('scenes');
   const panel = byId('panel');
@@ -44,10 +44,12 @@ export function createView(drawMap: (place: string) => string, animate: () => bo
   }
 
   function setIdentity(e: Identity): void {
+    // Plasseringen av kart og bildetekst følger samlingen, og på forsiden skifter den underveis.
+    root.setAttribute('data-collection', e.collection);
     byId('name').textContent = e.name;
     byId('symbol').textContent = e.symbol;
     byId('label').textContent = e.label;
-    byId('map').innerHTML = drawMap(e.place);
+    byId('map').innerHTML = drawMap(e);
   }
 
   function setScene(image: HTMLImageElement | null): void {

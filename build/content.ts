@@ -135,7 +135,8 @@ export function validate(c: RawContent): string[] {
       if (/ {2}|^\s|\s$/.test(t)) fail(`overflødig mellomrom: «${t}»`);
     }
   }
-  unique(all.map((e) => `${e.key} ${e.entry.id}`), 'oppslag, id');
+  // Forsiden finner oppslag fra alle samlingene med ?id=, så id må være unik på tvers.
+  unique(all.map((e) => e.entry.id), 'oppslag, id');
   unique(all.map((e) => `${e.key} ${e.entry.number ?? e.entry.order}`), 'oppslag, plass i rekkefølgen');
   unique(all.flatMap((e) => e.entry.facts.map((f) => f.id)), 'faktatekst, id');
   unique(all.flatMap((e) => e.entry.facts.map((f) => f.title)), 'faktatekst, tittel');
@@ -167,8 +168,8 @@ export function buildContent(dir: string): BuiltContent {
       .map(({ file, entry: e }) => {
         const element = content.table.find((t) => t.number === e.number);
         const identity = element
-          ? { id: e.id, name: element.name.charAt(0).toUpperCase() + element.name.slice(1), symbol: element.symbol, label: `Atomnummer ${element.number}`, place: e.id }
-          : { id: e.id, name: e.name!, symbol: '', label: e.label!, place: e.place! };
+          ? { id: e.id, collection: key, name: element.name.charAt(0).toUpperCase() + element.name.slice(1), symbol: element.symbol, label: `Atomnummer ${element.number}`, place: e.id }
+          : { id: e.id, collection: key, name: e.name!, symbol: '', label: e.label!, place: e.place! };
         const slim: Entry = {
           ...identity, accent: e.accent, background: e.background,
           properties: e.properties.map(({ label, value }) => ({ label, value })),

@@ -1,5 +1,9 @@
 # Rapport
 
+## Felles forside, 26. desember 2026
+
+`/discover/` veksler nå mellom Elements og Cosmos hver time. Testet i nettleser på PC med simulert klokke: 79 enhetstester og 63 nettlesertester bestått. Ikke testet på Chromecast.
+
 ## Cosmos og timeskift, 26. desember 2026
 
 Testet i nettleser på PC. **Ingenting er testet på Chromecast ennå.**

@@ -5,6 +5,7 @@ import { slotAt } from '../../src/core/schedule.ts';
 import { parseSettings } from '../../src/core/settings.ts';
 
 const ids = ['1', '2', '6', '8', '13', '14', '26', '29', '47', '79'];
+const groups = [{ key: 'elements', ids }];
 const at = (iso: string): number => Date.parse(iso);
 const flush = async (): Promise<void> => { for (let i = 0; i < 6; i++) await Promise.resolve(); };
 
@@ -16,7 +17,7 @@ function rig(start: string, query = '', facts = 8) {
   const log: string[] = [];
   const state = { fail: false, loads: 0, maxTimers: 0, ticks: 0 };
   const player = createPlayer<{ id: string }>({
-    ids, settings: parseSettings(query, ids), startDay: parseDay('2027-01-01'), seed: 'elements',
+    groups, settings: parseSettings(query, ids), startDay: parseDay('2027-01-01'),
     now: () => now,
     setTimer: (run, ms) => { timers.set(nextHandle, { due: now + ms, run }); state.maxTimers = Math.max(state.maxTimers, timers.size); return nextHandle++; },
     clearTimer: (h) => { timers.delete(h); },
@@ -50,7 +51,7 @@ function rig(start: string, query = '', facts = 8) {
 
 describe('tidsplan', () => {
   const plan = (now: string, opened: string, query = '') =>
-    slotAt(at(now), at(opened), { ids, settings: parseSettings(query, ids), startDay: parseDay('2027-01-01'), seed: 'elements' });
+    slotAt(at(now), at(opened), { groups, settings: parseSettings(query, ids), startDay: parseDay('2027-01-01') });
 
   it('viser hydrogen på startdatoen og gull dagen før', () => {
     expect(plan('2027-01-01T07:00:00+01:00', '2027-01-01T07:00:00+01:00')).toEqual({ id: '1', until: at('2027-01-01T08:00:00+01:00') });
@@ -68,7 +69,7 @@ describe('tidsplan', () => {
   it.each([['2027-03-28', '2027-03-29'], ['2027-10-31', '2027-11-01']])('ett oppslag per dag varer til midnatt også når klokka stilles (%s)', (day, next) => {
     const midnight = Date.parse(`${day}T00:00:00Z`) - (day < '2027-05' ? 1 : 2) * 3_600_000;
     const end = Date.parse(`${next}T00:00:00Z`) - (day < '2027-05' ? 2 : 1) * 3_600_000;
-    const daily = { ids, settings: parseSettings('?interval=86400', ids), startDay: parseDay('2027-01-01'), seed: 'elements' };
+    const daily = { groups, settings: parseSettings('?interval=86400', ids), startDay: parseDay('2027-01-01') };
     const first = slotAt(midnight, midnight, daily);
     expect(first.until).toBe(end);
     expect(slotAt(end - 1, midnight, daily)).toEqual(first);

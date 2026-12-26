@@ -38,6 +38,7 @@ describe('innhold', () => {
     expect(broken((c) => { mercury(c).place = 'vulkan'; })).toContain('stedene på kartet');
     expect(broken((c) => { mercury(c).order = 7; })).toContain('filnavnet');
     expect(broken((c) => { delete mercury(c).label; })).toContain('mangler name eller label');
+    expect(broken((c) => { mercury(c).id = '79'; })).toContain('oppslag, id: «79»');
     expect(broken((c) => { c.entries.cosmos = []; })).toContain('cosmos: ingen publiserte');
   });
 

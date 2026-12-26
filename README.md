@@ -15,34 +15,38 @@ Den har to samlinger, med ti oppslag i hver og åtte faktatekster per oppslag:
 
 ## Lenker til Homey
 
-La Homey åpne én av disse på Chromecasten. Ingenting annet må settes opp.
+La Homey åpne én av disse på Chromecasten. Alt går av seg selv, så ingen side har noe å klikke på. Hver del har sin egen lenke.
 
-| Lenke | Hva den gjør |
+| Lenke | Hva den viser |
 | --- | --- |
-| `https://jenanos.github.io/discover/elements/` | Dagens grunnstoff først, så et nytt hver time. Ny faktatekst hvert 30. sekund |
-| `https://jenanos.github.io/discover/cosmos/` | Dagens sted i verdensrommet først, så et nytt hver time |
-| `…/cosmos/?id=saturn` | Hold Saturn på skjermen |
-| `…/elements/?order=shuffle` | Blandet rekkefølge, alle én gang per runde |
-| `…/elements/?order=random` | Tilfeldig valg hver gang |
-| `…/elements/?interval=300` | Nytt grunnstoff hvert femte minutt |
-| `…/elements/?interval=86400` | Samme grunnstoff hele dagen |
-| `…/elements/?id=79` | Hold gull på skjermen |
-| `…/elements/?id=29&facts=20&motion=off` | Kobber, ny tekst hvert 20. sekund, ingen bevegelse |
+| `https://jenanos.github.io/discover/` | **Forsiden.** Veksler mellom Elements og Cosmos hver time |
+| `https://jenanos.github.io/discover/elements/` | Bare grunnstoffer, et nytt hver time |
+| `https://jenanos.github.io/discover/cosmos/` | Bare verdensrommet, et nytt sted hver time |
+| `https://jenanos.github.io/discover/?id=saturn` | Ett bestemt oppslag, her Saturn. `?id=79` gir gull |
 
-`/discover/` viser det samme som `/discover/elements/`, men skal senere bli en felles morgenvisning. Bruk `/elements/` hvis du alltid vil ha grunnstoffer. Alle parameterne under virker i begge samlingene.
+Legg til valg etter `?`, og skill dem med `&`. De virker på alle sidene:
+
+| Eksempel | Hva det gjør |
+| --- | --- |
+| `…/?interval=1800` | Bytter hver halvtime |
+| `…/elements/?interval=86400` | Samme grunnstoff hele dagen |
+| `…/cosmos/?order=shuffle` | Blandet rekkefølge, alle én gang per runde |
+| `…/elements/?order=random` | Tilfeldig valg hver gang |
+| `…/?id=29&facts=20&motion=off` | Kobber, ny tekst hvert 20. sekund, ingen bevegelse |
 
 ### Parametere
 
 | Navn | Verdier | Standard | Grenser |
 | --- | --- | --- | --- |
 | `order` | `sequential`, `shuffle`, `random` | `sequential` | |
-| `id` | atomnummeret i Elements. I Cosmos: `merkur`, `venus`, `jorda`, `manen`, `mars`, `jupiter`, `saturn`, `uranus`, `neptun` eller `andromeda` | dagens | |
+| `id` | atomnummeret for grunnstoffer. For Cosmos: `merkur`, `venus`, `jorda`, `manen`, `mars`, `jupiter`, `saturn`, `uranus`, `neptun` eller `andromeda` | dagens | |
 | `facts` | sekunder per faktatekst | 30 | 10–3600 |
 | `interval` | sekunder per oppslag | 3600 (en time) | 60–86 400. Største verdi gir ett per kalenderdag |
 | `motion` | `off` slår av all animasjon | på | |
 
 - Tall utenfor grensene flyttes til nærmeste grense. Null, negative tall og tekst ignoreres.
 - Ukjente verdier og ID-er ignoreres, og siden viser dagens oppslag.
+- Forsiden kjenner alle `id`-ene. `/elements/` og `/cosmos/` kjenner bare sine egne.
 - En gyldig `id` går foran dato, `order` og `interval`.
 - Har systemet slått på redusert bevegelse, byttes tekstene uten overgang.
 
@@ -51,6 +55,7 @@ La Homey åpne én av disse på Chromecasten. Ingenting annet må settes opp.
 - Siden starter på dagens oppslag og går til det neste etter en time, regnet fra den ble åpnet. Åpnes den på nytt, begynner den på dagens oppslag igjen.
 - Ved midnatt begynner den på det nye døgnets oppslag. Datoen er alltid kalenderdatoen i Oslo, også når enheten bruker en annen tidssone.
 - Sekvensene starter 1. januar 2027 med hydrogen og Merkur. Datoen settes i [`src/config.ts`](src/config.ts). Tidligere datoer teller bakover.
+- Forsiden tar annethvert oppslag fra hver samling: hydrogen, Merkur, helium, Venus og så videre. Neste dag begynner den ett hakk lenger ut i rekka.
 - Valget regnes ut fra dato, rekkefølge og lista over ferdige oppslag. Ingenting lagres på enheten.
 - **Når du legger til et oppslag, endres rekkefølgen.** Plassen regnes som «dager siden start» delt på antall oppslag, så dagens oppslag kan hoppe den dagen du publiserer. Etterpå er alt stabilt igjen.
 

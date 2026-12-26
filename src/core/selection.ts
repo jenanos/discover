@@ -15,6 +15,12 @@ export function hash(text: string): number {
   return (h ^ (h >>> 16)) >>> 0;
 }
 
+/** Oppslagene i én samling. Nøkkelen gir samlingen sin egen blanding. */
+export interface Group {
+  key: string;
+  ids: readonly string[];
+}
+
 function rawRound(ids: readonly string[], seed: string, round: number): string[] {
   const list = ids.slice();
   for (let i = list.length - 1; i > 0; i--) {
@@ -58,4 +64,17 @@ export function pick(ids: readonly string[], order: Order, seed: string, day: nu
   const position = day + step;
   if (order === 'shuffle') return shuffledRound(ids, seed, Math.floor(position / n))[modulo(position, n)]!;
   return ids[modulo(position, n)]!;
+}
+
+/**
+ * Velger oppslag når siden viser flere samlinger. De bytter på annenhver gang, og hver av dem følger
+ * sin egen rekkefølge. Derfor spiller det ingen rolle om samlingene har ulikt antall oppslag.
+ */
+export function pickFrom(groups: readonly Group[], order: Order, day: number, step = 0): string {
+  const n = groups.length;
+  if (n === 1) return pick(groups[0]!.ids, order, groups[0]!.key, day, step);
+  const position = day + step;
+  const group = groups[modulo(position, n)];
+  if (!group) throw new Error('Ingen samlinger');
+  return pick(group.ids, order, group.key, Math.floor(position / n));
 }

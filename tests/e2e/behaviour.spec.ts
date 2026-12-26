@@ -1,9 +1,10 @@
 import { expect, test } from '@playwright/test';
 import { expectItem, item, open, title, watch } from './helpers';
 
-for (const [path, id, image] of [
-  ['', '1', '001-hydrogen'], ['elements/', '1', '001-hydrogen'], ['elements/?id=79&motion=off', '79', '079-gull'],
-  ['cosmos/', 'merkur', '01-merkur'], ['cosmos/?id=saturn', 'saturn', '07-saturn'],
+for (const [path, id, image, heading] of [
+  ['', '1', '001-hydrogen', 'Discover: forsiden'], ['?id=79', '79', '079-gull', 'Discover: forsiden'], ['?id=saturn', 'saturn', '07-saturn', 'Discover: forsiden'],
+  ['elements/', '1', '001-hydrogen', 'Discover: Elements'], ['elements/?id=79&motion=off', '79', '079-gull', 'Discover: Elements'],
+  ['cosmos/', 'merkur', '01-merkur', 'Discover: Cosmos'], ['cosmos/?id=saturn', 'saturn', '07-saturn', 'Discover: Cosmos'],
 ] as const) {
   test(`«${path || '/'}» laster alt fra prosjektstien`, async ({ page }) => {
     const problems = watch(page);
@@ -13,7 +14,7 @@ for (const [path, id, image] of [
     await expect(page.locator('.scene img')).toHaveCount(1);
     expect(await page.locator('.scene img').evaluate((i: HTMLImageElement) => i.naturalWidth)).toBe(1920);
     await expectItem(page, id);
-    await expect(page).toHaveTitle(path.startsWith('cosmos') ? 'Discover: Cosmos' : 'Discover: Elements');
+    await expect(page).toHaveTitle(heading);
     await page.reload();
     await page.waitForSelector('.is-ready .scene img');
     expect(problems).toEqual([]);
@@ -167,4 +168,33 @@ test('Cosmos klarer seg uten innholdsfil', async ({ page }) => {
   await open(page, 'cosmos/?id=saturn');
   await expect(page.locator('#name')).toHaveText('Saturn');
   await expect(page.locator('.stop-current text')).toHaveText('Saturn');
+});
+
+test('forsiden veksler mellom samlingene hver time, uten klikk', async ({ page }) => {
+  const problems = watch(page);
+  await open(page, '', '2027-01-01T07:20:00+01:00');
+  const expected = [['Hydrogen', 'elements'], ['Merkur', 'cosmos'], ['Helium', 'elements'], ['Venus', 'cosmos']] as const;
+  for (const [i, [name, collection]] of expected.entries()) {
+    await expect(page.locator('#name')).toHaveText(name);
+    await expect(page.locator('html')).toHaveAttribute('data-collection', collection);
+    await expect(page.locator('.cell-current')).toHaveCount(collection === 'elements' ? 1 : 0);
+    await expect(page.locator('.stop-current')).toHaveCount(collection === 'cosmos' ? 1 : 0);
+    await expect(page.locator('.scene')).toHaveCount(1);
+    if (i === expected.length - 1) break;
+    const before = await item(page);
+    await page.clock.runFor(i === 0 ? 3_601_000 : 3_600_000);
+    await expect.poll(() => item(page)).not.toBe(before);
+    await page.clock.runFor(1_500);
+  }
+  expect(problems).toEqual([]);
+});
+
+test('forsiden begynner på noe nytt hver dag', async ({ page }) => {
+  await open(page, '', '2027-01-02T07:00:00+01:00');
+  await expect(page.locator('#name')).toHaveText('Merkur');
+});
+
+test('en del kan ikke hente oppslag fra en annen', async ({ page }) => {
+  await open(page, 'elements/?id=saturn');
+  await expectItem(page, '1');
 });

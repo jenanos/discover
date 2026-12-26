@@ -4,19 +4,24 @@ import type { CollectionKey } from '../src/collections/types.ts';
 import { buildContent, COLLECTIONS, type BuiltContent } from './content.ts';
 
 const VIRTUAL = 'virtual:content';
-const DEFAULT = 'data-root="./" data-collection="elements"';
+const DEFAULT = 'data-root="./" data-page="alle"';
 
-/** Forsiden viser Elements. De andre sidene er samme mal med egen samling, én mappe ned. */
+const FRONT = {
+  title: 'Discover: forsiden',
+  description: 'Grunnstoffer og verdensrommet, med et nytt oppslag hver time. En illustrert faktabok for TV.',
+};
+
+/** Forsiden veksler mellom samlingene. De andre sidene er samme mal med bare sin egen, én mappe ned. */
 const PAGES: Record<CollectionKey, { title: string; description: string }> = {
   elements: { title: 'Discover: Elements', description: 'Et nytt grunnstoff hver time. En illustrert faktabok for TV.' },
   cosmos: { title: 'Discover: Cosmos', description: 'Et nytt sted i verdensrommet hver time. En illustrert faktabok for TV.' },
 };
 
 function pageFor(key: CollectionKey, html: string): string {
-  const page = html.replace(DEFAULT, `data-root="../" data-collection="${key}"`)
-    .split(PAGES.elements.title).join(PAGES[key].title)
-    .split(PAGES.elements.description).join(PAGES[key].description);
-  if (!page.includes(`data-collection="${key}"`) || !page.includes(PAGES[key].title) || !page.includes(PAGES[key].description)) {
+  const page = html.replace(DEFAULT, `data-root="../" data-page="${key}"`)
+    .split(FRONT.title).join(PAGES[key].title)
+    .split(FRONT.description).join(PAGES[key].description);
+  if (!page.includes(`data-page="${key}"`) || !page.includes(PAGES[key].title) || !page.includes(PAGES[key].description)) {
     throw new Error('Inngangssiden har uventet form');
   }
   return page;

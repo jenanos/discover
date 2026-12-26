@@ -8,6 +8,7 @@ export interface Fact {
 /** Det som trengs for å presentere et oppslag før innholdet er hentet, eller når det ikke lar seg hente. */
 export interface Identity {
   id: string;
+  collection: CollectionKey;
   name: string;
   /** Kjemisk symbol, eller tom streng. */
   symbol: string;

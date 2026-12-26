@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { pick, shuffledRound } from '../../src/core/selection.ts';
+import { pick, pickFrom, shuffledRound } from '../../src/core/selection.ts';
 
 const ids = ['1', '2', '6', '8', '13', '14', '26', '29', '47', '79'];
 const days = (from: number, to: number): number[] => Array.from({ length: to - from }, (_, i) => from + i);
@@ -48,6 +48,25 @@ describe('tilfeldig valg', () => {
   });
   it('gjentar ikke samme oppslag ved bytter samme dag', () => {
     for (let s = 1; s < 500; s++) expect(pick(ids, 'random', 'x', 3, s)).not.toBe(pick(ids, 'random', 'x', 3, s - 1));
+  });
+});
+
+describe('flere samlinger', () => {
+  const groups = [{ key: 'a', ids: ['a1', 'a2', 'a3'] }, { key: 'b', ids: ['b1', 'b2', 'b3', 'b4', 'b5'] }];
+  it('bytter på annenhver gang og holder rekkefølgen i hver samling', () => {
+    expect(days(0, 8).map((d) => pickFrom(groups, 'sequential', d))).toEqual(['a1', 'b1', 'a2', 'b2', 'a3', 'b3', 'a1', 'b4']);
+    expect(days(-2, 1).map((d) => pickFrom(groups, 'sequential', d))).toEqual(['a3', 'b5', 'a1']);
+  });
+  it.each(['shuffle', 'random'] as const)('veksler også med %s', (order) => {
+    days(-50, 200).forEach((d) => expect(pickFrom(groups, order, 0, d)[0]).toBe(Math.abs(d) % 2 ? 'b' : 'a'));
+  });
+  it('viser alt i begge samlingene, også når de er ulike i størrelse', () => {
+    expect(new Set(days(0, 10).map((d) => pickFrom(groups, 'shuffle', d))).size).toBe(8);
+  });
+  it('gir samme svar som før med én samling', () => {
+    for (const order of ['sequential', 'shuffle', 'random'] as const) {
+      expect(pickFrom([{ key: 'elements', ids }], order, 9, 4)).toBe(pick(ids, order, 'elements', 9, 4));
+    }
   });
 });
 
