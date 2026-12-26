@@ -1,7 +1,7 @@
 {
   "id": "91",
   "number": 91,
-  "status": "draft",
+  "status": "published",
   "accent": "#cdb8a0",
   "background": "#0b0908",
   "properties": [
@@ -96,7 +96,7 @@
     {
       "id": "protactinium-6",
       "title": "Mendelejev så det komme",
-      "text": "I 1871 skrev Dmitrij Mendelejev at det måtte finnes et ukjent grunnstoff mellom thorium og uran. Han fikk rett, men det tok over 40 år før noen fant det.",
+      "text": "I 1871 skrev Dmitrij Mendelejev at man kunne vente seg et ukjent grunnstoff mellom thorium og uran. Han fikk rett, men det tok over 40 år før noen fant det.",
       "sources": [
         "rsc-91"
       ],

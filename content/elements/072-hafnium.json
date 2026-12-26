@@ -1,7 +1,7 @@
 {
   "id": "72",
   "number": 72,
-  "status": "draft",
+  "status": "published",
   "accent": "#b3c7cf",
   "background": "#080a0b",
   "properties": [
@@ -67,8 +67,8 @@
     },
     {
       "id": "hafnium-3",
-      "title": "Bohr visste hvor de skulle lete",
-      "text": "Mange trodde at grunnstoff 72 var et sjeldent jordmetall. Niels Bohr brukte atomteorien sin og mente at de heller burde lete i mineraler med zirkonium. Han hadde rett.",
+      "title": "Bohr foreslo hvor de burde lete",
+      "text": "Noen kjemikere trodde at grunnstoff 72 var et sjeldent jordmetall. Niels Bohr brukte atomteorien sin og foreslo å lete i mineraler med zirkonium i stedet. Der ble hafnium funnet i 1923.",
       "sources": [
         "snl-hafnium",
         "rsc-72",
@@ -86,8 +86,8 @@
     },
     {
       "id": "hafnium-5",
-      "title": "Like, men helt ulike",
-      "text": "I en atomreaktor er tvillingene motsetninger. Hafnium fanger nøytroner 500 ganger bedre enn zirkonium. Derfor er det viktig å skille de to fra hverandre.",
+      "title": "Motsetninger i reaktoren",
+      "text": "Hafnium og zirkonium ligner svært på hverandre. Men i en atomreaktor er de motsetninger: Hafnium fanger nøytroner 500 ganger bedre enn zirkonium. Derfor er det viktig å skille de to.",
       "sources": [
         "snl-hafnium"
       ]

@@ -1,7 +1,7 @@
 {
   "id": "66",
   "number": 66,
-  "status": "draft",
+  "status": "published",
   "accent": "#d8cf8a",
   "background": "#0b0a07",
   "properties": [
@@ -50,7 +50,7 @@
     {
       "id": "dysprosium-1",
       "title": "Vanskelig å få tak i",
-      "text": "Paul-Émile Lecoq de Boisbaudran måtte skille stoffene fra hverandre over 30 ganger før han fant dysprosium i 1886. Navnet kommer av et gresk ord som betyr «vanskelig å få tak i».",
+      "text": "Paul-Émile Lecoq de Boisbaudran måtte prøve over 30 ganger før han klarte å skille ut dysprosium i 1886. Navnet kommer av et gresk ord som betyr «vanskelig å få tak i».",
       "sources": [
         "rsc-66",
         "snl-dysprosium"
@@ -59,7 +59,7 @@
     {
       "id": "dysprosium-2",
       "title": "Kjemi på peisen",
-      "text": "Da Paul-Émile Lecoq de Boisbaudran lette etter dysprosium, arbeidet han hjemme i Paris. Han gjorde forsøk etter forsøk på marmorplata på peisen sin.",
+      "text": "Da Paul-Émile Lecoq de Boisbaudran lette etter dysprosium, brukte han peisen hjemme som arbeidsbenk. Han gjorde forsøk etter forsøk på marmorplata der.",
       "sources": [
         "rsc-66"
       ]
@@ -109,7 +109,7 @@
     },
     {
       "id": "dysprosium-8",
-      "title": "Mer enn det er av tinn",
+      "title": "Vanligere enn tinn",
       "text": "Det er mer dysprosium enn tinn i jordskorpa. Likevel har få hørt om det. Stoffet ligger tynt spredt i mineraler sammen med andre metaller, og det er vanskelig å få tak i.",
       "sources": [
         "snl-dysprosium"

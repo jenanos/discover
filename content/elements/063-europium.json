@@ -1,7 +1,7 @@
 {
   "id": "63",
   "number": 63,
-  "status": "draft",
+  "status": "published",
   "accent": "#f58a7a",
   "background": "#0e0707",
   "properties": [
@@ -66,7 +66,7 @@
     },
     {
       "id": "europium-3",
-      "title": "Det første sterke rødt på TV",
+      "title": "Den første sterke rødfargen på TV",
       "text": "I de første fargefjernsynene var rødfargen svak. Derfor måtte alle de andre fargene dempes. Fra 1964 ble europium brukt i bilderørene, og da ble rødt sterkt nok.",
       "sources": [
         "rsc-63",
@@ -93,7 +93,7 @@
     {
       "id": "europium-6",
       "title": "Blir fort gult",
-      "text": "Rent europium er sølvblankt og like mykt som bly. Men metallet reagerer raskt med luft og får en gulaktig overflate. Det er den mest reaktive av alle lantanoidene.",
+      "text": "Rent europium er sølvblankt og like mykt som bly. Men metallet reagerer raskt med luft og får en gulaktig overflate. Det er det mest reaktive av alle lantanoidene.",
       "sources": [
         "snl-europium",
         "rsc-63"
@@ -101,8 +101,8 @@
     },
     {
       "id": "europium-7",
-      "title": "Sjelden, men vanligere enn gull",
-      "text": "Europium er en av de sjeldneste lantanoidene. Likevel er det mer av det i jordskorpa enn av både sølv, gull og platina. Det er bare spredt i små mengder i mange mineraler.",
+      "title": "Sjeldent, men vanligere enn gull",
+      "text": "Europium er et av de sjeldneste lantanoidene. Likevel er det mer av det i jordskorpa enn av både sølv, gull og platina. Det er bare spredt i små mengder i mange mineraler.",
       "sources": [
         "snl-europium"
       ],

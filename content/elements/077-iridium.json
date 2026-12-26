@@ -1,7 +1,7 @@
 {
   "id": "77",
   "number": 77,
-  "status": "draft",
+  "status": "published",
   "accent": "#e3dcc8",
   "background": "#0b0a08",
   "properties": [
@@ -50,7 +50,7 @@
     {
       "id": "iridium-1",
       "title": "Sporet etter en asteroide",
-      "text": "Et tynt lag leire fra dinosaurenes siste tid inneholder uvanlig mye iridium. Metallet er vanligere i asteroider enn på jorda. Derfor tror forskere at en asteroide slo ned for 66 millioner år siden.",
+      "text": "Et tynt lag leire fra dinosaurenes siste tid inneholder uvanlig mye iridium. Metallet er vanligere i asteroider enn i jordskorpa. Det ble et viktig spor etter asteroiden for 66 millioner år siden.",
       "sources": [
         "nhm-dinosaurer",
         "rsc-77",
@@ -69,16 +69,16 @@
     {
       "id": "iridium-3",
       "title": "Skolesekk på 790 kilo",
-      "text": "Iridium er nesten like tungt som osmium. Hvis en vanlig skolesekk ble fylt med iridium, ville den veid rundt 790 kilo. Ingen kunne ha løftet den.",
+      "text": "Iridium er nesten like tungt som osmium. Hvis en vanlig skolesekk ble fylt med iridium, ville den veid rundt 790 kilo. Det er over 22 ganger så mye som om den var full av vann.",
       "sources": [
         "snl-iridium"
       ],
-      "note": "35 liter × 22,56 = 790."
+      "note": "35 liter × 22,56 = 790. 790 / 35 = 22,6."
     },
     {
       "id": "iridium-4",
       "title": "Kiloen under glass",
-      "text": "Fra 1889 til 2019 var et lodd ved Paris fasiten på hva ett kilo er. Det er laget av platina og ti prosent iridium. Norge har sin egen kopi på Kjeller, nummer 36.",
+      "text": "Fra 1889 til 2019 var et lodd ved Paris fasiten på hva ett kilo er. Det er laget av platina og ti prosent iridium. Norges kopi, nummer 36, ligger under to glasslokk på Kjeller.",
       "sources": [
         "snl-kilogram",
         "snl-iridium",
@@ -88,7 +88,7 @@
     {
       "id": "iridium-5",
       "title": "Gir ikke etter",
-      "text": "Iridium er det stoffet vi kjenner som ruster minst. Da kjemikere løste opp platina i en blanding av sterke syrer, ble iridium liggende igjen. Det var slik det ble oppdaget.",
+      "text": "Iridium er det stoffet vi kjenner som tæres minst. Da kjemikere løste opp platina i en blanding av sterke syrer, ble iridium liggende igjen. Det var slik det ble oppdaget.",
       "sources": [
         "rsc-77"
       ]

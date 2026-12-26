@@ -1,7 +1,7 @@
 {
   "id": "71",
   "number": 71,
-  "status": "draft",
+  "status": "published",
   "accent": "#c9d2dc",
   "background": "#090a0c",
   "properties": [
@@ -78,7 +78,7 @@
     {
       "id": "lutetium-4",
       "title": "Klokke for meteoritter",
-      "text": "Litt av alt lutetium er radioaktivt. Det brytes ned så sakte at halvparten er igjen etter 36 milliarder år. Derfor kan det brukes til å finne ut hvor gamle meteoritter er.",
+      "text": "Litt av lutetiumet i naturen er radioaktivt. Det brytes ned så sakte at det tar rundt 36 milliarder år før halvparten er borte. Derfor kan det brukes til å finne ut hvor gamle meteoritter er.",
       "sources": [
         "snl-lutetium"
       ],
@@ -86,7 +86,7 @@
     },
     {
       "id": "lutetium-5",
-      "title": "Medisin i sju døgn",
+      "title": "Stråler mot kreftsvulster",
       "text": "En radioaktiv type lutetium brukes mot kreft. Strålingen har lite energi, og halvparten av stoffet er borte etter rundt sju døgn. Det gjør den egnet til å behandle svulster.",
       "sources": [
         "snl-lutetium",
@@ -105,7 +105,7 @@
     {
       "id": "lutetium-7",
       "title": "Ti ganger så vanlig som sølv",
-      "text": "Lutetium er en av de sjeldneste lantanoidene. Likevel er det rundt ti ganger så mye av det som av sølv i jordskorpa. Det er bare spredt i svært små mengder.",
+      "text": "Lutetium er et av de sjeldneste lantanoidene. Likevel er det rundt ti ganger så mye av det som av sølv i jordskorpa. Det er bare spredt i svært små mengder.",
       "sources": [
         "snl-lutetium"
       ]

@@ -1,7 +1,7 @@
 {
   "id": "90",
   "number": 90,
-  "status": "draft",
+  "status": "published",
   "accent": "#e0bd7a",
   "background": "#0c0a06",
   "properties": [
@@ -67,7 +67,7 @@
     {
       "id": "thorium-3",
       "title": "Navnet var alt klart",
-      "text": "Svenske Jöns Jacob Berzelius trodde at han fant et nytt grunnstoff i 1815, og kalte det thorium. Han tok feil. Da den norske steinen kom, brukte han navnet om igjen.",
+      "text": "I 1815 trodde svenske Jöns Jacob Berzelius at han hadde funnet et nytt grunnstoff. Han kalte det thorium, men tok feil. Da den norske steinen kom, brukte han navnet om igjen.",
       "sources": [
         "rsc-90"
       ]

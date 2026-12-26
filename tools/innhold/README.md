@@ -10,13 +10,13 @@ Arbeidsfila legges utenfor repoet eller i `.data/`. Slik ser den ut:
 ```json
 {
   "collection": "elements",
-  "sources": { "snl-europium": { "title": "europium", "publisher": "Store norske leksikon", "url": "https://snl.no/europium", "checked": "2026-12-26" } },
-  "credits": { "europium": { "subject": "…", "title": "…", "creator": "…", "display": "Foto: …", "license": "CC BY 3.0", "licenseUrl": "https://…", "sourceUrl": "https://…", "changes": "…" } },
+  "sources": { "snl-uran": { "title": "uran", "publisher": "Store norske leksikon", "url": "https://snl.no/uran", "checked": "2026-12-26" } },
+  "credits": { "uran": { "subject": "…", "title": "…", "creator": "…", "display": "Foto: …", "license": "CC BY 3.0", "licenseUrl": "https://…", "sourceUrl": "https://…", "changes": "…" } },
   "entries": [{
-    "id": "63", "number": 63, "name": "europium", "accent": "#e08a5a", "background": "#0c0806",
-    "properties": [["Stoffgruppe", "Lantanoid", ["snl-europium"]]],
-    "image": ["063-europium.webp", "Bildetekst", "europium"],
-    "facts": [["Tittel", "Tekst på 20–45 ord.", ["snl-europium"], "Regnestykke eller merknad, vises ikke"]]
+    "id": "92", "number": 92, "name": "uran", "accent": "#e08a5a", "background": "#0c0806",
+    "properties": [["Stoffgruppe", "Aktinoid", ["snl-uran"]]],
+    "image": ["092-uran.webp", "Bildetekst", "uran"],
+    "facts": [["Tittel", "Tekst på 20–45 ord.", ["snl-uran"], "Regnestykke eller merknad, vises ikke"]]
   }]
 }
 ```

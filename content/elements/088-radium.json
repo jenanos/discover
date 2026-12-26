@@ -1,7 +1,7 @@
 {
   "id": "88",
   "number": 88,
-  "status": "draft",
+  "status": "published",
   "accent": "#9fe88c",
   "background": "#070e06",
   "properties": [
@@ -89,7 +89,7 @@
     {
       "id": "radium-6",
       "title": "Sykehuset med navnet",
-      "text": "Radiumhospitalet i Oslo åpnet i 1932 og behandler kreft. Tidligere ble små rør med radium lagt inntil svulster. I dag brukes det andre metoder, men navnet lever videre.",
+      "text": "Radiumhospitalet i Oslo åpnet i 1932 og behandler kreft. Tidligere ble små rør med radium lagt inntil svulster. I dag brukes det mest andre metoder, men navnet lever videre.",
       "sources": [
         "snl-radiumhospitalet",
         "snl-radium"

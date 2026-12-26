@@ -1,7 +1,7 @@
 {
   "id": "75",
   "number": 75,
-  "status": "draft",
+  "status": "published",
   "accent": "#c8ccd9",
   "background": "#0a0a0d",
   "properties": [
@@ -50,10 +50,12 @@
     {
       "id": "rhenium-1",
       "title": "660 kilo malm for ett gram",
-      "text": "Ida Tacke, Walter Noddack og Otto Berg fant rhenium i 1925. Skulle de få ett eneste gram av metallet, måtte de behandle rundt 660 kilo malm.",
+      "text": "Ida Tacke, Walter Noddack og Otto Berg fant rhenium i 1925. Tre år senere klarte Ida og Walter å lage ett gram av metallet. Til det trengte de 660 kilo malm, og den kom fra Norge.",
       "sources": [
-        "rsc-75"
-      ]
+        "rsc-75",
+        "snl-rhenium"
+      ],
+      "note": "Snl: 1928, 660 kilo molybdenitt fra Norge."
     },
     {
       "id": "rhenium-2",
@@ -78,12 +80,13 @@
       "text": "I 1908 mente Masataka Ogawa fra Japan at han hadde funnet et nytt grunnstoff. Han plasserte det i feil rute, og få trodde på ham. Siden har nye undersøkelser vist at det var rhenium.",
       "sources": [
         "rsc-75"
-      ]
+      ],
+      "note": "RSC skriver 1905 på siden og 1908 i podkasten."
     },
     {
       "id": "rhenium-5",
       "title": "Vokser ved en vulkan",
-      "text": "På 1990-tallet fant russiske forskere et mineral av nesten rent rhenium og svovel. Det vokste ved en vulkan på øya Iturup. Hvordan det blir til, er fortsatt ukjent.",
+      "text": "På 1990-tallet fant russiske forskere et mineral av nesten rent rhenium og svovel. Det vokste ved en vulkan på øya Iturup, og det lignet på grafitt.",
       "sources": [
         "snl-rhenium",
         "rsc-75"

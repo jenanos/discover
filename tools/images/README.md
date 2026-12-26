@@ -6,7 +6,7 @@ Skriptene som lagde bildene i `content/images/`. De er ikke en del av bygget, og
 | --- | --- |
 | `scene.py` | Rendrer ballongen og folieballen i Blender 4.5: `blender -b -P scene.py -- folie ut.png 1300 140` |
 | `cut.py` | Frilegger fotografier med `rembg` og modellen `isnet-general-use`: `python cut.py inn.jpg=ut.png` |
-| `compose.py` | Setter frilagte motiver, og lysende gasser i rør (`TUBES`), inn i den felles bakgrunnen og lagrer 1920 × 1080 WebP: `python compose.py <kilder> ../../content/images 079` |
+| `compose.py` | Setter frilagte motiver, og lysende gasser i rør (`TUBES`) og foto som ikke frilegges (`PHOTOS`), inn i den felles bakgrunnen og lagrer 1920 × 1080 WebP: `python compose.py <kilder> ../../content/images 079` |
 | `cosmos.py` | Setter planeter, stjerner og galakser inn i et mørkt rom. Hele, runde kloder står i `PLANETS`, alt annet i `FIELDS`: `python cosmos.py <kilder> ../../content/images saturn`. `<kilder>` har `<navn>.jpg` |
 | `atlas.py` | Tegner relieffkartene: `python atlas.py <data> ../../content/images chile`. Landene står i `atlas_land.py` |
 | `verden.py` | Lager verdenskartet og omrissene i Atlas: `python verden.py <data> ../../content chile`. Uten id lages alt på nytt |
@@ -20,7 +20,7 @@ På utviklingsmaskinen er `<data>` mappa `.data` i roten av repoet, og Python-mi
 
 Pakkene til kartene og `cosmos.py` står i `requirements.txt`, for Python 3.12. `cut.py` trenger også `rembg[cpu]`, og `scene.py` trenger Blender. De to er ikke installert i `.data/`.
 
-For grunnstoff 3–62 er `<kilder>` mappa `.data/elements`, med `cut/<navn>.png` og `orig/<navn>.jpg`. `rembg` lar seg legge i en midlertidig mappe: `.data/venv/bin/python -m pip install --target <mappe> "rembg[cpu]"`.
+For grunnstoff 3–91 er `<kilder>` mappa `.data/elements`, med `cut/<navn>.png` og `orig/<navn>.jpg`. `rembg` lar seg legge i en midlertidig mappe: `.data/venv/bin/python -m pip install --target <mappe> "rembg[cpu]"`.
 
 `compose.py` venter denne mappestrukturen i `<kilder>`: `cut/<navn>.png`, `render/<navn>.png` og `img/orig2/{sun,aurora}.jpg`. Adressene til originalene står i `content/credits/`. Legg nye motiver inn i `SCENES` øverst i skriptet.
 

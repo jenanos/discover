@@ -1,7 +1,7 @@
 {
   "id": "64",
   "number": 64,
-  "status": "draft",
+  "status": "published",
   "accent": "#a9c4e0",
   "background": "#070a0e",
   "properties": [
@@ -67,7 +67,7 @@
     {
       "id": "gadolinium-3",
       "title": "Pakket inn for sikkerhets skyld",
-      "text": "Fritt gadolinium kan være giftig, fordi det ligner på kalsium, som kroppen trenger. I kontrastmiddel er hvert atom derfor pakket inn i et større molekyl. Det følger med urinen ut.",
+      "text": "Fritt gadolinium kan være giftig, fordi det ligner på kalsium, som kroppen trenger. I kontrastmiddel er hvert atom derfor pakket inn i et større molekyl, som nyrene fjerner fra kroppen.",
       "sources": [
         "rsc-64"
       ]
@@ -85,7 +85,7 @@
     {
       "id": "gadolinium-5",
       "title": "Magnet i kjølig vær",
-      "text": "Gadolinium er sterkt magnetisk, omtrent som jern, men bare når det er kaldere enn 16 grader. Blir det varmere, forsvinner den sterke magnetismen.",
+      "text": "Gadolinium kan bli en sterk magnet, slik jern kan, men bare når det er kaldere enn 16 grader. Blir det varmere, forsvinner den sterke magnetismen.",
       "sources": [
         "snl-gadolinium"
       ],
@@ -110,7 +110,7 @@
     },
     {
       "id": "gadolinium-8",
-      "title": "Tretti ganger dyrere enn lantan",
+      "title": "Tretti ganger så dyrt som lantan",
       "text": "Noen lantanoider er billige, andre er dyre. I 2025 kostet et kilo gadoliniumoksid rundt 30 dollar. Et kilo lantanoksid kostet bare én dollar.",
       "sources": [
         "usgs-rare-earths"

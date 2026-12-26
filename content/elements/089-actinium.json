@@ -1,9 +1,9 @@
 {
   "id": "89",
   "number": 89,
-  "status": "draft",
+  "status": "published",
   "accent": "#7fc4f5",
-  "background": "#060a10",
+  "background": "#0c0806",
   "properties": [
     {
       "label": "Stoffgruppe",
@@ -56,18 +56,19 @@
       "text": "Grunnstoffene fra 89 til 103 kalles aktinoider, etter actinium, som står først. Uran og plutonium hører også til i familien. Alle er radioaktive.",
       "sources": [
         "rsc-89",
-        "snl-actinium"
+        "rsc-90"
       ]
     },
     {
       "id": "actinium-3",
-      "title": "150 ganger radium",
-      "text": "Actinium er omtrent 150 ganger så radioaktivt som radium. Derfor forsvinner det også mye fortere. Halvparten er borte etter 22 år, mens radium bruker 1600 år.",
+      "title": "Forsvinner fortere enn radium",
+      "text": "Actinium er mye mer radioaktivt enn radium, fordi atomene brytes ned fortere. Halvparten av actiniumet er borte etter 22 år. For radium tar det 1600 år.",
       "sources": [
         "snl-actinium",
         "rsc-89",
         "snl-radium"
-      ]
+      ],
+      "note": "Kildene sier 150 ganger så radioaktivt, men 1600 / 21,8 = 73 per gram. Tallet er utelatt."
     },
     {
       "id": "actinium-4",
@@ -100,11 +101,12 @@
     {
       "id": "actinium-7",
       "title": "Et lite dryss i et tonn",
-      "text": "I et helt tonn bekblende er det bare rundt 150 milligram actinium. Derfor lager forskere det heller selv, ved å treffe radium med nøytroner.",
+      "text": "I et helt tonn bekblende er det bare rundt 0,15 milligram actinium. Derfor lager forskere det heller selv, ved å treffe radium med nøytroner.",
       "sources": [
-        "rsc-89",
-        "snl-actinium"
-      ]
+        "snl-actinium",
+        "rsc-89"
+      ],
+      "note": "Snl 0,15 mg, RSC 150 mg. Regnet etter: 800 kg uran × 0,72 % × 21,8 år / 704 mill. år ≈ 0,2 mg, så snl har rett."
     },
     {
       "id": "actinium-8",

@@ -1,7 +1,7 @@
 {
   "id": "65",
   "number": 65,
-  "status": "draft",
+  "status": "published",
   "accent": "#8fe08a",
   "background": "#070d07",
   "properties": [
@@ -66,7 +66,7 @@
     {
       "id": "terbium-3",
       "title": "Ett gult og ett rosa",
-      "text": "Carl Gustaf Mosander lette etter ukjente stoffer i et pulver fra Ytterby i Sverige. I 1843 kunne han fortelle om to: et gult og et rosa. Det gule var terbium, og det rosa var erbium.",
+      "text": "Carl Gustaf Mosander lette etter ukjente stoffer i et pulver fra Ytterby i Sverige. I 1843 fortalte han om to nye pulver. Det gule inneholdt terbium, og det rosa inneholdt erbium.",
       "sources": [
         "rsc-65",
         "snl-terbium"
@@ -84,7 +84,7 @@
     {
       "id": "terbium-5",
       "title": "Signal fra cellene",
-      "text": "Lyset fra terbium varer litt lenger enn det svake lyset fra levende celler. Derfor kan forskere bruke stoffet som et signal når de undersøker medisiner og sykdommer.",
+      "text": "Stoffer i levende celler kan lyse svakt, men lyset slukner nesten med en gang. Lyset fra terbium varer mye lenger. Derfor kan forskere bruke det som signal når de undersøker medisiner og sykdommer.",
       "sources": [
         "rsc-65"
       ]

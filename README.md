@@ -2,9 +2,9 @@
 
 En illustrert faktabok for TV. Den viser ett tema i en time, med et stort motiv, noen nøkkeltall og korte faktatekster som byttes av seg selv. Så kommer det neste. Siden er laget for å åpnes på en Chromecast fra Homey og trenger verken klikk, lyd eller innlogging.
 
-Den har tre samlinger, med ti oppslag i hver og minst åtte faktatekster per oppslag:
+Den har tre samlinger, med minst åtte faktatekster per oppslag:
 
-- **Elements**: de 62 første grunnstoffene og gull, med hele periodesystemet.
+- **Elements**: de 91 første grunnstoffene, med hele periodesystemet.
 - **Cosmos**: en reise fra sola til det eldste lyset i universet, med et kart som viser hvor vi er.
 - **Atlas**: Chile, Japan, Kenya, Island, Mexico, India, Nederland, New Zealand, Egypt og Brasil, med relieffkart og en sammenligning med Norge i samme målestokk.
 
@@ -86,13 +86,13 @@ Mangler nettleseren systembiblioteker på Linux, kjør `npx playwright install -
 
 ## Legge til et grunnstoff
 
-Eksempel: europium, atomnummer 63. Visningskoden skal ikke endres.
+Eksempel: uran, atomnummer 92. Visningskoden skal ikke endres.
 
-1. Legg et bilde på 1920 × 1080 i `content/images/063-europium.webp`. Motivet skal ligge til venstre, over periodesystemet, og tone ut i mørk bakgrunn mot høyre. Største størrelse er 300 kB. Se [`tools/images/`](tools/images/README.md).
+1. Legg et bilde på 1920 × 1080 i `content/images/092-uran.webp`. Motivet skal ligge til venstre, over periodesystemet, og tone ut i mørk bakgrunn mot høyre. Største størrelse er 300 kB. Se [`tools/images/`](tools/images/README.md).
 2. Legg inn opphav og lisens i `content/credits/elements.json`.
-3. Kopier `content/elements/079-gull.json` til `content/elements/063-europium.json`. Endre `id`, `number`, farger, 3–5 egenskaper, bilde og minst åtte faktatekster.
+3. Kopier `content/elements/079-gull.json` til `content/elements/092-uran.json`. Endre `id`, `number`, farger, 3–5 egenskaper, bilde og minst åtte faktatekster.
 4. Hver egenskap og faktatekst må vise til minst én kilde i `content/sources/`. Hver samling har sin egen fil, og kilder som flere samlinger bruker, ligger i `felles.json`.
-5. Kjør `npm run kreditering`, `npm run check` og `OPPSLAG=35 npm run test:e2e`, og se på `/elements/?id=35`. Uten `OPPSLAG` testes alle oppslagene.
+5. Kjør `npm run kreditering`, `npm run check` og `OPPSLAG=92 npm run test:e2e`, og se på `/elements/?id=92`. Uten `OPPSLAG` testes alle oppslagene.
 
 Med mange oppslag på en gang er det raskere å skrive dem i én arbeidsfil, se [`tools/innhold/`](tools/innhold/README.md).
 

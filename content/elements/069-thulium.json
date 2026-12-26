@@ -1,7 +1,7 @@
 {
   "id": "69",
   "number": 69,
-  "status": "draft",
+  "status": "published",
   "accent": "#9fd3d8",
   "background": "#060b0c",
   "properties": [
@@ -67,7 +67,7 @@
     {
       "id": "thulium-3",
       "title": "Gjort om igjen 15 000 ganger",
-      "text": "Theodore William Richards ville ha helt rent thulium. I 1911 lot han stoffet krystallisere 15 000 ganger. Tre år senere fikk han Nobelprisen for å ha målt vekten på atomer svært nøyaktig.",
+      "text": "Theodore William Richards ville ha helt rent thulium. I 1911 lot han et stoff med thulium krystallisere 15 000 ganger. Han fikk Nobelprisen for 1914 for å ha målt vekten på atomer svært nøyaktig.",
       "sources": [
         "rsc-69"
       ],

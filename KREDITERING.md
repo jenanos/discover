@@ -938,6 +938,258 @@ Samme opplysninger følger med nettstedet i `kreditering.txt`. Kilden er `conten
 - Kilde: <https://images-of-elements.com/samarium.php>
 - Endringer: Frilagt fra glassrøret på ny bakgrunn, justert lys og farge.
 
+### Europium
+
+- Fil: `content/images/063-europium.webp`
+- Tittel: Weakly oxidized europium
+- Opphav: Jurii, images-of-elements.com
+- Lisens: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+- Kilde: <https://images-of-elements.com/europium.php>
+- Endringer: Frilagt fra glassrøret på ny bakgrunn, justert lys og farge.
+
+### Gadolinium
+
+- Fil: `content/images/064-gadolinium.webp`
+- Tittel: Ultrapure amorphous gadolinium
+- Opphav: Jurii, images-of-elements.com
+- Lisens: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+- Kilde: <https://images-of-elements.com/gadolinium.php>
+- Endringer: Frilagt på ny bakgrunn, gjort lysere, justert farge.
+
+### Terbium
+
+- Fil: `content/images/065-terbium.webp`
+- Tittel: Pure terbium
+- Opphav: Jurii, images-of-elements.com
+- Lisens: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+- Kilde: <https://images-of-elements.com/terbium.php>
+- Endringer: Frilagt på ny bakgrunn, justert lys og farge.
+
+### Krystaller av dysprosium
+
+- Fil: `content/images/066-dysprosium.webp`
+- Tittel: Ultrapure dysprosium dendrites
+- Opphav: Jurii, images-of-elements.com
+- Lisens: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+- Kilde: <https://images-of-elements.com/dysprosium.php>
+- Endringer: Frilagt på ny bakgrunn, gjort lysere, justert farge.
+
+### Holmium
+
+- Fil: `content/images/067-holmium.webp`
+- Tittel: Ultrapure holmium
+- Opphav: Jurii, images-of-elements.com
+- Lisens: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+- Kilde: <https://images-of-elements.com/holmium.php>
+- Endringer: Frilagt på ny bakgrunn, justert lys og farge.
+
+### Erbium
+
+- Fil: `content/images/068-erbium.webp`
+- Tittel: Ultrapure erbium with cut traces
+- Opphav: Jurii, images-of-elements.com
+- Lisens: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+- Kilde: <https://images-of-elements.com/erbium.php>
+- Endringer: Frilagt på ny bakgrunn, justert lys og farge.
+
+### Thulium
+
+- Fil: `content/images/069-thulium.webp`
+- Tittel: Ultrapure crystalline thulium
+- Opphav: Jurii, images-of-elements.com
+- Lisens: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+- Kilde: <https://images-of-elements.com/thulium.php>
+- Endringer: Frilagt på ny bakgrunn, gjort lysere, justert farge.
+
+### Ytterbium
+
+- Fil: `content/images/070-ytterbium.webp`
+- Tittel: Ultrapure ytterbium
+- Opphav: Jurii, images-of-elements.com
+- Lisens: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+- Kilde: <https://images-of-elements.com/ytterbium.php>
+- Endringer: Frilagt på ny bakgrunn, justert lys og farge.
+
+### Lutetium
+
+- Fil: `content/images/071-lutetium.webp`
+- Tittel: Ultrapure piece of lutetium
+- Opphav: Jurii, images-of-elements.com
+- Lisens: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+- Kilde: <https://images-of-elements.com/lutetium.php>
+- Endringer: Frilagt på ny bakgrunn, justert lys og farge.
+
+### Hafnium
+
+- Fil: `content/images/072-hafnium.webp`
+- Tittel: Electrolytic hafnium
+- Opphav: Jurii, images-of-elements.com
+- Lisens: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+- Kilde: <https://images-of-elements.com/hafnium.php>
+- Endringer: Frilagt på ny bakgrunn, justert lys og farge.
+
+### Tantal
+
+- Fil: `content/images/073-tantal.webp`
+- Tittel: Large chunk of tantalum
+- Opphav: Jurii, images-of-elements.com
+- Lisens: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+- Kilde: <https://images-of-elements.com/tantalum.php>
+- Endringer: Frilagt på ny bakgrunn, justert lys og farge.
+
+### Stav av wolfram
+
+- Fil: `content/images/074-wolfram.webp`
+- Tittel: Tungsten rod with oxidized surface
+- Opphav: Jurii, images-of-elements.com
+- Lisens: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+- Kilde: <https://images-of-elements.com/tungsten.php>
+- Endringer: Frilagt på ny bakgrunn, justert lys og farge.
+
+### Rhenium
+
+- Fil: `content/images/075-rhenium.webp`
+- Tittel: Pure rhenium bead, arc melted
+- Opphav: Jurii, images-of-elements.com
+- Lisens: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+- Kilde: <https://images-of-elements.com/rhenium.php>
+- Endringer: Frilagt på ny bakgrunn, justert lys og farge.
+
+### Krystaller av osmium
+
+- Fil: `content/images/076-osmium.webp`
+- Tittel: Osmium cluster
+- Opphav: Periodictableru
+- Lisens: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+- Kilde: <https://commons.wikimedia.org/wiki/File:Osmium_cluster.jpg>
+- Endringer: Frilagt på ny bakgrunn, gjort lysere, justert farge.
+
+### Biter av iridium
+
+- Fil: `content/images/077-iridium.webp`
+- Tittel: Pieces of pure iridium
+- Opphav: Jurii, images-of-elements.com
+- Lisens: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+- Kilde: <https://images-of-elements.com/iridium.php>
+- Endringer: Frilagt på ny bakgrunn, gjort lysere, justert farge.
+
+### Krystaller av platina
+
+- Fil: `content/images/078-platina.webp`
+- Tittel: Platinum crystals
+- Opphav: Periodictableru
+- Lisens: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+- Kilde: <https://commons.wikimedia.org/wiki/File:Platinum_crystals.jpg>
+- Endringer: Frilagt på ny bakgrunn, justert lys og farge.
+
+### Kvikksølv
+
+- Fil: `content/images/080-kvikksolv.webp`
+- Tittel: Pouring liquid mercury bionerd
+- Opphav: Bionerd
+- Lisens: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+- Kilde: <https://commons.wikimedia.org/wiki/File:Pouring_liquid_mercury_bionerd.jpg>
+- Endringer: Beskåret og tonet ut i kantene, dempet farge.
+
+### Thallium
+
+- Fil: `content/images/081-thallium.webp`
+- Tittel: 8 grams pure thallium under argon
+- Opphav: Jurii, images-of-elements.com
+- Lisens: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+- Kilde: <https://images-of-elements.com/thallium.php>
+- Endringer: Frilagt fra glassrøret på ny bakgrunn, justert lys og farge.
+
+### Bly
+
+- Fil: `content/images/082-bly.webp`
+- Tittel: Ultrapure lead bead
+- Opphav: Jurii, images-of-elements.com
+- Lisens: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+- Kilde: <https://images-of-elements.com/lead.php>
+- Endringer: Frilagt på ny bakgrunn, justert lys og farge.
+
+### Krystall av vismut
+
+- Fil: `content/images/083-vismut.webp`
+- Tittel: Bismuth crystal, slightly oxidized
+- Opphav: Jurii, images-of-elements.com
+- Lisens: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+- Kilde: <https://images-of-elements.com/bismuth.php>
+- Endringer: Frilagt på ny bakgrunn, justert lys og farge.
+
+### Børste med polonium
+
+- Fil: `content/images/084-polonium.webp`
+- Tittel: Polonium.staticmaster
+- Opphav: ArsusGomz
+- Lisens: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+- Kilde: <https://commons.wikimedia.org/wiki/File:Polonium.staticmaster.jpg>
+- Endringer: Frilagt på ny bakgrunn, justert lys og farge. Den bearbeidede versjonen deles under samme lisens.
+
+### Lys fra en prøve med astat
+
+- Fil: `content/images/085-astat.webp`
+- Tittel: Glow from a sample of astatine
+- Opphav: NuclearAlex
+- Lisens: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- Kilde: <https://commons.wikimedia.org/wiki/File:Glow_from_a_sample_of_astatine_%28cropped%29.jpg>
+- Endringer: Frilagt på ny bakgrunn, justert lys og farge.
+
+### Spor etter radon i et tåkekammer
+
+- Fil: `content/images/086-radon.webp`
+- Tittel: Radon decay in a cloud chamber
+- Opphav: Nuledo
+- Lisens: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+- Kilde: <https://commons.wikimedia.org/wiki/File:Radon_decay_in_a_cloud_chamber.jpg>
+- Endringer: Beskåret, tonet ut i kantene, dempet farge. Den bearbeidede versjonen deles under samme lisens.
+
+### Bekblende
+
+- Fil: `content/images/087-francium.webp`
+- Tittel: Blenda smolista5
+- Opphav: Jędrzej Pełka
+- Lisens: Fri bruk (public domain)
+- Kilde: <https://commons.wikimedia.org/wiki/File:Blenda_smolista5.jpg>
+- Endringer: Frilagt på ny bakgrunn, justert lys og farge.
+
+### Klokke med radiummaling
+
+- Fil: `content/images/088-radium.webp`
+- Tittel: Radium paint on the face and hands of an old clock
+- Opphav: Jurii, images-of-elements.com
+- Lisens: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+- Kilde: <https://images-of-elements.com/radium.php>
+- Endringer: Svart bakgrunn byttet ut, gjort lysere.
+
+### Prøve med actinium
+
+- Fil: `content/images/089-actinium.webp`
+- Tittel: Actinium sample
+- Opphav: Oak Ridge National Laboratory
+- Lisens: [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)
+- Kilde: <https://commons.wikimedia.org/wiki/File:Actinium_sample_%2831481701837%29.png>
+- Endringer: Beskåret og tonet ut i kantene, gjort lysere.
+
+### Thoritt fra Brevik
+
+- Fil: `content/images/090-thorium.webp`
+- Tittel: Thorite boxed
+- Opphav: Weirdmeister
+- Lisens: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+- Kilde: <https://commons.wikimedia.org/wiki/File:Thorite_boxed.jpg>
+- Endringer: Frilagt på ny bakgrunn, gjort lysere, justert farge. Den bearbeidede versjonen deles under samme lisens.
+
+### Protactinium-233
+
+- Fil: `content/images/091-protactinium.webp`
+- Tittel: Protactinium-233
+- Opphav: U.S. Department of Energy
+- Lisens: Offentlig eie (USAs energidepartement)
+- Kilde: <https://commons.wikimedia.org/wiki/File:Protactinium-233.jpg>
+- Endringer: Beskåret og tonet ut i kantene.
+
 NASA og ESA har ikke godkjent eller støttet dette prosjektet.
 
 ## Fonter

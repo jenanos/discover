@@ -1,7 +1,7 @@
 {
   "id": "86",
   "number": 86,
-  "status": "draft",
+  "status": "published",
   "accent": "#f29aa0",
   "background": "#0e0708",
   "properties": [
@@ -78,7 +78,7 @@
     {
       "id": "radon-4",
       "title": "Sju ganger tyngre enn luft",
-      "text": "Radon er den tyngste av alle gassene, sju ganger så tung som luft. Derfor kan den hope seg opp i kjellere og i de nederste etasjene.",
+      "text": "Radon er det tyngste av alle grunnstoffene som er gasser. Det er sju ganger så tungt som luft. Derfor kan det hope seg opp i kjellere og i de nederste etasjene.",
       "sources": [
         "snl-radon",
         "rsc-86"

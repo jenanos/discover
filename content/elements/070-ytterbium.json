@@ -1,7 +1,7 @@
 {
   "id": "70",
   "number": 70,
-  "status": "draft",
+  "status": "published",
   "accent": "#c5b8e8",
   "background": "#09080d",
   "properties": [
@@ -50,7 +50,7 @@
     {
       "id": "ytterbium-1",
       "title": "Klokke for framtida",
-      "text": "En svært god atomklokke med cesium går mindre enn ett sekund feil på 100 millioner år. Forskere mener at ytterbium kan gi klokker som er enda mer nøyaktige.",
+      "text": "En svært god atomklokke med cesium går mindre enn ett sekund feil på 100 millioner år. Klokker med ytterbium kan bli enda mer nøyaktige.",
       "sources": [
         "rsc-70"
       ]
@@ -93,7 +93,7 @@
     },
     {
       "id": "ytterbium-6",
-      "title": "Hemmelig kode på sedler",
+      "title": "Kan avsløre falske sedler",
       "text": "Ytterbium og erbium kan sammen gjøre usynlig, infrarødt lys om til grønt og rødt. Forskere vil bruke det på pengesedler. Da kan en laserpenn vise om seddelen er ekte.",
       "sources": [
         "rsc-70"
@@ -110,7 +110,7 @@
     {
       "id": "ytterbium-8",
       "title": "Skiller seg ut fra naboene",
-      "text": "Naboene thulium og lutetium smelter ved over 1500 grader. Ytterbium smelter allerede ved 824 grader. Det er også mye lettere enn de to andre.",
+      "text": "Naboene thulium og lutetium smelter ved over 1500 grader. Ytterbium smelter allerede ved 824 grader. En bit ytterbium veier også mye mindre enn en like stor bit av de to andre.",
       "sources": [
         "rsc-69",
         "rsc-70",

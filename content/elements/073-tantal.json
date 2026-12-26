@@ -1,7 +1,7 @@
 {
   "id": "73",
   "number": 73,
-  "status": "draft",
+  "status": "published",
   "accent": "#a9b6e0",
   "background": "#08090e",
   "properties": [
@@ -101,7 +101,8 @@
       "text": "Anders Gustaf Ekeberg fant tantal i Sverige i 1802. Men det lignet så mye på niob at mange trodde de to var samme stoff. Først i 1846 ble det bevist at de var forskjellige.",
       "sources": [
         "rsc-73"
-      ]
+      ],
+      "note": "RSC 1846, snl 1844."
     },
     {
       "id": "tantal-7",
@@ -113,7 +114,7 @@
     },
     {
       "id": "tantal-8",
-      "title": "Biter fra seg syre",
+      "title": "Syren biter ikke",
       "text": "Et tynt lag oksid beskytter tantal, så metallet tåler de fleste syrer. Derfor brukes det i utstyr i kjemiske fabrikker. Men flussyre klarer å angripe det.",
       "sources": [
         "snl-tantal",

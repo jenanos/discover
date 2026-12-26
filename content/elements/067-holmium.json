@@ -1,7 +1,7 @@
 {
   "id": "67",
   "number": 67,
-  "status": "draft",
+  "status": "published",
   "accent": "#efd873",
   "background": "#0c0a05",
   "properties": [
@@ -59,7 +59,7 @@
     {
       "id": "holmium-2",
       "title": "Laser som skjærer i vev",
-      "text": "Kirurger kan bruke lasere med holmium. Lyset kan sendes gjennom optiske fibre og skjærer godt i kroppsvev. Bølgelengden er slik at den ikke skader øynene.",
+      "text": "Kirurger kan bruke lasere med holmium når de opererer. Lyset kan sendes gjennom tynne optiske fibre, og det skjærer godt i kroppsvev.",
       "sources": [
         "snl-holmium"
       ]
@@ -74,8 +74,8 @@
     },
     {
       "id": "holmium-4",
-      "title": "Farger falske diamanter",
-      "text": "Kubisk zirkonia ligner på diamant, men er laget av mennesker og koster mye mindre. Holmiumoksid kan brukes til å gi slike kunstige edelsteiner farge.",
+      "title": "Farger kunstige edelsteiner",
+      "text": "Kubisk zirkonia er en kunstig stein som blir solgt som et billig alternativ til ekte edelsteiner. Holmiumoksid kan brukes til å gi slike steiner farge.",
       "sources": [
         "rsc-67"
       ]

@@ -1,7 +1,7 @@
 {
   "id": "81",
   "number": 81,
-  "status": "draft",
+  "status": "published",
   "accent": "#86dd95",
   "background": "#060d08",
   "properties": [
@@ -59,9 +59,10 @@
     {
       "id": "thallium-2",
       "title": "Krimboka som reddet liv",
-      "text": "I Agatha Christies krimbok «The Pale Horse» fra 1961 er thallium giften. Symptomene er så godt beskrevet at boka skal ha reddet minst to liv.",
+      "text": "I Agatha Christies krimbok «Den fjerde rytter» fra 1961 er thallium giften. Symptomene er så godt beskrevet at boka skal ha reddet minst to liv.",
       "sources": [
-        "rsc-81"
+        "rsc-81",
+        "snl-thallium"
       ]
     },
     {

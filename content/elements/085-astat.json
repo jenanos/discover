@@ -1,7 +1,7 @@
 {
   "id": "85",
   "number": 85,
-  "status": "draft",
+  "status": "published",
   "accent": "#b79cf0",
   "background": "#090710",
   "properties": [
@@ -63,7 +63,7 @@
     {
       "id": "astat-3",
       "title": "Ustabilt i navnet",
-      "text": "Astat kommer av det greske ordet for ustabil. Selv av den mest holdbare typen er halvparten borte etter litt over åtte timer. Resten forsvinner enda raskere.",
+      "text": "Astat kommer av det greske ordet for ustabil. Selv av den mest holdbare typen er halvparten borte etter litt over åtte timer. Andre typer brytes ned enda raskere.",
       "sources": [
         "rsc-85",
         "snl-astat"
@@ -71,8 +71,8 @@
     },
     {
       "id": "astat-4",
-      "title": "Laget før det ble funnet",
-      "text": "I 1940 skjøt tre forskere i California små partikler på vismut. Slik laget de astat for første gang. Etterpå viste det seg at det også finnes ørsmå mengder i naturen.",
+      "title": "Laget av tre forskere",
+      "text": "I 1940 skjøt tre forskere i California små partikler på vismut. Slik laget de astat for første gang. Stoffet finnes også i naturen, men bare i ørsmå mengder.",
       "sources": [
         "rsc-85",
         "snl-astat"
@@ -98,7 +98,7 @@
     {
       "id": "astat-7",
       "title": "Treffer bare de nærmeste",
-      "text": "Strålingen fra en type astat når bare rundt 50 tusendels millimeter inn i kroppen. Forskere håper at den kan ødelegge små klynger av kreftceller og spare de friske rundt.",
+      "text": "Strålingen fra en type astat når bare rundt 50 tusendels millimeter gjennom kroppsvev. Forskere håper at den kan ødelegge små klynger av kreftceller og spare de friske rundt.",
       "sources": [
         "rsc-85",
         "snl-astat"
@@ -107,7 +107,7 @@
     {
       "id": "astat-8",
       "title": "Fargen må gjettes",
-      "text": "Ingen vet sikkert hvordan astat ser ut. Slektningene klor, brom og jod blir mørkere jo tyngre de er. Derfor ville astat trolig vært enda mørkere fiolett enn jod.",
+      "text": "Ingen vet sikkert hvordan astat ser ut. Det ligner mest på jod, som står rett over i periodesystemet og er mørkt fiolett. Derfor ville astat trolig vært enda mørkere.",
       "sources": [
         "snl-astat",
         "rsc-85"

@@ -1,7 +1,7 @@
 {
   "id": "87",
   "number": 87,
-  "status": "draft",
+  "status": "published",
   "accent": "#f5a56a",
   "background": "#0f0906",
   "properties": [
@@ -70,16 +70,16 @@
     },
     {
       "id": "francium-4",
-      "title": "Nesten oppkalt etter en katt",
-      "text": "Marguerite Perey ville kalle stoffet catium. Men en av sensorene var redd for at engelsktalende ville tenke på en katt. Da valgte hun francium, etter Frankrike.",
+      "title": "Navnet som minnet om en katt",
+      "text": "Marguerite Perey ville kalle stoffet catium, etter ordet kation. Men en av sensorene mente at engelsktalende kunne tenke på en katt. Da foreslo hun francium, etter Frankrike.",
       "sources": [
         "rsc-87"
       ]
     },
     {
       "id": "francium-5",
-      "title": "Det siste i naturen",
-      "text": "Sju ruter var tomme da forskerne forsto hvordan grunnstoffene skulle nummereres. Francium var det siste av dem som ble funnet i naturen. Det skjedde i Paris i 1939.",
+      "title": "Funnet før noen laget det",
+      "text": "Da grunnstoffene fikk hvert sitt nummer, manglet sju av dem mellom 1 og 92. Francium var det siste av de sju som ble funnet i naturen før noen hadde laget det. Det skjedde i Paris i 1939.",
       "sources": [
         "rsc-87",
         "snl-francium"

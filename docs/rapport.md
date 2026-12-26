@@ -1,5 +1,45 @@
 # Rapport
 
+## Elements 63–91, 26. desember 2026
+
+Elements har fått 28 nye oppslag, fra europium til protactinium, og har nå 91: alle grunnstoffene til og med 91.
+
+| Kontroll | Resultat |
+| --- | --- |
+| Innholdskontroll | 141 oppslag og 1159 faktatekster til sammen, 728 av dem i Elements |
+| Enhetstester | 163 bestått |
+| Nettlesertester mot produksjonsbygget | 595 bestått. Alle tekster er målt på begge sider i 720p og 1080p |
+| Eldre nettleser | Åtte av de nye oppslagene vist i Chromium 61 fra 2017, uten feil |
+| Skjermbilder sett på | Alle 28 nye oppslag, med ett faktum hver |
+| Faktakontroll | Tre agenter uten forhistorie sjekket 224 fakta, 136 egenskaper og bildetekstene mot kildene. Rundt 60 punkter ble rettet eller presisert |
+
+Alt er testet i nettleser på PC. **De nye oppslagene er ikke testet på Chromecast.**
+
+### Der kildene er uenige eller tar feil
+
+- **Actinium:** RSC oppgir 150 milligram per tonn bekblende, SNL 0,15. Regnet ut fra halveringstidene skal det være rundt 0,2, så SNL har rett. Begge sier at stoffet er 150 ganger så radioaktivt som radium, men halveringstidene gir 73 ganger per gram. Det tallet er utelatt.
+- **Hafnium:** SNLs smeltepunkt på 2503 °C er trolig kelvin. Vi bruker 2233 °C fra RSC.
+- **Wolfram:** Smeltepunktet er 3414 °C (RSC) eller 3422 (SNL). Teksten sier «over 3400».
+- **Lutetium:** SNL skriver både lutetium-175 og 176 om den radioaktive typen. Det er 176. Halveringstiden er 36 eller 38 milliarder år.
+- **Radium:** SNL sier 100 milligram radiumklorid av rundt to tonn malm, RSC ett milligram av ti tonn. Teksten sier «flere tonn» og «en tidels gram av et salt».
+- **Polonium:** Halveringstiden på 138 døgn gjelder polonium-210, den vanlige typen. For polonium-209 oppgir kildene fra 102 til 128 år.
+- **Rhenium:** Mineralet fra vulkanen ble funnet i 1992 (RSC) eller 1994 (SNL). Ogawas funn er fra 1905 eller 1908 på samme RSC-side.
+- **Osmium:** Produksjonen er under tusen kilo i året (SNL) eller rundt hundre (RSC). Teksten sier begge deler.
+- **Platina:** Nær halvparten går til smykker (SNL), eller halvparten til katalysatorer (RSC). Andelen er utelatt.
+- **Tantal:** Forskjellen fra niob ble bevist i 1844 (SNL) eller 1846 (RSC).
+- **Iridium:** Leirlaget er 65 eller 66 millioner år gammelt. Vi bruker 66, som er det nyeste tallet.
+- **Protactinium:** Halveringstiden er 32 500 år (RSC) eller 32 760 (SNL). Teksten sier «over 32 000».
+- **Bly:** Kildene er uenige om forbudet mot blyhagl, så det er utelatt.
+- **Holmium:** SNL sier at laserlyset ikke skader øynene. Det er farlig å ta bokstavelig og er utelatt.
+- **Erbium:** SNL forklarer kjølingen av MR-maskiner med at erbium-nikkel leder varme godt. Det er trolig feil, så forklaringen er utelatt.
+
+### Verdt å vite
+
+- Astat vises med blått lys fra 40 milliarddels gram av stoffet. Selve astatet er ikke synlig, og det står i bildeteksten.
+- Francium kan ikke fotograferes. Oppslaget viser bekblende, der stoffet blir til. Thorium vises som thoritt fra Brevik, polonium som en børste mot statisk elektrisitet, radium som urskive og radon som spor i et tåkekammer.
+- images-of-elements.com har bare illustrasjoner av polonium, astat, radon og francium. De er ikke brukt.
+- Poloniumdrapet i London og giftdrap med thallium er ikke nevnt, bare krimboka til Agatha Christie.
+
 ## Elements 35–62, 26. desember 2026
 
 Elements har fått 27 nye oppslag, fra brom til samarium, og har nå 63: de 62 første grunnstoffene og gull.

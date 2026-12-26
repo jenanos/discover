@@ -1,7 +1,7 @@
 {
   "id": "68",
   "number": 68,
-  "status": "draft",
+  "status": "published",
   "accent": "#f3a3c0",
   "background": "#0e070a",
   "properties": [
@@ -43,7 +43,7 @@
   ],
   "image": {
     "file": "068-erbium.webp",
-    "caption": "Svært rent erbium på 25 gram, med spor etter sagen.",
+    "caption": "Svært rent erbium på 25 gram, med spor etter kutting.",
     "credit": "erbium"
   },
   "facts": [
@@ -62,8 +62,7 @@
       "text": "Når lys går langt gjennom en fiberkabel, blir signalet svakere. Fiber med litt erbium i glasset kan forsterke lyset igjen, slik at signalet når lenger.",
       "sources": [
         "rsc-68",
-        "snl-erbium",
-        "snl-fiberoptikk"
+        "snl-erbium"
       ]
     },
     {
@@ -93,7 +92,7 @@
     {
       "id": "erbium-6",
       "title": "Holder magneten kald",
-      "text": "Magnetene i MR-maskiner må kjøles med flytende helium. En blanding av erbium og nikkel leder varme godt. Den kan brukes i maskinen for å gjøre driften billigere.",
+      "text": "Magnetene i MR-maskiner må kjøles med flytende helium, og det er dyrt. En blanding av erbium og nikkel kan brukes i kjølingen, slik at det blir billigere å holde maskinen i gang.",
       "sources": [
         "snl-erbium"
       ]

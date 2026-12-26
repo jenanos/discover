@@ -1,7 +1,7 @@
 {
   "id": "82",
   "number": 82,
-  "status": "draft",
+  "status": "published",
   "accent": "#aab6c6",
   "background": "#08090c",
   "properties": [
@@ -75,7 +75,7 @@
     {
       "id": "bly-4",
       "title": "En frakk av bly",
-      "text": "Bly har høy tetthet og stopper røntgenstråler godt. Derfor kan pasienter få på seg en blyfrakk ved noen undersøkelser, så resten av kroppen er beskyttet.",
+      "text": "Bly har høy tetthet og stopper røntgenstråler godt. Derfor brukes blyfrakker på sykehus ved noen røntgenundersøkelser. Frakken gjør at mindre stråling når kroppen under.",
       "sources": [
         "snl-bly"
       ]
@@ -93,21 +93,13 @@
     {
       "id": "bly-6",
       "title": "Der radioaktiviteten slutter",
-      "text": "Uran og thorium blir sakte om til andre stoffer. Etter mange steg ender de som bly, som er stabilt. Mengden bly kan derfor avsløre hvor gammel en stein er.",
+      "text": "Uran og thorium omdannes sakte til andre stoffer. Etter mange steg ender de som bly, som er stabilt. Forskere kan måle forholdet mellom uran og bly og anslå hvor gammel en stein er.",
       "sources": [
         "snl-bly"
       ]
     },
     {
       "id": "bly-7",
-      "title": "Blankt på innsiden",
-      "text": "Skjærer du i bly med kniv, er snittet blankt. I fuktig luft blir det fort matt og grått. Det grå laget beskytter metallet under.",
-      "sources": [
-        "snl-bly"
-      ]
-    },
-    {
-      "id": "bly-8",
       "title": "Sølvet som lå i blyet",
       "text": "På Konnerud ved Drammen og på Grua på Hadeland ble det drevet gruver etter blyglans. Det var egentlig sølvet i malmen som lokket mest.",
       "sources": [
@@ -115,7 +107,7 @@
       ]
     },
     {
-      "id": "bly-9",
+      "id": "bly-8",
       "title": "Drømmen om å lage gull",
       "text": "Alkymistene prøvde å gjøre bly om til gull. De trodde at bly sakte modnet til finere metaller nede i jorda. De klarte det aldri, men lærte en del kjemi underveis.",
       "sources": [

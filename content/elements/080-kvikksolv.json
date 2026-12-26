@@ -1,9 +1,9 @@
 {
   "id": "80",
   "number": 80,
-  "status": "draft",
+  "status": "published",
   "accent": "#cfd6dd",
-  "background": "#090a0c",
+  "background": "#0b0a08",
   "properties": [
     {
       "label": "Stoffgruppe",
@@ -39,13 +39,6 @@
       "sources": [
         "rsc-80"
       ]
-    },
-    {
-      "label": "Kokepunkt",
-      "value": "357 °C",
-      "sources": [
-        "rsc-80"
-      ]
     }
   ],
   "image": {
@@ -65,8 +58,8 @@
     },
     {
       "id": "kvikksolv-2",
-      "title": "Å sitte på et kar med metall",
-      "text": "Kvikksølv er over 13 ganger så tungt som vann. I 1972 trykte National Geographic et bilde av en mann som satt oppå et kar fullt av kvikksølv uten å synke.",
+      "title": "Mannen som satt på kvikksølv",
+      "text": "Kvikksølv er over 13 ganger så tungt som vann. I 1972 trykte National Geographic et bilde av en mann som satt rett på kvikksølvet i et stort kar. Han fløt, men det var farlig, for kvikksølv er giftig.",
       "sources": [
         "rsc-80"
       ]
@@ -120,15 +113,6 @@
       "sources": [
         "snl-amalgam"
       ]
-    },
-    {
-      "id": "kvikksolv-9",
-      "title": "Derfor teller vi fisk",
-      "text": "Vi får i oss litt kvikksølv med maten hver dag, men så lite at kroppen klarer det. Én type kan samle seg i fisk. Får vi i oss mye av den, kan vi bli syke.",
-      "sources": [
-        "rsc-80"
-      ],
-      "note": "Metylkvikksølv."
     }
   ]
 }
