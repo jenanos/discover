@@ -25,6 +25,7 @@ function rig(start: string, query = '', facts = 8) {
     factCount: () => facts,
     showItem: (item) => log.push(item.id),
     showFact: (item, i) => log.push(`${item.id}/${i}`),
+    showTurn: (item, turn) => log.push(`${item.id} side ${turn}`),
     showFallback: (id) => log.push(`reserve ${id}`),
   });
   return {
@@ -54,13 +55,13 @@ describe('tidsplan', () => {
     slotAt(at(now), at(opened), { groups, settings: parseSettings(query, ids), startDay: parseDay('2027-01-01') });
 
   it('viser hydrogen på startdatoen og gull dagen før', () => {
-    expect(plan('2027-01-01T07:00:00+01:00', '2027-01-01T07:00:00+01:00')).toEqual({ id: '1', until: at('2027-01-01T08:00:00+01:00') });
+    expect(plan('2027-01-01T07:00:00+01:00', '2027-01-01T07:00:00+01:00')).toEqual({ id: '1', turn: 0, until: at('2027-01-01T08:00:00+01:00') });
     expect(plan('2026-12-31T07:00:00+01:00', '2026-12-31T07:00:00+01:00').id).toBe('79');
   });
   it('gir hvert oppslag en hel time fra siden åpnes', () => {
     const o = '2027-01-01T07:20:00+01:00';
-    expect(plan('2027-01-01T08:19:59+01:00', o)).toEqual({ id: '1', until: at('2027-01-01T08:20:00+01:00') });
-    expect(plan('2027-01-01T08:20:00+01:00', o)).toEqual({ id: '2', until: at('2027-01-01T09:20:00+01:00') });
+    expect(plan('2027-01-01T08:19:59+01:00', o)).toEqual({ id: '1', turn: 0, until: at('2027-01-01T08:20:00+01:00') });
+    expect(plan('2027-01-01T08:20:00+01:00', o)).toEqual({ id: '2', turn: 1, until: at('2027-01-01T09:20:00+01:00') });
     expect(plan('2027-01-01T17:20:00+01:00', o).id).toBe('1');
   });
   it('starter på et nytt oppslag hver dag, uansett når siden åpnes', () => {
@@ -71,8 +72,8 @@ describe('tidsplan', () => {
     const end = Date.parse(`${next}T00:00:00Z`) - (day < '2027-05' ? 2 : 1) * 3_600_000;
     const daily = { groups, settings: parseSettings('?interval=86400', ids), startDay: parseDay('2027-01-01') };
     const first = slotAt(midnight, midnight, daily);
-    expect(first.until).toBe(end);
-    expect(slotAt(end - 1, midnight, daily)).toEqual(first);
+    expect(first.until).toBe(midnight + 3_600_000);
+    expect(slotAt(end - 1, midnight, daily)).toMatchObject({ id: first.id, until: end });
     expect(slotAt(end, midnight, daily).id).not.toBe(first.id);
   });
   it('fortsetter sekvensen over et årsskifte', () => {
@@ -81,19 +82,45 @@ describe('tidsplan', () => {
     expect(after).toBe((before + 1) % ids.length);
   });
   it('fast id går foran dato, rekkefølge og intervall', () => {
-    expect(plan('2027-01-05T07:00:00Z', '2027-01-05T06:00:00Z', '?id=79&order=random&interval=60')).toEqual({ id: '79', until: Infinity });
+    expect(plan('2027-01-05T07:00:00Z', '2027-01-05T06:00:00Z', '?id=79&order=random&interval=60')).toEqual({ id: '79', turn: 5, until: at('2027-01-05T08:00:00Z') });
   });
   it('intervall starter med dagens oppslag og begynner på nytt ved midnatt', () => {
     const o = '2027-01-01T23:50:00+01:00';
     expect(plan(o, o, '?interval=300').id).toBe('1');
     expect(plan('2027-01-01T23:55:00+01:00', o, '?interval=300').id).toBe('2');
     expect(plan('2027-01-01T23:59:59+01:00', o, '?interval=300').id).toBe('2');
-    expect(plan('2027-01-02T00:00:00+01:00', o, '?interval=300')).toEqual({ id: '2', until: at('2027-01-02T00:05:00+01:00') });
+    expect(plan('2027-01-02T00:00:00+01:00', o, '?interval=300')).toEqual({ id: '2', turn: 1, until: at('2027-01-02T00:05:00+01:00') });
     expect(plan('2027-01-02T00:05:00+01:00', o, '?interval=300').id).toBe('6');
   });
 });
 
+describe('sidebytte', () => {
+  const turns = (query: string, minutes: number[]) => {
+    const opened = at('2027-01-01T07:00:00+01:00');
+    return minutes.map((m) => slotAt(opened + m * 60_000, opened, { groups, settings: parseSettings(query, ids), startDay: parseDay('2027-01-01') }).turn);
+  };
+  it('skjer ved hvert nytt oppslag', () => {
+    expect(turns('', [0, 59, 60, 120])).toEqual([0, 0, 1, 2]);
+    expect(turns('?interval=300', [0, 4, 5, 10])).toEqual([0, 0, 1, 2]);
+  });
+  it.each(['?id=79', '?interval=86400', '?interval=21600'])('skjer hver time når oppslaget står lenge (%s)', (query) => {
+    expect(turns(query, [0, 59, 60, 119, 120])).toEqual([0, 0, 1, 1, 2]);
+  });
+  it('starter på motsatt side neste dag', () => {
+    const t = at('2027-01-02T07:00:00+01:00');
+    expect(slotAt(t, t, { groups, settings: parseSettings('?id=79', ids), startDay: parseDay('2027-01-01') }).turn).toBe(1);
+  });
+});
+
 describe('avspilling', () => {
+  it('bytter side på et fast oppslag uten å laste det på nytt', async () => {
+    const r = rig('2027-01-01T07:00:00+01:00', '?id=79&facts=1800', 8);
+    await r.open();
+    await r.run(2 * 3_600_000 + 1000);
+    expect(r.log.filter((l) => l.includes('side'))).toEqual(['79 side 1', '79 side 2']);
+    expect(r.log.filter((l) => !l.includes('side'))).toEqual(['79', '79/1', '79/2', '79/3', '79/4']);
+    expect(r.state.loads).toBe(1);
+  });
   it('går gjennom alle fakta og begynner på nytt', async () => {
     const r = rig('2027-01-01T07:00:00+01:00', '', 3);
     await r.open();

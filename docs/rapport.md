@@ -1,5 +1,13 @@
 # Rapport
 
+## Sidebytte og skjermvern, 26. desember 2026
+
+Bildet og teksten bytter plass ved hvert nytt oppslag, i alle samlingene. Alt flytter seg også én piksel hver gang teksten byttes. Det skal minske faren for innbrenning, men virkningen på en skjerm er ikke målt.
+
+Testet i nettleser på PC, også i Chromium 61 fra 2017: 109 enhetstester og 150 nettlesertester bestått. Alle tekster er målt på begge sider i 720p og 1080p. **Ikke testet på Chromecast.**
+
+Siden henter ingen nye filer for dette. Koden vokste med omtrent 1 kB.
+
 ## Atlas, 26. desember 2026
 
 Testet i nettleser på PC. **Ingenting er testet på Chromecast ennå.**

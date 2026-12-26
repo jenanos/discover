@@ -7,10 +7,12 @@ export interface PlayerOptions<T> extends ScheduleOptions {
   /** Henter alt som trengs for å vise oppslaget. */
   load(id: string): Promise<T>;
   factCount(item: T): number;
-  showItem(item: T): void;
+  showItem(item: T, turn: number): void;
   showFact(item: T, index: number): void;
+  /** Oppslaget blir stående, men skal bytte side. */
+  showTurn(item: T, turn: number): void;
   /** Kalles når ingenting er vist ennå og innholdet ikke lar seg hente. */
-  showFallback(id: string): void;
+  showFallback(id: string, turn: number): void;
 }
 
 const RETRY = 30_000;
@@ -26,7 +28,7 @@ export function createPlayer<T>(o: PlayerOptions<T>): { tick(): void; stop(): vo
   let lastNow = openedAt;
   let timer: number | null = null;
   let stopped = false;
-  let current: { id: string; item: T; shownAt: number; fact: number } | null = null;
+  let current: { id: string; item: T; shownAt: number; fact: number; turn: number } | null = null;
   let loading: string | null = null;
   let retryAt = 0;
 
@@ -39,9 +41,10 @@ export function createPlayer<T>(o: PlayerOptions<T>): { tick(): void; stop(): vo
         retryAt = 0;
         const now = o.now();
         // Døgnet eller intervallet kan ha skiftet mens vi ventet.
-        if (slotAt(now, openedAt, o).id === id) {
-          current = { id, item, shownAt: now, fact: 0 };
-          o.showItem(item);
+        const slot = slotAt(now, openedAt, o);
+        if (slot.id === id) {
+          current = { id, item, shownAt: now, fact: 0, turn: slot.turn };
+          o.showItem(item, slot.turn);
         }
         tick();
       },
@@ -49,7 +52,7 @@ export function createPlayer<T>(o: PlayerOptions<T>): { tick(): void; stop(): vo
         if (stopped || loading !== id) return;
         loading = null;
         retryAt = o.now() + RETRY;
-        if (current === null) o.showFallback(id);
+        if (current === null) o.showFallback(id, slotAt(o.now(), openedAt, o).turn);
         tick();
       },
     );
@@ -77,6 +80,10 @@ export function createPlayer<T>(o: PlayerOptions<T>): { tick(): void; stop(): vo
       }
     } else {
       loading = null;
+      if (current.turn !== slot.turn) {
+        current.turn = slot.turn;
+        o.showTurn(current.item, slot.turn);
+      }
     }
     if (current !== null) {
       const count = o.factCount(current.item);

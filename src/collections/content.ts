@@ -1,5 +1,6 @@
 import * as generated from 'virtual:content';
 import { atlasMapSvg } from '../atlas/map';
+import type { Side } from '../core/placement';
 import type { Group } from '../core/selection';
 import { cosmosMapSvg } from '../cosmos/map';
 import { periodicTableSvg } from '../elements/periodicTable';
@@ -30,9 +31,9 @@ export function contentFor(page: string | null): Page {
 }
 
 /** Tegner kartet til samlingen oppslaget hører til, med stedet markert. */
-export function drawMap(entry: Identity): string {
+export function drawMap(entry: Identity, side: Side): string {
   switch (entry.collection) {
-    case 'cosmos': return cosmosMapSvg(entry.place);
+    case 'cosmos': return cosmosMapSvg(entry.place, side === 'right');
     case 'atlas': return atlasMapSvg(world, entry.place, entry.name);
     default: return periodicTableSvg(table, Number(entry.place));
   }

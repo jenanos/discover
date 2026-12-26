@@ -200,3 +200,49 @@ test('en del kan ikke hente oppslag fra en annen', async ({ page }) => {
   await open(page, 'elements/?id=saturn');
   await expectItem(page, '1');
 });
+
+test('bildet og teksten bytter plass ved hvert nytt oppslag', async ({ page }) => {
+  const problems = watch(page);
+  await open(page, 'atlas/', '2027-01-01T07:20:00+01:00');
+  const places = () => page.evaluate(() => {
+    const middle = (s: string) => { const b = document.querySelector(s)!.getBoundingClientRect(); return (b.left + b.right) / 2 / window.innerWidth; };
+    return { picture: middle('#foot') < 0.5 ? 'venstre' : 'høyre', text: middle('#panel') < 0.5 ? 'venstre' : 'høyre', scene: document.querySelector('.scene')!.className };
+  });
+  expect(await places()).toEqual({ picture: 'venstre', text: 'høyre', scene: 'scene scene-left' });
+  await page.clock.runFor(3_601_000);
+  await expectItem(page, 'japan');
+  await page.clock.runFor(1_500);
+  await expect(page.locator('#name')).toHaveText('Japan');
+  expect(await places()).toEqual({ picture: 'høyre', text: 'venstre', scene: 'scene scene-right' });
+  expect(problems).toEqual([]);
+});
+
+test('et fast oppslag bytter side hver time uten å hente noe på nytt', async ({ page }) => {
+  await open(page, 'cosmos/?id=saturn', '2027-01-01T07:20:00+01:00');
+  const requests: string[] = [];
+  page.on('request', (r) => requests.push(r.url()));
+  await expect(page.locator('html')).toHaveAttribute('data-side', 'left');
+  await page.clock.runFor(3_602_000);
+  await expect(page.locator('html')).toHaveAttribute('data-side', 'right');
+  await expect(page.locator('#name')).toHaveText('Saturn');
+  await expect(page.locator('.scene')).toHaveCount(1);
+  await expect(page.locator('.scene-right img')).toHaveCount(1);
+  await expect(page.locator('.stop-current text')).toHaveText('Saturn');
+  expect(requests).toEqual([]);
+});
+
+test('det gamle bildet er borte før den nye teksten kommer', async ({ page }) => {
+  await open(page, 'atlas/?interval=60', '2027-01-01T07:00:00+01:00');
+  await page.clock.pauseAt(new Date('2027-01-01T07:00:55+01:00'));
+  await page.clock.runFor(6_000);
+  await expectItem(page, 'japan');
+  await expect(page.locator('.scene')).toHaveCount(2);
+  const times = await page.locator('.scene').evaluateAll((all) => all.map((e) => {
+    const css = getComputedStyle(e);
+    return { out: e.classList.contains('is-out'), length: parseFloat(css.transitionDuration), wait: parseFloat(css.transitionDelay) };
+  }));
+  // Teksten byttes etter 0,28 sekunder.
+  expect(times).toEqual([{ out: true, length: 0.28, wait: 0 }, { out: false, length: 0.9, wait: 0.28 }]);
+  await page.clock.runFor(1_500);
+  await expect(page.locator('.scene')).toHaveCount(1);
+});

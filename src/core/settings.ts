@@ -1,3 +1,4 @@
+import type { Side } from './placement';
 import type { Order } from './selection';
 
 export const LIMITS = {
@@ -15,6 +16,8 @@ export interface Settings {
   /** null betyr ett oppslag per dag. */
   intervalMs: number | null;
   motion: boolean;
+  /** Fast side for bildet. null betyr at det bytter side. */
+  side: Side | null;
 }
 
 /** Positivt tall innenfor grensene, eller null når verdien ikke er et brukbart tall. */
@@ -31,6 +34,7 @@ export function parseSettings(search: string, publishedIds: readonly string[]): 
   const id = (params.get('id') || '').trim().toLowerCase();
   const facts = seconds(params.get('facts'), LIMITS.facts.min, LIMITS.facts.max);
   const interval = seconds(params.get('interval'), LIMITS.interval.min, LIMITS.interval.max);
+  const side = (params.get('side') || '').trim().toLowerCase();
   const every = interval === null ? LIMITS.interval.fallback : interval;
   return {
     order: order === 'shuffle' || order === 'random' ? order : 'sequential',
@@ -39,5 +43,6 @@ export function parseSettings(search: string, publishedIds: readonly string[]): 
     // Kalenderdager kan vare 23 eller 25 timer, så «per dag» styres av midnatt og ikke av en varighet.
     intervalMs: every >= LIMITS.interval.max ? null : every * 1000,
     motion: (params.get('motion') || '').trim().toLowerCase() !== 'off',
+    side: side === 'left' || side === 'right' ? side : null,
   };
 }

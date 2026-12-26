@@ -82,6 +82,12 @@ describe('kartet i Cosmos', () => {
     expect(svg.match(/stop-halo/g)).toHaveLength(1);
     expect(svg.match(/stop-name/g)).toHaveLength(PLACES.length - 1);
   });
+  it('kan ha sola til høyre, med de samme navnene i motsatt rekkefølge', () => {
+    const order = (svg: string) => [...svg.matchAll(/<text[^>]* x="([\d.]+)" y="326">([^<]+)</g)].sort((p, q) => Number(p[1]) - Number(q[1])).map((m) => m[2]);
+    const left = order(cosmosMapSvg('månen'));
+    expect(left).toHaveLength(9);
+    expect(order(cosmosMapSvg('månen', true))).toEqual(left.reverse());
+  });
   it('har reisetider for lyset som stemmer med NASAs middelavstander', () => {
     const million = { merkur: 57.9, venus: 108.2, jorda: 149.6, mars: 228, jupiter: 778.5, saturn: 1432, uranus: 2867, neptun: 4515 };
     const minutes = (text: string): number => {

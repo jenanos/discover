@@ -6,10 +6,10 @@ const parse = (q: string) => parseSettings(q, ids);
 
 describe('URL-parametere', () => {
   it('har trygge standardverdier', () => {
-    expect(parse('')).toEqual({ order: 'sequential', id: null, factsMs: 30_000, intervalMs: 3_600_000, motion: true });
+    expect(parse('')).toEqual({ order: 'sequential', id: null, factsMs: 30_000, intervalMs: 3_600_000, motion: true, side: null });
   });
   it('leser gyldige verdier', () => {
-    expect(parse('?id=29&facts=20&motion=off&order=shuffle&interval=300')).toEqual({ order: 'shuffle', id: '29', factsMs: 20_000, intervalMs: 300_000, motion: false });
+    expect(parse('?id=29&facts=20&motion=off&order=shuffle&interval=300')).toEqual({ order: 'shuffle', id: '29', factsMs: 20_000, intervalMs: 300_000, motion: false, side: null });
   });
   it.each(['0', '-5', 'abc', '', 'NaN', 'Infinity', '1e9', '30s'])('ignorerer ugyldig tid «%s»', (v) => {
     const s = parse(`?facts=${v}&interval=${v}`);
@@ -25,6 +25,9 @@ describe('URL-parametere', () => {
   });
   it.each(['999', '3', 'gull', '079', '', '%00', '<script>'])('ignorerer ukjent id «%s»', (v) => {
     expect(parse(`?id=${v}`).id).toBeNull();
+  });
+  it('leser side og ignorerer ukjente verdier', () => {
+    expect(['left', 'RIGHT', 'opp', ''].map((s) => parse(`?side=${s}`).side)).toEqual(['left', 'right', null, null]);
   });
   it('godtar id med store bokstaver', () => {
     expect(parseSettings('?id=Saturn', ['saturn']).id).toBe('saturn');

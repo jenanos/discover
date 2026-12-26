@@ -54,19 +54,22 @@ function orbit(x: number): string {
   return `<path class="orbit" d="M${px} ${LINE - half}A${radius} ${radius} 0 0 1 ${px} ${LINE + half}"/>`;
 }
 
-export function cosmosMapSvg(place: string): string {
+/** Med sola til høyre går reisen mot venstre. Da er det plass til sola ytterst på begge sider av skjermen. */
+export function cosmosMapSvg(place: string, sunRight = false): string {
+  const at = (x: number): number => (sunRight ? 1824 - x : x);
+  const flip = (paths: string[]): string => (sunRight ? `<g transform="translate(1824 0) scale(-1 1)">${paths.join('')}</g>` : paths.join(''));
   const out: string[] = [
     '<defs><radialGradient id="sol"><stop offset="0" stop-color="#fff3c9"/><stop offset=".62" stop-color="#ffcb5e"/>' +
       '<stop offset=".72" stop-color="#f39a2d" stop-opacity=".5"/><stop offset="1" stop-color="#f39a2d" stop-opacity="0"/></radialGradient>' +
-      '<radialGradient id="kule" cx=".32" cy=".36" r=".8"><stop offset="0" stop-color="#fff" stop-opacity=".35"/>' +
+      `<radialGradient id="kule" cx="${sunRight ? .68 : .32}" cy=".36" r=".8"><stop offset="0" stop-color="#fff" stop-opacity=".35"/>` +
       '<stop offset=".45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".62"/></radialGradient>' +
       '<radialGradient id="galakse"><stop offset="0" stop-color="#fff4dc"/><stop offset=".25" stop-color="#d9c3b4" stop-opacity=".75"/>' +
       '<stop offset="1" stop-color="#8f8fc4" stop-opacity="0"/></radialGradient></defs>',
-    `<circle cx="${SUN}" cy="${LINE}" r="168" fill="url(#sol)"/>`,
-    ...STATIONS.map((s) => orbit(s.x)),
-    `<path class="orbit route" d="M${STATIONS[STATIONS.length - 1]!.x + 60} ${LINE}H${ANDROMEDA_X - 95}"/>`,
+    `<circle cx="${at(SUN)}" cy="${LINE}" r="168" fill="url(#sol)"/>`,
+    flip([...STATIONS.map((s) => orbit(s.x)), `<path class="orbit route" d="M${STATIONS[STATIONS.length - 1]!.x + 60} ${LINE}H${ANDROMEDA_X - 95}"/>`]),
   ];
-  for (const s of STATIONS) {
+  for (const station of STATIONS) {
+    const s = { ...station, x: at(station.x) };
     const current = s.place === place;
     if (current) out.push(halo(s.x, LINE, s.place === 'saturn' ? s.r + 14 : s.r));
     // Den bakre delen av Saturns ringer tegnes før kula og den fremre etter.
@@ -77,16 +80,18 @@ export function cosmosMapSvg(place: string): string {
     if (s.place === 'saturn') out.push(ring(0));
     out.push(label(s.x, 326, s.name, current), `<text class="stop-light" x="${s.x}" y="390">${s.light}</text>`);
   }
+  const moonX = at(MOON.x);
+  const farX = at(ANDROMEDA_X);
   const moon = place === 'månen';
-  if (moon) out.push(halo(MOON.x, MOON.y, MOON.r));
-  out.push(`<circle cx="${MOON.x}" cy="${MOON.y}" r="${MOON.r}" fill="#cfccc4"/>`, label(MOON.x + 10, 60, 'Månen', moon));
+  if (moon) out.push(halo(moonX, MOON.y, MOON.r));
+  out.push(`<circle cx="${moonX}" cy="${MOON.y}" r="${MOON.r}" fill="#cfccc4"/>`, label(at(MOON.x + 10), 60, 'Månen', moon));
   const far = place === 'andromeda';
-  if (far) out.push(halo(ANDROMEDA_X, LINE, 62));
+  if (far) out.push(halo(farX, LINE, 62));
   out.push(
-    `<ellipse cx="${ANDROMEDA_X}" cy="${LINE}" rx="84" ry="27" fill="url(#galakse)" transform="rotate(-28 ${ANDROMEDA_X} ${LINE})"/>`,
-    `<text class="stop-light" x="1520" y="36">Tallene viser hvor lenge sollyset er underveis</text>`,
-    label(ANDROMEDA_X, 326, 'Andromeda', far),
-    `<text class="stop-light" x="${ANDROMEDA_X}" y="390">2,5 mill. år</text>`,
+    `<ellipse cx="${farX}" cy="${LINE}" rx="84" ry="27" fill="url(#galakse)" transform="rotate(-28 ${farX} ${LINE})"/>`,
+    `<text class="stop-light" x="${at(1520)}" y="36">Tallene viser hvor lenge sollyset er underveis</text>`,
+    label(farX, 326, 'Andromeda', far),
+    `<text class="stop-light" x="${farX}" y="390">2,5 mill. år</text>`,
   );
   const stop = [...STATIONS.map((s) => [s.place, s.name]), ['månen', 'Månen'], ['andromeda', 'Andromeda']].filter((s) => s[0] === place)[0];
   const text = `Kart fra sola og utover${stop ? `. ${stop[1]} er markert.` : ''}`;

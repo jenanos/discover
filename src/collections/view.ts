@@ -1,3 +1,4 @@
+import { nudgeAt, type Side } from '../core/placement';
 import type { LoadedEntry } from './loader';
 import type { Fact, Identity } from './types';
 
@@ -11,17 +12,28 @@ function byId(id: string): HTMLElement {
 }
 
 export interface View {
-  showItem(loaded: LoadedEntry): void;
+  showItem(loaded: LoadedEntry, side: Side): void;
   showFact(fact: Fact): void;
-  showFallback(identity: Identity): void;
+  /** Flytter oppslaget som vises, til den andre siden. */
+  showSide(loaded: LoadedEntry, side: Side): void;
+  showFallback(identity: Identity, side: Side): void;
 }
 
-export function createView(drawMap: (entry: Identity) => string, animate: () => boolean): View {
+export function createView(drawMap: (entry: Identity, side: Side) => string, animate: () => boolean): View {
   const root = document.documentElement;
   const scenes = byId('scenes');
   const panel = byId('panel');
   const fact = byId('fact');
   const timers: Record<string, number | undefined> = {};
+
+  let changes = 0;
+
+  /** Flytter alt én piksel, så ingen kanter står på nøyaktig samme sted lenge. */
+  function nudge(): void {
+    const { x, y } = nudgeAt(changes++, parseFloat(getComputedStyle(root).fontSize));
+    root.style.setProperty('--nudge-x', `${x}px`);
+    root.style.setProperty('--nudge-y', `${y}px`);
+  }
 
   /** Toner ut, bytter innhold og toner inn. Et nytt bytte avløser et som er i gang. */
   function swap(key: string, targets: HTMLElement[], change: () => void): void {
@@ -43,20 +55,23 @@ export function createView(drawMap: (entry: Identity) => string, animate: () => 
     byId('fact-text').textContent = f ? f.text : '';
   }
 
-  function setIdentity(e: Identity): void {
+  function setIdentity(e: Identity, side: Side): void {
     // Plasseringen av kart og bildetekst følger samlingen, og på forsiden skifter den underveis.
     root.setAttribute('data-collection', e.collection);
+    root.setAttribute('data-side', side);
     byId('name').textContent = e.name;
     byId('name').classList.toggle('is-long', e.name.length > 9);
     byId('symbol').textContent = e.symbol;
     byId('label').textContent = e.label;
-    byId('map').innerHTML = drawMap(e);
+    byId('map').innerHTML = drawMap(e, side);
   }
 
-  function setScene(image: HTMLImageElement | null): void {
+  function setScene(image: HTMLImageElement | null, background: string, side: Side): void {
     const old = Array.prototype.slice.call(scenes.children) as HTMLElement[];
     const scene = document.createElement('div');
-    scene.className = 'scene';
+    // Laget har sin egen plass og farge, så det gamle står i ro mens det nye tones inn.
+    scene.className = `scene scene-${side}`;
+    scene.style.color = background;
     if (image) scene.appendChild(image);
     const remove = (): void => old.forEach((o) => o.parentNode && o.parentNode.removeChild(o));
     window.clearTimeout(timers['scene']);
@@ -68,8 +83,9 @@ export function createView(drawMap: (entry: Identity) => string, animate: () => 
     scene.classList.add('is-out');
     scenes.appendChild(scene);
     void scene.offsetWidth; // tving fram startverdien, så overtoningen faktisk vises
+    old.forEach((o) => o.classList.add('is-out'));
     scene.classList.remove('is-out');
-    timers['scene'] = window.setTimeout(remove, SCENE_FADE + 100);
+    timers['scene'] = window.setTimeout(remove, FADE + SCENE_FADE + 100);
   }
 
   function ready(): void {
@@ -77,16 +93,17 @@ export function createView(drawMap: (entry: Identity) => string, animate: () => 
   }
 
   return {
-    showItem({ entry, image }) {
+    showItem({ entry, image }, side) {
       // Et faktabytte som er i gang, må ikke skrive over det nye oppslaget.
       window.clearTimeout(timers['fact']);
       fact.classList.remove('is-out');
       root.setAttribute('data-item', entry.id);
-      setScene(image);
+      setScene(image, entry.background, side);
       const change = (): void => {
         root.style.setProperty('--accent', entry.accent);
         root.style.setProperty('--bg', entry.background);
-        setIdentity(entry);
+        nudge();
+        setIdentity(entry, side);
         const list = byId('properties');
         list.innerHTML = '';
         entry.properties.forEach((p) => {
@@ -107,12 +124,19 @@ export function createView(drawMap: (entry: Identity) => string, animate: () => 
       else change();
       ready();
     },
-    showFact(f) {
-      swap('fact', [fact], () => setFact(f));
+    showSide({ entry, image }, side) {
+      setScene(image ? (image.cloneNode() as HTMLImageElement) : null, entry.background, side);
+      swap('item', [panel, byId('foot')], () => setIdentity(entry, side));
     },
-    showFallback(identity) {
+    showFact(f) {
+      swap('fact', [fact], () => {
+        nudge();
+        setFact(f);
+      });
+    },
+    showFallback(identity, side) {
       root.setAttribute('data-item', identity.id);
-      setIdentity(identity);
+      setIdentity(identity, side);
       setFact(undefined);
       ready();
     },

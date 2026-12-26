@@ -3,28 +3,33 @@ import { ENTRIES, open, watch } from './helpers';
 
 const sizes = [{ width: 1280, height: 720 }, { width: 1920, height: 1080 }];
 
-for (const size of sizes) {
+for (const size of sizes) for (const side of ['left', 'right'] as const) {
   for (const { collection, id, facts } of ENTRIES) {
-    test(`${collection} ${id} får plass i ${size.height}p med alle fakta`, async ({ page }) => {
+    test(`${collection} ${id} får plass i ${size.height}p med alle fakta, bildet ${side === 'left' ? 'til venstre' : 'til høyre'}`, async ({ page }) => {
       const problems = watch(page);
       await page.setViewportSize(size);
-      await open(page, `${collection}/?id=${id}&facts=10&motion=off`);
+      await open(page, `${collection}/?id=${id}&facts=10&motion=off&side=${side}`);
       await expect(page.locator('.scene img')).toHaveCount(1);
       const titles = new Set<string>();
+      const nudges = new Set<string>();
       let still = '';
       for (let i = 0; i < facts; i++) {
         const state = await page.evaluate(() => {
-          const box = (s: string) => document.querySelector(s)!.getBoundingClientRect();
+          // Alt måles fra midtstillingen. Forskyvningen er høyst en halv rem, se placement.test.ts.
+          const css = getComputedStyle(document.documentElement);
+          const nudge = { x: parseFloat(css.getPropertyValue('--nudge-x')), y: parseFloat(css.getPropertyValue('--nudge-y')) };
+          const still = (r: DOMRect) => new DOMRect(r.x - nudge.x, r.y - nudge.y, r.width, r.height);
+          const box = (s: string) => still(document.querySelector(s)!.getBoundingClientRect());
           const range = document.createRange();
           range.selectNodeContents(document.getElementById('fact')!);
-          const text = range.getBoundingClientRect();
-          const fixed = ['#name', '.identity', '#properties', '.scene img', '#map svg', '#fact-title'].map((s) => { const b = box(s); return [b.left, b.top, s === '#fact-title' ? 0 : b.width]; });
+          const text = still(range.getBoundingClientRect());
+          const fixed = ['#name', '.identity', '#properties', '.scene img', '#map svg', '#fact-title'].map((s) => { const b = box(s); return [b.left, b.top, s === '#fact-title' ? 0 : b.width].map((v) => Math.round(v * 10) / 10); });
           const props = Array.from(document.querySelectorAll('#properties dt, #properties dd')).filter((e) => e.scrollWidth > e.clientWidth + 1).length;
           return {
             title: document.getElementById('fact-title')!.textContent!, fixed: JSON.stringify(fixed), props,
             textBottom: text.bottom, textRight: text.right, nameRight: box('#name').left + document.getElementById('name')!.scrollWidth,
-            factBottom: box('#fact').bottom, propsBottom: box('#properties').bottom, factTop: box('#fact').top, table: box('#map svg'), cells: Array.from(document.querySelectorAll('#map rect, #map .stop-name, #map .stop-light, #map .country, #map .country-norway')).map((r) => r.getBoundingClientRect()).reduce((a, r) => ({ left: Math.min(a.left, r.left), bottom: Math.max(a.bottom, r.bottom) }), { left: 9999, bottom: 0 }),
-            caption: box('.caption'), panelLeft: box('#panel').left, current: box('.cell-current, .stop-current, .country-ring'), fontSize: parseFloat(getComputedStyle(document.getElementById('fact-text')!).fontSize),
+            factBottom: box('#fact').bottom, propsBottom: box('#properties').bottom, factTop: box('#fact').top, table: box('#map svg'), cells: Array.from(document.querySelectorAll('#map rect, #map .stop-name, #map .stop-light, #map .country, #map .country-norway')).map((r) => still(r.getBoundingClientRect())).reduce((a, r) => ({ left: Math.min(a.left, r.left), right: Math.max(a.right, r.right), bottom: Math.max(a.bottom, r.bottom) }), { left: 9999, right: 0, bottom: 0 }),
+            caption: box('.caption'), panelLeft: box('#panel').left, nudge, current: box('.cell-current, .stop-current, .country-ring'), fontSize: parseFloat(getComputedStyle(document.getElementById('fact-text')!).fontSize),
             bodyFont: document.fonts.check('24px "Source Sans 3"') && document.fonts.check('24px Marcellus'),
           };
         });
@@ -37,6 +42,11 @@ for (const size of sizes) {
         expect(state.props).toBe(0);
         expect(state.cells.bottom).toBeLessThanOrEqual(size.height - safeY);
         expect(state.cells.left).toBeGreaterThanOrEqual(safeX);
+        expect(state.cells.right).toBeLessThanOrEqual(size.width - safeX);
+        expect(state.panelLeft).toBeGreaterThanOrEqual(safeX);
+        if (side === 'left') expect(state.cells.right, 'kartet skal ikke nå inn i teksten').toBeLessThan(state.panelLeft);
+        else expect(state.cells.left, 'teksten skal ikke nå inn i kartet').toBeGreaterThan(state.textRight);
+        nudges.add(`${state.nudge.x},${state.nudge.y}`);
         if (collection === 'elements') {
           // Bildeteksten står i åpningen mellom gruppe 2 og 13 og skal ikke dekke noen ruter.
           const cell = state.table.width / (18 + 0.48);
@@ -45,7 +55,6 @@ for (const size of sizes) {
           expect(state.caption.bottom).toBeLessThan(state.table.top + state.table.height * 0.345);
         } else {
           expect(state.caption.bottom, 'bildeteksten skal stå over kartet').toBeLessThanOrEqual(state.table.top + 1);
-          expect(state.current.right, 'kartet skal ikke nå inn i teksten').toBeLessThan(state.panelLeft);
         }
         const c = state.current, k = state.caption;
         expect(c.left < k.right && c.right > k.left && c.top < k.bottom && c.bottom > k.top, 'markeringen dekker bildeteksten').toBe(false);
@@ -56,6 +65,7 @@ for (const size of sizes) {
         await page.clock.runFor(10_000);
       }
       expect(titles.size).toBe(facts);
+      expect(nudges.size, 'alt skal flytte seg litt ved hvert tekstbytte').toBe(facts);
       const scroll = await page.evaluate(() => [document.documentElement.scrollWidth, document.documentElement.scrollHeight]);
       expect(scroll).toEqual([size.width, size.height]);
       expect(problems).toEqual([]);

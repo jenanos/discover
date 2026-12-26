@@ -16,6 +16,8 @@ Den har tre samlinger, med ti oppslag i hver og minst åtte faktatekster per opp
 
 ![New Zealand](docs/skjermbilder/new-zealand-1080p.png)
 
+![Japan med bildet til høyre](docs/skjermbilder/japan-720p.png)
+
 ## Lenker til Homey
 
 La Homey åpne én av disse på Chromecasten. Alt går av seg selv, så ingen side har noe å klikke på. Hver del har sin egen lenke.
@@ -47,6 +49,7 @@ Legg til valg etter `?`, og skill dem med `&`. De virker på alle sidene:
 | `facts` | sekunder per faktatekst | 30 | 10–3600 |
 | `interval` | sekunder per oppslag | 3600 (en time) | 60–86 400. Største verdi gir ett per kalenderdag |
 | `motion` | `off` slår av all animasjon | på | |
+| `side` | `left` eller `right` holder bildet fast på én side | bytter side | |
 
 - Tall utenfor grensene flyttes til nærmeste grense. Null, negative tall og tekst ignoreres.
 - Ukjente verdier og ID-er ignoreres, og siden viser dagens oppslag.
@@ -56,6 +59,8 @@ Legg til valg etter `?`, og skill dem med `&`. De virker på alle sidene:
 
 ### Slik velges oppslaget
 
+- Bildet og teksten bytter plass ved hvert nytt oppslag. Står det samme oppslaget lenger enn en time, bytter de plass hver time.
+- Hver gang teksten byttes, flytter alt seg én piksel, høyst en halv rem (8 piksler i 720p) fra midten. Sammen med sidebyttet skal det minske faren for innbrenning. Reglene står i `src/core/placement.ts`.
 - Siden starter på dagens oppslag og går til det neste etter en time, regnet fra den ble åpnet. Åpnes den på nytt, begynner den på dagens oppslag igjen.
 - Ved midnatt begynner den på det nye døgnets oppslag. Datoen er alltid kalenderdatoen i Oslo, også når enheten bruker en annen tidssone.
 - Sekvensene starter 1. januar 2027 med hydrogen, Merkur og Chile. Datoen settes i [`src/config.ts`](src/config.ts). Tidligere datoer teller bakover.
