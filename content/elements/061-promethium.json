@@ -1,7 +1,7 @@
 {
   "id": "61",
   "number": 61,
-  "status": "draft",
+  "status": "published",
   "accent": "#8fe0b0",
   "background": "#060c09",
   "properties": [
@@ -43,7 +43,7 @@
   ],
   "image": {
     "file": "061-promethium.webp",
-    "caption": "Bilde kommer.",
+    "caption": "En liten lampestarter av glass. Den inneholder en ørliten mengde promethium.",
     "credit": "promethium"
   },
   "facts": [
@@ -86,7 +86,7 @@
     {
       "id": "promethium-5",
       "title": "Et batteri som en tegnestift",
-      "text": "Strålingen fra promethium kan gi strøm til batterier på størrelse med en tegnestift. De kan virke i rundt fem år og har vært brukt i pacemakere.",
+      "text": "Strålingen fra promethium kan brukes til å lage strøm i batterier på størrelse med en tegnestift. De kan virke i rundt fem år og har vært brukt i pacemakere.",
       "sources": [
         "rsc-61",
         "snl-promethium"
@@ -104,7 +104,7 @@
     {
       "id": "promethium-7",
       "title": "Lages i en fjern stjerne",
-      "text": "Forskere har funnet promethium i en stjerne i Andromedagalaksen. Stoffet forsvinner fort, så stjernen må lage nytt hele tiden. Hvordan den gjør det, er en gåte.",
+      "text": "Forskere har sett spor av promethium i lyset fra en stjerne i stjernebildet Andromeda. Stoffet forsvinner fort, så stjernen må lage nytt hele tiden. Hvordan den gjør det, er en gåte.",
       "sources": [
         "rsc-61"
       ]

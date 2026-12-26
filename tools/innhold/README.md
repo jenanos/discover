@@ -10,13 +10,13 @@ Arbeidsfila legges utenfor repoet eller i `.data/`. Slik ser den ut:
 ```json
 {
   "collection": "elements",
-  "sources": { "snl-brom": { "title": "brom", "publisher": "Store norske leksikon", "url": "https://snl.no/brom", "checked": "2026-12-26" } },
-  "credits": { "brom": { "subject": "…", "title": "…", "creator": "…", "display": "Foto: …", "license": "CC BY 3.0", "licenseUrl": "https://…", "sourceUrl": "https://…", "changes": "…" } },
+  "sources": { "snl-europium": { "title": "europium", "publisher": "Store norske leksikon", "url": "https://snl.no/europium", "checked": "2026-12-26" } },
+  "credits": { "europium": { "subject": "…", "title": "…", "creator": "…", "display": "Foto: …", "license": "CC BY 3.0", "licenseUrl": "https://…", "sourceUrl": "https://…", "changes": "…" } },
   "entries": [{
-    "id": "35", "number": 35, "name": "brom", "accent": "#e08a5a", "background": "#0c0806",
-    "properties": [["Stoffgruppe", "Halogen", ["snl-brom"]]],
-    "image": ["035-brom.webp", "Bildetekst", "brom"],
-    "facts": [["Tittel", "Tekst på 20–45 ord.", ["snl-brom"], "Regnestykke eller merknad, vises ikke"]]
+    "id": "63", "number": 63, "name": "europium", "accent": "#e08a5a", "background": "#0c0806",
+    "properties": [["Stoffgruppe", "Lantanoid", ["snl-europium"]]],
+    "image": ["063-europium.webp", "Bildetekst", "europium"],
+    "facts": [["Tittel", "Tekst på 20–45 ord.", ["snl-europium"], "Regnestykke eller merknad, vises ikke"]]
   }]
 }
 ```

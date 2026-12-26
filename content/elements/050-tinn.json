@@ -1,7 +1,7 @@
 {
   "id": "50",
   "number": 50,
-  "status": "draft",
+  "status": "published",
   "accent": "#cdd2cc",
   "background": "#0a0a09",
   "properties": [
@@ -43,7 +43,7 @@
   ],
   "image": {
     "file": "050-tinn.webp",
-    "caption": "Bilde kommer.",
+    "caption": "En klump svært rent tinn, omtrent tre centimeter bred.",
     "credit": "tinn"
   },
   "facts": [
@@ -68,7 +68,7 @@
     {
       "id": "tinn-3",
       "title": "Når tinn får pest",
-      "text": "Når det er kaldere enn 13 grader, kan rent tinn sakte smuldre opp til grått pulver. Det kalles tinnpest. I kalde kirker har orgelpiper blitt ødelagt på denne måten.",
+      "text": "Når det er kaldere enn 13 grader, kan rent tinn smuldre opp til grått pulver. Det går sakte, men sterk kulde hjelper. Det kalles tinnpest. I kalde kirker har orgelpiper blitt ødelagt på denne måten.",
       "sources": [
         "rsc-50",
         "snl-tinnpest"
@@ -76,7 +76,7 @@
     },
     {
       "id": "tinn-4",
-      "title": "Soldatene som mistet buksene",
+      "title": "Mistet soldatene buksene?",
       "text": "Det sies at tinnknappene til Napoleons soldater smuldret i kulda i Russland i 1812. Da ble det vanskelig å holde buksene oppe. Men ikke alle tror på historien.",
       "sources": [
         "snl-tinnpest",
@@ -86,7 +86,7 @@
     {
       "id": "tinn-5",
       "title": "Boksen er ikke av tinn",
-      "text": "På engelsk heter en hermetikkboks «tin». Likevel er den laget av stål. Tinnet er bare et tynt lag utenpå, som hindrer rust og ikke er giftig.",
+      "text": "På engelsk heter en hermetikkboks «tin». Likevel er den vanligvis laget av stål. Tinnet er bare et tynt lag på overflaten, ofte på innsiden. Det hindrer rust og er ikke giftig.",
       "sources": [
         "rsc-50",
         "snl-tinn"
@@ -113,7 +113,7 @@
     {
       "id": "tinn-8",
       "title": "Tallerken av metall",
-      "text": "Før glass og keramikk tok over på 1800-tallet, spiste mange av fat og drakk av krus laget av tinn. I dag er slike ting mest til pynt. I Norge blandes tinnet ofte med litt antimon.",
+      "text": "Før glass og keramikk tok over på 1800-tallet, spiste mange av fat og drakk av krus laget av tinn. Nå lages slike ting mest som brukskunst. I Norge blandes tinnet ofte med litt antimon.",
       "sources": [
         "snl-tinn"
       ]

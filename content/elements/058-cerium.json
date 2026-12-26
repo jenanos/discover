@@ -1,7 +1,7 @@
 {
   "id": "58",
   "number": 58,
-  "status": "draft",
+  "status": "published",
   "accent": "#e5ad72",
   "background": "#0d0906",
   "properties": [
@@ -43,7 +43,7 @@
   ],
   "image": {
     "file": "058-cerium.webp",
-    "caption": "Bilde kommer.",
+    "caption": "Svært rent cerium, omtrent én centimeter stort.",
     "credit": "cerium"
   },
   "facts": [
@@ -94,7 +94,7 @@
     },
     {
       "id": "cerium-6",
-      "title": "Lyset før lyspæra",
+      "title": "Gasslys som dagslys",
       "text": "På slutten av 1800-tallet fikk gasslamper en hette med thorium og litt cerium rundt flammen. Da ble det svake gasslyset nesten som dagslys. Carl Auer von Welsbach fant på det.",
       "sources": [
         "snl-auerbrenner",
@@ -114,7 +114,7 @@
     {
       "id": "cerium-8",
       "title": "Den tunge steinen fra Sverige",
-      "text": "I 1751 ble det funnet et uvanlig mineral i en svensk gruve. Den kjente kjemikeren Carl Wilhelm Scheele så ikke noe nytt i det. Først i 1803 ble det klart at det inneholdt cerium.",
+      "text": "I 1751 ble det funnet et uvanlig tungt mineral i en svensk gruve. Den kjente kjemikeren Carl Wilhelm Scheele så ikke noe nytt i det. Først i 1803 ble det klart at det inneholdt cerium.",
       "sources": [
         "rsc-58",
         "snl-cerium"

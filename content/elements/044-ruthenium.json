@@ -1,7 +1,7 @@
 {
   "id": "44",
   "number": 44,
-  "status": "draft",
+  "status": "published",
   "accent": "#c3c9d6",
   "background": "#090a0d",
   "properties": [
@@ -43,14 +43,14 @@
   ],
   "image": {
     "file": "044-ruthenium.webp",
-    "caption": "Bilde kommer.",
+    "caption": "En krystall av ruthenium på 0,6 gram.",
     "credit": "ruthenium"
   },
   "facts": [
     {
       "id": "ruthenium-1",
       "title": "Oppkalt etter Russland",
-      "text": "I 1844 viste Karl Klaus at det fantes et ukjent metall i restene etter platina. Han kalte det ruthenium. Det kommer av Ruthenia, et latinsk navn på Russland.",
+      "text": "I 1844 viste Karl Klaus at det fantes et ukjent metall i restene etter platina. Han beholdt et navn som en annen forsker hadde brukt: ruthenium. Det kommer av Ruthenia, et latinsk navn på Russland.",
       "sources": [
         "snl-ruthenium",
         "rsc-44"
@@ -59,8 +59,8 @@
     },
     {
       "id": "ruthenium-2",
-      "title": "Han som trakk seg",
-      "text": "I 1808 trodde den polske kjemikeren Jedrzej Sniadecki at han hadde funnet et nytt metall i platina. Men andre fant det ikke, så han trakk seg. Ruthenium ble først bekreftet på 1840-tallet.",
+      "title": "Funnet som ble trukket",
+      "text": "I 1808 trodde den polske kjemikeren Jedrzej Sniadecki at han hadde funnet et nytt metall i platinamalm. Men andre fant det ikke, så han trakk påstanden. Ruthenium ble først bekreftet på 1840-tallet.",
       "sources": [
         "rsc-44"
       ]
@@ -68,7 +68,7 @@
     {
       "id": "ruthenium-3",
       "title": "Et av de sjeldneste metallene",
-      "text": "Ruthenium er et av de sjeldneste metallene på jorda. Det lages bare 30 til 35 tonn i året, og nær 90 prosent kommer fra Sør-Afrika. Det blir hentet ut når nikkel skal renses.",
+      "text": "Ruthenium er et av de sjeldneste metallene på jorda. Det lages bare 30 til 35 tonn i året, og nær 90 prosent kommer fra Sør-Afrika. Det blir hentet ut sammen med andre metaller.",
       "sources": [
         "snl-ruthenium",
         "rsc-44"
@@ -95,23 +95,24 @@
     {
       "id": "ruthenium-6",
       "title": "Hjelperen bak en nobelpris",
-      "text": "I 2005 fikk tre forskere Nobelprisen i kjemi for en smart måte å bygge molekyler på. En av de beste hjelperne deres var et stoff med ruthenium i midten.",
+      "text": "I 2005 fikk tre forskere Nobelprisen i kjemi for en smart måte å bygge molekyler på. En av dem, Robert Grubbs, laget et stoff som får det til å gå lettere. I midten av det sitter ruthenium.",
       "sources": [
         "rsc-44"
       ]
     },
     {
       "id": "ruthenium-7",
-      "title": "På jobb hos Yara",
-      "text": "Når Yara lager salpetersyre i Norge, trengs det litt ruthenium. Metallet er blandet i platina og får gassene til å reagere med hverandre.",
+      "title": "Metallet på utlån",
+      "text": "Firmaet Johnson Matthey lånte i mange år ut ruthenium til forskere, rundt hundre gram om gangen. Håpet var at de skulle finne nye måter å bruke det på. Restene kom tilbake som svart, illeluktende slam.",
       "sources": [
-        "snl-ruthenium"
-      ]
+        "rsc-44"
+      ],
+      "note": "Johnson Matthey. Det var rutheniumtriklorid. Snl skriver at Yara bruker ruthenium i salpetersyreproduksjon, men mener trolig rhodium."
     },
     {
       "id": "ruthenium-8",
       "title": "Et tynt lag som holder",
-      "text": "Mye av verdens ruthenium brukes i elektronikk, blant annet i bittesmå motstander på brikker. Et tynt lag kan også beskytte utstyret i fabrikker som lager klor.",
+      "text": "Mye av verdens ruthenium brukes i elektronikk, blant annet i bittesmå motstander på brikker. Et tynt lag av ruthenium og oksygen kan også beskytte utstyret i fabrikker som lager klor.",
       "sources": [
         "rsc-44",
         "snl-ruthenium"

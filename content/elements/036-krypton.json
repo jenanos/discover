@@ -1,7 +1,7 @@
 {
   "id": "36",
   "number": 36,
-  "status": "draft",
+  "status": "published",
   "accent": "#b9b4f0",
   "background": "#08080f",
   "properties": [
@@ -43,7 +43,7 @@
   ],
   "image": {
     "file": "036-krypton.webp",
-    "caption": "Bilde kommer.",
+    "caption": "Krypton i et glassrør. Gassen lyser fordi det går strøm gjennom den.",
     "credit": "krypton"
   },
   "facts": [

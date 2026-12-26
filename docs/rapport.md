@@ -1,5 +1,44 @@
 # Rapport
 
+## Elements 35–62, 26. desember 2026
+
+Elements har fått 27 nye oppslag, fra brom til samarium, og har nå 63: de 62 første grunnstoffene og gull.
+
+| Kontroll | Resultat |
+| --- | --- |
+| Innholdskontroll | 113 oppslag og 935 faktatekster til sammen, 504 av dem i Elements |
+| Enhetstester | 163 bestått |
+| Nettlesertester mot produksjonsbygget | 483 bestått. Alle tekster er målt på begge sider i 720p og 1080p |
+| Eldre nettleser | Åtte av de nye oppslagene vist i Chromium 61 fra 2017, uten feil |
+| Skjermbilder sett på | Alle 27 nye oppslag, med ett faktum hver |
+| Faktakontroll | Tre agenter uten forhistorie sjekket 216 fakta, 134 egenskaper og bildetekstene mot kildene. Rundt 50 punkter ble rettet eller presisert |
+
+Alt er testet i nettleser på PC. **De nye oppslagene er ikke testet på Chromecast.** Se særlig etter fotografens navn under rubidium. Det er skrevet med kinesiske tegn, og vi vet ikke om TV-en har dem.
+
+### Der kildene er uenige eller tar feil
+
+- **Promethium:** RSC sier ett sted at stoffet er sett i Andromedagalaksen, og et annet sted i stjernebildet Andromeda. Det siste er riktig: Stjernen HR 465 ligger i vår egen galakse. SNLs «10–12 gram per tonn» har trolig mistet et minustegn og er utelatt.
+- **Ruthenium:** SNL sier at Yara bruker ruthenium når de lager salpetersyre. SNLs egne artikler om rhodium og salpetersyre sier rhodium, så opplysningen er utelatt.
+- **Palladium:** SNL oppgir 190 tonn for 2024. USGS har siden rettet 2024 til 217 tonn og anslår 190 for 2025. Vi bruker USGS.
+- **Rhodium:** 23 tonn i 2022 (SNL) eller rundt 30 i året (RSC). Vi bruker det med årstall. Både rhodium, ruthenium og xenon kalles «sjeldnest» i kildene, så ingen av dem får tittelen alene.
+- **Krypton:** Meteren ble bestemt av krypton til 1983 (RSC), ikke 1967 (SNL). I 1967 ble sekundet definert på nytt.
+- **Molybden:** 0,3 milligram om dagen (SNL) eller en tredels gram på et helt liv (RSC). Teksten sier «mindre enn et halvt milligram».
+- **Antimon:** Kinas andel er 88 prosent (RSC) eller rundt 50 (SNL, 2023) og er utelatt.
+- **Neodym:** At magnetene er «tusen ganger sterkere» enn vanlige, er trolig feil og er utelatt.
+- **Praseodym:** 2500 tonn i året (SNL) er trolig et gammelt tall og er utelatt.
+- **Barium:** SNL sier at det er mer av det enn karbon i jordskorpa. Anslagene for karbon spriker for mye, så det er utelatt.
+- **Rubidium:** Halveringstiden er 49 milliarder år (SNL) eller 50 (RSC). SNL oppgir også 630 milliarder et annet sted i samme artikkel.
+- **Tellur:** Funnet i 1782 (SNL) eller 1783 (RSC). Teksten sier 1780-tallet. Dosen som gir hvitløksånde (RSC), passer dårlig med hvor mye SNL sier at vi spiser hver dag, så teksten sier «kan være nok».
+- **Tinn:** RSC sier at tinnpest begynner under 13 grader, SNL at den krever sterk kulde. Teksten sier begge deler. Historien om Napoleons knapper er omstridt, og det står i teksten.
+- **Niob og zirkonium:** Navnet niob ble vedtatt i 1949 (SNL) eller 1950 (RSC). Navnet zirkonium er persisk eller arabisk. Vi skriver 1949 og «trolig persisk».
+
+### Verdt å vite
+
+- Technetium og promethium har ingen fast atommasse og viser halveringstid i stedet.
+- Technetium vises som et tynt lag på gullfolie, og promethium som en lampestarter med litt av stoffet i. Et foto av de to første bitene promethium-metall ble valgt bort, fordi det bare er klart fritt i USA.
+- Molybden vises med stein fra Knaben. Strontium, zirkonium, praseodym og neodym vises som mineral, edelstein og farget glass. Bildetekstene sier det.
+- Jodtabletter: Teksten følger rådet fra DSA om bare å ta dem når myndighetene sier fra.
+
 ## Elements 3–34, 26. desember 2026
 
 Elements har fått 26 nye oppslag og har nå 36: de 34 første grunnstoffene, sølv og gull.

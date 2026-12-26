@@ -1,7 +1,7 @@
 {
   "id": "37",
   "number": 37,
-  "status": "draft",
+  "status": "published",
   "accent": "#ee93a4",
   "background": "#0e0709",
   "properties": [
@@ -43,7 +43,7 @@
   ],
   "image": {
     "file": "037-rubidium.webp",
-    "caption": "Bilde kommer.",
+    "caption": "Krystaller av rubidium, klippet ut av bildet av et lukket glassrør.",
     "credit": "rubidium"
   },
   "facts": [
@@ -68,7 +68,7 @@
     {
       "id": "rubidium-3",
       "title": "Vanligere enn kobber",
-      "text": "Det er mer rubidium enn kobber i jordskorpa. Likevel har få hørt om det, for metallet ligger spredt i små mengder i andre mineraler. Det blir hentet ut når folk lager litium og cesium.",
+      "text": "Det er mer rubidium enn kobber i jordskorpa. Likevel har få hørt om det, for metallet ligger spredt i små mengder i mineraler av andre metaller. Det blir hentet ut når folk lager litium og cesium.",
       "sources": [
         "snl-rubidium",
         "rsc-37"

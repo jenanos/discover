@@ -1,7 +1,7 @@
 {
   "id": "54",
   "number": 54,
-  "status": "draft",
+  "status": "published",
   "accent": "#9cc4f5",
   "background": "#070a10",
   "properties": [
@@ -43,7 +43,7 @@
   ],
   "image": {
     "file": "054-xenon.webp",
-    "caption": "Bilde kommer.",
+    "caption": "Xenon i et glassrør. Gassen lyser blått når det går strøm gjennom den.",
     "credit": "xenon"
   },
   "facts": [
@@ -58,7 +58,7 @@
     {
       "id": "xenon-2",
       "title": "Drivstoff i verdensrommet",
-      "text": "Romsonden Dawn hadde med 425 kilo xenon da den dro til dvergplaneten Ceres. Motoren skjøt ut xenon i enorm fart. Det ga bare et lite dytt, men det varte i mange hundre dager.",
+      "text": "Romsonden Dawn hadde med 425 kilo xenon da den dro til dvergplaneten Ceres. Motoren skjøt ut xenon i enorm fart. Det ga bare et lite dytt, men det varte i over 2000 dager.",
       "sources": [
         "nasa-dawn-motor",
         "nasa-ceres"
@@ -94,7 +94,7 @@
     {
       "id": "xenon-6",
       "title": "Gassen som brøt regelen",
-      "text": "Lenge trodde alle at edelgasser aldri kunne lage kjemiske forbindelser. I 1962 beviste Neil Bartlett det motsatte med xenon. Nå kjenner vi mer enn hundre slike stoffer.",
+      "text": "Lenge trodde kjemikere at edelgasser ikke kunne lage kjemiske forbindelser. I 1962 beviste Neil Bartlett det motsatte med xenon. Nå kjenner vi mer enn hundre stoffer med xenon.",
       "sources": [
         "snl-xenon"
       ]
@@ -111,7 +111,7 @@
     {
       "id": "xenon-8",
       "title": "Sovegass som er for dyr",
-      "text": "Xenon kan få pasienter til å sove under operasjoner. På mange måter virker det bedre enn gassene sykehusene vanligvis bruker. Men det er så dyrt at det ikke har blitt tatt i bruk.",
+      "text": "Xenon kan få pasienter til å sove under operasjoner. På mange måter virker det bedre enn gassene sykehusene vanligvis bruker. Men xenon er så dyrt at det nesten ikke blir brukt.",
       "sources": [
         "snl-xenon"
       ]

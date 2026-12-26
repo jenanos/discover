@@ -1,7 +1,7 @@
 {
   "id": "59",
   "number": 59,
-  "status": "draft",
+  "status": "published",
   "accent": "#b9dc72",
   "background": "#090c06",
   "properties": [
@@ -43,7 +43,7 @@
   ],
   "image": {
     "file": "059-praseodym.webp",
-    "caption": "Bilde kommer.",
+    "caption": "Glass som er farget med praseodym.",
     "credit": "praseodym"
   },
   "facts": [
@@ -77,7 +77,7 @@
     {
       "id": "praseodym-4",
       "title": "Fire ganger mer enn tinn",
-      "text": "Praseodym kalles et sjeldent jordmetall. Likevel er det rundt fire ganger så mye av det som av tinn i jordskorpa. Det lages rundt 2500 tonn i året, og det meste i Kina.",
+      "text": "Praseodym kalles et sjeldent jordmetall. Likevel er det rundt fire ganger så mye av det som av tinn i jordskorpa. Det meste av produksjonen skjer i Kina.",
       "sources": [
         "snl-praseodym"
       ]

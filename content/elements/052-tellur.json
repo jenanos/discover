@@ -1,7 +1,7 @@
 {
   "id": "52",
   "number": 52,
-  "status": "draft",
+  "status": "published",
   "accent": "#cbbd9c",
   "background": "#0b0a08",
   "properties": [
@@ -43,14 +43,14 @@
   ],
   "image": {
     "file": "052-tellur.webp",
-    "caption": "Bilde kommer.",
+    "caption": "Tellur. Mønsteret ble til da det smeltede stoffet stivnet til krystaller.",
     "credit": "tellur"
   },
   "facts": [
     {
       "id": "tellur-1",
       "title": "Hvitløksånde i 30 timer",
-      "text": "Et halvt milliondels gram tellur er nesten umulig å se. Likevel er det nok til å gi deg hvitløksånde i 30 timer. Lukten kommer ut gjennom både pusten og svetten.",
+      "text": "Et halvt milliondels gram tellur er nesten umulig å se. Likevel kan det være nok til å gi deg hvitløksånde i 30 timer. Lukten kommer ut gjennom både pusten og svetten.",
       "sources": [
         "rsc-52",
         "snl-tellur"
@@ -80,7 +80,7 @@
     {
       "id": "tellur-4",
       "title": "Gullets partner",
-      "text": "Gull binder seg sjelden til andre stoffer i naturen, men det gjør det gjerne med tellur. Steinen der tellur ble oppdaget, var nettopp en slik blanding av gull og tellur.",
+      "text": "Gull binder seg sjelden til andre stoffer i naturen, men det gjør det gjerne med tellur. Steinen der tellur ble oppdaget, inneholdt nettopp en slik forbindelse av gull og tellur.",
       "sources": [
         "snl-tellur",
         "rsc-52"
@@ -107,7 +107,7 @@
     {
       "id": "tellur-7",
       "title": "Et av de sjeldneste stoffene",
-      "text": "Tellur er et av de sjeldneste stoffene i jordskorpa. Det finnes ikke gruver bare for tellur. Det meste hentes fra slam som blir igjen når kobber skal renses.",
+      "text": "Tellur er et av de sjeldneste stoffene i jordskorpa. Det finnes nesten ikke gruver bare for tellur. Det meste hentes fra slam som blir igjen når kobber skal renses.",
       "sources": [
         "snl-tellur",
         "rsc-52"

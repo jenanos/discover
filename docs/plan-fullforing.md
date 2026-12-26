@@ -6,11 +6,11 @@ Les [`AGENTS.md`](../AGENTS.md) først. Den har reglene og erfaringene. Denne fi
 
 | Samling | Nå | Ferdig | Nye |
 | --- | --- | --- | --- |
-| Elements | 36 | 118 | 82 |
+| Elements | 63 | 118 | 55 |
 | Cosmos | 40 | 40 | 0 |
 | Atlas | 10 | 196 | 186 |
 
-Planen begynte med 324 nye oppslag og rundt 2600 faktatekster, fordelt på elleve puljer med omtrent 30 oppslag i hver. Etter pulje 1 og 2 gjenstår 268.
+Planen begynte med 324 nye oppslag og rundt 2600 faktatekster, fordelt på elleve puljer med omtrent 30 oppslag i hver. Etter pulje 1–3 gjenstår 241.
 
 ## Valg som ligger til grunn
 
@@ -43,7 +43,7 @@ Hver pulje begynner med de vanskeligste oppslagene. Da kommer problemene fram f�
   - Eris, Haumea og Makemake finnes ikke på nære bilder. Bruk illustrasjoner fra NASA eller ESA, og si det i bildeteksten.
   - Skal rekkefølgen bli en reise utover, må `order` og filnavnene på de ti første endres.
 - [x] **2. Elements 3–34**, 26 nye (ferdig 26. desember 2026).
-- [ ] **3. Elements 35–62**, 27 nye. Begynn med krypton, technetium og promethium.
+- [x] **3. Elements 35–62**, 27 nye (ferdig 26. desember 2026).
 - [ ] **4. Elements 63–91**, 28 nye. Begynn med kvikksølv, astat og francium.
 - [ ] **5. Elements 92–118**, 27 nye. Begynn med uran, einsteinium og oganesson.
   - Mange av disse finnes det ikke foto av. Vis noe ekte som hører til, for eksempel laboratoriet, en partikkelakselerator eller personen stoffet er oppkalt etter.

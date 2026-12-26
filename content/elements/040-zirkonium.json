@@ -1,7 +1,7 @@
 {
   "id": "40",
   "number": 40,
-  "status": "draft",
+  "status": "published",
   "accent": "#dcc27c",
   "background": "#0c0a06",
   "properties": [
@@ -43,7 +43,7 @@
   ],
   "image": {
     "file": "040-zirkonium.webp",
-    "caption": "Bilde kommer.",
+    "caption": "En kunstig edelstein av zirkonium og oksygen, rundt to centimeter bred.",
     "credit": "zirkonium"
   },
   "facts": [

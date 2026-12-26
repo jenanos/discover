@@ -695,6 +695,249 @@ Samme opplysninger følger med nettstedet i `kreditering.txt`. Kilden er `conten
 - Kilde: <https://images-of-elements.com/selenium.php>
 - Endringer: Frilagt på ny bakgrunn, gjort lysere, justert farge.
 
+### Brom i glassrør
+
+- Fil: `content/images/035-brom.webp`
+- Tittel: Pure liquid bromine
+- Opphav: Jurii, images-of-elements.com
+- Lisens: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+- Kilde: <https://images-of-elements.com/bromine.php>
+- Endringer: Frilagt på ny bakgrunn, justert lys og farge.
+
+### Lysende krypton i glassrør
+
+- Fil: `content/images/036-krypton.webp`
+- Tittel: Vial of glowing ultrapure krypton
+- Opphav: Jurii, images-of-elements.com
+- Lisens: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+- Kilde: <https://images-of-elements.com/krypton.php>
+- Endringer: Svart bakgrunn byttet ut, justert lys.
+
+### Krystaller av rubidium
+
+- Fil: `content/images/037-rubidium.webp`
+- Tittel: Rubidium crystal
+- Opphav: 范皓程
+- Lisens: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- Kilde: <https://commons.wikimedia.org/wiki/File:Rubidium_crystal.jpg>
+- Endringer: Frilagt fra glassrøret på ny bakgrunn, justert lys og farge.
+
+### Cølestin
+
+- Fil: `content/images/038-strontium.webp`
+- Tittel: Natural celestine
+- Opphav: Jurii, images-of-elements.com
+- Lisens: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+- Kilde: <https://images-of-elements.com/strontium.php>
+- Endringer: Frilagt på ny bakgrunn, justert lys og farge.
+
+### Krystall av yttrium
+
+- Fil: `content/images/039-yttrium.webp`
+- Tittel: Ultrapure yttrium crystal
+- Opphav: Jurii, images-of-elements.com
+- Lisens: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+- Kilde: <https://images-of-elements.com/yttrium.php>
+- Endringer: Frilagt på ny bakgrunn, gjort lysere, justert farge.
+
+### Kubisk zirkonia
+
+- Fil: `content/images/040-zirkonium.webp`
+- Tittel: Cubic zirconia
+- Opphav: Jurii, images-of-elements.com
+- Lisens: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+- Kilde: <https://images-of-elements.com/zirconium.php>
+- Endringer: Frilagt på ny bakgrunn, gjort lysere, justert farge.
+
+### Krystaller av niob
+
+- Fil: `content/images/041-niob.webp`
+- Tittel: Nb-Niobium
+- Opphav: Dnn87
+- Lisens: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+- Kilde: <https://commons.wikimedia.org/wiki/File:Nb-Niobium.JPG>
+- Endringer: Frilagt på ny bakgrunn, tonet ut øverst, justert lys og farge.
+
+### Molybdenglans fra Knaben
+
+- Fil: `content/images/042-molybden.webp`
+- Tittel: Molybdenglans
+- Opphav: Tor Svensson
+- Lisens: [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+- Kilde: <https://commons.wikimedia.org/wiki/File:Molybdenglans.jpg>
+- Endringer: Frilagt på ny bakgrunn, gjort lysere, justert farge. Den bearbeidede versjonen deles under samme lisens.
+
+### Technetium på gullfolie
+
+- Fil: `content/images/043-technetium.webp`
+- Tittel: Technetium-sample
+- Opphav: Marco Cardin
+- Lisens: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+- Kilde: <https://commons.wikimedia.org/wiki/File:Technetium-sample.jpg>
+- Endringer: Frilagt fra glassrøret på ny bakgrunn, justert lys og farge. Den bearbeidede versjonen deles under samme lisens.
+
+### Krystall av ruthenium
+
+- Fil: `content/images/044-ruthenium.webp`
+- Tittel: Ruthenium crystal
+- Opphav: Jurii, images-of-elements.com
+- Lisens: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+- Kilde: <https://images-of-elements.com/ruthenium.php>
+- Endringer: Frilagt på ny bakgrunn, justert lys og farge.
+
+### Krystaller av rhodium
+
+- Fil: `content/images/045-rhodium.webp`
+- Tittel: Krystalické rhodium
+- Opphav: RhAgchem
+- Lisens: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+- Kilde: <https://commons.wikimedia.org/wiki/File:Krystalick%C3%A9_rhodium.jpg>
+- Endringer: Frilagt på ny bakgrunn, justert lys og farge. Den bearbeidede versjonen deles under samme lisens.
+
+### Krystall av palladium
+
+- Fil: `content/images/046-palladium.webp`
+- Tittel: Palladium crystal
+- Opphav: Jurii, images-of-elements.com
+- Lisens: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+- Kilde: <https://images-of-elements.com/palladium.php>
+- Endringer: Frilagt på ny bakgrunn, justert lys og farge.
+
+### Kadmium
+
+- Fil: `content/images/048-kadmium.webp`
+- Tittel: Pure cadmium
+- Opphav: Jurii, images-of-elements.com
+- Lisens: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+- Kilde: <https://images-of-elements.com/cadmium.php>
+- Endringer: Frilagt på ny bakgrunn, justert lys og farge.
+
+### Barre av indium
+
+- Fil: `content/images/049-indium.webp`
+- Tittel: Ingot of 40 grams of indium
+- Opphav: Jurii, images-of-elements.com
+- Lisens: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+- Kilde: <https://images-of-elements.com/indium.php>
+- Endringer: Frilagt på ny bakgrunn, justert lys og farge.
+
+### Tinn
+
+- Fil: `content/images/050-tinn.webp`
+- Tittel: Ultrapure tin blob
+- Opphav: Jurii, images-of-elements.com
+- Lisens: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+- Kilde: <https://images-of-elements.com/tin.php>
+- Endringer: Frilagt på ny bakgrunn, justert lys og farge.
+
+### Antimon
+
+- Fil: `content/images/051-antimon.webp`
+- Tittel: Ultrapure metallic antimony piece
+- Opphav: Jurii, images-of-elements.com
+- Lisens: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+- Kilde: <https://images-of-elements.com/antimony.php>
+- Endringer: Frilagt på ny bakgrunn, gjort lysere, justert farge.
+
+### Tellur
+
+- Fil: `content/images/052-tellur.webp`
+- Tittel: Metallic tellurium
+- Opphav: Jurii, images-of-elements.com
+- Lisens: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+- Kilde: <https://images-of-elements.com/tellurium.php>
+- Endringer: Frilagt på ny bakgrunn, justert lys og farge.
+
+### Krystaller av jod
+
+- Fil: `content/images/053-jod.webp`
+- Tittel: Pure crystalline iodine
+- Opphav: Jurii, images-of-elements.com
+- Lisens: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+- Kilde: <https://images-of-elements.com/iodine.php>
+- Endringer: Frilagt på ny bakgrunn, justert lys og farge.
+
+### Lysende xenon i glassrør
+
+- Fil: `content/images/054-xenon.webp`
+- Tittel: Vial of glowing ultrapure xenon
+- Opphav: Jurii, images-of-elements.com
+- Lisens: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+- Kilde: <https://images-of-elements.com/xenon.php>
+- Endringer: Svart bakgrunn byttet ut, justert lys.
+
+### Cesium i glassrør
+
+- Fil: `content/images/055-cesium.webp`
+- Tittel: 1 gram caesium
+- Opphav: Jurii, images-of-elements.com
+- Lisens: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+- Kilde: <https://images-of-elements.com/caesium.php>
+- Endringer: Frilagt på ny bakgrunn, tonet ut nederst, gjort lysere, justert farge.
+
+### Barium
+
+- Fil: `content/images/056-barium.webp`
+- Tittel: 1.5 grams barium with a grey oxide layer under argon
+- Opphav: Jurii, images-of-elements.com
+- Lisens: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+- Kilde: <https://images-of-elements.com/barium.php>
+- Endringer: Frilagt fra glassrøret på ny bakgrunn, justert lys og farge.
+
+### Lantan
+
+- Fil: `content/images/057-lantan.webp`
+- Tittel: 1.5 grams pure lanthanum
+- Opphav: Jurii, images-of-elements.com
+- Lisens: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+- Kilde: <https://images-of-elements.com/lanthanum.php>
+- Endringer: Frilagt fra glassrøret på ny bakgrunn, justert lys og farge.
+
+### Cerium
+
+- Fil: `content/images/058-cerium.webp`
+- Tittel: Ultrapure cerium under argon
+- Opphav: Jurii, images-of-elements.com
+- Lisens: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+- Kilde: <https://images-of-elements.com/cerium.php>
+- Endringer: Frilagt fra glassrøret på ny bakgrunn, justert lys og farge.
+
+### Glass farget med praseodym
+
+- Fil: `content/images/059-praseodym.webp`
+- Tittel: Praseodymium glass
+- Opphav: Jurii, images-of-elements.com
+- Lisens: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+- Kilde: <https://images-of-elements.com/praseodymium.php>
+- Endringer: Frilagt på ny bakgrunn, justert lys og farge.
+
+### Glass farget med neodym
+
+- Fil: `content/images/060-neodym.webp`
+- Tittel: Neodymium glass
+- Opphav: Jurii, images-of-elements.com
+- Lisens: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+- Kilde: <https://images-of-elements.com/neodymium.php>
+- Endringer: Frilagt på ny bakgrunn, justert lys og farge.
+
+### Lampestarter med promethium
+
+- Fil: `content/images/061-promethium.webp`
+- Tittel: Promethium (Element - 61) 3
+- Opphav: James St. John
+- Lisens: [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)
+- Kilde: <https://commons.wikimedia.org/wiki/File:Promethium_%28Element_-_61%29_3.jpg>
+- Endringer: Frilagt på ny bakgrunn, justert lys og farge.
+
+### Samarium
+
+- Fil: `content/images/062-samarium.webp`
+- Tittel: Ultrapure sublimated samarium
+- Opphav: Jurii, images-of-elements.com
+- Lisens: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+- Kilde: <https://images-of-elements.com/samarium.php>
+- Endringer: Frilagt fra glassrøret på ny bakgrunn, justert lys og farge.
+
 NASA og ESA har ikke godkjent eller støttet dette prosjektet.
 
 ## Fonter

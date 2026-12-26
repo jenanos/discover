@@ -1,7 +1,7 @@
 {
   "id": "38",
   "number": 38,
-  "status": "draft",
+  "status": "published",
   "accent": "#f5866e",
   "background": "#0f0706",
   "properties": [
@@ -43,7 +43,7 @@
   ],
   "image": {
     "file": "038-strontium.webp",
-    "caption": "Bilde kommer.",
+    "caption": "Mineralet cølestin, som inneholder strontium.",
     "credit": "strontium"
   },
   "facts": [
@@ -95,7 +95,7 @@
     {
       "id": "strontium-6",
       "title": "Nedfallet over Norge",
-      "text": "På 1950- og 1960-tallet ble atombomber sprengt på prøve. Radioaktivt strontium fulgte med regnet til Norge. Slikt nedfall havner i gresset, så i kumelka og til slutt i skjelettet til folk.",
+      "text": "På 1950- og 1960-tallet ble atombomber sprengt på prøve. Radioaktivt strontium fulgte med regnet til Norge, og litt havnet i skjelettet til folk. Forskere har ikke påvist at noen her ble syke av det.",
       "sources": [
         "snl-strontium",
         "snl-radioaktivt-nedfall",

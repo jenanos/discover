@@ -1,7 +1,7 @@
 {
   "id": "41",
   "number": 41,
-  "status": "draft",
+  "status": "published",
   "accent": "#9fb8e6",
   "background": "#07090e",
   "properties": [
@@ -43,7 +43,7 @@
   ],
   "image": {
     "file": "041-niob.webp",
-    "caption": "Bilde kommer.",
+    "caption": "Krystaller av rent niob.",
     "credit": "niob"
   },
   "facts": [
@@ -77,7 +77,7 @@
     {
       "id": "niob-4",
       "title": "Magneter for bittesmå partikler",
-      "text": "Hos CERN suser bittesmå partikler rundt i en ring på 27 kilometer. Kraftige magneter styrer dem. I magnetene er det tråder av niob og titan, kjølt ned til rundt 271 minusgrader.",
+      "text": "Hos CERN kan bittesmå partikler suse rundt i en ring på 27 kilometer. Kraftige magneter styrer dem. I magnetene er det tråder av niob og titan, kjølt ned til rundt 271 minusgrader.",
       "sources": [
         "snl-lhc",
         "rsc-41"

@@ -1,7 +1,7 @@
 {
   "id": "46",
   "number": 46,
-  "status": "draft",
+  "status": "published",
   "accent": "#c9cfe0",
   "background": "#090a0e",
   "properties": [
@@ -43,7 +43,7 @@
   ],
   "image": {
     "file": "046-palladium.webp",
-    "caption": "Bilde kommer.",
+    "caption": "En krystall av palladium på rundt ett gram.",
     "credit": "palladium"
   },
   "facts": [
@@ -85,7 +85,7 @@
     {
       "id": "palladium-5",
       "title": "Gull som ikke er gult",
-      "text": "Når gull blandes med litt palladium, forsvinner gulfargen. Slik lages hvitt gull. Palladium kan også brukes nesten rent i ringer og andre smykker.",
+      "text": "Når gull blandes med nok palladium, forsvinner gulfargen. Det er én av måtene å lage hvitt gull på. Palladium kan også brukes nesten rent i ringer og andre smykker.",
       "sources": [
         "snl-palladium",
         "rsc-46"
@@ -94,7 +94,7 @@
     {
       "id": "palladium-6",
       "title": "Bittesmå deler i mobilen",
-      "text": "I mobiler og datamaskiner sitter det bittesmå deler som kalles kondensatorer. Mange er bygd av palladium og keramikk, lag på lag. Det brukes over 500 milliarder slike i året.",
+      "text": "I mobiler, TV-er og datamaskiner sitter det bittesmå deler som kalles kondensatorer. Noen av dem er bygd av palladium og keramikk. De ligger lag på lag, omtrent som i en bløtkake.",
       "sources": [
         "snl-palladium",
         "rsc-46"
@@ -112,11 +112,12 @@
     {
       "id": "palladium-8",
       "title": "Mest fra Russland",
-      "text": "Rundt 40 prosent av verdens palladium kommer fra Russland. I 2024 ble det laget 190 tonn i hele verden. Mye av det brukes i biler, der metallet er med på å rense eksosen.",
+      "text": "Rundt 40 prosent av verdens palladium kommer fra Russland. I 2025 ble det utvunnet rundt 190 tonn i hele verden. Mye av det brukes i biler, der metallet er med på å rense eksosen.",
       "sources": [
-        "snl-palladium",
-        "rsc-46"
-      ]
+        "usgs-platinum-group",
+        "snl-palladium"
+      ],
+      "note": "USGS: 84 av 190 tonn i 2025, 89 av 217 i 2024. Snl oppgir 190 tonn for 2024, som er revidert."
     }
   ]
 }

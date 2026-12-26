@@ -1,7 +1,7 @@
 {
   "id": "62",
   "number": 62,
-  "status": "draft",
+  "status": "published",
   "accent": "#d0c78e",
   "background": "#0b0a07",
   "properties": [
@@ -43,7 +43,7 @@
   ],
   "image": {
     "file": "062-samarium.webp",
-    "caption": "Bilde kommer.",
+    "caption": "To gram svært rent samarium.",
     "credit": "samarium"
   },
   "facts": [
@@ -55,7 +55,7 @@
         "rsc-62",
         "snl-samarium"
       ],
-      "note": "RSC: første naturlige grunnstoff oppkalt etter en (den gang) levende person."
+      "note": "RSC: første naturlige grunnstoff oppkalt etter en person. Mineralet fikk navn i 1847, Samarskij døde i 1870."
     },
     {
       "id": "samarium-2",
@@ -103,7 +103,7 @@
     {
       "id": "samarium-7",
       "title": "Lyden av elgitar",
-      "text": "Under strengene på en elgitar sitter det magneter som fanger opp lyden. Noen er laget med samarium. Slike magneter finnes også i kvartsklokker og kameraer.",
+      "text": "Under strengene på en elgitar sitter det magneter som hjelper til med å fange opp lyden. Noen er laget med samarium. Slike magneter finnes også i kvartsklokker og kameraer.",
       "sources": [
         "rsc-62",
         "snl-samarium"
@@ -112,7 +112,7 @@
     {
       "id": "samarium-8",
       "title": "Uskadeliggjør miljøgift",
-      "text": "PCB er en farlig miljøgift som inneholder klor. Et stoff av samarium og jod kan fjerne kloret, slik at bare ufarlige stoffer blir igjen.",
+      "text": "PCB er en farlig miljøgift som inneholder klor. Et stoff av samarium og jod kan brukes til å fjerne kloret. Da blir giften til ufarlig avfall.",
       "sources": [
         "snl-samarium"
       ]

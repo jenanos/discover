@@ -1,7 +1,7 @@
 {
   "id": "60",
   "number": 60,
-  "status": "draft",
+  "status": "published",
   "accent": "#c9a8f0",
   "background": "#0a0810",
   "properties": [
@@ -43,7 +43,7 @@
   ],
   "image": {
     "file": "060-neodym.webp",
-    "caption": "Bilde kommer.",
+    "caption": "Glass som er farget med neodym.",
     "credit": "neodym"
   },
   "facts": [
@@ -77,7 +77,7 @@
     {
       "id": "neodym-4",
       "title": "Motoren i bilvinduet",
-      "text": "Trykk på knappen, og bilvinduet glir opp. Da jobber en liten motor, ofte med en magnet av neodym. Slike magneter finnes også i vindturbiner og vindusviskere.",
+      "text": "Bilvinduet glir opp når du trykker på knappen. Det er en liten motor som gjør jobben, og den kan ha en magnet av neodym. Slike magneter finnes også i vindturbiner og vindusviskere.",
       "sources": [
         "snl-neodym",
         "rsc-60"

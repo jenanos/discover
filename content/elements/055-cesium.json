@@ -1,7 +1,7 @@
 {
   "id": "55",
   "number": 55,
-  "status": "draft",
+  "status": "published",
   "accent": "#f0c869",
   "background": "#0d0a05",
   "properties": [
@@ -43,7 +43,7 @@
   ],
   "image": {
     "file": "055-cesium.webp",
-    "caption": "Bilde kommer.",
+    "caption": "Ett gram gyllent cesium i et lukket glassrør.",
     "credit": "cesium"
   },
   "facts": [
@@ -106,7 +106,7 @@
     {
       "id": "cesium-7",
       "title": "Steinen i Manitoba",
-      "text": "Cesium hentes fra mineralet pollucitt. Nesten 80 prosent av det vi kjenner til, ligger i Manitoba i Canada. Hele verden lager trolig bare rundt ni tonn av det rene metallet i året.",
+      "text": "Mineralet pollucitt inneholder mye cesium. Nær 80 prosent av de kjente reservene av pollucitt ligger i Manitoba i Canada. Hele verden lager trolig bare rundt ni tonn rent cesium i året.",
       "sources": [
         "snl-cesium",
         "rsc-55"

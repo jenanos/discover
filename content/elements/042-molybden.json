@@ -1,7 +1,7 @@
 {
   "id": "42",
   "number": 42,
-  "status": "draft",
+  "status": "published",
   "accent": "#a8bccb",
   "background": "#080a0c",
   "properties": [
@@ -43,7 +43,7 @@
   ],
   "image": {
     "file": "042-molybden.webp",
-    "caption": "Bilde kommer.",
+    "caption": "Molybdenglans fra gruvene på Knaben i Kvinesdal.",
     "credit": "molybden"
   },
   "facts": [
@@ -76,11 +76,12 @@
     },
     {
       "id": "molybden-4",
-      "title": "Bare 0,3 milligram om dagen",
-      "text": "Kroppen trenger molybden, men bare bitte litt. Vi får i oss rundt 0,3 milligram om dagen, blant annet fra svin, lam og lever. I store mengder er stoffet svært giftig.",
+      "title": "Bitte litt hver dag",
+      "text": "Kroppen trenger molybden, men bare bitte litt. Vi får i oss mindre enn et halvt milligram om dagen, blant annet fra svin, lam og lever. I store mengder er stoffet svært giftig.",
       "sources": [
         "snl-molybden"
-      ]
+      ],
+      "note": "Snl: omtrent 0,3 mg daglig. RSC: en tredels gram på et helt liv, altså mye mindre."
     },
     {
       "id": "molybden-5",
@@ -110,7 +111,7 @@
     {
       "id": "molybden-8",
       "title": "Metall solgt som pulver",
-      "text": "Molybden smelter først ved 2622 grader. Det er så varmt at metallet oftest selges som et grått pulver. Når pulveret presses svært hardt sammen, kan det formes til ferdige deler.",
+      "text": "Molybden smelter først ved 2622 grader. Det er så varmt at det rene metallet oftest selges som et grått pulver. Når pulveret presses svært hardt sammen, kan det formes til ferdige deler.",
       "sources": [
         "rsc-42"
       ]

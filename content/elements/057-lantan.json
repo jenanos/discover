@@ -1,7 +1,7 @@
 {
   "id": "57",
   "number": 57,
-  "status": "draft",
+  "status": "published",
   "accent": "#dcc6a2",
   "background": "#0c0a07",
   "properties": [
@@ -43,7 +43,7 @@
   ],
   "image": {
     "file": "057-lantan.webp",
-    "caption": "Bilde kommer.",
+    "caption": "Rent lantan, omtrent én centimeter stort.",
     "credit": "lantan"
   },
   "facts": [
@@ -113,7 +113,7 @@
     {
       "id": "lantan-8",
       "title": "Ikke så sjelden likevel",
-      "text": "Lantan er et av de sjeldne jordmetallene. Likevel er det mer av det i jordskorpa enn av både bly, tinn og sølv. Rundt 60 prosent av alt som lages, kommer fra Kina.",
+      "text": "Lantan er et av de sjeldne jordmetallene. Likevel er det mer av det i jordskorpa enn av både bly, tinn og sølv. Over 60 prosent av alt som lages, kommer fra Kina.",
       "sources": [
         "snl-lantan"
       ],

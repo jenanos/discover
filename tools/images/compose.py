@@ -46,6 +46,31 @@ SCENES = {
     '032-germanium': dict(src='cut/germanium.png', bg=(10, 9, 12), glow=(48, 44, 58), box=(860, 630), pos=(565, 705), gain=1.2, gamma=1.1, sat=.5, tint=(1.0, .99, 1.03)),
     '033-arsen':     dict(src='cut/arsen.png', bg=(10, 11, 7), glow=(50, 54, 32), box=(860, 650), pos=(565, 710), gain=1.0, gamma=1.1, sat=.5, tint=(1, 1, .97), floor=False, top=(60, 230)),
     '034-selen':     dict(src='cut/selen.png', bg=(13, 8, 8), glow=(62, 36, 34), box=(860, 590), pos=(565, 700), gain=1.6, gamma=1.0, sat=.9, tint=(1.03, .98, .96)),
+    '035-brom':      dict(src='cut/brom.png', bg=(13, 8, 6), glow=(66, 36, 22), box=(860, 640), pos=(565, 705), gain=1.1, gamma=1.0, sat=1.0, tint=(1, 1, 1)),
+    '037-rubidium':  dict(src='cut/rubidium.png', bg=(13, 8, 9), glow=(62, 36, 42), box=(880, 600), pos=(565, 700), gain=1.15, gamma=1.05, sat=0.5, tint=(1.03, 0.99, 0.99)),
+    '038-strontium': dict(src='cut/strontium.png', bg=(13, 8, 7), glow=(64, 36, 30), box=(860, 600), pos=(565, 705), gain=1.1, gamma=1.15, sat=0.8, tint=(1.03, 1, 0.97)),
+    '039-yttrium':   dict(src='cut/yttrium.png', bg=(7, 11, 9), glow=(34, 54, 44), box=(880, 620), pos=(565, 705), gain=1.3, gamma=1.05, sat=0.6, tint=(1, 1.01, 1)),
+    '040-zirkonium': dict(src='cut/zirkonium.png', bg=(12, 10, 7), glow=(58, 50, 32), box=(800, 560), pos=(565, 700), gain=1.25, gamma=1.05, sat=1.0, tint=(1.02, 1, 0.99)),
+    '041-niob':      dict(src='cut/niob.png', bg=(8, 10, 14), glow=(38, 48, 66), box=(980, 660), pos=(470, 700), gain=1.2, gamma=1.1, sat=0.5, tint=(0.99, 1, 1.04), top=(20, 220)),
+    '042-molybden':  dict(src='cut/molybden.png', bg=(9, 11, 13), glow=(44, 52, 60), box=(900, 600), pos=(565, 700), gain=1.55, gamma=1.0, sat=0.5, tint=(1, 1, 1.03)),
+    '043-technetium': dict(src='cut/technetium.png', bg=(7, 12, 11), glow=(34, 56, 52), box=(700, 420), pos=(565, 600), gain=1.1, gamma=1.0, sat=0.7, tint=(1, 1, 1)),
+    '044-ruthenium': dict(src='cut/ruthenium.png', bg=(10, 11, 13), glow=(48, 52, 62), box=(820, 610), pos=(565, 705), gain=1.25, gamma=1.0, sat=0.5, tint=(1, 1, 1.04)),
+    '045-rhodium':   dict(src='cut/rhodium.png', bg=(13, 9, 10), glow=(60, 42, 48), box=(700, 620), pos=(565, 705), gain=1.3, gamma=1.0, sat=0.6, tint=(1.02, 1, 1)),
+    '046-palladium': dict(src='cut/palladium.png', bg=(10, 11, 14), glow=(48, 52, 64), box=(840, 600), pos=(565, 705), gain=1.2, gamma=1.1, sat=0.4, tint=(1, 1, 1.03)),
+    '048-kadmium':   dict(src='cut/kadmium.png', bg=(13, 11, 6), glow=(62, 52, 24), box=(860, 600), pos=(565, 705), gain=1.1, gamma=1.2, sat=0.5, tint=(1.02, 1.01, 0.97)),
+    '049-indium':    dict(src='cut/indium.png', bg=(9, 9, 15), glow=(44, 44, 66), box=(860, 600), pos=(565, 705), gain=1.1, gamma=1.15, sat=0.4, tint=(1, 1, 1.04)),
+    '050-tinn':      dict(src='cut/tinn.png', bg=(10, 11, 10), glow=(50, 54, 48), box=(860, 620), pos=(565, 710), gain=1.2, gamma=1.0, sat=0.5, tint=(1.01, 1.01, 0.99)),
+    '051-antimon':   dict(src='cut/antimon.png', bg=(9, 11, 12), glow=(44, 52, 56), box=(860, 620), pos=(565, 705), gain=1.35, gamma=1.0, sat=0.5, tint=(1, 1, 1.02)),
+    '052-tellur':    dict(src='cut/tellur.png', bg=(12, 11, 8), glow=(58, 52, 40), box=(860, 620), pos=(565, 710), gain=1.05, gamma=1.15, sat=0.6, tint=(1.02, 1, 0.97)),
+    '053-jod':       dict(src='cut/jod.png', bg=(10, 8, 16), glow=(48, 36, 76), box=(860, 620), pos=(565, 650), gain=1.2, gamma=1.1, sat=0.7, tint=(1, 1, 1.03), floor=False),
+    '055-cesium':    dict(src='cut/cesium.png', bg=(13, 11, 6), glow=(62, 50, 26), box=(860, 700), pos=(565, 740), gain=1.3, gamma=1.0, sat=1.1, tint=(1, 1, 1), floor=False),
+    '056-barium':    dict(src='cut/barium.png', bg=(8, 12, 7), glow=(38, 56, 32), box=(820, 620), pos=(565, 705), gain=1.2, gamma=1.0, sat=0.5, tint=(1, 1.01, 0.98)),
+    '057-lantan':    dict(src='cut/lantan.png', bg=(12, 10, 8), glow=(60, 50, 38), box=(820, 620), pos=(565, 705), gain=1.2, gamma=1.1, sat=0.7, tint=(1.02, 1, 0.98)),
+    '058-cerium':    dict(src='cut/cerium.png', bg=(13, 10, 7), glow=(62, 46, 30), box=(860, 600), pos=(565, 705), gain=1.35, gamma=1.0, sat=0.7, tint=(1.02, 1, 0.98)),
+    '059-praseodym': dict(src='cut/praseodym.png', bg=(9, 12, 6), glow=(46, 58, 26), box=(820, 610), pos=(565, 705), gain=0.95, gamma=1.1, sat=1.0, tint=(1, 1, 1), light=.5),
+    '060-neodym':    dict(src='cut/neodym.png', bg=(11, 8, 16), glow=(50, 40, 74), box=(820, 610), pos=(565, 705), gain=0.95, gamma=1.15, sat=1.15, tint=(1, 1, 1), light=.5),
+    '062-samarium':  dict(src='cut/samarium.png', bg=(12, 11, 8), glow=(58, 54, 38), box=(860, 620), pos=(565, 705), gain=1.1, gamma=1.15, sat=0.7, tint=(1.02, 1, 0.97)),
+    '061-promethium': dict(src='cut/promethium.png', bg=(7, 12, 9), glow=(34, 58, 44), box=(900, 560), pos=(565, 660), gain=1.3, gamma=1.1, sat=.9, tint=(1, 1, 1), light=.6),
 }
 
 # Lysende gass i rør på svart bakgrunn. Bildet legges oppå lyset bak, uten frilegging.
@@ -53,6 +78,8 @@ TUBES = {
     '007-nitrogen': dict(src='orig/nitrogen.jpg', bg=(7, 10, 16), glow=(26, 24, 60)),
     '010-neon':     dict(src='orig/neon.jpg', bg=(13, 7, 7), glow=(64, 22, 14)),
     '018-argon':    dict(src='orig/argon.jpg', bg=(9, 8, 17), glow=(36, 22, 64)),
+    '036-krypton':  dict(src='orig/krypton.jpg', bg=(9, 9, 16), glow=(34, 30, 60)),
+    '054-xenon':    dict(src='orig/xenon.jpg', bg=(6, 9, 17), glow=(18, 32, 70)),
 }
 
 def smooth(a, b, x):

@@ -1,7 +1,7 @@
 {
   "id": "53",
   "number": 53,
-  "status": "draft",
+  "status": "published",
   "accent": "#b99cf2",
   "background": "#09070f",
   "properties": [
@@ -43,7 +43,7 @@
   ],
   "image": {
     "file": "053-jod.webp",
-    "caption": "Bilde kommer.",
+    "caption": "Krystaller av jod. Den største biten er en halv centimeter.",
     "credit": "jod"
   },
   "facts": [
@@ -67,7 +67,7 @@
     },
     {
       "id": "jod-3",
-      "title": "Drivstoff til halsen",
+      "title": "Byggestein i halsen",
       "text": "Foran i halsen sitter skjoldbruskkjertelen, som styrer stoffskiftet i kroppen. Den trenger jod for å virke. Torsk, skalldyr og salt med jod er gode kilder.",
       "sources": [
         "snl-jod",
@@ -85,12 +85,12 @@
     {
       "id": "jod-5",
       "title": "En norsk verdenssuksess",
-      "text": "Jod stopper røntgenstråler. Derfor kan det få blodårer og organer til å synes på bildene. Det norske selskapet Nycomed lagde et slikt middel, Omnipaque, som kom i 1982 og ble brukt over hele verden.",
+      "text": "Jod stopper røntgenstråler. Derfor kan det få blodårer og organer til å synes på bildene. I 1982 kom det norske middelet Omnipaque, fra selskapet som senere fikk navnet Nycomed. Det ble en verdenssuksess.",
       "sources": [
         "snl-nycomed",
         "snl-jod"
       ],
-      "note": "Joheksol, verdens mest solgte kontrastmiddel (snl). «Verdenssuksess»."
+      "note": "Joheksol, verdens mest solgte kontrastmiddel (snl). Selskapet het Nyco til 1986."
     },
     {
       "id": "jod-6",
@@ -113,7 +113,7 @@
     {
       "id": "jod-8",
       "title": "Avslører poteten",
-      "text": "Drypper du jod på en potet, blir den mørkeblå. Det er stivelsen i poteten som skifter farge. Kjemikere bruker det samme trikset for å finne stivelse i andre ting.",
+      "text": "Drypper du jod på en potet, blir flekken mørkeblå. Det skjer fordi jod og stivelse danner en blå farge sammen. Kjemikere bruker det samme trikset for å finne stivelse i andre ting.",
       "sources": [
         "snl-jod"
       ]

@@ -1,7 +1,7 @@
 {
   "id": "56",
   "number": 56,
-  "status": "draft",
+  "status": "published",
   "accent": "#a3d98d",
   "background": "#080c07",
   "properties": [
@@ -43,7 +43,7 @@
   ],
   "image": {
     "file": "056-barium.webp",
-    "caption": "Bilde kommer.",
+    "caption": "Barium. Det sølvhvite metallet har fått et grått belegg.",
     "credit": "barium"
   },
   "facts": [
@@ -78,7 +78,7 @@
     {
       "id": "barium-4",
       "title": "Steinene som lyste om natta",
-      "text": "På 1600-tallet fant Vincenzo Casciarolo noen merkelige steiner ved Bologna i Italia. Når de ble glødet om dagen, lyste de i mørket om natta. Steinene inneholdt barium.",
+      "text": "Tidlig på 1600-tallet fant Vincenzo Casciarolo fra Bologna i Italia noen merkelige steiner. Når de ble glødet om dagen, lyste de i mørket om natta. Steinene inneholdt barium.",
       "sources": [
         "rsc-56"
       ]
@@ -104,8 +104,8 @@
     },
     {
       "id": "barium-7",
-      "title": "Mer barium enn karbon",
-      "text": "Det er mer barium enn karbon i jordskorpa. Likevel finner du aldri rent barium i naturen. Metallet reagerer så lett med luft og vann at det alltid er bundet til noe annet.",
+      "title": "Aldri alene i naturen",
+      "text": "Barium er ganske vanlig i jordskorpa. Likevel finner du aldri rent barium i naturen. Metallet reagerer så lett med luft og vann at det alltid er bundet til noe annet.",
       "sources": [
         "snl-barium",
         "rsc-56"

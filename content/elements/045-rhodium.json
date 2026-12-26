@@ -1,7 +1,7 @@
 {
   "id": "45",
   "number": 45,
-  "status": "draft",
+  "status": "published",
   "accent": "#e7a9b8",
   "background": "#0d090a",
   "properties": [
@@ -43,7 +43,7 @@
   ],
   "image": {
     "file": "045-rhodium.webp",
-    "caption": "Bilde kommer.",
+    "caption": "Krystaller av rhodium, sterkt forstørret. Klumpen er 1,5 millimeter stor.",
     "credit": "rhodium"
   },
   "facts": [
@@ -68,7 +68,7 @@
     {
       "id": "rhodium-3",
       "title": "Derfor stjeles bildeler",
-      "text": "Katalysatoren på en bil inneholder små mengder rhodium, platina og palladium. Metallene er så verdifulle at tyver av og til stjeler hele delen. De kan smeltes om og brukes på nytt.",
+      "text": "Katalysatoren på en bil inneholder små mengder rhodium, platina og palladium. Det er så verdifullt at tyver av og til stjeler hele delen. Metallene kan gjenvinnes og brukes på nytt.",
       "sources": [
         "rsc-45",
         "snl-bilkatalysator"
@@ -84,13 +84,13 @@
     },
     {
       "id": "rhodium-5",
-      "title": "30 tonn i året",
-      "text": "Rhodium er et av jordas aller sjeldneste metaller. Hele verden lager bare rundt 30 tonn i året. Rundt 90 prosent av reservene vi kjenner til, ligger i Sør-Afrika.",
+      "title": "Bare 23 tonn i hele verden",
+      "text": "Rhodium er et av jordas aller sjeldneste metaller. I 2022 ble det laget bare rundt 23 tonn i hele verden. Rundt 90 prosent av reservene vi kjenner til, ligger i Sør-Afrika.",
       "sources": [
         "rsc-45",
         "snl-rhodium"
       ],
-      "note": "RSC: det sjeldneste av alle ikke-radioaktive metaller. Ruthenium og iridium kan være sjeldnere etter snl."
+      "note": "23 tonn: snl. RSC sier rundt 30 tonn i året, uten årstall."
     },
     {
       "id": "rhodium-6",
@@ -113,7 +113,7 @@
     {
       "id": "rhodium-8",
       "title": "Et kostbart lilla pulver",
-      "text": "En student i Stockholm hentet en gang en liten flaske på postkontoret. I den var det 50 gram lilla pulver med rhodium. Det kostet mer enn studenten tjente på et halvt år.",
+      "text": "En ung forsker i Stockholm hentet en gang en liten flaske på postkontoret. I den var det 50 gram lilla pulver med rhodium. Det var verdt mer enn forskeren tjente på et halvt år.",
       "sources": [
         "rsc-45"
       ],

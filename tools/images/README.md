@@ -20,7 +20,7 @@ På utviklingsmaskinen er `<data>` mappa `.data` i roten av repoet, og Python-mi
 
 Pakkene til kartene og `cosmos.py` står i `requirements.txt`, for Python 3.12. `cut.py` trenger også `rembg[cpu]`, og `scene.py` trenger Blender. De to er ikke installert i `.data/`.
 
-For grunnstoff 3–34 er `<kilder>` mappa `.data/elements`, med `cut/<navn>.png` og `orig/<navn>.jpg`. `rembg` lar seg legge i en midlertidig mappe: `.data/venv/bin/python -m pip install --target <mappe> "rembg[cpu]"`.
+For grunnstoff 3–62 er `<kilder>` mappa `.data/elements`, med `cut/<navn>.png` og `orig/<navn>.jpg`. `rembg` lar seg legge i en midlertidig mappe: `.data/venv/bin/python -m pip install --target <mappe> "rembg[cpu]"`.
 
 `compose.py` venter denne mappestrukturen i `<kilder>`: `cut/<navn>.png`, `render/<navn>.png` og `img/orig2/{sun,aurora}.jpg`. Adressene til originalene står i `content/credits/`. Legg nye motiver inn i `SCENES` øverst i skriptet.
 

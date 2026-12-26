@@ -1,7 +1,7 @@
 {
   "id": "39",
   "number": 39,
-  "status": "draft",
+  "status": "published",
   "accent": "#a5d1bb",
   "background": "#070c0a",
   "properties": [
@@ -43,7 +43,7 @@
   ],
   "image": {
     "file": "039-yttrium.webp",
-    "caption": "Bilde kommer.",
+    "caption": "En krystall av svært rent yttrium, omtrent tre centimeter lang.",
     "credit": "yttrium"
   },
   "facts": [
@@ -60,9 +60,10 @@
     {
       "id": "yttrium-2",
       "title": "Den svarte steinen",
-      "text": "I 1787 fant Karl Arrhenius en uvanlig svart stein ved Ytterby. Han sendte den til Johan Gadolin i Finland. I 1794 kunne Gadolin fortelle at 38 prosent av steinen var et helt nytt stoff.",
+      "text": "I 1787 fant Carl Axel Arrhenius en uvanlig svart stein ved Ytterby. Den ble sendt til Johan Gadolin i Finland. I 1794 kunne Gadolin fortelle at 38 prosent av steinen var et helt nytt stoff.",
       "sources": [
-        "rsc-39"
+        "rsc-39",
+        "snl-ytterby"
       ],
       "note": "Yttriumoksid."
     },
@@ -78,7 +79,7 @@
     {
       "id": "yttrium-4",
       "title": "Strøm uten motstand",
-      "text": "Et stoff av yttrium, barium og kobber kan lede strøm helt uten motstand. Da må det kjøles ned til rundt 180 minusgrader. Det høres kaldt ut, men andre slike stoffer må bli enda kaldere.",
+      "text": "Et stoff av yttrium, barium, kobber og oksygen kan lede strøm helt uten motstand. Da må det kjøles ned til rundt 180 minusgrader. Det høres kaldt ut, men mange slike stoffer må bli enda kaldere.",
       "sources": [
         "rsc-39",
         "snl-yttrium"

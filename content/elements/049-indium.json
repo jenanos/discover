@@ -1,7 +1,7 @@
 {
   "id": "49",
   "number": 49,
-  "status": "draft",
+  "status": "published",
   "accent": "#aeabf2",
   "background": "#08080f",
   "properties": [
@@ -43,7 +43,7 @@
   ],
   "image": {
     "file": "049-indium.webp",
-    "caption": "Bilde kommer.",
+    "caption": "En barre av indium på 40 gram, 4,5 centimeter lang.",
     "credit": "indium"
   },
   "facts": [
@@ -68,7 +68,7 @@
     {
       "id": "indium-3",
       "title": "Metallet som skriker",
-      "text": "Når en stang av helt rent indium bøyes, gir den fra seg en lys lyd. Den blir kalt et skrik. Også tinn lager lyd når det bøyes, men den er mer som knitring.",
+      "text": "Når en stang av helt rent indium bøyes, gir den fra seg en lys lyd. Den blir kalt et skrik. Også tinn lager lyd når det bøyes. Det kalles tinnskrik, men høres mest ut som svak knitring.",
       "sources": [
         "rsc-49",
         "snl-indium",
@@ -86,7 +86,7 @@
     {
       "id": "indium-5",
       "title": "Med i krigens fly",
-      "text": "Under andre verdenskrig hadde mange britiske fly motorer av typen Rolls-Royce Merlin. I dem ble indium brukt som et tynt lag mot rust og slitasje. Aldri før var metallet brukt i så stor skala.",
+      "text": "Under andre verdenskrig hadde mange britiske fly motorer av typen Rolls-Royce Merlin. I dem beskyttet et tynt lag indium andre metaller mot å bli tæret bort. Aldri før var indium brukt i så stor skala.",
       "sources": [
         "snl-indium"
       ]

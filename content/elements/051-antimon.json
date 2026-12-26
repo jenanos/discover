@@ -1,7 +1,7 @@
 {
   "id": "51",
   "number": 51,
-  "status": "draft",
+  "status": "published",
   "accent": "#b8c6cc",
   "background": "#080a0b",
   "properties": [
@@ -43,7 +43,7 @@
   ],
   "image": {
     "file": "051-antimon.webp",
-    "caption": "Bilde kommer.",
+    "caption": "En bit svært rent antimon, omtrent to centimeter stor.",
     "credit": "antimon"
   },
   "facts": [
@@ -68,7 +68,7 @@
     {
       "id": "antimon-3",
       "title": "Hemmeligheten i bokstavene",
-      "text": "Fra Johann Gutenbergs tid ble bokstaver til trykking støpt av bly og antimon. Blandingen utvider seg når den stivner. Da fyller den hele formen, og bokstavene blir skarpe.",
+      "text": "Fra Johann Gutenbergs tid ble bokstaver til trykking støpt av bly, tinn og antimon. Blandingen utvider seg når den stivner. Da fyller den hele formen, og bokstavene blir skarpe.",
       "sources": [
         "snl-antimon",
         "snl-typemetall"

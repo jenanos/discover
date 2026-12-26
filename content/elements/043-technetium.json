@@ -1,7 +1,7 @@
 {
   "id": "43",
   "number": 43,
-  "status": "draft",
+  "status": "published",
   "accent": "#7fd0c4",
   "background": "#060c0b",
   "properties": [
@@ -36,14 +36,14 @@
   ],
   "image": {
     "file": "043-technetium.webp",
-    "caption": "Bilde kommer.",
+    "caption": "Et tynt lag technetium på gullfolie. Stripen er bare seks millimeter lang.",
     "credit": "technetium"
   },
   "facts": [
     {
       "id": "technetium-1",
       "title": "Det første vi laget selv",
-      "text": "Technetium var det første grunnstoffet som ble laget av mennesker. I 1937 fant Emilio Segrè og Carlo Perrier det i metall fra en maskin som skjøt partikler. Navnet betyr kunstig på gresk.",
+      "text": "Technetium var det første grunnstoffet som ble laget av mennesker. I 1937 fant Emilio Segrè og Carlo Perrier det i metall fra en maskin som skjøt partikler. Navnet kommer av det greske ordet for kunstig.",
       "sources": [
         "rsc-43",
         "snl-technetium"
@@ -88,7 +88,7 @@
     {
       "id": "technetium-6",
       "title": "Flere tonn i året",
-      "text": "Når uran spaltes i atomkraftverk, dannes det flere tonn technetium hvert år. Det er en stor del av det radioaktive avfallet. Litt av stoffet har også sluppet ut i naturen.",
+      "text": "Når uran spaltes i atomkraftverk, dannes det flere tonn technetium hvert år. Det er en betydelig del av det radioaktive avfallet. Gjennom et halvt århundre har også noen tonn havnet i naturen.",
       "sources": [
         "snl-technetium",
         "rsc-43"
