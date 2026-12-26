@@ -1,0 +1,124 @@
+{
+  "id": "island",
+  "order": 4,
+  "name": "Island",
+  "label": "Land i Nord-Atlanteren",
+  "place": "island",
+  "status": "published",
+  "accent": "#a9dcec",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Reykjavík",
+      "sources": [
+        "snl-island"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "392 000",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "103 000 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Hvannadalshnúkur, 2109 m",
+      "sources": [
+        "snl-vatnajokull"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Aluminium og fisk",
+      "sources": [
+        "wits-isl"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-island.webp",
+    "caption": "Det hvite området i sørøst er Vatnajökull, den største isbreen på Island.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "island-1",
+      "title": "En tredel av Norge",
+      "text": "Island er omtrent en tredel så stort som Fastlands-Norge, men har 14 ganger færre innbyggere. Mer enn 70 prosent av dem bor i Reykjavík og forstedene.",
+      "sources": [
+        "vb-folketall",
+        "vb-areal",
+        "kartverket-areal",
+        "snl-island"
+      ],
+      "note": "103 000 / 323 807 = 0,32. 5,61 / 0,392 = 14,3."
+    },
+    {
+      "id": "island-2",
+      "title": "Husene varmes av jorda",
+      "text": "Omtrent 85 prosent av husene på Island blir varmet opp med varme fra jorda. Varmt vann går i rør fra kildene og rett inn i husene.",
+      "sources": [
+        "island-energi"
+      ]
+    },
+    {
+      "id": "island-3",
+      "title": "Mest strøm per innbygger",
+      "text": "Island lager mer strøm per innbygger enn noe annet land. Nesten alt kommer fra vannkraft og varme fra jorda. I 2023 var aluminium den varen landet eksporterte mest av.",
+      "sources": [
+        "island-energi",
+        "wits-isl"
+      ]
+    },
+    {
+      "id": "island-4",
+      "title": "Krigsskip i strid om torsken",
+      "text": "Island og Storbritannia kranglet lenge om hvem som fikk fiske rundt øya. Britene sendte krigsskip i 1958, 1972 og 1975. I 1976 godtok de at Island fikk en grense på 200 mil.",
+      "sources": [
+        "snl-island"
+      ],
+      "note": "Nautiske mil."
+    },
+    {
+      "id": "island-5",
+      "title": "Tinget fra år 930",
+      "text": "Alltinget ble trolig opprettet i år 930 og kalles verdens eldste nasjonalforsamling. I to uker hver sommer møttes folk ute i det fri på Tingvollen.",
+      "sources": [
+        "snl-alltinget"
+      ]
+    },
+    {
+      "id": "island-6",
+      "title": "En helt ny øy",
+      "text": "I november 1963 begynte en vulkan å bygge seg opp fra havbunnen utenfor Island. Slik ble øya Surtsey til. Den første planten på land, en strandreddik, ble funnet i 1965.",
+      "sources": [
+        "snl-surtsey"
+      ]
+    },
+    {
+      "id": "island-7",
+      "title": "Is som er nesten én kilometer tykk",
+      "text": "Vatnajökull er 8300 kvadratkilometer stor. På det tykkeste er isen målt til 920 meter. Under breen ligger det vulkaner, og innimellom renner smeltevannet ut i store flommer.",
+      "sources": [
+        "snl-vatnajokull"
+      ]
+    },
+    {
+      "id": "island-8",
+      "title": "Datter av Jón, sønn av Jón",
+      "text": "På Island er det vanlig å få etternavn etter fornavnet til en av foreldrene. Jónsdóttir betyr datter av Jón. Det og Jónsson er de to vanligste av disse navnene.",
+      "sources": [
+        "snl-island"
+      ]
+    }
+  ]
+}

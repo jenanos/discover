@@ -8,6 +8,16 @@ Skriptene som lagde bildene i `content/images/`. De er ikke en del av bygget, og
 | `cut.py` | Frilegger fotografier med `rembg` og modellen `isnet-general-use`: `python cut.py inn.jpg=ut.png` |
 | `compose.py` | Setter motivene inn i den felles bakgrunnen og lagrer 1920 × 1080 WebP: `python compose.py <kilder> ../../content/images 079` |
 | `cosmos.py` | Setter planetbildene inn i et mørkt rom: `python cosmos.py <kilder> ../../content/images saturn`. `<kilder>` har `<navn>.jpg` |
+| `atlas.py` | Tegner relieffkartene: `python atlas.py <data> ../../content/images chile`. Landene står i `atlas_land.py` |
+| `verden.py` | Lager verdenskartet og omrissene i Atlas: `python verden.py <data> ../../content/world.json` |
+
+`<data>` til de to siste skal ha:
+
+- `ne/<navn>/<navn>.shp`: Natural Earth `ne_10m_admin_0_countries`, `ne_10m_lakes`, `ne_10m_admin_0_boundary_lines_land`, `ne_10m_admin_0_boundary_lines_disputed_areas`, `ne_50m_admin_0_countries` og `ne_110m_admin_0_countries`
+- `dem/<id>.nc`: høyder og havdyp fra ETOPO 2022 (datasettet `ETOPO_2022_v1_15s` hos NOAA ERDDAP) for et område rundt landet, omtrent 1500–2500 punkter bredt
+- `fonter/r.ttf` og `fonter/b.ttf`: Source Sans 3 i vanlig og halvfet
+
+De trenger også `pyshp`, `shapely`, `pyproj` og `netCDF4`.
 
 Trenger Python 3.12 med `pillow`, `numpy`, `scipy` og `rembg[cpu]`.
 

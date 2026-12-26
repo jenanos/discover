@@ -5,6 +5,7 @@ for (const [path, id, image, heading] of [
   ['', '1', '001-hydrogen', 'Discover: forsiden'], ['?id=79', '79', '079-gull', 'Discover: forsiden'], ['?id=saturn', 'saturn', '07-saturn', 'Discover: forsiden'],
   ['elements/', '1', '001-hydrogen', 'Discover: Elements'], ['elements/?id=79&motion=off', '79', '079-gull', 'Discover: Elements'],
   ['cosmos/', 'merkur', '01-merkur', 'Discover: Cosmos'], ['cosmos/?id=saturn', 'saturn', '07-saturn', 'Discover: Cosmos'],
+  ['atlas/', 'chile', '01-chile', 'Discover: Atlas'], ['atlas/?id=new-zealand', 'new-zealand', '08-new-zealand', 'Discover: Atlas'], ['?id=chile', 'chile', '01-chile', 'Discover: forsiden'],
 ] as const) {
   test(`«${path || '/'}» laster alt fra prosjektstien`, async ({ page }) => {
     const problems = watch(page);
@@ -23,7 +24,7 @@ for (const [path, id, image, heading] of [
   });
 }
 
-for (const url of ['elements/?id=79', 'cosmos/?id=andromeda']) test(`første åpning av ${url} er godt under 1 MB`, async ({ page }) => {
+for (const url of ['elements/?id=79', 'cosmos/?id=andromeda', 'atlas/?id=india']) test(`første åpning av ${url} er godt under 1 MB`, async ({ page }) => {
   const sizes: Promise<number>[] = [];
   page.on('requestfinished', (r) => { if (!r.url().startsWith('data:')) sizes.push(r.sizes().then((s) => s.responseBodySize)); });
   await open(page, url);
@@ -173,12 +174,13 @@ test('Cosmos klarer seg uten innholdsfil', async ({ page }) => {
 test('forsiden veksler mellom samlingene hver time, uten klikk', async ({ page }) => {
   const problems = watch(page);
   await open(page, '', '2027-01-01T07:20:00+01:00');
-  const expected = [['Hydrogen', 'elements'], ['Merkur', 'cosmos'], ['Helium', 'elements'], ['Venus', 'cosmos']] as const;
+  const expected = [['Hydrogen', 'elements'], ['Merkur', 'cosmos'], ['Chile', 'atlas'], ['Helium', 'elements'], ['Venus', 'cosmos'], ['Japan', 'atlas']] as const;
   for (const [i, [name, collection]] of expected.entries()) {
     await expect(page.locator('#name')).toHaveText(name);
     await expect(page.locator('html')).toHaveAttribute('data-collection', collection);
     await expect(page.locator('.cell-current')).toHaveCount(collection === 'elements' ? 1 : 0);
     await expect(page.locator('.stop-current')).toHaveCount(collection === 'cosmos' ? 1 : 0);
+    await expect(page.locator('.country-ring')).toHaveCount(collection === 'atlas' ? 1 : 0);
     await expect(page.locator('.scene')).toHaveCount(1);
     if (i === expected.length - 1) break;
     const before = await item(page);

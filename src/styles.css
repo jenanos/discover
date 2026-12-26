@@ -66,6 +66,8 @@ body { font-family: 'Source Sans 3', Roboto, 'Noto Sans', Arial, sans-serif; }
 }
 h1, h2 { font-family: Marcellus, Georgia, 'Noto Serif', serif; font-weight: 400; }
 h1 { font-size: 5.4rem; line-height: 1; letter-spacing: -.01em; white-space: nowrap; margin-left: -.02em; }
+/* Lange navn, som New Zealand, får mindre skrift i samme høyde. */
+h1.is-long { font-size: 4.7rem; line-height: 5.4rem; }
 .identity { display: flex; align-items: baseline; margin-top: .5rem; height: 2.6rem; color: var(--accent); }
 .symbol:empty { display: none; }
 .symbol:empty + .label { margin-top: .85rem; }
@@ -113,9 +115,17 @@ h1 { font-size: 5.4rem; line-height: 1; letter-spacing: -.01em; white-space: now
 .stop-current rect { fill: var(--accent); stroke: #fff; stroke-width: 4; }
 .stop-current text { font-size: 46px; font-weight: 600; fill: #0a0908; }
 .stop-halo { fill: none; stroke: var(--accent); stroke-width: 5; }
-[data-collection="cosmos"] .foot { bottom: 2.4rem; }
-[data-collection="cosmos"] .foot svg { overflow: visible; }
-[data-collection="cosmos"] .caption { left: 3rem; bottom: 8.95rem; width: 35rem; }
+[data-collection="cosmos"] .foot, [data-collection="atlas"] .foot { bottom: 2.4rem; }
+[data-collection="cosmos"] .foot svg, [data-collection="atlas"] .foot svg { overflow: visible; }
+[data-collection="cosmos"] .caption, [data-collection="atlas"] .caption { left: 3rem; bottom: 8.95rem; width: 35rem; }
+
+[data-collection="atlas"] .caption { bottom: 9.4rem; }
+
+/* Atlas: verdenskartet, og landet ved siden av Norge */
+.world { fill: #3a4a57; }
+.country { fill: var(--accent); }
+.country-ring { fill: none; stroke: var(--accent); stroke-width: 5; }
+.country-norway { fill: #8296a5; }
 
 .is-out { opacity: 0; }
 

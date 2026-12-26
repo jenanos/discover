@@ -1,0 +1,123 @@
+{
+  "id": "nederland",
+  "order": 7,
+  "name": "Nederland",
+  "label": "Land i Vest-Europa",
+  "place": "nederland",
+  "status": "published",
+  "accent": "#f9b06a",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Amsterdam",
+      "sources": [
+        "snl-nederland"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "18,1 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "41 500 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Vaalserberg, 322 m",
+      "sources": [
+        "snl-nederland-geografi"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Oljevarer og maskiner",
+      "sources": [
+        "wits-nld"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-nederland.webp",
+    "caption": "Nesten hele Nederland er flatt. Den store innsjøen heter IJsselmeer.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "nederland-1",
+      "title": "Lite land med mange folk",
+      "text": "Nederland har plass til åtte ganger seg selv i Fastlands-Norge. Likevel bor det over tre ganger så mange mennesker der: 18,1 millioner mot 5,6 millioner i Norge.",
+      "sources": [
+        "vb-folketall",
+        "vb-areal",
+        "kartverket-areal"
+      ],
+      "note": "323 807 / 41 540 = 7,8. 18,09 / 5,61 = 3,2."
+    },
+    {
+      "id": "nederland-2",
+      "title": "Under havet",
+      "text": "Omtrent en firedel av Nederland ligger lavere enn havet. Diker, sanddyner og store demninger holder vannet ute. Det høyeste punktet i landet er bare 322 meter.",
+      "sources": [
+        "pbl-havniva",
+        "snl-nederland-geografi"
+      ]
+    },
+    {
+      "id": "nederland-3",
+      "title": "Folk bor på havbunnen",
+      "text": "Fylket Flevoland var vann for hundre år siden. Så ble det bygget diker og pumpet tørt, bit for bit fram til 1968. Nå bor det over 400 000 mennesker der.",
+      "sources": [
+        "snl-flevoland"
+      ]
+    },
+    {
+      "id": "nederland-4",
+      "title": "Maskinen alle vil ha",
+      "text": "ASML er det eneste selskapet i verden som lager maskiner for å trykke databrikker med ekstremt ultrafiolett lys. Det startet i 1984 i et skur med lekk tak ved siden av Philips.",
+      "sources": [
+        "asml-euv",
+        "asml-historie"
+      ]
+    },
+    {
+      "id": "nederland-5",
+      "title": "En løk dyrere enn en gård",
+      "text": "På 1600-tallet ble nederlendere ville etter tulipaner. Til slutt kunne én løk koste mer enn en stor gård. Så sprakk boblen. Landet er fortsatt kjent for tulipanløk.",
+      "sources": [
+        "snl-tulipan"
+      ]
+    },
+    {
+      "id": "nederland-6",
+      "title": "Europas største havn",
+      "text": "Rotterdam har den største havna i Europa. Der flyttes varer mellom store skip fra hele verden og mindre båter på elva Rhinen. Mye av lasten er olje og malm.",
+      "sources": [
+        "snl-rotterdam"
+      ]
+    },
+    {
+      "id": "nederland-7",
+      "title": "De fant opp kassetten",
+      "text": "Philips begynte med lyspærer i Eindhoven i 1891. I 1963 kom de med verdens første lydkassett. CD-platen laget de sammen med japanske Sony i 1983.",
+      "sources": [
+        "snl-philips"
+      ]
+    },
+    {
+      "id": "nederland-8",
+      "title": "Ost, blomster og grønnsaker",
+      "text": "Nederland er lite og fullt av folk, men lager likevel mer mat enn det trenger. I 2019 kom nesten 16 prosent av eksportinntektene fra landbruket.",
+      "sources": [
+        "snl-nederland-okonomi"
+      ]
+    }
+  ]
+}

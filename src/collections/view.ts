@@ -47,6 +47,7 @@ export function createView(drawMap: (entry: Identity) => string, animate: () => 
     // Plasseringen av kart og bildetekst følger samlingen, og på forsiden skifter den underveis.
     root.setAttribute('data-collection', e.collection);
     byId('name').textContent = e.name;
+    byId('name').classList.toggle('is-long', e.name.length > 9);
     byId('symbol').textContent = e.symbol;
     byId('label').textContent = e.label;
     byId('map').innerHTML = drawMap(e);

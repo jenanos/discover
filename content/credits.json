@@ -195,5 +195,15 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Andromeda_Galaxy_(with_h-alpha).jpg",
     "changes": "Beskåret, tonet ut mot mørk bakgrunn, justert lys."
+  },
+  "atlas-kart": {
+    "subject": "Kartene i Atlas",
+    "title": "ETOPO 2022 (høyder og havdyp) og Natural Earth 1:10m (grenser, kyst og innsjøer)",
+    "creator": "NOAA National Centers for Environmental Information og Natural Earth",
+    "display": "Kart: laget med data fra NOAA og Natural Earth",
+    "license": "Fri bruk (public domain)",
+    "sourceUrl": "https://www.ncei.noaa.gov/products/etopo-global-relief-model",
+    "sourceUrl2": "https://www.naturalearthdata.com/",
+    "changes": "Egen karttegning med skyggelagt relieff. Fjellhøydene er overdrevet for at de skal synes."
   }
 }

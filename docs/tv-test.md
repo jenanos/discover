@@ -6,7 +6,8 @@ Dette er ikke gjort ennå. Alt som er testet så langt, er testet i nettleser p�
 2. Sett deg der dere spiser. Kan du lese faktateksten uten å anstrenge deg? Ser du hvilken rute som lyser i periodesystemet?
 3. Se på kantene. Er noe kuttet, står TV-en trolig med overscan. Slå på «Just Scan», «Skjermtilpasning» eller lignende.
    Gjør det samme med `https://jenanos.github.io/discover/cosmos/`. Se særlig om navnene og tallene på kartet er store nok.
-   Til slutt `https://jenanos.github.io/discover/`, som veksler mellom de to.
+   Til slutt `https://jenanos.github.io/discover/`, som veksler mellom alle tre.
+   Prøv også `https://jenanos.github.io/discover/atlas/`. Se om navnene på nabolandene kan leses fra spiseplassen.
 4. Vent i fire minutter. Faktateksten skal byttes hvert 30. sekund, mens navn, bilde og tall ligger i ro.
 5. Se om bildet glir jevnt. Hakker det, bruk `?motion=off`.
 6. Cast `…/elements/?interval=60` i ti minutter. Hvert bytte skal være rolig, uten svart skjerm.

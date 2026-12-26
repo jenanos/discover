@@ -1,11 +1,13 @@
 import * as generated from 'virtual:content';
+import { atlasMapSvg } from '../atlas/map';
 import type { Group } from '../core/selection';
 import { cosmosMapSvg } from '../cosmos/map';
 import { periodicTableSvg } from '../elements/periodicTable';
-import type { CollectionKey, Identity, Manifest, ManifestItem, TableElement } from './types';
+import type { CollectionKey, Identity, Manifest, ManifestItem, TableElement, World } from './types';
 
 const manifests = generated.manifests as Record<CollectionKey, Manifest>;
 const table = generated.table as TableElement[];
+const world = generated.world as World;
 
 export interface Page {
   /** Samlingene siden viser, i den rekkefølgen de bytter på. */
@@ -17,7 +19,7 @@ export interface Page {
 
 /** Forsiden viser alle samlingene. De andre sidene viser sin egen. */
 export function contentFor(page: string | null): Page {
-  const all: CollectionKey[] = ['elements', 'cosmos'];
+  const all: CollectionKey[] = ['elements', 'cosmos', 'atlas'];
   const own = all.filter((key) => key === page);
   const keys = own.length ? own : all;
   return {
@@ -29,5 +31,9 @@ export function contentFor(page: string | null): Page {
 
 /** Tegner kartet til samlingen oppslaget hører til, med stedet markert. */
 export function drawMap(entry: Identity): string {
-  return entry.collection === 'cosmos' ? cosmosMapSvg(entry.place) : periodicTableSvg(table, Number(entry.place));
+  switch (entry.collection) {
+    case 'cosmos': return cosmosMapSvg(entry.place);
+    case 'atlas': return atlasMapSvg(world, entry.place, entry.name);
+    default: return periodicTableSvg(table, Number(entry.place));
+  }
 }

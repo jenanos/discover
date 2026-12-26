@@ -1,0 +1,131 @@
+{
+  "id": "brasil",
+  "order": 10,
+  "name": "Brasil",
+  "label": "Land i Sør-Amerika",
+  "place": "brasil",
+  "status": "published",
+  "accent": "#b9e08a",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Brasília",
+      "sources": [
+        "snl-brasil"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "212,8 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "8,51 millioner km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Pico da Neblina, 2994 m",
+      "sources": [
+        "snl-brasil-geografi"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Soya og råolje",
+      "sources": [
+        "wits-bra"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-brasil.webp",
+    "caption": "Det store grønne området i nord er lavlandet rundt Amazonas.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "brasil-1",
+      "title": "26 ganger Norge",
+      "text": "Brasil er 26 ganger så stort som Fastlands-Norge og det femte største landet i verden. Det grenser til ni av de elleve andre landene på kontinentet.",
+      "sources": [
+        "vb-areal",
+        "kartverket-areal",
+        "snl-brasil"
+      ],
+      "note": "8 510 420 / 323 807 = 26,3."
+    },
+    {
+      "id": "brasil-2",
+      "title": "Bønnene som gir mest penger",
+      "text": "Soya er den varen Brasil tjener mest på å selge til utlandet. I 2023 ga den 53 milliarder dollar. Kina er største kunde og kjøper nesten en tredel av Brasils eksport.",
+      "sources": [
+        "wits-bra"
+      ]
+    },
+    {
+      "id": "brasil-3",
+      "title": "Kaffelandet",
+      "text": "Det dyrkes mer kaffe i Brasil enn i noe annet land. På de neste plassene kommer Vietnam og Colombia. Kaffetreet vokser vilt i Afrika og har hvite blomster som lukter godt.",
+      "sources": [
+        "snl-kaffe"
+      ]
+    },
+    {
+      "id": "brasil-4",
+      "title": "Kanskje har du fløyet brasiliansk",
+      "text": "Embraer i Brasil er en av verdens største flyprodusenter. I 2018 tok Widerøe i bruk en Embraer E190, det første jetflyet selskapet hadde hatt.",
+      "sources": [
+        "snl-embraer",
+        "snl-wideroe"
+      ]
+    },
+    {
+      "id": "brasil-5",
+      "title": "Halve landet er Amazonas",
+      "text": "Amazonas dekker omtrent halvparten av Brasil. Der ligger det en enorm regnskog. Brasil er trolig det landet i verden som har flest ulike arter av dyr og planter.",
+      "sources": [
+        "snl-brasil"
+      ]
+    },
+    {
+      "id": "brasil-6",
+      "title": "Et kraftverk for to land",
+      "text": "Itaipú ligger på grensen mellom Brasil og Paraguay. Vannkraftverket gir rundt 90 prosent av strømmen i Paraguay og 10 prosent i Brasil.",
+      "sources": [
+        "itaipu-energi",
+        "snl-itaipu"
+      ]
+    },
+    {
+      "id": "brasil-7",
+      "title": "Hovedstaden fra 1960",
+      "text": "Brasília ble bygget fra bunnen av på slutten av 1950-tallet. Det fantes ingen veier dit da arbeidet startet. I 1960 tok byen over som hovedstad etter Rio de Janeiro.",
+      "sources": [
+        "snl-brasilia"
+      ]
+    },
+    {
+      "id": "brasil-8",
+      "title": "Metallet nesten bare Brasil har",
+      "text": "Omtrent 93 prosent av verdens niob kommer fra gruver i Brasil. Metallet brukes mest i stål. Kina er den største kunden.",
+      "sources": [
+        "usgs-niobium"
+      ]
+    },
+    {
+      "id": "brasil-9",
+      "title": "Norsk olje i Brasil",
+      "text": "Norske Equinor satser på olje og gass i Brasil. Innen 2030 regner selskapet med å ha investert 25 milliarder dollar i landet.",
+      "sources": [
+        "equinor-brasil"
+      ]
+    }
+  ]
+}

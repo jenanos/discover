@@ -2,16 +2,16 @@
 import { createHash } from 'node:crypto';
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { join } from 'node:path';
-import type { CollectionKey, Entry, Manifest, TableElement } from '../src/collections/types.ts';
+import type { CollectionKey, Entry, Manifest, TableElement, World } from '../src/collections/types.ts';
 import { PLACES } from '../src/cosmos/map.ts';
 
-export const COLLECTIONS: readonly CollectionKey[] = ['elements', 'cosmos'];
+export const COLLECTIONS: readonly CollectionKey[] = ['elements', 'cosmos', 'atlas'];
 
 export interface SourceEntry {
   id: string;
   /** Elements: atomnummeret. Navn og symbol hentes fra periodesystemet. */
   number?: number;
-  /** Cosmos: plassen i rekkefølgen, navnet, linja under navnet og stedet på kartet. */
+  /** Cosmos og Atlas: plassen i rekkefølgen, navnet, linja under navnet og stedet på kartet. */
   order?: number;
   name?: string;
   label?: string;
@@ -33,6 +33,7 @@ interface Source { title: string; publisher: string; url: string; year?: number;
 
 export interface RawContent {
   table: TableElement[];
+  world: World;
   entries: Record<CollectionKey, { file: string; entry: SourceEntry }[]>;
   sources: Record<string, Source>;
   credits: Record<string, Credit>;
@@ -50,9 +51,10 @@ export function readContent(dir: string): RawContent {
       .map((file) => ({ file, entry: read(join(dir, key, file)) as SourceEntry }));
   return {
     table: read(join(dir, 'periodic-table.json')) as TableElement[],
+    world: read(join(dir, 'world.json')) as World,
     sources: read(join(dir, 'sources.json')) as Record<string, Source>,
     credits: read(join(dir, 'credits.json')) as Record<string, Credit>,
-    entries: { elements: entriesIn('elements'), cosmos: entriesIn('cosmos') },
+    entries: { elements: entriesIn('elements'), cosmos: entriesIn('cosmos'), atlas: entriesIn('atlas') },
     imageSize: (file) => {
       const path = join(dir, 'images', file);
       return existsSync(path) ? statSync(path).size : null;
@@ -100,7 +102,8 @@ export function validate(c: RawContent): string[] {
       if (!/^[a-z0-9-]+$/.test(e.id)) fail('id skal bare ha små bokstaver a–z, tall og bindestrek');
       if (!Number.isInteger(e.order) || file !== `${String(e.order).padStart(2, '0')}-${e.id}.json`) fail('filnavnet skal være order i to siffer, bindestrek og id');
       if (!e.name || !e.label) fail('mangler name eller label');
-      if (!PLACES.includes(e.place ?? '')) fail(`place må være ett av stedene på kartet: ${PLACES.join(', ')}`);
+      const places = key === 'cosmos' ? PLACES : Object.keys(c.world.countries).filter((k) => k !== 'norge');
+      if (!places.includes(e.place ?? '')) fail(`place må være ett av stedene på kartet: ${places.join(', ')}`);
     }
     if (e.status === 'draft') continue;
 
@@ -150,6 +153,7 @@ const tie = (text: string): string => text.replace(/(\d) (?=\d{3}(?!\d))/g, '$1\
 export interface BuiltContent {
   manifests: Record<CollectionKey, Manifest>;
   table: TableElement[];
+  world: World;
   /** Filer som skal følge med nettstedet. Nøkkelen er adressen relativt til roten. */
   files: Map<string, Buffer>;
 }
@@ -187,7 +191,7 @@ export function buildContent(dir: string): BuiltContent {
       });
     return { version: digest(JSON.stringify(items)), items };
   };
-  const manifests = { elements: manifestOf('elements'), cosmos: manifestOf('cosmos') };
+  const manifests = { elements: manifestOf('elements'), cosmos: manifestOf('cosmos'), atlas: manifestOf('atlas') };
 
   const credits = Object.values(content.credits).map((k) =>
     [k.subject, `  Tittel: ${k.title}`, `  Opphav: ${k.creator}`, `  Lisens: ${k.license}${k.licenseUrl ? ` (${k.licenseUrl})` : ''}`,
@@ -200,5 +204,5 @@ export function buildContent(dir: string): BuiltContent {
     files.set(`lisenser/${font}.txt`, readFileSync(join(dir, '..', 'node_modules', '@fontsource', font, 'LICENSE')));
   }
 
-  return { manifests, table: content.table, files };
+  return { manifests, table: content.table, world: content.world, files };
 }

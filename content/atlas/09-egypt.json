@@ -1,0 +1,122 @@
+{
+  "id": "egypt",
+  "order": 9,
+  "name": "Egypt",
+  "label": "Land i Nord-Afrika",
+  "place": "egypt",
+  "status": "published",
+  "accent": "#efd291",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Kairo",
+      "sources": [
+        "snl-egypt"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "118,4 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "1 million km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Jabal Katrina, 2642 m",
+      "sources": [
+        "snl-sinai"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Råolje og naturgass",
+      "sources": [
+        "wits-egy"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-egypt.webp",
+    "caption": "Nilen renner fra Nassersjøen i sør til Middelhavet i nord.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "egypt-1",
+      "title": "Tre ganger Norge, og mest ørken",
+      "text": "Egypt er tre ganger så stort som Fastlands-Norge og har 21 ganger så mange innbyggere. Nesten all jord som kan dyrkes, ligger langs Nilen og i deltaet.",
+      "sources": [
+        "vb-folketall",
+        "vb-areal",
+        "kartverket-areal",
+        "snl-egypt-okonomi"
+      ],
+      "note": "1 001 450 / 323 807 = 3,1. 118,4 / 5,61 = 21,1."
+    },
+    {
+      "id": "egypt-2",
+      "title": "Snarveien mellom Europa og Asia",
+      "text": "Suezkanalen er 193 kilometer lang og åpnet i 1869. Da ble reisen mellom Europa og Asia rundt 30 dager kortere. Skipene slipper å seile rundt hele Afrika.",
+      "sources": [
+        "snl-suezkanalen"
+      ]
+    },
+    {
+      "id": "egypt-3",
+      "title": "Skipet som stengte kanalen",
+      "text": "I 2021 kjørte skipet Ever Given seg fast på tvers i Suezkanalen. Det ble stående i seks dager. Over 400 skip lå i kø, og varer til hele verden ble forsinket.",
+      "sources": [
+        "snl-suezkanalen"
+      ]
+    },
+    {
+      "id": "egypt-4",
+      "title": "Verdens lengste elv",
+      "text": "Nilen er 6671 kilometer lang og blir regnet som verdens lengste elv. Der den møter Middelhavet, brer den seg ut i et delta som er 240 kilometer bredt.",
+      "sources": [
+        "snl-nilen"
+      ]
+    },
+    {
+      "id": "egypt-5",
+      "title": "Pyramiden til Kheops",
+      "text": "Kheopspyramiden var nesten 147 meter høy da den var ny, og er 139 meter nå. Hver side nederst er 230 meter. Den er den største pyramiden i Egypt.",
+      "sources": [
+        "snl-kheops"
+      ]
+    },
+    {
+      "id": "egypt-6",
+      "title": "Alle skattene i samme museum",
+      "text": "I november 2025 åpnet et stort nytt museum ved pyramidene. For første gang siden graven ble funnet i 1922, skal alle de 5000 tingene fra kong Tutankhamon vises sammen.",
+      "sources": [
+        "aljazeera-gem"
+      ]
+    },
+    {
+      "id": "egypt-7",
+      "title": "Demningen som temmet Nilen",
+      "text": "Den høye demningen ved Aswan sto ferdig i 1970. Den er 111 meter høy og stopper de store flommene i Nilen. Vannet bak har blitt til den lange Nassersjøen.",
+      "sources": [
+        "snl-aswan"
+      ]
+    },
+    {
+      "id": "egypt-8",
+      "title": "Papir av en sumpplante",
+      "text": "I oldtiden dyrket egypterne papyrus. De skar stengelen i tynne strimler, la dem på kryss og presset dem til ark. Av planten laget de også tau, kurver og båter.",
+      "sources": [
+        "snl-papyrus"
+      ]
+    }
+  ]
+}

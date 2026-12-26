@@ -1,4 +1,30 @@
 {
+  "aljazeera-gem": {
+    "title": "Egypt unveils Grand Egyptian Museum dedicated to its ancient civilisation",
+    "publisher": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2025/11/1/egypt-unveils-grand-egyptian-museum-dedicated-to-its-ancient-civilisation",
+    "year": 2025,
+    "checked": "2026-12-26"
+  },
+  "asml-euv": {
+    "title": "EUV lithography systems",
+    "publisher": "ASML",
+    "url": "https://www.asml.com/en/products/euv-lithography-systems",
+    "checked": "2026-12-26"
+  },
+  "asml-historie": {
+    "title": "Our history",
+    "publisher": "ASML",
+    "url": "https://www.asml.com/en/company/about-asml/history",
+    "checked": "2026-12-26"
+  },
+  "blnz-sau": {
+    "title": "Stock Number Survey 30 June 2025",
+    "publisher": "Beef + Lamb New Zealand",
+    "url": "https://beeflambnz.com/knowledge-hub/PDF/stock-number-survey-report-30-june-2025.pdf",
+    "year": 2025,
+    "checked": "2026-12-26"
+  },
   "cern-kulde": {
     "title": "Cryogenics: Low temperatures, high performance",
     "publisher": "CERN",
@@ -10,6 +36,12 @@
     "publisher": "IUPAC / CIAAW",
     "url": "https://ciaaw.org/abridged-atomic-weights.htm",
     "checked": "2026-12-25"
+  },
+  "doc-kakapo": {
+    "title": "Kākāpō",
+    "publisher": "Department of Conservation, New Zealand",
+    "url": "https://www.doc.govt.nz/nature/native-animals/birds/birds-a-z/kakapo/",
+    "checked": "2026-12-26"
   },
   "doe-noytronstjerner": {
     "title": "Neutron Star Mergers Create Heavy Elements",
@@ -23,6 +55,12 @@
     "url": "https://www.ebi.ac.uk/pdbe/node/22848",
     "checked": "2026-12-25"
   },
+  "equinor-brasil": {
+    "title": "Equinor in Brazil",
+    "publisher": "Equinor",
+    "url": "https://www.equinor.com/where-we-are/brazil",
+    "checked": "2026-12-26"
+  },
   "esa-bepicolombo": {
     "title": "BepiColombo",
     "publisher": "ESA",
@@ -35,10 +73,66 @@
     "url": "https://www.esa.int/Our_Activities/Space_Science/Mars_Express/At_the_foot_of_the_Red_Planet_s_giant_volcano",
     "checked": "2026-12-26"
   },
+  "eso-alma": {
+    "title": "ALMA",
+    "publisher": "European Southern Observatory",
+    "url": "https://www.eso.org/public/teles-instr/alma/",
+    "checked": "2026-12-26"
+  },
+  "fao-melk": {
+    "title": "Dairy production and products: Production",
+    "publisher": "FNs matvareorganisasjon (FAO)",
+    "url": "https://www.fao.org/dairy-production-products/production/en/",
+    "checked": "2026-12-26"
+  },
+  "iea-kenya": {
+    "title": "Kenya 2024: Executive summary",
+    "publisher": "International Energy Agency",
+    "url": "https://www.iea.org/reports/kenya-2024/executive-summary",
+    "year": 2023,
+    "checked": "2026-12-26"
+  },
+  "ifr-2024": {
+    "title": "Global Robot Demand in Factories Doubles Over 10 Years",
+    "publisher": "International Federation of Robotics",
+    "url": "https://ifr.org/ifr-press-releases/news/global-robot-demand-in-factories-doubles-over-10-years",
+    "year": 2024,
+    "checked": "2026-12-26"
+  },
+  "island-energi": {
+    "title": "Energy",
+    "publisher": "Islands regjering",
+    "url": "https://www.government.is/topics/business-and-industry/energy/",
+    "checked": "2026-12-26"
+  },
+  "itaipu-energi": {
+    "title": "Energy",
+    "publisher": "Itaipu Binacional",
+    "url": "https://www.itaipu.gov.br/en/energy/energy",
+    "checked": "2026-12-26"
+  },
+  "iucn-monark": {
+    "title": "Monarch butterfly migration",
+    "publisher": "IUCN",
+    "url": "https://iucn.org/node/45912",
+    "checked": "2026-12-26"
+  },
+  "kartverket-areal": {
+    "title": "Storleiken på landet",
+    "publisher": "Kartverket",
+    "url": "https://www.kartverket.no/til-lands/fakta-om-norge/storleiken-pa-landet",
+    "checked": "2026-12-26"
+  },
   "nasa-artemis2": {
     "title": "NASA Welcomes Record-Setting Artemis II Moonfarers Back to Earth",
     "publisher": "NASA",
     "url": "https://www.nasa.gov/news-release/nasa-welcomes-record-setting-artemis-ii-moonfarers-back-to-earth/",
+    "checked": "2026-12-26"
+  },
+  "nasa-chandrayaan": {
+    "title": "Chandrayaan-3",
+    "publisher": "NASA",
+    "url": "https://science.nasa.gov/mission/chandrayaan-3/",
     "checked": "2026-12-26"
   },
   "nasa-enceladus": {
@@ -221,6 +315,12 @@
     "url": "https://science.nasa.gov/mission/webb/webbs-mirrors/",
     "checked": "2026-12-25"
   },
+  "noaa-1960": {
+    "title": "On This Day: 1960 Chilean Earthquake and Tsunami",
+    "publisher": "NOAA",
+    "url": "https://www.ncei.noaa.gov/news/day-1960-chilean-earthquake-and-tsunami",
+    "checked": "2026-12-26"
+  },
   "noaa-midthavsrygg": {
     "title": "What is the mid-ocean ridge?",
     "publisher": "NOAA Ocean Exploration",
@@ -238,6 +338,26 @@
     "publisher": "U.S. National Park Service",
     "url": "https://www.nps.gov/stli/learn/historyculture/statue-statistics.htm",
     "checked": "2026-12-25"
+  },
+  "pbl-havniva": {
+    "title": "Correction wording flood risks for the Netherlands in IPCC report",
+    "publisher": "PBL Netherlands Environmental Assessment Agency",
+    "url": "https://www.pbl.nl/en/correction-wording-flood-risks-for-the-netherlands-in-ipcc-report",
+    "checked": "2026-12-26"
+  },
+  "pib-tog": {
+    "title": "Indian Railways: Landmark Growth in FY 2025–26",
+    "publisher": "Indias regjering, Press Information Bureau",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2248962",
+    "year": 2026,
+    "checked": "2026-12-26"
+  },
+  "pib-upi": {
+    "title": "UPI Recognized as World’s Largest Real-Time Payment System by IMF",
+    "publisher": "Indias regjering, Press Information Bureau",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2200569",
+    "year": 2025,
+    "checked": "2026-12-26"
   },
   "rsc-1": {
     "title": "Periodic Table: Hydrogen",
@@ -299,6 +419,12 @@
     "url": "https://periodic-table.rsc.org/element/8/oxygen",
     "checked": "2026-12-25"
   },
+  "snl-alltinget": {
+    "title": "Alltinget",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Alltinget",
+    "checked": "2026-12-26"
+  },
   "snl-aluminium": {
     "title": "Aluminium",
     "publisher": "Store norske leksikon",
@@ -317,6 +443,18 @@
     "url": "https://snl.no/Argentina",
     "checked": "2026-12-25"
   },
+  "snl-aswan": {
+    "title": "Aswandemningene",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Aswandemningene",
+    "checked": "2026-12-26"
+  },
+  "snl-avokado": {
+    "title": "avokado",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/avokado",
+    "checked": "2026-12-26"
+  },
   "snl-bladgull": {
     "title": "Bladgull",
     "publisher": "Store norske leksikon",
@@ -328,6 +466,24 @@
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/blyant",
     "checked": "2026-12-25"
+  },
+  "snl-brasil": {
+    "title": "Brasil",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Brasil",
+    "checked": "2026-12-26"
+  },
+  "snl-brasil-geografi": {
+    "title": "Brasils geografi",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Brasils_geografi",
+    "checked": "2026-12-26"
+  },
+  "snl-brasilia": {
+    "title": "Brasília",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Bras%C3%ADlia",
+    "checked": "2026-12-26"
   },
   "snl-brennhar": {
     "title": "Brennhår",
@@ -347,11 +503,77 @@
     "url": "https://snl.no/C-14-datering",
     "checked": "2026-12-25"
   },
+  "snl-chandrayaan": {
+    "title": "Chandrayaan",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Chandrayaan",
+    "checked": "2026-12-26"
+  },
+  "snl-chicxulub": {
+    "title": "Chicxulub-krateret",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Chicxulub-krateret",
+    "checked": "2026-12-26"
+  },
+  "snl-chile": {
+    "title": "Chile",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Chile",
+    "checked": "2026-12-26"
+  },
+  "snl-chile-okonomi": {
+    "title": "Økonomi og næringsliv i Chile",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/%C3%98konomi_og_n%C3%A6ringsliv_i_Chile",
+    "checked": "2026-12-26"
+  },
+  "snl-chuquicamata": {
+    "title": "Chuquicamata",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Chuquicamata",
+    "checked": "2026-12-26"
+  },
   "snl-diamant": {
     "title": "Diamant",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/diamant",
     "checked": "2026-12-25"
+  },
+  "snl-egypt": {
+    "title": "Egypt",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Egypt",
+    "checked": "2026-12-26"
+  },
+  "snl-egypt-okonomi": {
+    "title": "Økonomi og næringsliv i Egypt",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/%C3%98konomi_og_n%C3%A6ringsliv_i_Egypt",
+    "checked": "2026-12-26"
+  },
+  "snl-embraer": {
+    "title": "Embraer",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Embraer",
+    "checked": "2026-12-26"
+  },
+  "snl-flevoland": {
+    "title": "Flevoland",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Flevoland",
+    "checked": "2026-12-26"
+  },
+  "snl-fuji": {
+    "title": "Fuji-san",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Fuji-san",
+    "checked": "2026-12-26"
+  },
+  "snl-galdhopiggen": {
+    "title": "Galdhøpiggen",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Galdh%C3%B8piggen",
+    "checked": "2026-12-26"
   },
   "snl-glass": {
     "title": "Glass",
@@ -383,17 +605,77 @@
     "url": "https://snl.no/hemocyaniner",
     "checked": "2026-12-25"
   },
+  "snl-hillary": {
+    "title": "Edmund Hillary",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Edmund_Hillary",
+    "checked": "2026-12-26"
+  },
   "snl-hydrogen": {
     "title": "Hydrogen",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/hydrogen",
     "checked": "2026-12-25"
   },
+  "snl-india": {
+    "title": "India",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/India",
+    "checked": "2026-12-26"
+  },
+  "snl-island": {
+    "title": "Island",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Island",
+    "checked": "2026-12-26"
+  },
+  "snl-island-okonomi": {
+    "title": "Økonomi og næringsliv på Island",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/%C3%98konomi_og_n%C3%A6ringsliv_p%C3%A5_Island",
+    "checked": "2026-12-26"
+  },
+  "snl-itaipu": {
+    "title": "Itaipu",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Itaipu",
+    "checked": "2026-12-26"
+  },
+  "snl-japan": {
+    "title": "Japan",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Japan",
+    "checked": "2026-12-26"
+  },
+  "snl-japan-okonomi": {
+    "title": "Økonomi og næringsliv i Japan",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/%C3%98konomi_og_n%C3%A6ringsliv_i_Japan",
+    "checked": "2026-12-26"
+  },
   "snl-jern": {
     "title": "Jern",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/jern",
     "checked": "2026-12-25"
+  },
+  "snl-kaffe": {
+    "title": "kaffe",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/kaffe",
+    "checked": "2026-12-26"
+  },
+  "snl-kakao": {
+    "title": "kakao",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/kakao",
+    "checked": "2026-12-26"
+  },
+  "snl-kanchenjunga": {
+    "title": "Kanchenjunga",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Kanchenjunga",
+    "checked": "2026-12-26"
   },
   "snl-karbon": {
     "title": "Karbon",
@@ -406,6 +688,36 @@
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/karbonfiber",
     "checked": "2026-12-25"
+  },
+  "snl-kenya": {
+    "title": "Kenya",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Kenya",
+    "checked": "2026-12-26"
+  },
+  "snl-kenya-okonomi": {
+    "title": "Økonomi og næringsliv i Kenya",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/%C3%98konomi_og_n%C3%A6ringsliv_i_Kenya",
+    "checked": "2026-12-26"
+  },
+  "snl-kheops": {
+    "title": "Kheopspyramiden",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Kheopspyramiden",
+    "checked": "2026-12-26"
+  },
+  "snl-kipchoge": {
+    "title": "Eliud Kipchoge",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Eliud_Kipchoge",
+    "checked": "2026-12-26"
+  },
+  "snl-kiwi": {
+    "title": "kiwi",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/kiwi",
+    "checked": "2026-12-26"
   },
   "snl-kobber": {
     "title": "Kobber",
@@ -425,6 +737,12 @@
     "url": "https://snl.no/korund",
     "checked": "2026-12-25"
   },
+  "snl-maasai-mara": {
+    "title": "Maasai Mara",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Masai_Mara",
+    "checked": "2026-12-26"
+  },
   "snl-manen": {
     "title": "Månen",
     "publisher": "Store norske leksikon",
@@ -437,16 +755,76 @@
     "url": "https://snl.no/messing",
     "checked": "2026-12-25"
   },
+  "snl-mexico": {
+    "title": "Mexico",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Mexico",
+    "checked": "2026-12-26"
+  },
+  "snl-mexico-by": {
+    "title": "Mexico by",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Mexico_by",
+    "checked": "2026-12-26"
+  },
+  "snl-mount-cook": {
+    "title": "Aoraki / Mount Cook",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Mount_Cook",
+    "checked": "2026-12-26"
+  },
+  "snl-mount-kenya": {
+    "title": "Mount Kenya",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Mount_Kenya",
+    "checked": "2026-12-26"
+  },
   "snl-myrmalm": {
     "title": "Myrmalm",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/myrmalm",
     "checked": "2026-12-25"
   },
+  "snl-nederland": {
+    "title": "Nederland",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Nederland",
+    "checked": "2026-12-26"
+  },
+  "snl-nederland-geografi": {
+    "title": "Nederlands geografi",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Nederlands_geografi",
+    "checked": "2026-12-26"
+  },
+  "snl-nederland-okonomi": {
+    "title": "Økonomi og næringsliv i Nederland",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/%C3%98konomi_og_n%C3%A6ringsliv_i_Nederland",
+    "checked": "2026-12-26"
+  },
   "snl-neptun": {
     "title": "Neptun (planet)",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Neptun_-_planet",
+    "checked": "2026-12-26"
+  },
+  "snl-new-zealand": {
+    "title": "New Zealand",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/New_Zealand",
+    "checked": "2026-12-26"
+  },
+  "snl-nilen": {
+    "title": "Nilen",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Nilen",
+    "checked": "2026-12-26"
+  },
+  "snl-nintendo": {
+    "title": "Nintendo",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Nintendo",
     "checked": "2026-12-26"
   },
   "snl-nordlys": {
@@ -455,11 +833,29 @@
     "url": "https://snl.no/nordlys",
     "checked": "2026-12-25"
   },
+  "snl-norge": {
+    "title": "Norge",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Norge",
+    "checked": "2026-12-26"
+  },
+  "snl-ojos": {
+    "title": "Ojos del Salado",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Ojos_del_Salado",
+    "checked": "2026-12-26"
+  },
   "snl-oksygen": {
     "title": "Oksygen",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/oksygen",
     "checked": "2026-12-25"
+  },
+  "snl-orizaba": {
+    "title": "Pico de Orizaba",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Pico_de_Orizaba",
+    "checked": "2026-12-26"
   },
   "snl-ozon": {
     "title": "Ozon",
@@ -467,11 +863,29 @@
     "url": "https://snl.no/ozon",
     "checked": "2026-12-25"
   },
+  "snl-papyrus": {
+    "title": "papyrus",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/papyrus",
+    "checked": "2026-12-26"
+  },
+  "snl-paskeoya": {
+    "title": "Påskeøya",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/P%C3%A5ske%C3%B8ya",
+    "checked": "2026-12-26"
+  },
   "snl-patina": {
     "title": "Patina",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/patina",
     "checked": "2026-12-25"
+  },
+  "snl-philips": {
+    "title": "Philips",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Philips",
+    "checked": "2026-12-26"
   },
   "snl-roros": {
     "title": "Røros Kobberverk",
@@ -479,17 +893,35 @@
     "url": "https://snl.no/R%C3%B8ros_kobberverk",
     "checked": "2026-12-25"
   },
+  "snl-rotterdam": {
+    "title": "Rotterdam",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Rotterdam",
+    "checked": "2026-12-26"
+  },
   "snl-rust": {
     "title": "Rust",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/rust",
     "checked": "2026-12-25"
   },
+  "snl-shinkansen": {
+    "title": "Shinkansen",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Shinkansen",
+    "checked": "2026-12-26"
+  },
   "snl-silisium": {
     "title": "Silisium",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/silisium",
     "checked": "2026-12-25"
+  },
+  "snl-sinai": {
+    "title": "Sinai",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Sinai",
+    "checked": "2026-12-26"
   },
   "snl-solceller": {
     "title": "Solceller",
@@ -503,11 +935,83 @@
     "url": "https://snl.no/s%C3%B8lv",
     "checked": "2026-12-25"
   },
+  "snl-sony": {
+    "title": "Sony",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Sony",
+    "checked": "2026-12-26"
+  },
   "snl-stal": {
     "title": "Stål",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/st%C3%A5l",
     "checked": "2026-12-25"
+  },
+  "snl-stemmerett": {
+    "title": "stemmerett",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/stemmerett",
+    "checked": "2026-12-26"
+  },
+  "snl-suezkanalen": {
+    "title": "Suezkanalen",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Suezkanalen",
+    "checked": "2026-12-26"
+  },
+  "snl-surtsey": {
+    "title": "Surtsey",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Surtsey",
+    "checked": "2026-12-26"
+  },
+  "snl-taj-mahal": {
+    "title": "Taj Mahal",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Taj_Mahal",
+    "checked": "2026-12-26"
+  },
+  "snl-tata": {
+    "title": "Tata Group",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Tata_Group",
+    "checked": "2026-12-26"
+  },
+  "snl-tokyo": {
+    "title": "Tokyo",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Tokyo",
+    "checked": "2026-12-26"
+  },
+  "snl-toyota": {
+    "title": "Toyota",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Toyota",
+    "checked": "2026-12-26"
+  },
+  "snl-tulipan": {
+    "title": "tulipan",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/tulipan",
+    "checked": "2026-12-26"
+  },
+  "snl-turkana": {
+    "title": "Turkanasjøen",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Turkanasj%C3%B8en",
+    "checked": "2026-12-26"
+  },
+  "snl-vanilje": {
+    "title": "vanilje",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/vanilje",
+    "checked": "2026-12-26"
+  },
+  "snl-vatnajokull": {
+    "title": "Vatnajökull",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Vatnaj%C3%B6kull",
+    "checked": "2026-12-26"
   },
   "snl-venus": {
     "title": "Venus (planet)",
@@ -515,11 +1019,30 @@
     "url": "https://snl.no/Venus_-_planet",
     "checked": "2026-12-26"
   },
+  "snl-vipps": {
+    "title": "Vipps",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Vipps",
+    "checked": "2026-12-26"
+  },
+  "snl-wideroe": {
+    "title": "Widerøe",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Wider%C3%B8e",
+    "checked": "2026-12-26"
+  },
   "snl-widmanstatten": {
     "title": "Widmanstättenstruktur",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/widmanst%C3%A4ttenstruktur",
     "checked": "2026-12-25"
+  },
+  "star-mpesa": {
+    "title": "M-Pesa hits 40 million users on 19th birthday",
+    "publisher": "The Star (Kenya)",
+    "url": "https://www.the-star.co.ke/news/realtime/2026-03-06-m-pesa-hits-40-million-users-on-19th-birthday",
+    "year": 2026,
+    "checked": "2026-12-26"
   },
   "usgs-aluminum": {
     "title": "Mineral Commodity Summaries 2026: Aluminum",
@@ -548,6 +1071,20 @@
     "url": "https://www.usgs.gov/faqs/how-much-gold-has-been-found-world",
     "checked": "2026-12-25"
   },
+  "usgs-lithium": {
+    "title": "Mineral Commodity Summaries 2026: Lithium",
+    "publisher": "U.S. Geological Survey",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-lithium.pdf",
+    "year": 2025,
+    "checked": "2026-12-26"
+  },
+  "usgs-niobium": {
+    "title": "Mineral Commodity Summaries 2026: Niobium",
+    "publisher": "U.S. Geological Survey",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-niobium.pdf",
+    "year": 2025,
+    "checked": "2026-12-26"
+  },
   "usgs-silicon": {
     "title": "Mineral Commodity Summaries 2026: Silicon",
     "publisher": "U.S. Geological Survey",
@@ -566,6 +1103,90 @@
     "title": "How Much Water is There on Earth?",
     "publisher": "U.S. Geological Survey",
     "url": "https://www.usgs.gov/water-science-school/science/how-much-water-there-earth",
+    "checked": "2026-12-26"
+  },
+  "vb-areal": {
+    "title": "Surface area (sq. km)",
+    "publisher": "Verdensbanken",
+    "url": "https://data.worldbank.org/indicator/AG.SRF.TOTL.K2",
+    "year": 2023,
+    "checked": "2026-12-26"
+  },
+  "vb-folketall": {
+    "title": "Population, total",
+    "publisher": "Verdensbanken",
+    "url": "https://data.worldbank.org/indicator/SP.POP.TOTL",
+    "year": 2025,
+    "checked": "2026-12-26"
+  },
+  "wits-bra": {
+    "title": "Brazil Trade Summary 2023",
+    "publisher": "World Integrated Trade Solution, Verdensbanken",
+    "url": "https://wits.worldbank.org/CountryProfile/en/Country/BRA/Year/LTST/Summarytext",
+    "year": 2023,
+    "checked": "2026-12-26"
+  },
+  "wits-chl": {
+    "title": "Chile Trade Summary 2023",
+    "publisher": "World Integrated Trade Solution, Verdensbanken",
+    "url": "https://wits.worldbank.org/CountryProfile/en/Country/CHL/Year/LTST/Summarytext",
+    "year": 2023,
+    "checked": "2026-12-26"
+  },
+  "wits-egy": {
+    "title": "Egypt, Arab Rep. Trade Summary 2023",
+    "publisher": "World Integrated Trade Solution, Verdensbanken",
+    "url": "https://wits.worldbank.org/CountryProfile/en/Country/EGY/Year/LTST/Summarytext",
+    "year": 2023,
+    "checked": "2026-12-26"
+  },
+  "wits-ind": {
+    "title": "India Trade Summary 2023",
+    "publisher": "World Integrated Trade Solution, Verdensbanken",
+    "url": "https://wits.worldbank.org/CountryProfile/en/Country/IND/Year/LTST/Summarytext",
+    "year": 2023,
+    "checked": "2026-12-26"
+  },
+  "wits-isl": {
+    "title": "Iceland Trade Summary 2023",
+    "publisher": "World Integrated Trade Solution, Verdensbanken",
+    "url": "https://wits.worldbank.org/CountryProfile/en/Country/ISL/Year/LTST/Summarytext",
+    "year": 2023,
+    "checked": "2026-12-26"
+  },
+  "wits-jpn": {
+    "title": "Japan Trade Summary 2023",
+    "publisher": "World Integrated Trade Solution, Verdensbanken",
+    "url": "https://wits.worldbank.org/CountryProfile/en/Country/JPN/Year/LTST/Summarytext",
+    "year": 2023,
+    "checked": "2026-12-26"
+  },
+  "wits-ken": {
+    "title": "Kenya Trade Summary 2023",
+    "publisher": "World Integrated Trade Solution, Verdensbanken",
+    "url": "https://wits.worldbank.org/CountryProfile/en/Country/KEN/Year/LTST/Summarytext",
+    "year": 2023,
+    "checked": "2026-12-26"
+  },
+  "wits-mex": {
+    "title": "Mexico Trade Summary 2023",
+    "publisher": "World Integrated Trade Solution, Verdensbanken",
+    "url": "https://wits.worldbank.org/CountryProfile/en/Country/MEX/Year/LTST/Summarytext",
+    "year": 2023,
+    "checked": "2026-12-26"
+  },
+  "wits-nld": {
+    "title": "Netherlands Trade Summary 2023",
+    "publisher": "World Integrated Trade Solution, Verdensbanken",
+    "url": "https://wits.worldbank.org/CountryProfile/en/Country/NLD/Year/LTST/Summarytext",
+    "year": 2023,
+    "checked": "2026-12-26"
+  },
+  "wits-nzl": {
+    "title": "New Zealand Trade Summary 2023",
+    "publisher": "World Integrated Trade Solution, Verdensbanken",
+    "url": "https://wits.worldbank.org/CountryProfile/en/Country/NZL/Year/LTST/Summarytext",
+    "year": 2023,
     "checked": "2026-12-26"
   }
 }

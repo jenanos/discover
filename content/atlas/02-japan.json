@@ -1,0 +1,126 @@
+{
+  "id": "japan",
+  "order": 2,
+  "name": "Japan",
+  "label": "Land i Øst-Asia",
+  "place": "japan",
+  "status": "published",
+  "accent": "#f0b9bd",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Tokyo",
+      "sources": [
+        "snl-japan"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "123,4 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "378 000 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Fuji-san, 3776 m",
+      "sources": [
+        "snl-fuji"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Biler og databrikker",
+      "sources": [
+        "wits-jpn"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-japan.webp",
+    "caption": "Japan har fire store øyer og nesten 7000 mindre.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "japan-1",
+      "title": "Litt større enn Norge, 22 ganger så mange",
+      "text": "Japan er rundt 17 prosent større enn Fastlands-Norge, men har 123 millioner innbyggere. Det er 22 ganger så mange som i Norge. Nesten alle øyene har mye fjell.",
+      "sources": [
+        "vb-folketall",
+        "vb-areal",
+        "kartverket-areal",
+        "snl-japan"
+      ],
+      "note": "377 969 / 323 807 = 1,17. 123,4 / 5,61 = 22,0."
+    },
+    {
+      "id": "japan-2",
+      "title": "Byen som heter Toyota",
+      "text": "Bilmerket Toyota har hovedkontoret i en by som også heter Toyota. I 2022 var Toyota Corolla den mest solgte personbilen i verden, med rundt 1,12 millioner biler.",
+      "sources": [
+        "snl-toyota"
+      ]
+    },
+    {
+      "id": "japan-3",
+      "title": "Nintendo begynte med spillkort",
+      "text": "Nintendo ble startet i 1889, lenge før det fantes dataspill. Først laget de japanske spillkort. Hovedkontoret ligger i Kyoto den dag i dag.",
+      "sources": [
+        "snl-nintendo"
+      ]
+    },
+    {
+      "id": "japan-4",
+      "title": "Lyntoget fra 1964",
+      "text": "Japan var først i verden med å bygge et nett av lyntog. Den første linja, mellom Tokyo og Osaka, åpnet i 1964. Togene, som heter shinkansen, går i rundt 300 kilometer i timen.",
+      "sources": [
+        "snl-shinkansen"
+      ]
+    },
+    {
+      "id": "japan-5",
+      "title": "Sju ganger Norge i ett byområde",
+      "text": "Området rundt Tokyo er verdens største byregion, med over 38 millioner innbyggere. Det er nesten sju ganger så mange mennesker som i hele Norge.",
+      "sources": [
+        "snl-tokyo",
+        "vb-folketall"
+      ],
+      "note": "38 / 5,61 = 6,8."
+    },
+    {
+      "id": "japan-6",
+      "title": "Fabrikkene er fulle av roboter",
+      "text": "I 2024 var det rundt 450 000 industriroboter i arbeid i Japan. Bare Kina satte inn flere nye roboter det året. De brukes blant annet til å bygge biler.",
+      "sources": [
+        "ifr-2024",
+        "snl-japan-okonomi"
+      ]
+    },
+    {
+      "id": "japan-7",
+      "title": "Musikk i lomma",
+      "text": "Sony ble grunnlagt i Tokyo i 1946. I 1979 kom Walkman, en kassettspiller så liten at du kunne ta med deg musikken ut. PlayStation kom i 1994.",
+      "sources": [
+        "snl-sony"
+      ]
+    },
+    {
+      "id": "japan-8",
+      "title": "Fjellet er en vulkan",
+      "text": "Fuji-san er Japans høyeste fjell og en vulkan. Toppen er 3776 meter over havet, rundt 1300 meter høyere enn Galdhøpiggen. Fjellet ligger ni mil fra Tokyo.",
+      "sources": [
+        "snl-fuji",
+        "snl-galdhopiggen"
+      ]
+    }
+  ]
+}

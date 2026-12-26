@@ -8,13 +8,14 @@ const DEFAULT = 'data-root="./" data-page="alle"';
 
 const FRONT = {
   title: 'Discover: forsiden',
-  description: 'Grunnstoffer og verdensrommet, med et nytt oppslag hver time. En illustrert faktabok for TV.',
+  description: 'Grunnstoffer, verdensrommet og land, med et nytt oppslag hver time. En illustrert faktabok for TV.',
 };
 
 /** Forsiden veksler mellom samlingene. De andre sidene er samme mal med bare sin egen, én mappe ned. */
 const PAGES: Record<CollectionKey, { title: string; description: string }> = {
   elements: { title: 'Discover: Elements', description: 'Et nytt grunnstoff hver time. En illustrert faktabok for TV.' },
   cosmos: { title: 'Discover: Cosmos', description: 'Et nytt sted i verdensrommet hver time. En illustrert faktabok for TV.' },
+  atlas: { title: 'Discover: Atlas', description: 'Et nytt land hver time. En illustrert faktabok for TV.' },
 };
 
 function pageFor(key: CollectionKey, html: string): string {
@@ -31,7 +32,7 @@ const collectionIn = (path: string | undefined): CollectionKey | undefined => CO
 
 const TYPES: Record<string, string> = { json: 'application/json', webp: 'image/webp', txt: 'text/plain; charset=utf-8' };
 
-/** Kontrollerer innholdet, legger det ved bygget og lager inngangssidene /, /elements/ og /cosmos/. */
+/** Kontrollerer innholdet, legger det ved bygget og lager inngangssidene /, /elements/, /cosmos/ og /atlas/. */
 export function discover(contentDir: string): Plugin {
   const dir = resolve(contentDir);
   let content: BuiltContent;
@@ -42,7 +43,7 @@ export function discover(contentDir: string): Plugin {
     },
     resolveId: (id) => (id === VIRTUAL ? `\0${VIRTUAL}` : null),
     load: (id) => id === `\0${VIRTUAL}`
-      ? `export const manifests = ${JSON.stringify(content.manifests)};\nexport const table = ${JSON.stringify(content.table)};` : null,
+      ? `export const manifests = ${JSON.stringify(content.manifests)};\nexport const table = ${JSON.stringify(content.table)};\nexport const world = ${JSON.stringify(content.world)};` : null,
 
     configureServer(server) {
       server.watcher.add(dir);

@@ -1,4 +1,4 @@
-export type CollectionKey = 'elements' | 'cosmos';
+export type CollectionKey = 'elements' | 'cosmos' | 'atlas';
 
 export interface Fact {
   title: string;
@@ -44,4 +44,22 @@ export interface TableElement {
   /** null for lantanoider og aktinoider, som har egne rader. */
   group: number | null;
   series?: 'lantanoid' | 'aktinoid';
+}
+
+/** Verdenskartet og omrissene i Atlas, laget av tools/images/verden.py. */
+export interface World {
+  width: number;
+  height: number;
+  /** Alt land, som én SVG-sti. */
+  land: string;
+  countries: Record<string, Country>;
+}
+
+export interface Country {
+  /** Landet på verdenskartet. */
+  map: string;
+  /** Omrisset i kilometer, i flatetro projeksjon. Alle land har dermed samme målestokk. */
+  shape: string;
+  width: number;
+  height: number;
 }

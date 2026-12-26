@@ -1,5 +1,26 @@
 # Rapport
 
+## Atlas, 26. desember 2026
+
+Testet i nettleser på PC. **Ingenting er testet på Chromecast ennå.**
+
+| Kontroll | Resultat |
+| --- | --- |
+| Innholdskontroll | 30 oppslag, 241 faktatekster, 194 kilder |
+| Enhetstester | 91 bestått. Omrissene er målt mot offisielt areal, og Norge og landet har alltid samme målestokk |
+| Nettlesertester mot produksjonsbygget | 87 bestått. Alle tekster er målt i 720p og 1080p |
+| Eldre nettleser | Atlas vist i Chromium 61 fra 2017, uten feil |
+| Skjermbilder sett på | Alle ti land |
+
+### Verdt å vite
+
+- Folketall er fra 2025 og eksport fra 2023, som er siste år i kilden (Verdensbanken og WITS). De bør fornyes omtrent én gang i året.
+- «Mest eksport» er de to største varetypene med navn i WITS. Store varegrupper kan være delt på flere linjer der, så rekkefølgen er en forenkling.
+- Sammenligninger med Norge bruker Fastlands-Norge, 323 807 km². Svalbard og Jan Mayen er ikke med.
+- Grenser følger Natural Earth, som viser hvem som kontrollerer området i praksis. Det gjelder blant annet Kashmir. Bildeteksten for India sier det.
+- Fjellhøydene i kartene er overdrevet for at de skal synes. Fargene viser høyde, ikke planter eller klima.
+- Kilder er uenige om høyden på noen fjell. Pico de Orizaba oppgis til både 5700 og 5610 meter, og Ojos del Salado til 6863 og 6887. Tallene på skjermen følger Store norske leksikon.
+
 ## Felles forside, 26. desember 2026
 
 `/discover/` veksler nå mellom Elements og Cosmos hver time. Testet i nettleser på PC med simulert klokke: 79 enhetstester og 63 nettlesertester bestått. Ikke testet på Chromecast.

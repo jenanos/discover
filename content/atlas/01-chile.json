@@ -1,0 +1,123 @@
+{
+  "id": "chile",
+  "order": 1,
+  "name": "Chile",
+  "label": "Land i Sør-Amerika",
+  "place": "chile",
+  "status": "published",
+  "accent": "#f2ac7c",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Santiago",
+      "sources": [
+        "snl-chile"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "19,9 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "757 000 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Ojos del Salado, 6863 m",
+      "sources": [
+        "snl-ojos"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Kobber og litium",
+      "sources": [
+        "wits-chl"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-chile.webp",
+    "caption": "Andesfjellene følger Chile fra den tørre ørkenen i nord til fjordene i sør.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "chile-1",
+      "title": "Mer enn dobbelt så langt som Norge",
+      "text": "Chile er 4270 kilometer fra nord til sør. Fra Lindesnes til Nordkapp er det 1699 kilometer i luftlinje. Landet er så smalt at Andesfjellene dekker en tredel av det.",
+      "sources": [
+        "snl-chile",
+        "snl-norge"
+      ]
+    },
+    {
+      "id": "chile-2",
+      "title": "Kobberlandet",
+      "text": "Nesten en firedel av verdens kobber kom fra gruver i Chile i 2025. Kobber er landets viktigste vare og gir omtrent halvparten av inntektene fra eksport.",
+      "sources": [
+        "usgs-copper",
+        "snl-chile-okonomi"
+      ],
+      "note": "5,3 av 23 millioner tonn er 23 prosent."
+    },
+    {
+      "id": "chile-3",
+      "title": "Et dagbrudd høyere enn Galdhøpiggen",
+      "text": "Chuquicamata nord i Chile er verdens største dagbrudd for kobber, målt i hvor mye som er gravd ut. Gruven ligger 2850 meter over havet. Galdhøpiggen er 2469 meter.",
+      "sources": [
+        "snl-chuquicamata",
+        "snl-galdhopiggen"
+      ]
+    },
+    {
+      "id": "chile-4",
+      "title": "Metallet i batteriene",
+      "text": "Omtrent en femdel av verdens litium kom fra Chile i 2025. Nesten ni av ti kilo litium i verden går til batterier, blant annet i mobiler og elbiler.",
+      "sources": [
+        "usgs-lithium"
+      ],
+      "note": "56 000 av 290 000 tonn er 19 prosent. Batterier bruker 88 prosent."
+    },
+    {
+      "id": "chile-5",
+      "title": "Det kraftigste jordskjelvet",
+      "text": "Det kraftigste jordskjelvet som er målt, rammet Chile i 1960. Styrken var 9,5. Flodbølgen krysset Stillehavet og nådde Japan nesten et døgn senere.",
+      "sources": [
+        "noaa-1960"
+      ]
+    },
+    {
+      "id": "chile-6",
+      "title": "Statuene på Påskeøya",
+      "text": "Påskeøya tilhører Chile, men ligger 3512 kilometer ute i Stillehavet. Øya er kjent for 887 store steinstatuer, som kalles moai. Rundt 5800 mennesker bodde der i 2012.",
+      "sources": [
+        "snl-paskeoya"
+      ]
+    },
+    {
+      "id": "chile-7",
+      "title": "66 antenner ser ut i rommet",
+      "text": "På en høyslette i Andesfjellene står ALMA, et teleskop med 66 antenner. De kan stå opptil 16 kilometer fra hverandre. Sammen ser de noe av det kaldeste i universet.",
+      "sources": [
+        "eso-alma"
+      ]
+    },
+    {
+      "id": "chile-8",
+      "title": "Friske kirsebær til Kina",
+      "text": "I 2023 solgte Chile friske kirsebær til utlandet for over to milliarder dollar. Kina er landets største kunde og kjøper nesten 40 prosent av alt Chile eksporterer.",
+      "sources": [
+        "wits-chl"
+      ]
+    }
+  ]
+}

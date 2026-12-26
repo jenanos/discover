@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { buildContent, readContent, validate, type RawContent } from '../../build/content.ts';
+import { atlasMapSvg } from '../../src/atlas/map.ts';
 import { cosmosMapSvg, PLACES, STATIONS } from '../../src/cosmos/map.ts';
 import { periodicTableSvg, positionOf } from '../../src/elements/periodicTable.ts';
 
@@ -19,6 +20,8 @@ describe('innhold', () => {
     expect(manifests.elements.items.slice(0, 3).map((i) => i.name)).toEqual(['Hydrogen', 'Helium', 'Karbon']);
     expect(manifests.cosmos.items.map((i) => i.id)).toEqual(
       ['merkur', 'venus', 'jorda', 'manen', 'mars', 'jupiter', 'saturn', 'uranus', 'neptun', 'andromeda']);
+    expect(manifests.atlas.items.map((i) => i.name)).toEqual(
+      ['Chile', 'Japan', 'Kenya', 'Island', 'Mexico', 'India', 'Nederland', 'New Zealand', 'Egypt', 'Brasil']);
     for (const { items } of Object.values(manifests)) expect(items.length).toBeGreaterThanOrEqual(10);
   });
 
@@ -40,6 +43,10 @@ describe('innhold', () => {
     expect(broken((c) => { delete mercury(c).label; })).toContain('mangler name eller label');
     expect(broken((c) => { mercury(c).id = '79'; })).toContain('oppslag, id: «79»');
     expect(broken((c) => { c.entries.cosmos = []; })).toContain('cosmos: ingen publiserte');
+  });
+
+  it('godtar bare land som finnes på verdenskartet', () => {
+    expect(broken((c) => { c.entries.atlas[0]!.entry.place = 'norge'; })).toContain('stedene på kartet');
   });
 
   it('lar utkast ligge uten at de stopper bygget', () => {
@@ -84,6 +91,33 @@ describe('kartet i Cosmos', () => {
     for (const s of STATIONS) {
       const real = (million[s.place as keyof typeof million] * 1e6) / 299_792.458 / 60;
       expect(Math.abs(minutes(s.light) - real) / real, s.name).toBeLessThan(0.08);
+    }
+  });
+});
+
+describe('kartet i Atlas', () => {
+  const { countries } = content.world;
+  it.each(content.entries.atlas.map((e) => e.entry))('markerer $name og sammenligner med Norge', (entry) => {
+    const svg = atlasMapSvg(content.world, entry.place!, entry.name!);
+    expect(svg.match(/country-current/g)).toHaveLength(1);
+    expect(svg.match(/country-ring/g)).toHaveLength(1);
+    expect(svg.match(/stop-name/g)).toHaveLength(2);
+    expect(svg).toContain('>Norge<');
+    // Begge omrissene skal ha nøyaktig samme målestokk, ellers er sammenligningen feil.
+    const scales = [...svg.matchAll(/translate\([^)]*\) scale\(([\d.]+)\)/g)].map((m) => m[1]);
+    expect(scales).toHaveLength(3);
+    expect(scales[1]).toBe(scales[2]);
+  });
+  it('har omriss med riktig areal', () => {
+    // Tusen km² fra Verdensbanken og Kartverket. Små øyer mangler i omrissene. For Nederland regner
+    // Verdensbanken med store havområder, så der brukes arealet i Natural Earth.
+    const real = { chile: 757, japan: 378, kenya: 592, island: 103, mexico: 1957, india: 3287, nederland: 37.4, 'new-zealand': 268, egypt: 1001, brasil: 8510, norge: 324 };
+    for (const [key, thousand] of Object.entries(real)) {
+      const area = countries[key]!.shape.split('M').filter(Boolean).reduce((sum, ring) => {
+        const p = ring.replace('Z', '').split('L').map((q) => q.split(' ').map(Number) as [number, number]);
+        return sum + Math.abs(p.reduce((a, [x, y], i) => { const [u, v] = p[(i + 1) % p.length]!; return a + x * v - u * y; }, 0)) / 2;
+      }, 0);
+      expect(Math.abs(area / 1000 - thousand) / thousand, key).toBeLessThan(0.08);
     }
   });
 });

@@ -1,0 +1,125 @@
+{
+  "id": "india",
+  "order": 6,
+  "name": "India",
+  "label": "Land i Sør-Asia",
+  "place": "india",
+  "status": "published",
+  "accent": "#f7bd78",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "New Delhi",
+      "sources": [
+        "snl-india"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "1,46 milliarder",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "3,29 millioner km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Kanchenjunga, 8598 m",
+      "sources": [
+        "snl-kanchenjunga"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Oljevarer og diamanter",
+      "sources": [
+        "wits-ind"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-india.webp",
+    "caption": "Grensene i Kashmir er omstridt og vist slik de er i praksis.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "india-1",
+      "title": "260 indere for hver nordmann",
+      "text": "India har flest innbyggere i verden, med 1,46 milliarder i 2025. Det er 260 indere for hver nordmann. I areal er landet ti ganger så stort som Fastlands-Norge.",
+      "sources": [
+        "vb-folketall",
+        "vb-areal",
+        "kartverket-areal",
+        "snl-india"
+      ],
+      "note": "1463,9 / 5,61 = 261. 3 287 263 / 323 807 = 10,2."
+    },
+    {
+      "id": "india-2",
+      "title": "Halvparten av verdens mobilbetalinger",
+      "text": "India har verdens største system for å betale rett fra konto til konto med mobilen. Det heter UPI. Rundt halvparten av alle slike straksbetalinger i verden går gjennom det.",
+      "sources": [
+        "pib-upi"
+      ],
+      "note": "49 prosent ifølge ACI Worldwide 2024."
+    },
+    {
+      "id": "india-3",
+      "title": "Landet ved månens sydpol",
+      "text": "I august 2023 landet den indiske sonden Chandrayaan-3 nær månens sydpol. India ble det fjerde landet som klarte en myk månelanding, etter Sovjetunionen, USA og Kina.",
+      "sources": [
+        "snl-chandrayaan",
+        "nasa-chandrayaan"
+      ]
+    },
+    {
+      "id": "india-4",
+      "title": "Fra tekstiler til Jaguar",
+      "text": "Tata startet med tekstiler i 1868. Nå lager gruppen alt fra stål og strøm til biler og dataprogrammer. I 2008 kjøpte Tata de britiske bilmerkene Jaguar og Land Rover.",
+      "sources": [
+        "snl-tata"
+      ]
+    },
+    {
+      "id": "india-5",
+      "title": "25 000 tog om dagen",
+      "text": "Det går rundt 25 000 tog i India hver eneste dag. De frakter både folk og varer over hele landet. I travle høytider settes det inn mange ekstra tog.",
+      "sources": [
+        "pib-tog"
+      ]
+    },
+    {
+      "id": "india-6",
+      "title": "Et gravsted bygget av kjærlighet",
+      "text": "Taj Mahal ble bygget mellom 1631 og 1648. Keiser Shah Jahan ville hedre minnet om kona si, Mumtaz. Bygningen er dekket med marmor og har fire tårn rundt seg.",
+      "sources": [
+        "snl-taj-mahal"
+      ]
+    },
+    {
+      "id": "india-7",
+      "title": "Mest melk i verden",
+      "text": "India produserer mer melk enn noe annet land. Omtrent 22 prosent av all melk i verden kommer derfra. På de neste plassene kommer USA, Pakistan, Kina og Brasil.",
+      "sources": [
+        "fao-melk"
+      ]
+    },
+    {
+      "id": "india-8",
+      "title": "Diamanter for milliarder",
+      "text": "I 2023 eksporterte India diamanter for 17 milliarder dollar. Bare oljeprodukter ga mer. Folk har funnet diamanter i India siden rundt 600 år før vår tidsregning.",
+      "sources": [
+        "wits-ind",
+        "snl-diamant"
+      ]
+    }
+  ]
+}

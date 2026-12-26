@@ -2,10 +2,11 @@
 
 En illustrert faktabok for TV. Den viser ett tema i en time, med et stort motiv, noen nøkkeltall og korte faktatekster som byttes av seg selv. Så kommer det neste. Siden er laget for å åpnes på en Chromecast fra Homey og trenger verken klikk, lyd eller innlogging.
 
-Den har to samlinger, med ti oppslag i hver og åtte faktatekster per oppslag:
+Den har tre samlinger, med ti oppslag i hver og minst åtte faktatekster per oppslag:
 
 - **Elements**: grunnstoffene H, He, C, O, Al, Si, Fe, Cu, Ag og Au, med hele periodesystemet.
 - **Cosmos**: en reise fra Merkur til Andromedagalaksen, med et kart som viser hvor vi er.
+- **Atlas**: Chile, Japan, Kenya, Island, Mexico, India, Nederland, New Zealand, Egypt og Brasil, med relieffkart og en sammenligning med Norge i samme målestokk.
 
 **Nettsted:** <https://jenanos.github.io/discover/>
 
@@ -13,15 +14,18 @@ Den har to samlinger, med ti oppslag i hver og åtte faktatekster per oppslag:
 
 ![Saturn](docs/skjermbilder/saturn-1080p.png)
 
+![New Zealand](docs/skjermbilder/new-zealand-1080p.png)
+
 ## Lenker til Homey
 
 La Homey åpne én av disse på Chromecasten. Alt går av seg selv, så ingen side har noe å klikke på. Hver del har sin egen lenke.
 
 | Lenke | Hva den viser |
 | --- | --- |
-| `https://jenanos.github.io/discover/` | **Forsiden.** Veksler mellom Elements og Cosmos hver time |
+| `https://jenanos.github.io/discover/` | **Forsiden.** Veksler mellom Elements, Cosmos og Atlas hver time |
 | `https://jenanos.github.io/discover/elements/` | Bare grunnstoffer, et nytt hver time |
 | `https://jenanos.github.io/discover/cosmos/` | Bare verdensrommet, et nytt sted hver time |
+| `https://jenanos.github.io/discover/atlas/` | Bare land, et nytt hver time |
 | `https://jenanos.github.io/discover/?id=saturn` | Ett bestemt oppslag, her Saturn. `?id=79` gir gull |
 
 Legg til valg etter `?`, og skill dem med `&`. De virker på alle sidene:
@@ -39,14 +43,14 @@ Legg til valg etter `?`, og skill dem med `&`. De virker på alle sidene:
 | Navn | Verdier | Standard | Grenser |
 | --- | --- | --- | --- |
 | `order` | `sequential`, `shuffle`, `random` | `sequential` | |
-| `id` | atomnummeret for grunnstoffer. For Cosmos: `merkur`, `venus`, `jorda`, `manen`, `mars`, `jupiter`, `saturn`, `uranus`, `neptun` eller `andromeda` | dagens | |
+| `id` | atomnummeret for grunnstoffer. For Cosmos: `merkur`, `venus`, `jorda`, `manen`, `mars`, `jupiter`, `saturn`, `uranus`, `neptun` eller `andromeda`. For Atlas: `chile`, `japan`, `kenya`, `island`, `mexico`, `india`, `nederland`, `new-zealand`, `egypt` eller `brasil` | dagens | |
 | `facts` | sekunder per faktatekst | 30 | 10–3600 |
 | `interval` | sekunder per oppslag | 3600 (en time) | 60–86 400. Største verdi gir ett per kalenderdag |
 | `motion` | `off` slår av all animasjon | på | |
 
 - Tall utenfor grensene flyttes til nærmeste grense. Null, negative tall og tekst ignoreres.
 - Ukjente verdier og ID-er ignoreres, og siden viser dagens oppslag.
-- Forsiden kjenner alle `id`-ene. `/elements/` og `/cosmos/` kjenner bare sine egne.
+- Forsiden kjenner alle `id`-ene. `/elements/`, `/cosmos/` og `/atlas/` kjenner bare sine egne.
 - En gyldig `id` går foran dato, `order` og `interval`.
 - Har systemet slått på redusert bevegelse, byttes tekstene uten overgang.
 
@@ -54,8 +58,8 @@ Legg til valg etter `?`, og skill dem med `&`. De virker på alle sidene:
 
 - Siden starter på dagens oppslag og går til det neste etter en time, regnet fra den ble åpnet. Åpnes den på nytt, begynner den på dagens oppslag igjen.
 - Ved midnatt begynner den på det nye døgnets oppslag. Datoen er alltid kalenderdatoen i Oslo, også når enheten bruker en annen tidssone.
-- Sekvensene starter 1. januar 2027 med hydrogen og Merkur. Datoen settes i [`src/config.ts`](src/config.ts). Tidligere datoer teller bakover.
-- Forsiden tar annethvert oppslag fra hver samling: hydrogen, Merkur, helium, Venus og så videre. Neste dag begynner den ett hakk lenger ut i rekka.
+- Sekvensene starter 1. januar 2027 med hydrogen, Merkur og Chile. Datoen settes i [`src/config.ts`](src/config.ts). Tidligere datoer teller bakover.
+- Forsiden tar ett oppslag fra hver samling etter tur: hydrogen, Merkur, Chile, helium, Venus, Japan og så videre. Neste dag begynner den ett hakk lenger ut i rekka.
 - Valget regnes ut fra dato, rekkefølge og lista over ferdige oppslag. Ingenting lagres på enheten.
 - **Når du legger til et oppslag, endres rekkefølgen.** Plassen regnes som «dager siden start» delt på antall oppslag, så dagens oppslag kan hoppe den dagen du publiserer. Etterpå er alt stabilt igjen.
 
@@ -100,6 +104,13 @@ Framgangsmåten er den samme, men fila heter for eksempel `content/cosmos/11-tit
 
 Nye steder på selve kartet legges til i `src/cosmos/map.ts`.
 
+## Legge til et land i Atlas
+
+1. Legg landet inn i `tools/images/atlas_land.py`, og lag kartet og omrisset som beskrevet i [`tools/images/README.md`](tools/images/README.md).
+2. Lag `content/atlas/11-<id>.json` med de samme feltene som i Cosmos. `place` er nøkkelen i `content/world.json`.
+
+Tall om økonomi og folketall skal ha årstall. Eksport og innbyggere må oppdateres når nye tall kommer.
+
 ## Publisering på GitHub Pages
 
 [`pages.yml`](.github/workflows/pages.yml) tester og publiserer ved hver push til `main`. I et nytt repo må du én gang velge **Settings → Pages → Source: GitHub Actions**. Pages og Actions er gratis for offentlige repoer.
@@ -113,7 +124,7 @@ Bygget bruker bare relative adresser. Det virker derfor både under `/discover/`
 | `content/` | Oppslag, periodesystem, kilder, krediteringer og bilder |
 | `src/core/` | Dato, valg av oppslag, tidsplan og URL-parametere. Vet ingenting om innholdet |
 | `src/collections/` | Visning og lasting som samlingene deler |
-| `src/elements/`, `src/cosmos/` | Kartet i hver samling |
+| `src/elements/`, `src/cosmos/`, `src/atlas/` | Kartet i hver samling |
 | `build/` | Innholdskontroll, Vite-plugin og lokal server |
 | `tools/images/` | Skriptene som lagde bildene |
 | `docs/` | [Prøving på TV](docs/tv-test.md), [sluttrapport](docs/rapport.md) og skjermbilder |

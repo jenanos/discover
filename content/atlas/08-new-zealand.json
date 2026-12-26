@@ -1,0 +1,125 @@
+{
+  "id": "new-zealand",
+  "order": 8,
+  "name": "New Zealand",
+  "label": "Øystat i Stillehavet",
+  "place": "new-zealand",
+  "status": "published",
+  "accent": "#a9dfb8",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Wellington",
+      "sources": [
+        "snl-new-zealand"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "5,3 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "268 000 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Aoraki/Mt. Cook, 3724 m",
+      "sources": [
+        "snl-mount-cook"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Melkepulver og smør",
+      "sources": [
+        "wits-nzl"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-new-zealand.webp",
+    "caption": "New Zealand har to store øyer. Søralpene løper langs nesten hele Sørøya.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "new-zealand-1",
+      "title": "Omtrent like mange som i Norge",
+      "text": "New Zealand har 5,3 millioner innbyggere, nesten like mange som Norge. Landet er litt mindre enn Fastlands-Norge. Tre av fire bor på Nordøya.",
+      "sources": [
+        "vb-folketall",
+        "vb-areal",
+        "kartverket-areal",
+        "snl-new-zealand"
+      ],
+      "note": "267 710 / 323 807 = 0,83."
+    },
+    {
+      "id": "new-zealand-2",
+      "title": "Fire sauer til hver",
+      "text": "I juni 2025 var det rundt 23 millioner sauer på New Zealand. Det er mer enn fire sauer for hver innbygger. Tallet går sakte nedover fra år til år.",
+      "sources": [
+        "blnz-sau",
+        "vb-folketall"
+      ],
+      "note": "23,36 / 5,32 = 4,4."
+    },
+    {
+      "id": "new-zealand-3",
+      "title": "Melk til hele verden",
+      "text": "Melkepulver er den varen New Zealand tjener mest på å selge til utlandet, og smør kommer på andreplass. Til sammen ga de rundt sju milliarder dollar i 2023.",
+      "sources": [
+        "wits-nzl"
+      ],
+      "note": "4,52 + 2,57 = 7,09 milliarder."
+    },
+    {
+      "id": "new-zealand-4",
+      "title": "Kvinner fikk stemme i 1893",
+      "text": "New Zealand ga kvinner stemmerett allerede i 1893. Det var tidligere enn i de fleste andre land. I Norge fikk alle kvinner stemme ved stortingsvalg først i 1913.",
+      "sources": [
+        "snl-stemmerett"
+      ]
+    },
+    {
+      "id": "new-zealand-5",
+      "title": "Papegøyen som ikke kan fly",
+      "text": "Kakapoen er verdens tyngste papegøye og kan veie opptil fire kilo. Den kan ikke fly og er våken om natta. Kakapoen kan bli mellom 60 og 90 år gammel.",
+      "sources": [
+        "doc-kakapo"
+      ]
+    },
+    {
+      "id": "new-zealand-6",
+      "title": "Frukten med navn etter en fugl",
+      "text": "Kiwifrukten har fått navnet sitt etter kivien, nasjonalfuglen på New Zealand. Frukten er brun og lodden utenpå, grønn inni og full av C-vitamin.",
+      "sources": [
+        "snl-kiwi"
+      ]
+    },
+    {
+      "id": "new-zealand-7",
+      "title": "Birøkteren på toppen av verden",
+      "text": "Edmund Hillary fra New Zealand arbeidet med bier på farens bigård. I 1953 sto han og Tenzing Norgay på toppen av Mount Everest, som de første vi vet om.",
+      "sources": [
+        "snl-hillary"
+      ]
+    },
+    {
+      "id": "new-zealand-8",
+      "title": "Et av de siste stedene folk kom til",
+      "text": "New Zealand er et av de siste store landområdene der mennesker slo seg ned. Maoriene kom fra Polynesia på 1200- og 1300-tallet. Dyrene hadde vært alene til da.",
+      "sources": [
+        "snl-new-zealand"
+      ]
+    }
+  ]
+}

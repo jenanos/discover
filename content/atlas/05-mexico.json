@@ -1,0 +1,123 @@
+{
+  "id": "mexico",
+  "order": 5,
+  "name": "Mexico",
+  "label": "Land i Nord-Amerika",
+  "place": "mexico",
+  "status": "published",
+  "accent": "#f3c876",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Mexico by",
+      "sources": [
+        "snl-mexico"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "131,9 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "1,96 millioner km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Pico de Orizaba, 5700 m",
+      "sources": [
+        "snl-orizaba"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Biler og råolje",
+      "sources": [
+        "wits-mex"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-mexico.webp",
+    "caption": "Mye av Mexico er høysletter med fjell rundt.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "mexico-1",
+      "title": "Seks ganger så stort som Norge",
+      "text": "Mexico er seks ganger så stort som Fastlands-Norge og har 132 millioner innbyggere. Det er nesten 24 ganger så mange mennesker som i Norge.",
+      "sources": [
+        "vb-folketall",
+        "vb-areal",
+        "kartverket-areal"
+      ],
+      "note": "1 957 194 / 323 807 = 6,04. 131,9 / 5,61 = 23,5."
+    },
+    {
+      "id": "mexico-2",
+      "title": "Fire av fem varer går til USA",
+      "text": "I 2023 gikk 80 prosent av det Mexico solgte til utlandet, til nabolandet USA. Biler, råolje, lastebiler og datamaskiner var blant varene som ga mest penger.",
+      "sources": [
+        "wits-mex"
+      ]
+    },
+    {
+      "id": "mexico-3",
+      "title": "Mest sølv i verden",
+      "text": "Ingen land henter ut mer sølv enn Mexico. I 2025 kom nesten en firedel av alt nytt sølv i verden derfra. Det er nesten dobbelt så mye som fra Peru på andreplass.",
+      "sources": [
+        "usgs-silver"
+      ],
+      "note": "6300 av 26 000 tonn er 24 prosent. Peru: 3600 tonn."
+    },
+    {
+      "id": "mexico-4",
+      "title": "8000 år med avokado",
+      "text": "Funn i en grotte i Mexico tyder på at folk har dyrket avokado der i over 8000 år. Delstaten Michoacán er i dag det viktigste området for avokado i verden.",
+      "sources": [
+        "snl-avokado"
+      ]
+    },
+    {
+      "id": "mexico-5",
+      "title": "Sjokolade med chili",
+      "text": "Aztekerne i Mexico drakk kakao, og de blandet den med vanilje og chili. I 1519 fikk spanske erobrere servert kakao hos høvdingen Montezuma. Slik ble europeere kjent med drikken.",
+      "sources": [
+        "snl-kakao",
+        "snl-vanilje"
+      ]
+    },
+    {
+      "id": "mexico-6",
+      "title": "Spor etter dinosaurenes slutt",
+      "text": "Under Yucatán i sørøst ligger et krater som er 180 kilometer bredt. Det kan være merket etter nedslaget som tok livet av dinosaurene for 66 millioner år siden.",
+      "sources": [
+        "snl-chicxulub"
+      ]
+    },
+    {
+      "id": "mexico-7",
+      "title": "Hovedstaden på en innsjø",
+      "text": "Mexico by ble grunnlagt av aztekerne i 1325, på noen øyer i en innsjø. Siden er sjøen nesten tørket ut. Den myke bunnen har gjort at mange bygninger har sunket.",
+      "sources": [
+        "snl-mexico-by"
+      ]
+    },
+    {
+      "id": "mexico-8",
+      "title": "Sommerfuglenes lange tur",
+      "text": "Hver høst flyr millioner av monarksommerfugler fra Canada til skogene midt i Mexico. Turen er på over 4000 kilometer. Der blir de til våren kommer.",
+      "sources": [
+        "iucn-monark"
+      ]
+    }
+  ]
+}

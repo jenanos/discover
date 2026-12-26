@@ -182,6 +182,15 @@ Samme opplysninger følger med nettstedet i `kreditering.txt`. Kilden er `conten
 - Kilde: <https://commons.wikimedia.org/wiki/File:Andromeda_Galaxy_(with_h-alpha).jpg>
 - Endringer: Beskåret, tonet ut mot mørk bakgrunn, justert lys.
 
+### Kartene i Atlas
+
+- Fil: `content/images/atlas-chile.webp`, `content/images/atlas-japan.webp`, `content/images/atlas-kenya.webp`, `content/images/atlas-island.webp`, `content/images/atlas-mexico.webp`, `content/images/atlas-india.webp`, `content/images/atlas-nederland.webp`, `content/images/atlas-new-zealand.webp`, `content/images/atlas-egypt.webp`, `content/images/atlas-brasil.webp`
+- Tittel: ETOPO 2022 (høyder og havdyp) og Natural Earth 1:10m (grenser, kyst og innsjøer)
+- Opphav: NOAA National Centers for Environmental Information og Natural Earth
+- Lisens: Fri bruk (public domain)
+- Kilde: <https://www.ncei.noaa.gov/products/etopo-global-relief-model>, <https://www.naturalearthdata.com/>
+- Endringer: Egen karttegning med skyggelagt relieff. Fjellhøydene er overdrevet for at de skal synes.
+
 NASA og ESA har ikke godkjent eller støttet dette prosjektet.
 
 ## Fonter
