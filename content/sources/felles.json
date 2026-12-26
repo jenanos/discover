@@ -1,0 +1,34 @@
+{
+  "nasa-jupiter": {
+    "title": "Jupiter: Facts",
+    "publisher": "NASA",
+    "url": "https://science.nasa.gov/jupiter/facts/",
+    "checked": "2026-12-26"
+  },
+  "nasa-mars": {
+    "title": "Mars: Facts",
+    "publisher": "NASA",
+    "url": "https://science.nasa.gov/mars/facts/",
+    "checked": "2026-12-26"
+  },
+  "snl-diamant": {
+    "title": "Diamant",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/diamant",
+    "checked": "2026-12-25"
+  },
+  "usgs-copper": {
+    "title": "Mineral Commodity Summaries 2026: Copper",
+    "publisher": "U.S. Geological Survey",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf",
+    "year": 2025,
+    "checked": "2026-12-25"
+  },
+  "usgs-silver": {
+    "title": "Mineral Commodity Summaries 2026: Silver",
+    "publisher": "U.S. Geological Survey",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-silver.pdf",
+    "year": 2025,
+    "checked": "2026-12-25"
+  }
+}

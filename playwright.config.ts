@@ -1,4 +1,10 @@
+import { existsSync } from 'node:fs';
+import { resolve } from 'node:path';
 import { defineConfig } from '@playwright/test';
+
+// Systembiblioteker for maskiner der `playwright install --with-deps` ikke kan kjøres.
+const libs = resolve('.data/libs/usr/lib/x86_64-linux-gnu');
+if (existsSync(libs)) process.env['LD_LIBRARY_PATH'] = libs;
 
 const port = 4173;
 

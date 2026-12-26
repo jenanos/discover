@@ -1,5 +1,11 @@
 # Rapport
 
+## Klart for flere oppslag, 26. desember 2026
+
+Grunnarbeidet for å fullføre samlingene er gjort. Innholdet er det samme, men hver dag starter nå minst fem oppslag lenger ut enn dagen før. Skriptet er halvert, fra 112 til 54 kB, fordi omrisset av et land følger med landets egen fil.
+
+Testet i nettleser på PC, også i Chromium 61: 132 enhetstester og 151 nettlesertester bestått. Resten av arbeidet står i [planen](plan-fullforing.md).
+
 ## Sidebytte og skjermvern, 26. desember 2026
 
 Bildet og teksten bytter plass ved hvert nytt oppslag, i alle samlingene. Alt flytter seg også én piksel hver gang teksten byttes. Det skal minske faren for innbrenning, men virkningen på en skjerm er ikke målt.

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { pick, pickFrom, shuffledRound } from '../../src/core/selection.ts';
+import { pick, pickFrom, shuffledRound, strideOf } from '../../src/core/selection.ts';
 
 const ids = ['1', '2', '6', '8', '13', '14', '26', '29', '47', '79'];
 const days = (from: number, to: number): number[] => Array.from({ length: to - from }, (_, i) => from + i);
@@ -66,6 +66,32 @@ describe('flere samlinger', () => {
   it('gir samme svar som før med én samling', () => {
     for (const order of ['sequential', 'shuffle', 'random'] as const) {
       expect(pickFrom([{ key: 'elements', ids }], order, 9, 4)).toBe(pick(ids, order, 'elements', 9, 4));
+    }
+  });
+});
+
+describe('hvor dagen starter', () => {
+  const group = (key: string, n: number) => ({ key, ids: Array.from({ length: n }, (_, i) => `${key}${i}`) });
+  /** Antall dager før alt er vist når noen ser på i så mange timer hver dag. */
+  const daysToSeeAll = (groups: ReturnType<typeof group>[], hours: number): number => {
+    const seen = new Set<string>();
+    const total = groups.reduce((sum, g) => sum + g.ids.length, 0);
+    for (let day = 0; day < 2000; day++) {
+      for (let h = 0; h < hours; h++) seen.add(pickFrom(groups, 'sequential', day * strideOf(groups), h));
+      if (seen.size === total) return day + 1;
+    }
+    return Infinity;
+  };
+  it.each([[[10]], [[40]], [[118]], [[196]], [[10, 10, 10]], [[118, 40, 196]], [[118, 41, 195]], [[35, 60, 210]]])('viser alt med tida, uansett antall (%j)', (sizes) => {
+    const groups = sizes.map((n, i) => group('abc'[i]!, n));
+    for (const hours of [1, 2, 4]) expect(daysToSeeAll(groups, hours)).toBeLessThan(2000);
+  });
+  it('gir nye oppslag neste dag for den som ser på i noen timer', () => {
+    expect(daysToSeeAll([group('a', 118)], 3)).toBeLessThan(60);
+    for (const sizes of [[10], [118], [118, 40, 196]]) {
+      const groups = sizes.map((n, i) => group('abc'[i]!, n));
+      const shown = (day: number) => [0, 1, 2].map((h) => pickFrom(groups, 'sequential', day * strideOf(groups), h));
+      expect(shown(1).filter((id) => shown(0).includes(id))).toEqual([]);
     }
   });
 });

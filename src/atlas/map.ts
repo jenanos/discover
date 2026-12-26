@@ -1,4 +1,4 @@
-import type { World } from '../collections/types';
+import type { Outlined, World } from '../collections/types';
 
 /** Verdenskartet står til venstre. Resten av bredden brukes til å sammenligne landet med Norge. */
 const WORLD_HEIGHT = 388;
@@ -8,27 +8,29 @@ const GAP = 110;
 /** Bredden et navn trenger under omrisset sitt. */
 const nameWidth = (name: string): number => name.length * 23;
 
-export function atlasMapSvg(world: World, place: string, name: string): string {
-  const country = world.countries[place];
-  const norway = world.countries.norge;
-  if (!country || !norway) return '';
+/** Uten omriss, når innholdet ikke lot seg hente, tegnes bare verdenskartet. */
+export function atlasMapSvg(world: World, name: string, { country, compare }: Outlined): string {
   const zoom = WORLD_HEIGHT / world.height;
+  const land = `<path class="world" d="${world.land}"/>`;
+  const frame = (label: string, content: string): string => `<svg viewBox="0 0 1872 402" role="img" aria-label="${label}">${content}</svg>`;
+  const placed = (content: string): string => `<g transform="translate(0 ${402 - WORLD_HEIGHT}) scale(${zoom.toFixed(4)})">${content}</g>`;
+  if (!country) return frame('Verdenskart.', placed(land));
+  const other = compare || { name: 'Norge', country: world.norway };
   const height = COMPARE.bottom - COMPARE.top;
   const scale = Math.min(
-    height / Math.max(country.height, norway.height),
-    (COMPARE.right - COMPARE.left - GAP) / (country.width + norway.width),
+    height / Math.max(country.height, other.country.height),
+    (COMPARE.right - COMPARE.left - GAP) / (country.width + other.country.width),
   );
   const items = [
     { ...country, name, style: 'country' },
-    { ...norway, name: 'Norge', style: 'country-norway' },
+    { ...other.country, name: other.name, style: 'country-norway' },
   ].map((c) => ({ ...c, slot: Math.max(c.width * scale, nameWidth(c.name)) }));
   let x = (COMPARE.left + COMPARE.right - items.reduce((sum, c) => sum + c.slot, GAP)) / 2;
   const middle = (COMPARE.left + COMPARE.right) / 2;
 
   const spot = around(country.map);
   const out = [
-    `<g transform="translate(0 ${402 - WORLD_HEIGHT}) scale(${zoom.toFixed(4)})"><path class="world" d="${world.land}"/>` +
-      `<g class="country-current"><path class="country" d="${country.map}"/></g></g>`,
+    placed(`${land}<g class="country-current"><path class="country" d="${country.map}"/></g>`),
     `<circle class="country-ring" cx="${(spot.x * zoom).toFixed(1)}" cy="${(402 - WORLD_HEIGHT + spot.y * zoom).toFixed(1)}" r="${Math.round(Math.max(24, spot.r * zoom + 12))}"/>`,
     `<text class="stop-light" x="${middle}" y="34">I samme målestokk</text>`,
   ];
@@ -42,7 +44,7 @@ export function atlasMapSvg(world: World, place: string, name: string): string {
     );
     x += c.slot + GAP;
   }
-  return `<svg viewBox="0 0 1872 402" role="img" aria-label="Verdenskart med ${name} markert, og ${name} ved siden av Norge i samme målestokk.">${out.join('')}</svg>`;
+  return frame(`Verdenskart med ${name} markert, og ${name} ved siden av ${other.name} i samme målestokk.`, out.join(''));
 }
 
 /** Midten av landet på verdenskartet, og hvor langt det er ut til kanten. Ringen gjør små land synlige på avstand. */

@@ -17,8 +17,15 @@ export interface Identity {
   place: string;
 }
 
+/** Omrisset følger med oppslaget i Atlas, så siden bare henter landet den viser. */
+export interface Outlined {
+  country?: Country;
+  /** Landet det sammenlignes med. Uten denne er det Norge. */
+  compare?: { name: string; country: Country };
+}
+
 /** Oppslaget slik det sendes til nettleseren. Kilder blir igjen i content/. */
-export interface Entry extends Identity {
+export interface Entry extends Identity, Outlined {
   accent: string;
   background: string;
   properties: { label: string; value: string }[];
@@ -46,13 +53,14 @@ export interface TableElement {
   series?: 'lantanoid' | 'aktinoid';
 }
 
-/** Verdenskartet og omrissene i Atlas, laget av tools/images/verden.py. */
+/** Verdenskartet i Atlas, laget av tools/images/verden.py. */
 export interface World {
   width: number;
   height: number;
   /** Alt land, som én SVG-sti. */
   land: string;
-  countries: Record<string, Country>;
+  /** Norge er alltid med, fordi de andre landene sammenlignes med det. */
+  norway: Country;
 }
 
 export interface Country {

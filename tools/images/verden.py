@@ -1,4 +1,6 @@
-"""Lager content/world.json: verdenskartet og omrissene i Atlas. python verden.py <data> <content/world.json>
+"""Lager verdenskartet (content/world.json) og omrissene (content/land/<id>.json) i Atlas.
+
+python verden.py <data> <content> [id ...]     Uten id lages alt på nytt. Med id lages bare de landene.
 
 Omrissene er i samme målestokk (kilometer) og flatetro projeksjon, så landene kan sammenlignes direkte.
 """
@@ -7,9 +9,9 @@ import shapefile
 from pyproj import CRS, Transformer
 from shapely.geometry import box, shape
 from shapely.ops import transform, unary_union
-data, out = sys.argv[1:3]
+data, out, *only = sys.argv[1:]
 exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'atlas_land.py')).read())
-LAND['norge'] = dict(iso='NOR', mid=(15, 65), box=(4, 57.5, 31.5, 71.5))
+LAND.setdefault('norge', dict(iso='NOR', mid=(15, 65), box=(4, 57.5, 31.5, 71.5)))
 
 def read(name):
     r = shapefile.Reader(f'{data}/ne/{name}/{name}.shp', encoding='utf-8')
@@ -39,15 +41,24 @@ def flat(g):
     return unary_union([a, b])
 land = flat(unary_union([g.buffer(.02) for k, g in coarse.items() if k != 'ATA']))
 x0, y0, x1, y1 = land.bounds; k = 1000 / (x1 - x0)
-result = {'width': 1000, 'height': round((y1 - y0) * k), 'land': path(land.simplify(1.3 / k), k, x0, y1, 12 / k / k), 'countries': {}}
+def save(name, value):
+    with open(f'{out}/{name}.json', 'w') as f: json.dump(value, f, ensure_ascii=False, separators=(',', ':')); f.write('\n')
+if not only: save('world', {'width': 1000, 'height': round((y1 - y0) * k), 'land': path(land.simplify(1.3 / k), k, x0, y1, 12 / k / k)})
+os.makedirs(f'{out}/land', exist_ok=True)
 for key, c in LAND.items():
-    g = flat(mid[c['iso']]); own = g.intersection(box(x0, y0, x1, y1))
+    if only and key not in only: continue
+    g = flat(mid.get(c['iso'], fine[c['iso']])); seen = g.intersection(box(x0, y0, x1, y1))
+    if c['box'][2] < c['box'][0]: c['box'] = (*c['box'][:2], c['box'][2] + 360, c['box'][3])
     crs = CRS.from_proj4(f"+proj=laea +lat_0={c['mid'][1]} +lon_0={c['mid'][0]} +units=km")
     a, b, d, e = c['box']
-    part = transform(Transformer.from_crs('EPSG:4326', crs, always_xy=True).transform, fine[c['iso']].intersection(box(a, b, min(d, 180), e)))
+    own = fine[c['iso']].intersection(box(a, b, min(d, 180), e))
+    if d > 180: own = unary_union([own, fine[c['iso']].intersection(box(-180, b, d - 360, e))])  # over datolinja
+    part = transform(Transformer.from_crs('EPSG:4326', crs, always_xy=True).transform, own)
     l, bt, r, t = part.bounds; w, h = r - l, t - bt; tol = max(w, h) / 420
-    result['countries'][key] = {
-        'map': path(own.simplify(.5 / k), k, x0, y1, .3 / k / k, 1),
-        'shape': path(part.simplify(tol), 1, l, t, tol * tol * 1.5, 0 if max(w, h) > 700 else 1), 'width': round(w), 'height': round(h)}
-json.dump(result, open(out, 'w'), ensure_ascii=False, separators=(',', ':'))
-print(os.path.getsize(out), 'byte', len(result['land']), {k: (v['width'], v['height'], len(v['map']), len(v['shape'])) for k, v in result['countries'].items()})
+    # Små land trenger flere desimaler, og de får være med på verdenskartet selv om de er mindre enn grensen.
+    size = max(w, h); digits = 0 if size > 700 else 1 if size > 70 else 2 if size > 7 else 3
+    spot = path(seen.simplify(.5 / k), k, x0, y1, .3 / k / k, 1) or path(seen.buffer(.4 / k), k, x0, y1, 0, 1)
+    whole = lambda v: round(v) if digits == 0 else round(v, digits)
+    value = {'map': spot, 'shape': path(part.simplify(tol), 1, l, t, tol * tol * 1.5, digits), 'width': whole(w), 'height': whole(h)}
+    save(f'land/{key}', value)
+    print(key, value['width'], 'x', value['height'], 'km,', len(value['map']) + len(value['shape']), 'byte')

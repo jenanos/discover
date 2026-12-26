@@ -25,52 +25,16 @@
     "year": 2025,
     "checked": "2026-12-26"
   },
-  "cern-kulde": {
-    "title": "Cryogenics: Low temperatures, high performance",
-    "publisher": "CERN",
-    "url": "https://home.cern/science/engineering/cryogenics-low-temperatures-high-performance",
-    "checked": "2026-12-25"
-  },
-  "ciaaw": {
-    "title": "Abridged standard atomic weights",
-    "publisher": "IUPAC / CIAAW",
-    "url": "https://ciaaw.org/abridged-atomic-weights.htm",
-    "checked": "2026-12-25"
-  },
   "doc-kakapo": {
     "title": "Kākāpō",
     "publisher": "Department of Conservation, New Zealand",
     "url": "https://www.doc.govt.nz/nature/native-animals/birds/birds-a-z/kakapo/",
     "checked": "2026-12-26"
   },
-  "doe-noytronstjerner": {
-    "title": "Neutron Star Mergers Create Heavy Elements",
-    "publisher": "U.S. Department of Energy",
-    "url": "https://www.energy.gov/science/np/articles/neutron-star-mergers-create-heavy-elements",
-    "checked": "2026-12-25"
-  },
-  "ebi-hemocyanin": {
-    "title": "What do snails, spiders, octopods, and the Queen of England have in common?",
-    "publisher": "EMBL-EBI, Protein Data Bank in Europe",
-    "url": "https://www.ebi.ac.uk/pdbe/node/22848",
-    "checked": "2026-12-25"
-  },
   "equinor-brasil": {
     "title": "Equinor in Brazil",
     "publisher": "Equinor",
     "url": "https://www.equinor.com/where-we-are/brazil",
-    "checked": "2026-12-26"
-  },
-  "esa-bepicolombo": {
-    "title": "BepiColombo",
-    "publisher": "ESA",
-    "url": "https://www.esa.int/Science_Exploration/Space_Science/BepiColombo",
-    "checked": "2026-12-26"
-  },
-  "esa-olympus": {
-    "title": "At the foot of the Red Planet's giant volcano",
-    "publisher": "ESA",
-    "url": "https://www.esa.int/Our_Activities/Space_Science/Mars_Express/At_the_foot_of_the_Red_Planet_s_giant_volcano",
     "checked": "2026-12-26"
   },
   "eso-alma": {
@@ -123,221 +87,17 @@
     "url": "https://www.kartverket.no/til-lands/fakta-om-norge/storleiken-pa-landet",
     "checked": "2026-12-26"
   },
-  "nasa-artemis2": {
-    "title": "NASA Welcomes Record-Setting Artemis II Moonfarers Back to Earth",
-    "publisher": "NASA",
-    "url": "https://www.nasa.gov/news-release/nasa-welcomes-record-setting-artemis-ii-moonfarers-back-to-earth/",
-    "checked": "2026-12-26"
-  },
   "nasa-chandrayaan": {
     "title": "Chandrayaan-3",
     "publisher": "NASA",
     "url": "https://science.nasa.gov/mission/chandrayaan-3/",
     "checked": "2026-12-26"
   },
-  "nasa-enceladus": {
-    "title": "Enceladus",
-    "publisher": "NASA",
-    "url": "https://science.nasa.gov/saturn/moons/enceladus/",
-    "checked": "2026-12-26"
-  },
-  "nasa-europa": {
-    "title": "Europa",
-    "publisher": "NASA",
-    "url": "https://science.nasa.gov/jupiter/jupiter-moons/europa/",
-    "checked": "2026-12-26"
-  },
-  "nasa-ganymedes": {
-    "title": "Ganymede",
-    "publisher": "NASA",
-    "url": "https://science.nasa.gov/jupiter/jupiter-moons/ganymede/",
-    "checked": "2026-12-26"
-  },
-  "nasa-ingenuity": {
-    "title": "Ingenuity Mars Helicopter",
-    "publisher": "NASA",
-    "url": "https://science.nasa.gov/mission/mars-2020-perseverance/ingenuity-mars-helicopter/",
-    "checked": "2026-12-26"
-  },
-  "nasa-io": {
-    "title": "Io",
-    "publisher": "NASA",
-    "url": "https://science.nasa.gov/jupiter/jupiter-moons/io/",
-    "checked": "2026-12-26"
-  },
-  "nasa-iss": {
-    "title": "Space Station Facts and Figures",
-    "publisher": "NASA",
-    "url": "https://www.nasa.gov/international-space-station/space-station-facts-and-figures/",
-    "checked": "2026-12-26"
-  },
-  "nasa-jorda": {
-    "title": "Earth: Facts",
-    "publisher": "NASA",
-    "url": "https://science.nasa.gov/earth/facts/",
-    "checked": "2026-12-26"
-  },
-  "nasa-jupiter": {
-    "title": "Jupiter: Facts",
-    "publisher": "NASA",
-    "url": "https://science.nasa.gov/jupiter/facts/",
-    "checked": "2026-12-26"
-  },
-  "nasa-lysebla-prikk": {
-    "title": "Voyager 1's Pale Blue Dot",
-    "publisher": "NASA",
-    "url": "https://science.nasa.gov/mission/voyager/voyager-1s-pale-blue-dot/",
-    "checked": "2026-12-26"
-  },
-  "nasa-m31": {
-    "title": "Messier 31",
-    "publisher": "NASA",
-    "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-31/",
-    "checked": "2026-12-26"
-  },
-  "nasa-m31-kollisjon": {
-    "title": "Apocalypse When? Hubble Casts Doubt on Certainty of Galactic Collision",
-    "publisher": "NASA",
-    "url": "https://science.nasa.gov/missions/hubble/apocalypse-when-hubble-casts-doubt-on-certainty-of-galactic-collision/",
-    "checked": "2026-12-26"
-  },
-  "nasa-m31-mosaikk": {
-    "title": "NASA's Hubble Traces Hidden History of Andromeda Galaxy",
-    "publisher": "NASA",
-    "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-traces-hidden-history-of-andromeda-galaxy/",
-    "checked": "2026-12-26"
-  },
-  "nasa-manen": {
-    "title": "Moon: Facts",
-    "publisher": "NASA",
-    "url": "https://science.nasa.gov/moon/facts/",
-    "checked": "2026-12-26"
-  },
-  "nasa-mars": {
-    "title": "Mars: Facts",
-    "publisher": "NASA",
-    "url": "https://science.nasa.gov/mars/facts/",
-    "checked": "2026-12-26"
-  },
-  "nasa-mars-solnedgang": {
-    "title": "Sunset at Mars' Gale Crater (Curiosity)",
-    "publisher": "NASA",
-    "url": "https://science.nasa.gov/resource/sunset-at-mars-gale-crater-curiosity/",
-    "checked": "2026-12-26"
-  },
-  "nasa-merkur": {
-    "title": "Mercury: Facts",
-    "publisher": "NASA",
-    "url": "https://science.nasa.gov/mercury/facts/",
-    "checked": "2026-12-26"
-  },
-  "nasa-merkur-krymper": {
-    "title": "The Incredible Shrinking Mercury is Active After All",
-    "publisher": "NASA",
-    "url": "https://www.nasa.gov/solar-system/the-incredible-shrinking-mercury-is-active-after-all/",
-    "checked": "2026-12-26"
-  },
-  "nasa-neptun": {
-    "title": "Neptune: Facts",
-    "publisher": "NASA",
-    "url": "https://science.nasa.gov/neptune/facts/",
-    "checked": "2026-12-26"
-  },
-  "nasa-planettabell": {
-    "title": "Planetary Fact Sheet - Metric",
-    "publisher": "NASA Goddard / NSSDCA",
-    "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
-    "checked": "2026-12-26"
-  },
-  "nasa-ringregn": {
-    "title": "NASA Research Reveals Saturn is Losing Its Rings at Worst-Case-Scenario Rate",
-    "publisher": "NASA",
-    "url": "https://science.nasa.gov/solar-system/planets/saturn/nasa-research-reveals-saturn-is-losing-its-rings-at-worst-case-scenario-rate/",
-    "checked": "2026-12-26"
-  },
-  "nasa-rode-flekk": {
-    "title": "NASA's Hubble Watches Jupiter's Great Red Spot Behave Like a Stress Ball",
-    "publisher": "NASA",
-    "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-watches-jupiters-great-red-spot-behave-like-a-stress-ball/",
-    "checked": "2026-12-26"
-  },
-  "nasa-saturn": {
-    "title": "Saturn: Facts",
-    "publisher": "NASA",
-    "url": "https://science.nasa.gov/saturn/facts/",
-    "checked": "2026-12-26"
-  },
-  "nasa-sekskant": {
-    "title": "In Full View: Saturn's Streaming Hexagon",
-    "publisher": "NASA",
-    "url": "https://science.nasa.gov/photojournal/in-full-view-saturns-streaming-hexagon/",
-    "checked": "2026-12-26"
-  },
-  "nasa-sola": {
-    "title": "Sun: Facts",
-    "publisher": "NASA",
-    "url": "https://science.nasa.gov/sun/facts/",
-    "checked": "2026-12-25"
-  },
-  "nasa-titan": {
-    "title": "Titan",
-    "publisher": "NASA",
-    "url": "https://science.nasa.gov/saturn/moons/titan/",
-    "checked": "2026-12-26"
-  },
-  "nasa-uranus": {
-    "title": "Uranus: Facts",
-    "publisher": "NASA",
-    "url": "https://science.nasa.gov/uranus/facts/",
-    "checked": "2026-12-26"
-  },
-  "nasa-uranus-ny-mane": {
-    "title": "New Moon Discovered Orbiting Uranus Using NASA's Webb Telescope",
-    "publisher": "NASA",
-    "url": "https://science.nasa.gov/blogs/webb/2025/08/19/new-moon-discovered-orbiting-uranus-using-nasas-webb-telescope/",
-    "checked": "2026-12-26"
-  },
-  "nasa-uranus-utforsking": {
-    "title": "Uranus: Exploration",
-    "publisher": "NASA",
-    "url": "https://science.nasa.gov/uranus/exploration/",
-    "checked": "2026-12-26"
-  },
-  "nasa-venus": {
-    "title": "Venus: Facts",
-    "publisher": "NASA",
-    "url": "https://science.nasa.gov/venus/facts/",
-    "checked": "2026-12-26"
-  },
-  "nasa-webb": {
-    "title": "Webb's Mirrors",
-    "publisher": "NASA",
-    "url": "https://science.nasa.gov/mission/webb/webbs-mirrors/",
-    "checked": "2026-12-25"
-  },
   "noaa-1960": {
     "title": "On This Day: 1960 Chilean Earthquake and Tsunami",
     "publisher": "NOAA",
     "url": "https://www.ncei.noaa.gov/news/day-1960-chilean-earthquake-and-tsunami",
     "checked": "2026-12-26"
-  },
-  "noaa-midthavsrygg": {
-    "title": "What is the mid-ocean ridge?",
-    "publisher": "NOAA Ocean Exploration",
-    "url": "https://oceanexplorer.noaa.gov/ocean-fact/mid-ocean-ridge/",
-    "checked": "2026-12-26"
-  },
-  "noaa-oksygen": {
-    "title": "How much oxygen comes from the ocean?",
-    "publisher": "NOAA",
-    "url": "https://oceanservice.noaa.gov/facts/ocean-oxygen.html",
-    "checked": "2026-12-25"
-  },
-  "nps-frihetsgudinnen": {
-    "title": "Statue Statistics",
-    "publisher": "U.S. National Park Service",
-    "url": "https://www.nps.gov/stli/learn/historyculture/statue-statistics.htm",
-    "checked": "2026-12-25"
   },
   "pbl-havniva": {
     "title": "Correction wording flood risks for the Netherlands in IPCC report",
@@ -359,89 +119,11 @@
     "year": 2025,
     "checked": "2026-12-26"
   },
-  "rsc-1": {
-    "title": "Periodic Table: Hydrogen",
-    "publisher": "Royal Society of Chemistry",
-    "url": "https://periodic-table.rsc.org/element/1/hydrogen",
-    "checked": "2026-12-25"
-  },
-  "rsc-13": {
-    "title": "Periodic Table: Aluminium",
-    "publisher": "Royal Society of Chemistry",
-    "url": "https://periodic-table.rsc.org/element/13/aluminium",
-    "checked": "2026-12-25"
-  },
-  "rsc-14": {
-    "title": "Periodic Table: Silicon",
-    "publisher": "Royal Society of Chemistry",
-    "url": "https://periodic-table.rsc.org/element/14/silicon",
-    "checked": "2026-12-25"
-  },
-  "rsc-2": {
-    "title": "Periodic Table: Helium",
-    "publisher": "Royal Society of Chemistry",
-    "url": "https://periodic-table.rsc.org/element/2/helium",
-    "checked": "2026-12-25"
-  },
-  "rsc-26": {
-    "title": "Periodic Table: Iron",
-    "publisher": "Royal Society of Chemistry",
-    "url": "https://periodic-table.rsc.org/element/26/iron",
-    "checked": "2026-12-25"
-  },
-  "rsc-29": {
-    "title": "Periodic Table: Copper",
-    "publisher": "Royal Society of Chemistry",
-    "url": "https://periodic-table.rsc.org/element/29/copper",
-    "checked": "2026-12-25"
-  },
-  "rsc-47": {
-    "title": "Periodic Table: Silver",
-    "publisher": "Royal Society of Chemistry",
-    "url": "https://periodic-table.rsc.org/element/47/silver",
-    "checked": "2026-12-25"
-  },
-  "rsc-6": {
-    "title": "Periodic Table: Carbon",
-    "publisher": "Royal Society of Chemistry",
-    "url": "https://periodic-table.rsc.org/element/6/carbon",
-    "checked": "2026-12-25"
-  },
-  "rsc-79": {
-    "title": "Periodic Table: Gold",
-    "publisher": "Royal Society of Chemistry",
-    "url": "https://periodic-table.rsc.org/element/79/gold",
-    "checked": "2026-12-25"
-  },
-  "rsc-8": {
-    "title": "Periodic Table: Oxygen",
-    "publisher": "Royal Society of Chemistry",
-    "url": "https://periodic-table.rsc.org/element/8/oxygen",
-    "checked": "2026-12-25"
-  },
   "snl-alltinget": {
     "title": "Alltinget",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Alltinget",
     "checked": "2026-12-26"
-  },
-  "snl-aluminium": {
-    "title": "Aluminium",
-    "publisher": "Store norske leksikon",
-    "url": "https://snl.no/aluminium",
-    "checked": "2026-12-25"
-  },
-  "snl-andromeda": {
-    "title": "Andromedagalaksen",
-    "publisher": "Store norske leksikon",
-    "url": "https://snl.no/Andromedagalaksen",
-    "checked": "2026-12-26"
-  },
-  "snl-argentina": {
-    "title": "Argentina",
-    "publisher": "Store norske leksikon",
-    "url": "https://snl.no/Argentina",
-    "checked": "2026-12-25"
   },
   "snl-aswan": {
     "title": "Aswandemningene",
@@ -454,18 +136,6 @@
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/avokado",
     "checked": "2026-12-26"
-  },
-  "snl-bladgull": {
-    "title": "Bladgull",
-    "publisher": "Store norske leksikon",
-    "url": "https://snl.no/bladgull",
-    "checked": "2026-12-25"
-  },
-  "snl-blyant": {
-    "title": "Blyant",
-    "publisher": "Store norske leksikon",
-    "url": "https://snl.no/blyant",
-    "checked": "2026-12-25"
   },
   "snl-brasil": {
     "title": "Brasil",
@@ -484,24 +154,6 @@
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Bras%C3%ADlia",
     "checked": "2026-12-26"
-  },
-  "snl-brennhar": {
-    "title": "Brennhår",
-    "publisher": "Store norske leksikon",
-    "url": "https://snl.no/brennh%C3%A5r",
-    "checked": "2026-12-25"
-  },
-  "snl-bronse": {
-    "title": "Bronse",
-    "publisher": "Store norske leksikon",
-    "url": "https://snl.no/bronse",
-    "checked": "2026-12-25"
-  },
-  "snl-c14": {
-    "title": "C-14-datering",
-    "publisher": "Store norske leksikon",
-    "url": "https://snl.no/C-14-datering",
-    "checked": "2026-12-25"
   },
   "snl-chandrayaan": {
     "title": "Chandrayaan",
@@ -532,12 +184,6 @@
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Chuquicamata",
     "checked": "2026-12-26"
-  },
-  "snl-diamant": {
-    "title": "Diamant",
-    "publisher": "Store norske leksikon",
-    "url": "https://snl.no/diamant",
-    "checked": "2026-12-25"
   },
   "snl-egypt": {
     "title": "Egypt",
@@ -575,47 +221,11 @@
     "url": "https://snl.no/Galdh%C3%B8piggen",
     "checked": "2026-12-26"
   },
-  "snl-glass": {
-    "title": "Glass",
-    "publisher": "Store norske leksikon",
-    "url": "https://snl.no/glass",
-    "checked": "2026-12-25"
-  },
-  "snl-gull": {
-    "title": "Gull",
-    "publisher": "Store norske leksikon",
-    "url": "https://snl.no/gull",
-    "checked": "2026-12-25"
-  },
-  "snl-helium": {
-    "title": "Helium",
-    "publisher": "Store norske leksikon",
-    "url": "https://snl.no/helium",
-    "checked": "2026-12-25"
-  },
-  "snl-heliumstemme": {
-    "title": "Heliumstemme",
-    "publisher": "Store norske leksikon",
-    "url": "https://snl.no/heliumstemme",
-    "checked": "2026-12-25"
-  },
-  "snl-hemocyaniner": {
-    "title": "Hemocyaniner",
-    "publisher": "Store norske leksikon",
-    "url": "https://snl.no/hemocyaniner",
-    "checked": "2026-12-25"
-  },
   "snl-hillary": {
     "title": "Edmund Hillary",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Edmund_Hillary",
     "checked": "2026-12-26"
-  },
-  "snl-hydrogen": {
-    "title": "Hydrogen",
-    "publisher": "Store norske leksikon",
-    "url": "https://snl.no/hydrogen",
-    "checked": "2026-12-25"
   },
   "snl-india": {
     "title": "India",
@@ -627,12 +237,6 @@
     "title": "Island",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Island",
-    "checked": "2026-12-26"
-  },
-  "snl-island-okonomi": {
-    "title": "Økonomi og næringsliv på Island",
-    "publisher": "Store norske leksikon",
-    "url": "https://snl.no/%C3%98konomi_og_n%C3%A6ringsliv_p%C3%A5_Island",
     "checked": "2026-12-26"
   },
   "snl-itaipu": {
@@ -653,12 +257,6 @@
     "url": "https://snl.no/%C3%98konomi_og_n%C3%A6ringsliv_i_Japan",
     "checked": "2026-12-26"
   },
-  "snl-jern": {
-    "title": "Jern",
-    "publisher": "Store norske leksikon",
-    "url": "https://snl.no/jern",
-    "checked": "2026-12-25"
-  },
   "snl-kaffe": {
     "title": "kaffe",
     "publisher": "Store norske leksikon",
@@ -676,18 +274,6 @@
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Kanchenjunga",
     "checked": "2026-12-26"
-  },
-  "snl-karbon": {
-    "title": "Karbon",
-    "publisher": "Store norske leksikon",
-    "url": "https://snl.no/karbon",
-    "checked": "2026-12-25"
-  },
-  "snl-karbonfiber": {
-    "title": "Karbonfiber",
-    "publisher": "Store norske leksikon",
-    "url": "https://snl.no/karbonfiber",
-    "checked": "2026-12-25"
   },
   "snl-kenya": {
     "title": "Kenya",
@@ -719,41 +305,11 @@
     "url": "https://snl.no/kiwi",
     "checked": "2026-12-26"
   },
-  "snl-kobber": {
-    "title": "Kobber",
-    "publisher": "Store norske leksikon",
-    "url": "https://snl.no/kobber",
-    "checked": "2026-12-25"
-  },
-  "snl-kongsberg": {
-    "title": "Kongsberg Sølvverk",
-    "publisher": "Store norske leksikon",
-    "url": "https://snl.no/Kongsberg_S%C3%B8lvverk",
-    "checked": "2026-12-25"
-  },
-  "snl-korund": {
-    "title": "Korund",
-    "publisher": "Store norske leksikon",
-    "url": "https://snl.no/korund",
-    "checked": "2026-12-25"
-  },
   "snl-maasai-mara": {
     "title": "Maasai Mara",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Masai_Mara",
     "checked": "2026-12-26"
-  },
-  "snl-manen": {
-    "title": "Månen",
-    "publisher": "Store norske leksikon",
-    "url": "https://snl.no/M%C3%A5nen",
-    "checked": "2026-12-26"
-  },
-  "snl-messing": {
-    "title": "Messing",
-    "publisher": "Store norske leksikon",
-    "url": "https://snl.no/messing",
-    "checked": "2026-12-25"
   },
   "snl-mexico": {
     "title": "Mexico",
@@ -779,12 +335,6 @@
     "url": "https://snl.no/Mount_Kenya",
     "checked": "2026-12-26"
   },
-  "snl-myrmalm": {
-    "title": "Myrmalm",
-    "publisher": "Store norske leksikon",
-    "url": "https://snl.no/myrmalm",
-    "checked": "2026-12-25"
-  },
   "snl-nederland": {
     "title": "Nederland",
     "publisher": "Store norske leksikon",
@@ -801,12 +351,6 @@
     "title": "Økonomi og næringsliv i Nederland",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/%C3%98konomi_og_n%C3%A6ringsliv_i_Nederland",
-    "checked": "2026-12-26"
-  },
-  "snl-neptun": {
-    "title": "Neptun (planet)",
-    "publisher": "Store norske leksikon",
-    "url": "https://snl.no/Neptun_-_planet",
     "checked": "2026-12-26"
   },
   "snl-new-zealand": {
@@ -827,12 +371,6 @@
     "url": "https://snl.no/Nintendo",
     "checked": "2026-12-26"
   },
-  "snl-nordlys": {
-    "title": "Nordlys",
-    "publisher": "Store norske leksikon",
-    "url": "https://snl.no/nordlys",
-    "checked": "2026-12-25"
-  },
   "snl-norge": {
     "title": "Norge",
     "publisher": "Store norske leksikon",
@@ -845,23 +383,11 @@
     "url": "https://snl.no/Ojos_del_Salado",
     "checked": "2026-12-26"
   },
-  "snl-oksygen": {
-    "title": "Oksygen",
-    "publisher": "Store norske leksikon",
-    "url": "https://snl.no/oksygen",
-    "checked": "2026-12-25"
-  },
   "snl-orizaba": {
     "title": "Pico de Orizaba",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Pico_de_Orizaba",
     "checked": "2026-12-26"
-  },
-  "snl-ozon": {
-    "title": "Ozon",
-    "publisher": "Store norske leksikon",
-    "url": "https://snl.no/ozon",
-    "checked": "2026-12-25"
   },
   "snl-papyrus": {
     "title": "papyrus",
@@ -875,23 +401,11 @@
     "url": "https://snl.no/P%C3%A5ske%C3%B8ya",
     "checked": "2026-12-26"
   },
-  "snl-patina": {
-    "title": "Patina",
-    "publisher": "Store norske leksikon",
-    "url": "https://snl.no/patina",
-    "checked": "2026-12-25"
-  },
   "snl-philips": {
     "title": "Philips",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Philips",
     "checked": "2026-12-26"
-  },
-  "snl-roros": {
-    "title": "Røros Kobberverk",
-    "publisher": "Store norske leksikon",
-    "url": "https://snl.no/R%C3%B8ros_kobberverk",
-    "checked": "2026-12-25"
   },
   "snl-rotterdam": {
     "title": "Rotterdam",
@@ -899,23 +413,11 @@
     "url": "https://snl.no/Rotterdam",
     "checked": "2026-12-26"
   },
-  "snl-rust": {
-    "title": "Rust",
-    "publisher": "Store norske leksikon",
-    "url": "https://snl.no/rust",
-    "checked": "2026-12-25"
-  },
   "snl-shinkansen": {
     "title": "Shinkansen",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Shinkansen",
     "checked": "2026-12-26"
-  },
-  "snl-silisium": {
-    "title": "Silisium",
-    "publisher": "Store norske leksikon",
-    "url": "https://snl.no/silisium",
-    "checked": "2026-12-25"
   },
   "snl-sinai": {
     "title": "Sinai",
@@ -923,29 +425,11 @@
     "url": "https://snl.no/Sinai",
     "checked": "2026-12-26"
   },
-  "snl-solceller": {
-    "title": "Solceller",
-    "publisher": "Store norske leksikon",
-    "url": "https://snl.no/solceller",
-    "checked": "2026-12-25"
-  },
-  "snl-solv": {
-    "title": "Sølv",
-    "publisher": "Store norske leksikon",
-    "url": "https://snl.no/s%C3%B8lv",
-    "checked": "2026-12-25"
-  },
   "snl-sony": {
     "title": "Sony",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Sony",
     "checked": "2026-12-26"
-  },
-  "snl-stal": {
-    "title": "Stål",
-    "publisher": "Store norske leksikon",
-    "url": "https://snl.no/st%C3%A5l",
-    "checked": "2026-12-25"
   },
   "snl-stemmerett": {
     "title": "stemmerett",
@@ -1013,12 +497,6 @@
     "url": "https://snl.no/Vatnaj%C3%B6kull",
     "checked": "2026-12-26"
   },
-  "snl-venus": {
-    "title": "Venus (planet)",
-    "publisher": "Store norske leksikon",
-    "url": "https://snl.no/Venus_-_planet",
-    "checked": "2026-12-26"
-  },
   "snl-vipps": {
     "title": "Vipps",
     "publisher": "Store norske leksikon",
@@ -1031,45 +509,12 @@
     "url": "https://snl.no/Wider%C3%B8e",
     "checked": "2026-12-26"
   },
-  "snl-widmanstatten": {
-    "title": "Widmanstättenstruktur",
-    "publisher": "Store norske leksikon",
-    "url": "https://snl.no/widmanst%C3%A4ttenstruktur",
-    "checked": "2026-12-25"
-  },
   "star-mpesa": {
     "title": "M-Pesa hits 40 million users on 19th birthday",
     "publisher": "The Star (Kenya)",
     "url": "https://www.the-star.co.ke/news/realtime/2026-03-06-m-pesa-hits-40-million-users-on-19th-birthday",
     "year": 2026,
     "checked": "2026-12-26"
-  },
-  "usgs-aluminum": {
-    "title": "Mineral Commodity Summaries 2026: Aluminum",
-    "publisher": "U.S. Geological Survey",
-    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-aluminum.pdf",
-    "year": 2025,
-    "checked": "2026-12-25"
-  },
-  "usgs-copper": {
-    "title": "Mineral Commodity Summaries 2026: Copper",
-    "publisher": "U.S. Geological Survey",
-    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf",
-    "year": 2025,
-    "checked": "2026-12-25"
-  },
-  "usgs-gold": {
-    "title": "Mineral Commodity Summaries 2026: Gold",
-    "publisher": "U.S. Geological Survey",
-    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-gold.pdf",
-    "year": 2025,
-    "checked": "2026-12-25"
-  },
-  "usgs-gull-funnet": {
-    "title": "How much gold has been found in the world?",
-    "publisher": "U.S. Geological Survey",
-    "url": "https://www.usgs.gov/faqs/how-much-gold-has-been-found-world",
-    "checked": "2026-12-25"
   },
   "usgs-lithium": {
     "title": "Mineral Commodity Summaries 2026: Lithium",
@@ -1083,26 +528,6 @@
     "publisher": "U.S. Geological Survey",
     "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-niobium.pdf",
     "year": 2025,
-    "checked": "2026-12-26"
-  },
-  "usgs-silicon": {
-    "title": "Mineral Commodity Summaries 2026: Silicon",
-    "publisher": "U.S. Geological Survey",
-    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-silicon.pdf",
-    "year": 2025,
-    "checked": "2026-12-25"
-  },
-  "usgs-silver": {
-    "title": "Mineral Commodity Summaries 2026: Silver",
-    "publisher": "U.S. Geological Survey",
-    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-silver.pdf",
-    "year": 2025,
-    "checked": "2026-12-25"
-  },
-  "usgs-vann": {
-    "title": "How Much Water is There on Earth?",
-    "publisher": "U.S. Geological Survey",
-    "url": "https://www.usgs.gov/water-science-school/science/how-much-water-there-earth",
     "checked": "2026-12-26"
   },
   "vb-areal": {

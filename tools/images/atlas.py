@@ -59,8 +59,8 @@ def ramp(v, stops):
     return np.stack([np.interp(v, xs, cs[:, i]) for i in range(3)], -1)
 
 
-def render(key, data, out, geo):
-    c = LAND[key]
+def frame(c, land):
+    """Utsnittet til bildet: projeksjonen, landet i meter, meter per piksel og lengde- og breddegrad for hver piksel."""
     lon0, lat0 = c['mid']
     crs = CRS.from_proj4(f'+proj=laea +lat_0={lat0} +lon_0={lon0} +ellps=WGS84 +units=m')
     fwd = Transformer.from_crs('EPSG:4326', crs, always_xy=True)
@@ -70,7 +70,7 @@ def render(key, data, out, geo):
     ex = np.concatenate([np.linspace(a, d, 60), np.linspace(a, d, 60), np.full(60, a), np.full(60, d)])
     ey = np.concatenate([np.full(60, b), np.full(60, e), np.linspace(b, e, 60), np.linspace(b, e, 60)])
     # Utsnittet følger landet selv, ikke gradnettet rundt det.
-    main = unary_union([g for k, g in geo['land'] if k == c['iso']])
+    main = unary_union([g for k, g in land if k == c['iso']])
     own = main.intersection(box(a, b, min(d, 180), e))
     if d > 180: own = own.union(main.intersection(box(-180, b, d - 360, e)))
     P = project(fwd.transform, own.simplify(.01))
@@ -83,6 +83,13 @@ def render(key, data, out, geo):
 
     X, Y = np.meshgrid(ox + (np.arange(W) + .5) * m, oy - (np.arange(H) + .5) * m)
     lon, lat = inv.transform(X, Y)
+    return fwd, main, P, m, px, lon, lat
+
+
+def render(key, data, out, geo):
+    c = LAND[key]
+    fwd, main, P, m, px, lon, lat = frame(c, geo['land'])
+    x0, y0, x1, y1 = P.bounds; lon0 = c['mid'][0]
     z = np.full(lon.shape, np.nan)
     for name in c.get('dem', [key]):
         part = sample(geo['dem'](name), lon, lat)

@@ -3,6 +3,8 @@ import type { Plugin } from 'vite';
 import type { CollectionKey } from '../src/collections/types.ts';
 import { buildContent, COLLECTIONS, type BuiltContent } from './content.ts';
 
+/** Chromecasten skal lese skriptet før noe vises. Lista over oppslag vokser, resten skal ikke gjøre det. */
+const MAX_SCRIPT = 200_000;
 const VIRTUAL = 'virtual:content';
 const DEFAULT = 'data-root="./" data-page="alle"';
 
@@ -82,6 +84,7 @@ export function discover(contentDir: string): Plugin {
     },
     renderChunk(code, chunk) {
       // Ett lukket skript uten import og eksport kan kjøres som vanlig skript.
+      if (code.length > MAX_SCRIPT) throw new Error(`Skriptet er ${Math.round(code.length / 1000)} kB, grensen er ${MAX_SCRIPT / 1000} kB. Innhold skal ligge i oppslagets egen fil.`);
       if (chunk.imports.length || chunk.exports.length || chunk.dynamicImports.length) throw new Error('Bygget skal bestå av ett enkelt skript');
       return { code: `(function(){"use strict";\n${code}})();\n`, map: null };
     },

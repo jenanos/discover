@@ -4,7 +4,7 @@ import type { Side } from '../core/placement';
 import type { Group } from '../core/selection';
 import { cosmosMapSvg } from '../cosmos/map';
 import { periodicTableSvg } from '../elements/periodicTable';
-import type { CollectionKey, Identity, Manifest, ManifestItem, TableElement, World } from './types';
+import type { CollectionKey, Identity, Manifest, ManifestItem, Outlined, TableElement, World } from './types';
 
 const manifests = generated.manifests as Record<CollectionKey, Manifest>;
 const table = generated.table as TableElement[];
@@ -31,10 +31,10 @@ export function contentFor(page: string | null): Page {
 }
 
 /** Tegner kartet til samlingen oppslaget hører til, med stedet markert. */
-export function drawMap(entry: Identity, side: Side): string {
+export function drawMap(entry: Identity & Outlined, side: Side): string {
   switch (entry.collection) {
     case 'cosmos': return cosmosMapSvg(entry.place, side === 'right');
-    case 'atlas': return atlasMapSvg(world, entry.place, entry.name);
+    case 'atlas': return atlasMapSvg(world, entry.name, entry);
     default: return periodicTableSvg(table, Number(entry.place));
   }
 }

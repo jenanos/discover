@@ -61,10 +61,10 @@ Legg til valg etter `?`, og skill dem med `&`. De virker på alle sidene:
 
 - Bildet og teksten bytter plass ved hvert nytt oppslag. Står det samme oppslaget lenger enn en time, bytter de plass hver time.
 - Hver gang teksten byttes, flytter alt seg én piksel, høyst en halv rem (8 piksler i 720p) fra midten. Sammen med sidebyttet skal det minske faren for innbrenning. Reglene står i `src/core/placement.ts`.
-- Siden starter på dagens oppslag og går til det neste etter en time, regnet fra den ble åpnet. Åpnes den på nytt, begynner den på dagens oppslag igjen.
+- Siden starter på dagens oppslag og går til det neste etter en time, regnet fra den ble åpnet. Hver ny dag starter minst fem oppslag lenger ut, så den som ser på noen timer hver morgen, får noe nytt. Regelen står i `strideOf` i `src/core/selection.ts`. Åpnes den på nytt, begynner den på dagens oppslag igjen.
 - Ved midnatt begynner den på det nye døgnets oppslag. Datoen er alltid kalenderdatoen i Oslo, også når enheten bruker en annen tidssone.
 - Sekvensene starter 1. januar 2027 med hydrogen, Merkur og Chile. Datoen settes i [`src/config.ts`](src/config.ts). Tidligere datoer teller bakover.
-- Forsiden tar ett oppslag fra hver samling etter tur: hydrogen, Merkur, Chile, helium, Venus, Japan og så videre. Neste dag begynner den ett hakk lenger ut i rekka.
+- Forsiden tar ett oppslag fra hver samling etter tur: hydrogen, Merkur, Chile, helium, Venus, Japan og så videre.
 - Valget regnes ut fra dato, rekkefølge og lista over ferdige oppslag. Ingenting lagres på enheten.
 - **Når du legger til et oppslag, endres rekkefølgen.** Plassen regnes som «dager siden start» delt på antall oppslag, så dagens oppslag kan hoppe den dagen du publiserer. Etterpå er alt stabilt igjen.
 
@@ -89,10 +89,12 @@ Mangler nettleseren systembiblioteker på Linux, kjør `npx playwright install -
 Eksempel: neon, atomnummer 10. Visningskoden skal ikke endres.
 
 1. Legg et bilde på 1920 × 1080 i `content/images/010-neon.webp`. Motivet skal ligge til venstre, over periodesystemet, og tone ut i mørk bakgrunn mot høyre. Største størrelse er 300 kB. Se [`tools/images/`](tools/images/README.md).
-2. Legg inn opphav og lisens i `content/credits.json`.
+2. Legg inn opphav og lisens i `content/credits/elements.json`.
 3. Kopier `content/elements/079-gull.json` til `content/elements/010-neon.json`. Endre `id`, `number`, farger, 3–5 egenskaper, bilde og minst åtte faktatekster.
-4. Hver egenskap og faktatekst må vise til minst én kilde i `content/sources.json`. Legg til nye kilder der.
-5. Kjør `npm run check` og `npm run test:e2e`, og se på `/elements/?id=10`. Nettlesertestene finner nye oppslag av seg selv.
+4. Hver egenskap og faktatekst må vise til minst én kilde i `content/sources/`. Hver samling har sin egen fil, og kilder som flere samlinger bruker, ligger i `felles.json`.
+5. Kjør `npm run kreditering`, `npm run check` og `OPPSLAG=10 npm run test:e2e`, og se på `/elements/?id=10`. Uten `OPPSLAG` testes alle oppslagene.
+
+Med mange oppslag på en gang er det raskere å skrive dem i én arbeidsfil, se [`tools/innhold/`](tools/innhold/README.md).
 
 Navn og symbol hentes fra `content/periodic-table.json`. Sett `"status": "draft"` for å jobbe med et oppslag uten å vise det. Kontrollen stopper bygget ved manglende kilde, manglende bilde, for lange tekster, lav kontrast og desimalpunktum.
 
@@ -111,8 +113,8 @@ Nye steder på selve kartet legges til i `src/cosmos/map.ts`.
 
 ## Legge til et land i Atlas
 
-1. Legg landet inn i `tools/images/atlas_land.py`, og lag kartet og omrisset som beskrevet i [`tools/images/README.md`](tools/images/README.md).
-2. Lag `content/atlas/11-<id>.json` med de samme feltene som i Cosmos. `place` er nøkkelen i `content/world.json`.
+1. Legg landet inn i `tools/images/atlas_land.py`, hent høydene med `hent.py`, og lag kartet og omrisset som beskrevet i [`tools/images/README.md`](tools/images/README.md).
+2. Lag `content/atlas/11-<id>.json` med de samme feltene som i Cosmos. `place` er filnavnet i `content/land/`.
 
 Tall om økonomi og folketall skal ha årstall. Eksport og innbyggere må oppdateres når nye tall kommer.
 
@@ -132,7 +134,10 @@ Bygget bruker bare relative adresser. Det virker derfor både under `/discover/`
 | `src/elements/`, `src/cosmos/`, `src/atlas/` | Kartet i hver samling |
 | `build/` | Innholdskontroll, Vite-plugin og lokal server |
 | `tools/images/` | Skriptene som lagde bildene |
-| `docs/` | [Prøving på TV](docs/tv-test.md), [sluttrapport](docs/rapport.md) og skjermbilder |
+| `tools/innhold/` | Hjelp til å lese kilder og lage oppslag |
+| `tools/sjekk/` | Skjermbilder, overganger, gammel nettleser og sjekk av det publiserte nettstedet |
+| `.data/` | Kartdata og Python-miljø på utviklingsmaskinen. Ikke i Git |
+| `docs/` | [Planen for å fullføre samlingene](docs/plan-fullforing.md), [prøving på TV](docs/tv-test.md), [sluttrapport](docs/rapport.md) og skjermbilder |
 
 ### Støttede nettlesere
 

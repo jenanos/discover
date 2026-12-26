@@ -1,5 +1,5 @@
 import { osloDay, osloMidnight } from './calendar';
-import { pickFrom, type Group } from './selection';
+import { pickFrom, strideOf, type Group } from './selection';
 import type { Settings } from './settings';
 
 export interface ScheduleOptions {
@@ -28,13 +28,14 @@ export function slotAt(now: number, openedAt: number, o: ScheduleOptions): Slot 
   const day = today - startDay;
   // Dagssekvensen regnes fra åpning, eller fra midnatt hvis siden har stått på siden i går.
   const anchor = Math.max(openedAt, osloMidnight(today));
+  const start = settings.intervalMs === null ? day : day * strideOf(groups);
   const every = settings.id !== null || settings.intervalMs === null ? Infinity : settings.intervalMs;
   const steps = (ms: number): number => Math.max(0, Math.floor((now - anchor) / ms));
   const step = steps(every);
   // Oppslag som står lenger enn en time, bytter side underveis.
   const beat = Math.min(every, HOUR);
   return {
-    id: settings.id !== null ? settings.id : pickFrom(groups, settings.order, day, step),
+    id: settings.id !== null ? settings.id : pickFrom(groups, settings.order, start, step),
     turn: Math.abs(day) + steps(beat),
     until: Math.min(midnight, anchor + (step + 1) * every, anchor + (steps(beat) + 1) * beat),
   };

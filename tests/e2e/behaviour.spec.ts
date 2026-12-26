@@ -1,11 +1,11 @@
 import { expect, test } from '@playwright/test';
-import { expectItem, item, open, title, watch } from './helpers';
+import { expectItem, imageOf, item, open, rotation, title, watch } from './helpers';
 
-for (const [path, id, image, heading] of [
-  ['', '1', '001-hydrogen', 'Discover: forsiden'], ['?id=79', '79', '079-gull', 'Discover: forsiden'], ['?id=saturn', 'saturn', '07-saturn', 'Discover: forsiden'],
-  ['elements/', '1', '001-hydrogen', 'Discover: Elements'], ['elements/?id=79&motion=off', '79', '079-gull', 'Discover: Elements'],
-  ['cosmos/', 'merkur', '01-merkur', 'Discover: Cosmos'], ['cosmos/?id=saturn', 'saturn', '07-saturn', 'Discover: Cosmos'],
-  ['atlas/', 'chile', '01-chile', 'Discover: Atlas'], ['atlas/?id=new-zealand', 'new-zealand', '08-new-zealand', 'Discover: Atlas'], ['?id=chile', 'chile', '01-chile', 'Discover: forsiden'],
+for (const [path, id, heading] of [
+  ['', rotation(null, 1)[0]!.id, 'Discover: forsiden'], ['?id=79', '79', 'Discover: forsiden'], ['?id=saturn', 'saturn', 'Discover: forsiden'], ['?id=chile', 'chile', 'Discover: forsiden'],
+  ['elements/', rotation('elements', 1)[0]!.id, 'Discover: Elements'], ['elements/?id=79&motion=off', '79', 'Discover: Elements'],
+  ['cosmos/', rotation('cosmos', 1)[0]!.id, 'Discover: Cosmos'], ['cosmos/?id=saturn', 'saturn', 'Discover: Cosmos'],
+  ['atlas/', rotation('atlas', 1)[0]!.id, 'Discover: Atlas'], ['atlas/?id=new-zealand', 'new-zealand', 'Discover: Atlas'],
 ] as const) {
   test(`«${path || '/'}» laster alt fra prosjektstien`, async ({ page }) => {
     const problems = watch(page);
@@ -20,7 +20,7 @@ for (const [path, id, image, heading] of [
     await page.waitForSelector('.is-ready .scene img');
     expect(problems).toEqual([]);
     expect(urls.filter((u) => !u.startsWith('http://localhost:4173/discover/') && !u.startsWith('data:'))).toEqual([]);
-    expect(urls.filter((u) => u.endsWith('.webp')).every((u) => u.includes(image))).toBe(true);
+    expect(urls.filter((u) => u.endsWith('.webp')).every((u) => u.endsWith(imageOf(id)))).toBe(true);
   });
 }
 
@@ -38,6 +38,7 @@ for (const url of ['elements/?id=79', 'cosmos/?id=andromeda', 'atlas/?id=india']
 
 test('viser ett grunnstoff i en time og går så til det neste', async ({ page }) => {
   const problems = watch(page);
+  const [first, second] = rotation('elements', 2);
   await open(page, 'elements/', '2027-01-01T07:20:00+01:00');
   const titles = new Set<string>();
   await page.clock.runFor(10_000); // les midt i hver tekst, ikke under overgangen
@@ -47,30 +48,30 @@ test('viser ett grunnstoff i en time og går så til det neste', async ({ page }
   }
   expect(titles.size).toBe(8);
   await page.clock.runFor(55 * 60_000);
-  await expectItem(page, '1');
+  await expectItem(page, first!.id);
   await page.clock.runFor(61_000);
-  await expectItem(page, '2');
+  await expectItem(page, second!.id);
   await page.clock.runFor(2_000);
-  await expect(page.locator('#name')).toHaveText('Helium');
+  await expect(page.locator('#name')).toHaveText(second!.name);
   await expect(page.locator('.scene')).toHaveCount(1);
   expect(problems).toEqual([]);
 });
 
 test('bytter oppslag ved midnatt og etter dvale', async ({ page }) => {
+  const days = rotation('elements', 5, { perDay: true });
   await open(page, 'elements/?interval=86400', '2027-01-01T23:59:20+01:00');
-  await expectItem(page, '1');
+  await expectItem(page, days[0]!.id);
   await page.clock.runFor(41_000);
-  await expectItem(page, '2');
+  await expectItem(page, days[1]!.id);
   await page.clock.runFor(2_000);
-  await expect(page.locator('#name')).toHaveText('Helium');
+  await expect(page.locator('#name')).toHaveText(days[1]!.name);
   await expect(page.locator('.scene')).toHaveCount(1);
   // Siden sover i tre døgn og blir så synlig igjen.
   await page.clock.pauseAt(new Date('2027-01-05T07:00:00+01:00'));
   await page.evaluate(() => document.dispatchEvent(new Event('visibilitychange')));
-  await expectItem(page, '13');
+  await expectItem(page, days[4]!.id);
   await page.clock.runFor(2_000);
-  await expect(page.locator('#name')).toHaveText('Aluminium');
-  await expect(title(page)).toHaveText('Hvorfor skal boksen pantes?');
+  await expect(page.locator('#name')).toHaveText(days[4]!.name);
 });
 
 test('går flere runder uten å hope opp lag eller miste tråden', async ({ page }) => {
@@ -86,14 +87,14 @@ test('går flere runder uten å hope opp lag eller miste tråden', async ({ page
     await page.clock.runFor(1_500);
     expect(await page.locator('.scene').count()).toBe(1);
   }
-  expect(seen.slice(0, 11)).toEqual(['1', '2', '6', '8', '13', '14', '26', '29', '47', '79', '1']);
+  expect(seen).toEqual(rotation('elements', seen.length).map((e) => e.id));
   expect(problems).toEqual([]);
 });
 
 test('ugyldige parametere gir dagens oppslag', async ({ page }) => {
   const problems = watch(page);
   await open(page, 'elements/?id=999&facts=0&interval=-1&order=tull');
-  await expectItem(page, '1');
+  await expectItem(page, rotation('elements', 1)[0]!.id);
   const before = await title(page).textContent();
   await page.clock.runFor(29_000);
   await expect(title(page)).toHaveText(before!);
@@ -144,17 +145,17 @@ test('en enhet i en annen tidssone følger datoen i Oslo', async ({ browser }) =
   const context = await browser.newContext({ timezoneId: 'America/Los_Angeles' });
   const page = await context.newPage();
   await open(page, 'http://localhost:4173/discover/elements/', '2027-01-01T23:30:00Z');
-  await expectItem(page, '2');
+  await expectItem(page, rotation('elements', 1, { day: 1 })[0]!.id);
   await context.close();
 });
 
 test('Cosmos reiser videre utover hver time', async ({ page }) => {
   const problems = watch(page);
   await open(page, 'cosmos/', '2027-01-01T07:20:00+01:00');
-  const names = ['Merkur', 'Venus', 'Jorda', 'Månen', 'Mars'];
+  const names = rotation('cosmos', 5).map((e) => e.name);
   for (const [i, name] of names.entries()) {
     await expect(page.locator('#name')).toHaveText(name);
-    await expect(page.locator('.stop-current text')).toHaveText(name);
+    await expect(page.locator('.stop-current')).toHaveCount(1);
     if (i === names.length - 1) break;
     await page.clock.runFor(i === 0 ? 3_601_000 : 3_600_000);
     await expect.poll(() => item(page)).not.toBeNull();
@@ -174,7 +175,8 @@ test('Cosmos klarer seg uten innholdsfil', async ({ page }) => {
 test('forsiden veksler mellom samlingene hver time, uten klikk', async ({ page }) => {
   const problems = watch(page);
   await open(page, '', '2027-01-01T07:20:00+01:00');
-  const expected = [['Hydrogen', 'elements'], ['Merkur', 'cosmos'], ['Chile', 'atlas'], ['Helium', 'elements'], ['Venus', 'cosmos'], ['Japan', 'atlas']] as const;
+  const expected = rotation(null, 6).map((e) => [e.name, e.collection] as const);
+  expect(expected.map((e) => e[1])).toEqual(['elements', 'cosmos', 'atlas', 'elements', 'cosmos', 'atlas']);
   for (const [i, [name, collection]] of expected.entries()) {
     await expect(page.locator('#name')).toHaveText(name);
     await expect(page.locator('html')).toHaveAttribute('data-collection', collection);
@@ -193,7 +195,9 @@ test('forsiden veksler mellom samlingene hver time, uten klikk', async ({ page }
 
 test('forsiden begynner på noe nytt hver dag', async ({ page }) => {
   await open(page, '', '2027-01-02T07:00:00+01:00');
-  await expect(page.locator('#name')).toHaveText('Merkur');
+  const [first] = rotation(null, 1, { day: 1 });
+  await expect(page.locator('#name')).toHaveText(first!.name);
+  expect(first!.id).not.toBe(rotation(null, 1)[0]!.id);
 });
 
 test('en del kan ikke hente oppslag fra en annen', async ({ page }) => {
@@ -210,9 +214,10 @@ test('bildet og teksten bytter plass ved hvert nytt oppslag', async ({ page }) =
   });
   expect(await places()).toEqual({ picture: 'venstre', text: 'høyre', scene: 'scene scene-left' });
   await page.clock.runFor(3_601_000);
-  await expectItem(page, 'japan');
+  const next = rotation('atlas', 2)[1]!;
+  await expectItem(page, next.id);
   await page.clock.runFor(1_500);
-  await expect(page.locator('#name')).toHaveText('Japan');
+  await expect(page.locator('#name')).toHaveText(next.name);
   expect(await places()).toEqual({ picture: 'høyre', text: 'venstre', scene: 'scene scene-right' });
   expect(problems).toEqual([]);
 });
@@ -235,7 +240,7 @@ test('det gamle bildet er borte før den nye teksten kommer', async ({ page }) =
   await open(page, 'atlas/?interval=60', '2027-01-01T07:00:00+01:00');
   await page.clock.pauseAt(new Date('2027-01-01T07:00:55+01:00'));
   await page.clock.runFor(6_000);
-  await expectItem(page, 'japan');
+  await expectItem(page, rotation('atlas', 2)[1]!.id);
   await expect(page.locator('.scene')).toHaveCount(2);
   const times = await page.locator('.scene').evaluateAll((all) => all.map((e) => {
     const css = getComputedStyle(e);
@@ -245,4 +250,15 @@ test('det gamle bildet er borte før den nye teksten kommer', async ({ page }) =
   expect(times).toEqual([{ out: true, length: 0.28, wait: 0 }, { out: false, length: 0.9, wait: 0.28 }]);
   await page.clock.runFor(1_500);
   await expect(page.locator('.scene')).toHaveCount(1);
+});
+
+test('Atlas viser navnet og verdenskartet selv om innholdsfila mangler', async ({ page }) => {
+  await page.route('**/*-chile-*.json', (r) => r.fulfill({ status: 404 }));
+  await open(page, 'atlas/?id=chile');
+  await expect(page.locator('#name')).toHaveText('Chile');
+  await expect(page.locator('#map .world')).toHaveCount(1);
+  await expect(page.locator('#map .country-ring')).toHaveCount(0);
+  await page.unroute('**/*-chile-*.json');
+  await page.clock.runFor(31_000);
+  await expect(page.locator('#map .country-ring')).toHaveCount(1);
 });

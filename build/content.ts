@@ -2,7 +2,7 @@
 import { createHash } from 'node:crypto';
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { join } from 'node:path';
-import type { CollectionKey, Entry, Manifest, TableElement, World } from '../src/collections/types.ts';
+import type { CollectionKey, Country, Entry, Manifest, Outlined, TableElement, World } from '../src/collections/types.ts';
 import { PLACES } from '../src/cosmos/map.ts';
 
 export const COLLECTIONS: readonly CollectionKey[] = ['elements', 'cosmos', 'atlas'];
@@ -33,27 +33,45 @@ interface Source { title: string; publisher: string; url: string; year?: number;
 
 export interface RawContent {
   table: TableElement[];
-  world: World;
+  world: Omit<World, 'norway'>;
+  /** Omrissene i Atlas, ett per fil i content/land. */
+  countries: Record<string, Country>;
   entries: Record<CollectionKey, { file: string; entry: SourceEntry }[]>;
   sources: Record<string, Source>;
   credits: Record<string, Credit>;
+  /** Nøkler som finnes i mer enn én fil i sources/ eller credits/. */
+  duplicates: string[];
   /** Størrelse på bildefila i byte, eller null når den mangler. */
   imageSize(file: string): number | null;
 }
 
-export const RULES = { facts: 8, minWords: 20, maxWords: 45, maxTextLength: 265, maxTitleLength: 44, maxCaption: 90, maxImageBytes: 300_000 };
+export const RULES = { facts: 8, factsSuperheavy: 5, minWords: 20, maxWords: 45, maxTextLength: 265, maxTitleLength: 44, maxCaption: 90, maxImageBytes: 300_000 };
 
 const read = (path: string): unknown => JSON.parse(readFileSync(path, 'utf8'));
+const jsonIn = (dir: string): string[] => readdirSync(dir).filter((f) => f.endsWith('.json')).sort();
+
+/** Slår sammen alle filene i en mappe. Oppdelingen er bare for at flere skal kunne jobbe samtidig. */
+function merged<T>(dir: string, duplicates: string[]): Record<string, T> {
+  const all: Record<string, T> = {};
+  for (const file of jsonIn(dir)) for (const [key, value] of Object.entries(read(join(dir, file)) as Record<string, T>)) {
+    if (Object.hasOwn(all, key)) duplicates.push(key);
+    all[key] = value;
+  }
+  return all;
+}
 
 export function readContent(dir: string): RawContent {
   const entriesIn = (key: CollectionKey): { file: string; entry: SourceEntry }[] =>
-    readdirSync(join(dir, key)).filter((f) => f.endsWith('.json')).sort()
+    jsonIn(join(dir, key))
       .map((file) => ({ file, entry: read(join(dir, key, file)) as SourceEntry }));
+  const duplicates: string[] = [];
   return {
     table: read(join(dir, 'periodic-table.json')) as TableElement[],
-    world: read(join(dir, 'world.json')) as World,
-    sources: read(join(dir, 'sources.json')) as Record<string, Source>,
-    credits: read(join(dir, 'credits.json')) as Record<string, Credit>,
+    world: read(join(dir, 'world.json')) as RawContent['world'],
+    countries: Object.fromEntries(jsonIn(join(dir, 'land')).map((f) => [f.replace(/\.json$/, ''), read(join(dir, 'land', f)) as Country])),
+    sources: merged<Source>(join(dir, 'sources'), duplicates),
+    credits: merged<Credit>(join(dir, 'credits'), duplicates),
+    duplicates,
     entries: { elements: entriesIn('elements'), cosmos: entriesIn('cosmos'), atlas: entriesIn('atlas') },
     imageSize: (file) => {
       const path = join(dir, 'images', file);
@@ -82,12 +100,13 @@ export function validate(c: RawContent): string[] {
   unique(c.table.map((e) => e.name), 'periodic-table.json, navn');
   unique(c.table.map((e) => (e.series ? `${e.series} ${e.number}` : `periode ${e.period}, gruppe ${e.group}`)), 'periodic-table.json, plassering');
 
+  for (const key of c.duplicates) errors.push(`sources/ eller credits/: «${key}» finnes i mer enn én fil`);
   for (const [key, s] of Object.entries(c.sources)) {
-    if (!/^https:\/\//.test(s.url) || !s.title || !s.publisher || !s.checked) errors.push(`sources.json: ${key} er ufullstendig`);
+    if (!/^https:\/\//.test(s.url) || !s.title || !s.publisher || !s.checked) errors.push(`sources/: ${key} er ufullstendig`);
   }
   for (const [key, k] of Object.entries(c.credits)) {
-    if (!k.creator || !k.license || !k.display || !k.changes) errors.push(`credits.json: ${key} er ufullstendig`);
-    if (k.license.startsWith('CC') && !(k.licenseUrl && k.sourceUrl)) errors.push(`credits.json: ${key} mangler lenke til lisens eller kilde`);
+    if (!k.creator || !k.license || !k.display || !k.changes) errors.push(`credits/: ${key} er ufullstendig`);
+    if (k.license.startsWith('CC') && !(k.licenseUrl && k.sourceUrl)) errors.push(`credits/: ${key} mangler lenke til lisens eller kilde`);
   }
 
   const all = COLLECTIONS.flatMap((key) => c.entries[key].map((e) => ({ key, ...e })));
@@ -102,8 +121,9 @@ export function validate(c: RawContent): string[] {
       if (!/^[a-z0-9-]+$/.test(e.id)) fail('id skal bare ha små bokstaver a–z, tall og bindestrek');
       if (!Number.isInteger(e.order) || file !== `${String(e.order).padStart(2, '0')}-${e.id}.json`) fail('filnavnet skal være order i to siffer, bindestrek og id');
       if (!e.name || !e.label) fail('mangler name eller label');
-      const places = key === 'cosmos' ? PLACES : Object.keys(c.world.countries).filter((k) => k !== 'norge');
-      if (!places.includes(e.place ?? '')) fail(`place må være ett av stedene på kartet: ${places.join(', ')}`);
+      if (key === 'cosmos' && !PLACES.includes(e.place ?? '')) fail(`place må være ett av stedene på kartet: ${PLACES.join(', ')}`);
+      if (key === 'atlas' && !Object.hasOwn(c.countries, e.place ?? '')) fail(`place må være en fil i content/land, men «${e.place}» finnes ikke`);
+      if (key === 'atlas' && e.place === 'norge' && !c.countries['sverige']) fail('Norge sammenlignes med Sverige, og content/land/sverige.json mangler');
     }
     if (e.status === 'draft') continue;
 
@@ -124,7 +144,9 @@ export function validate(c: RawContent): string[] {
     if (!Object.hasOwn(c.credits, e.image.credit)) fail(`ukjent kreditering «${e.image.credit}»`);
     if (!e.image.caption || e.image.caption.length > RULES.maxCaption) fail(`bildeteksten må ha 1–${RULES.maxCaption} tegn`);
 
-    if (e.facts.length < RULES.facts) fail(`har ${e.facts.length} faktatekster, trenger minst ${RULES.facts}`);
+    // Grunnstoffene fra 104 finnes bare i laboratorier, noen få atomer om gangen. Heller få fakta enn fyll.
+    const least = (e.number ?? 0) >= 104 ? RULES.factsSuperheavy : RULES.facts;
+    if (e.facts.length < least) fail(`har ${e.facts.length} faktatekster, trenger minst ${least}`);
     for (const f of e.facts) {
       const words = f.text.split(/\s+/).length;
       if (words < RULES.minWords || words > RULES.maxWords) fail(`«${f.title}» har ${words} ord, skal ha ${RULES.minWords}–${RULES.maxWords}`);
@@ -165,6 +187,12 @@ export function buildContent(dir: string): BuiltContent {
   const errors = validate(content);
   if (errors.length) throw new Error(`Innholdet har ${errors.length} feil:\n- ${errors.join('\n- ')}`);
 
+  /** Omrisset sendes med landet, for alle omrissene i skriptet ville blitt over 1 MB. */
+  const outlineOf = (e: SourceEntry): Outlined => {
+    const country = content.countries[e.place ?? ''];
+    if (!country) return {};
+    return e.place === 'norge' ? { country, compare: { name: 'Sverige', country: content.countries['sverige']! } } : { country };
+  };
   const files = new Map<string, Buffer>();
   const manifestOf = (key: CollectionKey): Manifest => {
     const items = content.entries[key].filter((e) => e.entry.status === 'published')
@@ -179,6 +207,7 @@ export function buildContent(dir: string): BuiltContent {
           properties: e.properties.map(({ label, value }) => ({ label, value })),
           image: { caption: tie(e.image.caption), credit: content.credits[e.image.credit]!.display },
           facts: e.facts.map(({ title, text }) => ({ title: tie(title), text: tie(text) })),
+          ...(key === 'atlas' ? outlineOf(e) : {}),
         };
         const json = Buffer.from(JSON.stringify(slim));
         const picture = readFileSync(join(dir, 'images', e.image.file));
@@ -204,5 +233,5 @@ export function buildContent(dir: string): BuiltContent {
     files.set(`lisenser/${font}.txt`, readFileSync(join(dir, '..', 'node_modules', '@fontsource', font, 'LICENSE')));
   }
 
-  return { manifests, table: content.table, world: content.world, files };
+  return { manifests, table: content.table, world: { ...content.world, norway: content.countries['norge']! }, files };
 }

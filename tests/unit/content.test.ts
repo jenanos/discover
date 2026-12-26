@@ -1,5 +1,8 @@
 import { describe, expect, it } from 'vitest';
-import { buildContent, readContent, validate, type RawContent } from '../../build/content.ts';
+import { readFileSync } from 'node:fs';
+import { withCredits } from '../../build/credits.ts';
+import { buildContent, COLLECTIONS, readContent, validate, type RawContent } from '../../build/content.ts';
+import type { Entry } from '../../src/collections/types.ts';
 import { atlasMapSvg } from '../../src/atlas/map.ts';
 import { cosmosMapSvg, PLACES, STATIONS } from '../../src/cosmos/map.ts';
 import { periodicTableSvg, positionOf } from '../../src/elements/periodicTable.ts';
@@ -10,6 +13,7 @@ const broken = (change: (c: RawContent) => void): string => {
   change(copy);
   return validate(copy).join('\n');
 };
+const built = buildContent('content');
 const first = (c: RawContent) => c.entries.elements[0]!.entry;
 
 describe('innhold', () => {
@@ -17,12 +21,17 @@ describe('innhold', () => {
 
   it('viser samlingene i riktig rekkefølge', () => {
     const { manifests } = buildContent('content');
-    expect(manifests.elements.items.slice(0, 3).map((i) => i.name)).toEqual(['Hydrogen', 'Helium', 'Karbon']);
-    expect(manifests.cosmos.items.map((i) => i.id)).toEqual(
-      ['merkur', 'venus', 'jorda', 'manen', 'mars', 'jupiter', 'saturn', 'uranus', 'neptun', 'andromeda']);
-    expect(manifests.atlas.items.map((i) => i.name)).toEqual(
-      ['Chile', 'Japan', 'Kenya', 'Island', 'Mexico', 'India', 'Nederland', 'New Zealand', 'Egypt', 'Brasil']);
-    for (const { items } of Object.values(manifests)) expect(items.length).toBeGreaterThanOrEqual(10);
+    expect(manifests.elements.items.slice(0, 2).map((i) => i.name)).toEqual(['Hydrogen', 'Helium']);
+    for (const key of COLLECTIONS) {
+      const place = new Map(content.entries[key].map(({ entry: e }) => [e.id, (e.number ?? e.order)!]));
+      const places = manifests[key].items.map((i) => place.get(i.id)!);
+      expect(places).toEqual([...places].sort((a, b) => a - b));
+      expect(places.length).toBeGreaterThanOrEqual(10);
+    }
+  });
+  it('står i KREDITERING.md (kjør «npm run kreditering» hvis denne feiler)', () => {
+    const file = readFileSync('KREDITERING.md', 'utf8');
+    expect(withCredits(file, content)).toBe(file);
   });
 
   it('oppdager typiske feil', () => {
@@ -34,6 +43,16 @@ describe('innhold', () => {
     expect(broken((c) => { first(c).properties[0]!.value = '1.008 u'; })).toContain('desimalkomma');
     expect(broken((c) => { c.table.pop(); })).toContain('118');
     expect(broken((c) => { first(c).accent = '#332211'; })).toContain('kontrast');
+    expect(broken((c) => { c.duplicates.push('snl-gull'); })).toContain('mer enn én fil');
+  });
+
+  it('godtar fem fakta bare for grunnstoffene fra 104', () => {
+    const cut = (number: number) => broken((c) => {
+      const e = c.entries.elements[0]!;
+      Object.assign(e, { file: `${number}-prove.json` }); Object.assign(e.entry, { number, id: String(number), facts: e.entry.facts.slice(0, 5) });
+    });
+    expect(cut(104)).toBe('');
+    expect(cut(103)).toContain('trenger minst 8');
   });
 
   it('oppdager feil i Cosmos', () => {
@@ -45,8 +64,11 @@ describe('innhold', () => {
     expect(broken((c) => { c.entries.cosmos = []; })).toContain('cosmos: ingen publiserte');
   });
 
-  it('godtar bare land som finnes på verdenskartet', () => {
-    expect(broken((c) => { c.entries.atlas[0]!.entry.place = 'norge'; })).toContain('stedene på kartet');
+  it('godtar bare land som har et omriss', () => {
+    expect(broken((c) => { c.entries.atlas[0]!.entry.place = 'atlantis'; })).toContain('content/land');
+    const norway = (c: RawContent) => { c.entries.atlas[0]!.entry.place = 'norge'; };
+    expect(broken((c) => { norway(c); delete c.countries['sverige']; })).toContain('sverige.json mangler');
+    expect(broken((c) => { norway(c); c.countries['sverige'] = c.countries['kenya']!; })).toBe('');
   });
 
   it('lar utkast ligge uten at de stopper bygget', () => {
@@ -102,28 +124,44 @@ describe('kartet i Cosmos', () => {
 });
 
 describe('kartet i Atlas', () => {
-  const { countries } = content.world;
-  it.each(content.entries.atlas.map((e) => e.entry))('markerer $name og sammenligner med Norge', (entry) => {
-    const svg = atlasMapSvg(content.world, entry.place!, entry.name!);
+  const { countries } = content;
+  const world = { ...content.world, norway: countries['norge']! };
+  /** Begge omrissene skal ha nøyaktig samme målestokk, ellers er sammenligningen feil. */
+  const scales = (svg: string) => [...svg.matchAll(/translate\([^)]*\) scale\(([\d.]+)\)/g)].map((m) => m[1]).slice(1);
+  const published = content.entries.atlas.map((e) => e.entry).filter((e) => e.status === 'published');
+
+  it.each(published)('markerer $name og sammenligner i samme målestokk', (entry) => {
+    const { manifests, files } = built;
+    const entryFile = JSON.parse(String(files.get(manifests.atlas.items.find((i) => i.id === entry.id)!.data))) as Entry;
+    const svg = atlasMapSvg(world, entryFile.name, entryFile);
     expect(svg.match(/country-current/g)).toHaveLength(1);
     expect(svg.match(/country-ring/g)).toHaveLength(1);
     expect(svg.match(/stop-name/g)).toHaveLength(2);
-    expect(svg).toContain('>Norge<');
-    // Begge omrissene skal ha nøyaktig samme målestokk, ellers er sammenligningen feil.
-    const scales = [...svg.matchAll(/translate\([^)]*\) scale\(([\d.]+)\)/g)].map((m) => m[1]);
-    expect(scales).toHaveLength(3);
-    expect(scales[1]).toBe(scales[2]);
+    expect(svg).toContain(entry.place === 'norge' ? '>Sverige<' : '>Norge<');
+    expect(scales(svg)).toHaveLength(2);
+    expect(scales(svg)[0]).toBe(scales(svg)[1]);
   });
-  it('har omriss med riktig areal', () => {
-    // Tusen km² fra Verdensbanken og Kartverket. Små øyer mangler i omrissene. For Nederland regner
-    // Verdensbanken med store havområder, så der brukes arealet i Natural Earth.
-    const real = { chile: 757, japan: 378, kenya: 592, island: 103, mexico: 1957, india: 3287, nederland: 37.4, 'new-zealand': 268, egypt: 1001, brasil: 8510, norge: 324 };
-    for (const [key, thousand] of Object.entries(real)) {
-      const area = countries[key]!.shape.split('M').filter(Boolean).reduce((sum, ring) => {
-        const p = ring.replace('Z', '').split('L').map((q) => q.split(' ').map(Number) as [number, number]);
-        return sum + Math.abs(p.reduce((a, [x, y], i) => { const [u, v] = p[(i + 1) % p.length]!; return a + x * v - u * y; }, 0)) / 2;
-      }, 0);
-      expect(Math.abs(area / 1000 - thousand) / thousand, key).toBeLessThan(0.08);
-    }
+  it('kan sammenligne Norge med et annet land', () => {
+    const svg = atlasMapSvg(world, 'Norge', { country: countries['norge']!, compare: { name: 'Sverige', country: countries['kenya']! } });
+    expect(svg).toContain('>Sverige<');
+    expect(scales(svg)[0]).toBe(scales(svg)[1]);
   });
+  it('tegner bare verdenskartet når omrisset mangler', () => {
+    expect(atlasMapSvg(world, 'Chile', {})).not.toMatch(/country|NaN|undefined/);
+  });
+
+  /** Land der det offisielle arealet måler noe annet enn omrisset, med riktig tall i km² og grunnen. */
+  const measured: Record<string, number> = {
+    nederland: 37_400, // Verdensbanken regner med store havområder. Tallet er fra Natural Earth.
+  };
+  const areaOf = (value: string): number => Number(/[\d ]+(,\d+)?/.exec(value)![0].replace(/ /g, '').replace(',', '.')) * (value.includes('million') ? 1e6 : 1);
+  const outline = (shape: string): number => shape.split('M').filter(Boolean).reduce((sum, ring) => {
+    const p = ring.replace('Z', '').split('L').map((q) => q.split(' ').map(Number) as [number, number]);
+    return sum + Math.abs(p.reduce((a, [x, y], i) => { const [u, v] = p[(i + 1) % p.length]!; return a + x * v - u * y; }, 0)) / 2;
+  }, 0);
+  it.each([...published.map((e) => [e.place!, measured[e.place!] ?? areaOf(e.properties.find((p) => p.label === 'Areal')!.value)] as const), ['norge', 323_807] as const])(
+    'har omriss av %s med riktig areal', (place, real) => {
+      // Små øyer mangler i omrissene, derfor litt slingringsmonn.
+      expect(Math.abs(outline(countries[place]!.shape) - real) / real).toBeLessThan(0.08);
+    });
 });

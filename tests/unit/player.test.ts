@@ -54,9 +54,9 @@ describe('tidsplan', () => {
   const plan = (now: string, opened: string, query = '') =>
     slotAt(at(now), at(opened), { groups, settings: parseSettings(query, ids), startDay: parseDay('2027-01-01') });
 
-  it('viser hydrogen på startdatoen og gull dagen før', () => {
+  it('viser hydrogen på startdatoen, og starter sju hakk lenger bak dagen før', () => {
     expect(plan('2027-01-01T07:00:00+01:00', '2027-01-01T07:00:00+01:00')).toEqual({ id: '1', turn: 0, until: at('2027-01-01T08:00:00+01:00') });
-    expect(plan('2026-12-31T07:00:00+01:00', '2026-12-31T07:00:00+01:00').id).toBe('79');
+    expect(plan('2026-12-31T07:00:00+01:00', '2026-12-31T07:00:00+01:00').id).toBe('8');
   });
   it('gir hvert oppslag en hel time fra siden åpnes', () => {
     const o = '2027-01-01T07:20:00+01:00';
@@ -64,8 +64,8 @@ describe('tidsplan', () => {
     expect(plan('2027-01-01T08:20:00+01:00', o)).toEqual({ id: '2', turn: 1, until: at('2027-01-01T09:20:00+01:00') });
     expect(plan('2027-01-01T17:20:00+01:00', o).id).toBe('1');
   });
-  it('starter på et nytt oppslag hver dag, uansett når siden åpnes', () => {
-    expect(ids.map((_, i) => { const t = `2027-01-${String(i + 1).padStart(2, '0')}T0${i % 5 + 5}:13:00+01:00`; return plan(t, t).id; })).toEqual(ids);
+  it('starter sju hakk lenger ut hver dag, uansett når siden åpnes', () => {
+    expect(ids.map((_, i) => { const t = `2027-01-${String(i + 1).padStart(2, '0')}T0${i % 5 + 5}:13:00+01:00`; return plan(t, t).id; })).toEqual([0, 7, 4, 1, 8, 5, 2, 9, 6, 3].map((i) => ids[i]));
   });
   it.each([['2027-03-28', '2027-03-29'], ['2027-10-31', '2027-11-01']])('ett oppslag per dag varer til midnatt også når klokka stilles (%s)', (day, next) => {
     const midnight = Date.parse(`${day}T00:00:00Z`) - (day < '2027-05' ? 1 : 2) * 3_600_000;
@@ -89,8 +89,8 @@ describe('tidsplan', () => {
     expect(plan(o, o, '?interval=300').id).toBe('1');
     expect(plan('2027-01-01T23:55:00+01:00', o, '?interval=300').id).toBe('2');
     expect(plan('2027-01-01T23:59:59+01:00', o, '?interval=300').id).toBe('2');
-    expect(plan('2027-01-02T00:00:00+01:00', o, '?interval=300')).toEqual({ id: '2', turn: 1, until: at('2027-01-02T00:05:00+01:00') });
-    expect(plan('2027-01-02T00:05:00+01:00', o, '?interval=300').id).toBe('6');
+    expect(plan('2027-01-02T00:00:00+01:00', o, '?interval=300')).toEqual({ id: '29', turn: 1, until: at('2027-01-02T00:05:00+01:00') });
+    expect(plan('2027-01-02T00:05:00+01:00', o, '?interval=300').id).toBe('47');
   });
 });
 
@@ -137,7 +137,7 @@ describe('avspilling', () => {
     const r = rig('2027-01-01T23:59:00+01:00');
     await r.open();
     await r.run(95_000);
-    expect(r.log).toEqual(['1', '1/1', '2', '2/1']);
+    expect(r.log).toEqual(['1', '1/1', '29', '29/1']);
   });
   it('har aldri mer enn én tidtaker, heller ikke etter mange oppvåkninger', async () => {
     const r = rig('2027-01-01T07:00:00+01:00', '?interval=60&facts=10');
@@ -172,7 +172,7 @@ describe('avspilling', () => {
     await r.open();
     r.state.fail = true;
     await r.run(60_000);
-    expect(r.log.some((l) => l.startsWith('reserve') || l.startsWith('2'))).toBe(false);
+    expect(r.log.some((l) => l.startsWith('reserve') || l.startsWith('29'))).toBe(false);
   });
   it('tåler at klokka stilles tilbake', async () => {
     const r = rig('2027-01-03T07:00:00+01:00');
@@ -181,6 +181,6 @@ describe('avspilling', () => {
     r.player.tick();
     await flush();
     await r.run(30_000);
-    expect(r.log).toEqual(['6', '1', '1/1']);
+    expect(r.log).toEqual(['13', '1', '1/1']);
   });
 });

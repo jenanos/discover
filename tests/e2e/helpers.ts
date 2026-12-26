@@ -1,10 +1,29 @@
 import { expect, type Page } from '@playwright/test';
-import { COLLECTIONS, readContent } from '../../build/content.ts';
+import { buildContent, COLLECTIONS } from '../../build/content.ts';
+import type { CollectionKey, ManifestItem } from '../../src/collections/types.ts';
+import { pickFrom, strideOf } from '../../src/core/selection.ts';
 
-/** Alle publiserte oppslag, lest fra innholdet. Nye oppslag blir testet av seg selv. */
-export const ENTRIES = COLLECTIONS.flatMap((collection) =>
-  readContent('content').entries[collection].filter((e) => e.entry.status === 'published')
-    .map((e) => ({ collection, id: e.entry.id, facts: e.entry.facts.length })));
+const { manifests, files } = buildContent('content');
+const groups = COLLECTIONS.map((key) => ({ key, ids: manifests[key].items.map((i) => i.id) }));
+const items = COLLECTIONS.flatMap((key) => manifests[key].items);
+
+/**
+ * Alle publiserte oppslag. Nye oppslag blir testet av seg selv. OPPSLAG=10,japan tester bare noen
+ * av dem, og OPPSLAG=atlas bare én samling.
+ */
+const only = process.env['OPPSLAG']?.split(',');
+export const ENTRIES = items.filter((i) => !only || only.includes(i.id) || only.includes(i.collection))
+  .map((i) => ({ collection: i.collection, id: i.id, facts: (JSON.parse(String(files.get(i.data))) as { facts: unknown[] }).facts.length }));
+if (!ENTRIES.length) throw new Error(`OPPSLAG=${only} passer ikke med noen oppslag`);
+
+/** Oppslagene siden skal vise etter tur på et gitt døgn etter startdatoen. Uten samling gjelder det forsiden. */
+export function rotation(collection: CollectionKey | null, count: number, { day = 0, perDay = false } = {}): ManifestItem[] {
+  const own = collection ? groups.filter((g) => g.key === collection) : groups;
+  const start = perDay ? day : day * strideOf(own);
+  return Array.from({ length: count }, (_, i) => items.find((item) => item.id === pickFrom(own, 'sequential', start, i))!);
+}
+
+export const imageOf = (id: string): string => items.find((i) => i.id === id)!.image;
 
 /** Samler alt som går galt under lasting. */
 export function watch(page: Page): string[] {

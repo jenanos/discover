@@ -1,7 +1,7 @@
 """Setter planetbilder inn i Discovers mørke rom (1920x1080 WebP).
 
 Bruk: python cosmos.py <mappe med kilder> <utmappe> [navn ...]
-Kildemappen har <navn>.jpg, lastet ned fra adressene i content/credits.json.
+Kildemappen har <navn>.jpg, lastet ned fra adressene i content/credits/cosmos.json.
 """
 import sys
 from concurrent.futures import ProcessPoolExecutor

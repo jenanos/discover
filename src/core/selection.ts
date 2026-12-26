@@ -15,6 +15,20 @@ export function hash(text: string): number {
   return (h ^ (h >>> 16)) >>> 0;
 }
 
+const divisor = (a: number, b: number): number => (b === 0 ? a : divisor(b, a % b));
+
+/**
+ * Hvor mange oppslag lenger ut hver ny dag starter. Med ett hakk ville den som ser på noen timer hver
+ * morgen, fått nesten det samme dagen etter. Tallet må være uten felles faktor med antallet i hver
+ * samling og med antall samlinger, ellers ville noen oppslag aldri blitt det første om morgenen.
+ */
+export function strideOf(groups: readonly Group[]): number {
+  const counts = groups.map((g) => g.ids.length).concat(groups.length);
+  let stride = 5;
+  while (counts.some((n) => divisor(stride, n) !== 1)) stride++;
+  return stride;
+}
+
 /** Oppslagene i én samling. Nøkkelen gir samlingen sin egen blanding. */
 export interface Group {
   key: string;
@@ -49,8 +63,8 @@ export function shuffledRound(ids: readonly string[], seed: string, round: numbe
 
 /**
  * Velger oppslag.
- * @param day  dager siden startdatoen (kan være negativ)
- * @param step antall bytter siden dagens oppslag, 0 med ett oppslag per dag
+ * @param day  plassen til dagens første oppslag (kan være negativ)
+ * @param step antall bytter siden dagens første oppslag, 0 med ett oppslag per dag
  */
 export function pick(ids: readonly string[], order: Order, seed: string, day: number, step = 0): string {
   const n = ids.length;

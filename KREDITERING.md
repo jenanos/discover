@@ -1,96 +1,17 @@
 # Kreditering
 
-Samme opplysninger følger med nettstedet i `kreditering.txt`. Kilden er `content/credits.json`.
+Samme opplysninger følger med nettstedet i `kreditering.txt`. Kilden er `content/credits/`, og bildelista lages med `npm run kreditering`.
 
 ## Bilder
 
-### Sola, 31. august 2012
+### Kartene i Atlas
 
-- Fil: `content/images/001-hydrogen.webp`
-- Tittel: Magnificent CME Erupts on the Sun - August 31
-- Opphav: NASA/GSFC/SDO
-- Lisens: [Offentlig eie (NASA)](https://www.nasa.gov/nasa-brand-center/images-and-media/)
-- Kilde: <https://images.nasa.gov/details/GSFC_20171208_Archive_e001661>
-- Endringer: Skalert, rund utfasing mot mørk bakgrunn, justert lys.
-
-### Nordlys over St. Lawrence-bukta, 4. januar 2025
-
-- Fil: `content/images/008-oksygen.webp`
-- Tittel: A red and green aurora borealis above Canada's Gulf of St. Lawrence (iss072e451060)
-- Opphav: NASA
-- Lisens: [Offentlig eie (NASA)](https://www.nasa.gov/nasa-brand-center/images-and-media/)
-- Kilde: <https://images.nasa.gov/details/iss072e451060>
-- Endringer: Beskåret, tonet ut til høyre og nederst, justert lys.
-
-### Heliumballong
-
-- Fil: `content/images/002-helium.webp`
-- Tittel: Ballong (egen illustrasjon)
-- Opphav: Discover-prosjektet
-- Lisens: Eget verk, laget i Blender med tools/images/scene.py
-- Endringer: Egenprodusert 3D-rendering.
-
-### Sammenkrøllet aluminiumsfolie
-
-- Fil: `content/images/013-aluminium.webp`
-- Tittel: Folieball (egen illustrasjon)
-- Opphav: Discover-prosjektet
-- Lisens: Eget verk, laget i Blender med tools/images/scene.py
-- Endringer: Egenprodusert 3D-rendering.
-
-### Grafitt fra Sri Lanka og oktaedrisk diamant fra Mir-gruva
-
-- Fil: `content/images/006-karbon.webp`
-- Tittel: Graphite (Sri Lanka) 1 / Octahedral diamond (Mir Kimberlite; Mirnyy, Siberia, Russia) 3
-- Opphav: James St. John
-- Lisens: [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)
-- Kilde: <https://www.flickr.com/photos/jsjgeology/17982122872/>, <https://www.flickr.com/photos/jsjgeology/39043710601/>
-- Endringer: To bilder frilagt og satt sammen på ny bakgrunn, justert lys og farge.
-
-### Stav av polykrystallinsk silisium
-
-- Fil: `content/images/014-silisium.webp`
-- Tittel: Polycrystalline silicon rod
-- Opphav: Warut Roonguthai
-- Lisens: [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
-- Kilde: <https://commons.wikimedia.org/wiki/File:Polycrystalline_silicon_rod.jpg>
-- Endringer: Frilagt på ny bakgrunn, justert lys og farge. Den bearbeidede versjonen deles under samme lisens.
-
-### Etset skive av jernmeteoritten Gibeon
-
-- Fil: `content/images/026-jern.webp`
-- Tittel: Octahedrite (Gibeon Meteorite) 21
-- Opphav: James St. John
-- Lisens: [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)
-- Kilde: <https://commons.wikimedia.org/wiki/File:Octahedrite_(Gibeon_Meteorite)_21.jpg>
-- Endringer: Frilagt på ny bakgrunn, justert lys og farge.
-
-### Gedigent kobber
-
-- Fil: `content/images/029-kobber.webp`
-- Tittel: Native Copper Macro Digon3
-- Opphav: Jonathan Zander (Digon3)
-- Lisens: [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
-- Kilde: <https://commons.wikimedia.org/wiki/File:Native_Copper_Macro_Digon3.jpg>
-- Endringer: Frilagt på ny bakgrunn, justert lys og farge. Den bearbeidede versjonen deles under samme lisens.
-
-### Gedigent sølv fra Kongsberg
-
-- Fil: `content/images/047-solv.webp`
-- Tittel: Silver (Kongsberg, Norway) 1
-- Opphav: James St. John
-- Lisens: [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)
-- Kilde: <https://commons.wikimedia.org/wiki/File:Silver_(Kongsberg,_Norway)_1_(17090660918).jpg>
-- Endringer: Frilagt på ny bakgrunn, justert lys og farge.
-
-### Gullklump fra Australia
-
-- Fil: `content/images/079-gull.webp`
-- Tittel: Gold nugget (Australia) 4
-- Opphav: James St. John
-- Lisens: [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)
-- Kilde: <https://commons.wikimedia.org/wiki/File:Gold_nugget_(Australia)_4_(16848647509).jpg>
-- Endringer: Frilagt på ny bakgrunn, justert lys og farge.
+- Fil: 10 filer, `content/images/atlas-*.webp`
+- Tittel: ETOPO 2022 (høyder og havdyp) og Natural Earth 1:10m (grenser, kyst og innsjøer)
+- Opphav: NOAA National Centers for Environmental Information og Natural Earth
+- Lisens: Fri bruk (public domain)
+- Kilde: <https://www.ncei.noaa.gov/products/etopo-global-relief-model>, <https://www.naturalearthdata.com/>
+- Endringer: Egen karttegning med skyggelagt relieff. Fjellhøydene er overdrevet for at de skal synes.
 
 ### Merkur, 14. januar 2008
 
@@ -182,14 +103,93 @@ Samme opplysninger følger med nettstedet i `kreditering.txt`. Kilden er `conten
 - Kilde: <https://commons.wikimedia.org/wiki/File:Andromeda_Galaxy_(with_h-alpha).jpg>
 - Endringer: Beskåret, tonet ut mot mørk bakgrunn, justert lys.
 
-### Kartene i Atlas
+### Sola, 31. august 2012
 
-- Fil: `content/images/atlas-chile.webp`, `content/images/atlas-japan.webp`, `content/images/atlas-kenya.webp`, `content/images/atlas-island.webp`, `content/images/atlas-mexico.webp`, `content/images/atlas-india.webp`, `content/images/atlas-nederland.webp`, `content/images/atlas-new-zealand.webp`, `content/images/atlas-egypt.webp`, `content/images/atlas-brasil.webp`
-- Tittel: ETOPO 2022 (høyder og havdyp) og Natural Earth 1:10m (grenser, kyst og innsjøer)
-- Opphav: NOAA National Centers for Environmental Information og Natural Earth
-- Lisens: Fri bruk (public domain)
-- Kilde: <https://www.ncei.noaa.gov/products/etopo-global-relief-model>, <https://www.naturalearthdata.com/>
-- Endringer: Egen karttegning med skyggelagt relieff. Fjellhøydene er overdrevet for at de skal synes.
+- Fil: `content/images/001-hydrogen.webp`
+- Tittel: Magnificent CME Erupts on the Sun - August 31
+- Opphav: NASA/GSFC/SDO
+- Lisens: [Offentlig eie (NASA)](https://www.nasa.gov/nasa-brand-center/images-and-media/)
+- Kilde: <https://images.nasa.gov/details/GSFC_20171208_Archive_e001661>
+- Endringer: Skalert, rund utfasing mot mørk bakgrunn, justert lys.
+
+### Nordlys over St. Lawrence-bukta, 4. januar 2025
+
+- Fil: `content/images/008-oksygen.webp`
+- Tittel: A red and green aurora borealis above Canada's Gulf of St. Lawrence (iss072e451060)
+- Opphav: NASA
+- Lisens: [Offentlig eie (NASA)](https://www.nasa.gov/nasa-brand-center/images-and-media/)
+- Kilde: <https://images.nasa.gov/details/iss072e451060>
+- Endringer: Beskåret, tonet ut til høyre og nederst, justert lys.
+
+### Heliumballong
+
+- Fil: `content/images/002-helium.webp`
+- Tittel: Ballong (egen illustrasjon)
+- Opphav: Discover-prosjektet
+- Lisens: Eget verk, laget i Blender med tools/images/scene.py
+- Endringer: Egenprodusert 3D-rendering.
+
+### Sammenkrøllet aluminiumsfolie
+
+- Fil: `content/images/013-aluminium.webp`
+- Tittel: Folieball (egen illustrasjon)
+- Opphav: Discover-prosjektet
+- Lisens: Eget verk, laget i Blender med tools/images/scene.py
+- Endringer: Egenprodusert 3D-rendering.
+
+### Grafitt fra Sri Lanka og oktaedrisk diamant fra Mir-gruva
+
+- Fil: `content/images/006-karbon.webp`
+- Tittel: Graphite (Sri Lanka) 1 / Octahedral diamond (Mir Kimberlite; Mirnyy, Siberia, Russia) 3
+- Opphav: James St. John
+- Lisens: [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)
+- Kilde: <https://www.flickr.com/photos/jsjgeology/17982122872/>, <https://www.flickr.com/photos/jsjgeology/39043710601/>
+- Endringer: To bilder frilagt og satt sammen på ny bakgrunn, justert lys og farge.
+
+### Stav av polykrystallinsk silisium
+
+- Fil: `content/images/014-silisium.webp`
+- Tittel: Polycrystalline silicon rod
+- Opphav: Warut Roonguthai
+- Lisens: [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+- Kilde: <https://commons.wikimedia.org/wiki/File:Polycrystalline_silicon_rod.jpg>
+- Endringer: Frilagt på ny bakgrunn, justert lys og farge. Den bearbeidede versjonen deles under samme lisens.
+
+### Etset skive av jernmeteoritten Gibeon
+
+- Fil: `content/images/026-jern.webp`
+- Tittel: Octahedrite (Gibeon Meteorite) 21
+- Opphav: James St. John
+- Lisens: [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)
+- Kilde: <https://commons.wikimedia.org/wiki/File:Octahedrite_(Gibeon_Meteorite)_21.jpg>
+- Endringer: Frilagt på ny bakgrunn, justert lys og farge.
+
+### Gedigent kobber
+
+- Fil: `content/images/029-kobber.webp`
+- Tittel: Native Copper Macro Digon3
+- Opphav: Jonathan Zander (Digon3)
+- Lisens: [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+- Kilde: <https://commons.wikimedia.org/wiki/File:Native_Copper_Macro_Digon3.jpg>
+- Endringer: Frilagt på ny bakgrunn, justert lys og farge. Den bearbeidede versjonen deles under samme lisens.
+
+### Gedigent sølv fra Kongsberg
+
+- Fil: `content/images/047-solv.webp`
+- Tittel: Silver (Kongsberg, Norway) 1
+- Opphav: James St. John
+- Lisens: [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)
+- Kilde: <https://commons.wikimedia.org/wiki/File:Silver_(Kongsberg,_Norway)_1_(17090660918).jpg>
+- Endringer: Frilagt på ny bakgrunn, justert lys og farge.
+
+### Gullklump fra Australia
+
+- Fil: `content/images/079-gull.webp`
+- Tittel: Gold nugget (Australia) 4
+- Opphav: James St. John
+- Lisens: [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)
+- Kilde: <https://commons.wikimedia.org/wiki/File:Gold_nugget_(Australia)_4_(16848647509).jpg>
+- Endringer: Frilagt på ny bakgrunn, justert lys og farge.
 
 NASA og ESA har ikke godkjent eller støttet dette prosjektet.
 

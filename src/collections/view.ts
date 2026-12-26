@@ -1,6 +1,6 @@
 import { nudgeAt, type Side } from '../core/placement';
 import type { LoadedEntry } from './loader';
-import type { Fact, Identity } from './types';
+import type { Fact, Identity, Outlined } from './types';
 
 const FADE = 280;
 const SCENE_FADE = 900;
@@ -19,7 +19,7 @@ export interface View {
   showFallback(identity: Identity, side: Side): void;
 }
 
-export function createView(drawMap: (entry: Identity, side: Side) => string, animate: () => boolean): View {
+export function createView(drawMap: (entry: Identity & Outlined, side: Side) => string, animate: () => boolean): View {
   const root = document.documentElement;
   const scenes = byId('scenes');
   const panel = byId('panel');
@@ -55,7 +55,7 @@ export function createView(drawMap: (entry: Identity, side: Side) => string, ani
     byId('fact-text').textContent = f ? f.text : '';
   }
 
-  function setIdentity(e: Identity, side: Side): void {
+  function setIdentity(e: Identity & Outlined, side: Side): void {
     // Plasseringen av kart og bildetekst følger samlingen, og på forsiden skifter den underveis.
     root.setAttribute('data-collection', e.collection);
     root.setAttribute('data-side', side);
