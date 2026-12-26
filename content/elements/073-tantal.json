@@ -1,0 +1,124 @@
+{
+  "id": "73",
+  "number": 73,
+  "status": "draft",
+  "accent": "#a9b6e0",
+  "background": "#08090e",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Overgangsmetall",
+      "sources": [
+        "snl-innskuddsmetallene"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Fast stoff",
+      "sources": [
+        "rsc-73"
+      ]
+    },
+    {
+      "label": "Atommasse",
+      "value": "180,95 u",
+      "sources": [
+        "ciaaw"
+      ]
+    },
+    {
+      "label": "Tetthet",
+      "value": "16,4 g/cm³",
+      "sources": [
+        "rsc-73"
+      ]
+    },
+    {
+      "label": "Smeltepunkt",
+      "value": "3017 °C",
+      "sources": [
+        "rsc-73"
+      ]
+    }
+  ],
+  "image": {
+    "file": "073-tantal.webp",
+    "caption": "En bit tantal på 127 gram, fem centimeter lang.",
+    "credit": "tantal"
+  },
+  "facts": [
+    {
+      "id": "tantal-1",
+      "title": "Kongen som aldri fikk drikke",
+      "text": "I greske sagn måtte kong Tantalos stå i vann som rant unna hver gang han ville drikke. Tantal kan ligge i syre uten å ta til seg noe. Det minnet oppdageren om kongen.",
+      "sources": [
+        "rsc-73",
+        "snl-tantal",
+        "snl-tantalos"
+      ]
+    },
+    {
+      "id": "tantal-2",
+      "title": "40 milligram i lomma",
+      "text": "I en vanlig mobiltelefon er det rundt 40 milligram tantal. Metallet sitter i små deler som lagrer elektrisk ladning. Det har hjulpet til med å gjøre telefonene så små.",
+      "sources": [
+        "snl-tantal",
+        "rsc-73"
+      ]
+    },
+    {
+      "id": "tantal-3",
+      "title": "Metallet i krigens skygge",
+      "text": "I 2025 kom rundt halvparten av verdens tantal fra Den demokratiske republikken Kongo. Penger fra gruvene har vært med på å betale for væpnede konflikter der.",
+      "sources": [
+        "usgs-tantalum",
+        "snl-tantal"
+      ],
+      "note": "1300 av 2500 tonn = 52 prosent."
+    },
+    {
+      "id": "tantal-4",
+      "title": "Reservedeler i kroppen",
+      "text": "Kroppen reagerer ikke på tantal. Derfor kan metallet brukes til plater i hodeskallen, nett som holder magemuskler sammen, og tråd som kobler avrevne nerver.",
+      "sources": [
+        "rsc-73",
+        "snl-tantal"
+      ]
+    },
+    {
+      "id": "tantal-5",
+      "title": "Skjelettet vokser inn",
+      "text": "Kunstige ledd kan få et tynt lag tantal på et materiale fullt av små hull. Det ligner på bein innvendig. Da kan skjelettet vokse inn i leddet og feste det.",
+      "sources": [
+        "rsc-73",
+        "snl-tantal"
+      ],
+      "note": "50 mikrometer tykt."
+    },
+    {
+      "id": "tantal-6",
+      "title": "Forvekslet i over 40 år",
+      "text": "Anders Gustaf Ekeberg fant tantal i Sverige i 1802. Men det lignet så mye på niob at mange trodde de to var samme stoff. Først i 1846 ble det bevist at de var forskjellige.",
+      "sources": [
+        "rsc-73"
+      ]
+    },
+    {
+      "id": "tantal-7",
+      "title": "Kilometer med nylontråd",
+      "text": "En maskin som lager nylon, kan spinne flere kilometer tråd i timen. Vanlige metaller ville blitt slitt ned. Derfor kan delene være laget av en legering med tantal.",
+      "sources": [
+        "snl-tantal"
+      ]
+    },
+    {
+      "id": "tantal-8",
+      "title": "Biter fra seg syre",
+      "text": "Et tynt lag oksid beskytter tantal, så metallet tåler de fleste syrer. Derfor brukes det i utstyr i kjemiske fabrikker. Men flussyre klarer å angripe det.",
+      "sources": [
+        "snl-tantal",
+        "rsc-73"
+      ]
+    }
+  ]
+}

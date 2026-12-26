@@ -1,0 +1,122 @@
+{
+  "id": "70",
+  "number": 70,
+  "status": "draft",
+  "accent": "#c5b8e8",
+  "background": "#09080d",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Lantanoid",
+      "sources": [
+        "snl-ytterbium"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Fast stoff",
+      "sources": [
+        "rsc-70"
+      ]
+    },
+    {
+      "label": "Atommasse",
+      "value": "173,05 u",
+      "sources": [
+        "ciaaw"
+      ]
+    },
+    {
+      "label": "Tetthet",
+      "value": "6,90 g/cm³",
+      "sources": [
+        "rsc-70"
+      ]
+    },
+    {
+      "label": "Smeltepunkt",
+      "value": "824 °C",
+      "sources": [
+        "rsc-70"
+      ]
+    }
+  ],
+  "image": {
+    "file": "070-ytterbium.webp",
+    "caption": "En bit svært rent ytterbium på to gram.",
+    "credit": "ytterbium"
+  },
+  "facts": [
+    {
+      "id": "ytterbium-1",
+      "title": "Klokke for framtida",
+      "text": "En svært god atomklokke med cesium går mindre enn ett sekund feil på 100 millioner år. Forskere mener at ytterbium kan gi klokker som er enda mer nøyaktige.",
+      "sources": [
+        "rsc-70"
+      ]
+    },
+    {
+      "id": "ytterbium-2",
+      "title": "Synlig på tannlegens bilde",
+      "text": "Et stoff med ytterbium kan blandes i plastfyllinger i tenner. Det er ikke giftig, og det slipper ikke gjennom røntgenstråler. Dermed syns fyllingen på røntgenbildet.",
+      "sources": [
+        "snl-ytterbium"
+      ]
+    },
+    {
+      "id": "ytterbium-3",
+      "title": "Ett rødt og ett hvitt pulver",
+      "text": "I 1878 varmet Jean-Charles Galissard de Marignac opp et stoff med erbium. Han endte med to pulver. Det røde var kjent, men det hvite var nytt. Det fikk navn etter Ytterby i Sverige.",
+      "sources": [
+        "rsc-70",
+        "snl-ytterbium"
+      ]
+    },
+    {
+      "id": "ytterbium-4",
+      "title": "Gjemte på to til",
+      "text": "Det hvite pulveret med ytterbium var ikke så rent som oppdageren trodde. Året etter ble scandium funnet i det. I 1907 viste det seg at også lutetium hadde ligget der.",
+      "sources": [
+        "snl-ytterbium",
+        "rsc-68",
+        "rsc-70"
+      ],
+      "note": "Scandium i 1879."
+    },
+    {
+      "id": "ytterbium-5",
+      "title": "Merker en eksplosjon",
+      "text": "De elektriske egenskapene til ytterbium er blitt brukt til å måle kjernefysiske eksplosjoner. Metallet kan vise hvor kraftig trykkbølgen er.",
+      "sources": [
+        "snl-ytterbium"
+      ]
+    },
+    {
+      "id": "ytterbium-6",
+      "title": "Hemmelig kode på sedler",
+      "text": "Ytterbium og erbium kan sammen gjøre usynlig, infrarødt lys om til grønt og rødt. Forskere vil bruke det på pengesedler. Da kan en laserpenn vise om seddelen er ekte.",
+      "sources": [
+        "rsc-70"
+      ]
+    },
+    {
+      "id": "ytterbium-7",
+      "title": "Ikke så sjeldent",
+      "text": "Ytterbium blir kalt et sjeldent jordmetall. Men det er mer av det på jorda enn av både brom, uran og arsen. Navnet på gruppa lurer oss.",
+      "sources": [
+        "rsc-70"
+      ]
+    },
+    {
+      "id": "ytterbium-8",
+      "title": "Skiller seg ut fra naboene",
+      "text": "Naboene thulium og lutetium smelter ved over 1500 grader. Ytterbium smelter allerede ved 824 grader. Det er også mye lettere enn de to andre.",
+      "sources": [
+        "rsc-69",
+        "rsc-70",
+        "rsc-71"
+      ],
+      "note": "Tetthet 9,32, 6,90 og 9,84."
+    }
+  ]
+}

@@ -1,4 +1,10 @@
 {
+  "bipm-kilogram": {
+    "title": "International Prototype of the Kilogram (IPK)",
+    "publisher": "Bureau International des Poids et Mesures",
+    "url": "https://www.bipm.org/en/mass-metrology/ipk",
+    "checked": "2026-12-26"
+  },
   "cern-kulde": {
     "title": "Cryogenics: Low temperatures, high performance",
     "publisher": "CERN",
@@ -17,10 +23,22 @@
     "url": "https://www.energy.gov/science/np/articles/neutron-star-mergers-create-heavy-elements",
     "checked": "2026-12-25"
   },
+  "dsa-hva-er-radon": {
+    "title": "Hva er radon?",
+    "publisher": "Direktoratet for strålevern og atomsikkerhet",
+    "url": "https://www.dsa.no/radon/hva-er-radon",
+    "checked": "2026-12-26"
+  },
   "dsa-jodtabletter": {
     "title": "Jodtabletter ved atomulykker",
     "publisher": "Direktoratet for strålevern og atomsikkerhet",
     "url": "https://www.dsa.no/atomberedskap/jodtabletter",
+    "checked": "2026-12-26"
+  },
+  "dsa-radon": {
+    "title": "Radon",
+    "publisher": "Direktoratet for strålevern og atomsikkerhet",
+    "url": "https://www.dsa.no/radon",
     "checked": "2026-12-26"
   },
   "ebi-hemocyanin": {
@@ -28,6 +46,12 @@
     "publisher": "EMBL-EBI, Protein Data Bank in Europe",
     "url": "https://www.ebi.ac.uk/pdbe/node/22848",
     "checked": "2026-12-25"
+  },
+  "ioe-vismut": {
+    "title": "Bismuth",
+    "publisher": "Images of Elements",
+    "url": "https://images-of-elements.com/bismuth.php",
+    "checked": "2026-12-26"
   },
   "nasa-dawn-motor": {
     "title": "Dawn: Ion Propulsion",
@@ -53,11 +77,29 @@
     "url": "https://science.nasa.gov/mission/webb/webbs-mirrors/",
     "checked": "2026-12-25"
   },
+  "ngu-thorium": {
+    "title": "Thorium. Energimineral",
+    "publisher": "Norges geologiske undersøkelse",
+    "url": "https://www.ngu.no/geologiske-ressurser/thorium",
+    "checked": "2026-12-26"
+  },
+  "nhm-dinosaurer": {
+    "title": "How an asteroid ended the age of the dinosaurs",
+    "publisher": "Natural History Museum",
+    "url": "https://www.nhm.ac.uk/discover/how-an-asteroid-caused-extinction-of-dinosaurs.html",
+    "checked": "2026-12-26"
+  },
   "noaa-oksygen": {
     "title": "How much oxygen comes from the ocean?",
     "publisher": "NOAA",
     "url": "https://oceanservice.noaa.gov/facts/ocean-oxygen.html",
     "checked": "2026-12-25"
+  },
+  "nobel-curie-kjemi": {
+    "title": "Marie Curie – Facts (Chemistry 1911)",
+    "publisher": "Nobel Prize Outreach",
+    "url": "https://www.nobelprize.org/prizes/chemistry/1911/marie-curie/facts/",
+    "checked": "2026-12-26"
   },
   "nobel-kvanteprikker": {
     "title": "The Nobel Prize in Chemistry 2023: press release",
@@ -425,10 +467,106 @@
     "url": "https://periodic-table.rsc.org/element/62/samarium",
     "checked": "2026-12-26"
   },
+  "rsc-63": {
+    "title": "Periodic Table: Europium",
+    "publisher": "Royal Society of Chemistry",
+    "url": "https://periodic-table.rsc.org/element/63/europium",
+    "checked": "2026-12-26"
+  },
+  "rsc-64": {
+    "title": "Periodic Table: Gadolinium",
+    "publisher": "Royal Society of Chemistry",
+    "url": "https://periodic-table.rsc.org/element/64/gadolinium",
+    "checked": "2026-12-26"
+  },
+  "rsc-65": {
+    "title": "Periodic Table: Terbium",
+    "publisher": "Royal Society of Chemistry",
+    "url": "https://periodic-table.rsc.org/element/65/terbium",
+    "checked": "2026-12-26"
+  },
+  "rsc-66": {
+    "title": "Periodic Table: Dysprosium",
+    "publisher": "Royal Society of Chemistry",
+    "url": "https://periodic-table.rsc.org/element/66/dysprosium",
+    "checked": "2026-12-26"
+  },
+  "rsc-67": {
+    "title": "Periodic Table: Holmium",
+    "publisher": "Royal Society of Chemistry",
+    "url": "https://periodic-table.rsc.org/element/67/holmium",
+    "checked": "2026-12-26"
+  },
+  "rsc-68": {
+    "title": "Periodic Table: Erbium",
+    "publisher": "Royal Society of Chemistry",
+    "url": "https://periodic-table.rsc.org/element/68/erbium",
+    "checked": "2026-12-26"
+  },
+  "rsc-69": {
+    "title": "Periodic Table: Thulium",
+    "publisher": "Royal Society of Chemistry",
+    "url": "https://periodic-table.rsc.org/element/69/thulium",
+    "checked": "2026-12-26"
+  },
   "rsc-7": {
     "title": "Periodic Table: Nitrogen",
     "publisher": "Royal Society of Chemistry",
     "url": "https://periodic-table.rsc.org/element/7/nitrogen",
+    "checked": "2026-12-26"
+  },
+  "rsc-70": {
+    "title": "Periodic Table: Ytterbium",
+    "publisher": "Royal Society of Chemistry",
+    "url": "https://periodic-table.rsc.org/element/70/ytterbium",
+    "checked": "2026-12-26"
+  },
+  "rsc-71": {
+    "title": "Periodic Table: Lutetium",
+    "publisher": "Royal Society of Chemistry",
+    "url": "https://periodic-table.rsc.org/element/71/lutetium",
+    "checked": "2026-12-26"
+  },
+  "rsc-72": {
+    "title": "Periodic Table: Hafnium",
+    "publisher": "Royal Society of Chemistry",
+    "url": "https://periodic-table.rsc.org/element/72/hafnium",
+    "checked": "2026-12-26"
+  },
+  "rsc-73": {
+    "title": "Periodic Table: Tantalum",
+    "publisher": "Royal Society of Chemistry",
+    "url": "https://periodic-table.rsc.org/element/73/tantalum",
+    "checked": "2026-12-26"
+  },
+  "rsc-74": {
+    "title": "Periodic Table: Tungsten",
+    "publisher": "Royal Society of Chemistry",
+    "url": "https://periodic-table.rsc.org/element/74/tungsten",
+    "checked": "2026-12-26"
+  },
+  "rsc-75": {
+    "title": "Periodic Table: Rhenium",
+    "publisher": "Royal Society of Chemistry",
+    "url": "https://periodic-table.rsc.org/element/75/rhenium",
+    "checked": "2026-12-26"
+  },
+  "rsc-76": {
+    "title": "Periodic Table: Osmium",
+    "publisher": "Royal Society of Chemistry",
+    "url": "https://periodic-table.rsc.org/element/76/osmium",
+    "checked": "2026-12-26"
+  },
+  "rsc-77": {
+    "title": "Periodic Table: Iridium",
+    "publisher": "Royal Society of Chemistry",
+    "url": "https://periodic-table.rsc.org/element/77/iridium",
+    "checked": "2026-12-26"
+  },
+  "rsc-78": {
+    "title": "Periodic Table: Platinum",
+    "publisher": "Royal Society of Chemistry",
+    "url": "https://periodic-table.rsc.org/element/78/platinum",
     "checked": "2026-12-26"
   },
   "rsc-79": {
@@ -443,10 +581,82 @@
     "url": "https://periodic-table.rsc.org/element/8/oxygen",
     "checked": "2026-12-25"
   },
+  "rsc-80": {
+    "title": "Periodic Table: Mercury",
+    "publisher": "Royal Society of Chemistry",
+    "url": "https://periodic-table.rsc.org/element/80/mercury",
+    "checked": "2026-12-26"
+  },
+  "rsc-81": {
+    "title": "Periodic Table: Thallium",
+    "publisher": "Royal Society of Chemistry",
+    "url": "https://periodic-table.rsc.org/element/81/thallium",
+    "checked": "2026-12-26"
+  },
+  "rsc-82": {
+    "title": "Periodic Table: Lead",
+    "publisher": "Royal Society of Chemistry",
+    "url": "https://periodic-table.rsc.org/element/82/lead",
+    "checked": "2026-12-26"
+  },
+  "rsc-83": {
+    "title": "Periodic Table: Bismuth",
+    "publisher": "Royal Society of Chemistry",
+    "url": "https://periodic-table.rsc.org/element/83/bismuth",
+    "checked": "2026-12-26"
+  },
+  "rsc-84": {
+    "title": "Periodic Table: Polonium",
+    "publisher": "Royal Society of Chemistry",
+    "url": "https://periodic-table.rsc.org/element/84/polonium",
+    "checked": "2026-12-26"
+  },
+  "rsc-85": {
+    "title": "Periodic Table: Astatine",
+    "publisher": "Royal Society of Chemistry",
+    "url": "https://periodic-table.rsc.org/element/85/astatine",
+    "checked": "2026-12-26"
+  },
+  "rsc-86": {
+    "title": "Periodic Table: Radon",
+    "publisher": "Royal Society of Chemistry",
+    "url": "https://periodic-table.rsc.org/element/86/radon",
+    "checked": "2026-12-26"
+  },
+  "rsc-87": {
+    "title": "Periodic Table: Francium",
+    "publisher": "Royal Society of Chemistry",
+    "url": "https://periodic-table.rsc.org/element/87/francium",
+    "checked": "2026-12-26"
+  },
+  "rsc-88": {
+    "title": "Periodic Table: Radium",
+    "publisher": "Royal Society of Chemistry",
+    "url": "https://periodic-table.rsc.org/element/88/radium",
+    "checked": "2026-12-26"
+  },
+  "rsc-89": {
+    "title": "Periodic Table: Actinium",
+    "publisher": "Royal Society of Chemistry",
+    "url": "https://periodic-table.rsc.org/element/89/actinium",
+    "checked": "2026-12-26"
+  },
   "rsc-9": {
     "title": "Periodic Table: Fluorine",
     "publisher": "Royal Society of Chemistry",
     "url": "https://periodic-table.rsc.org/element/9/fluorine",
+    "checked": "2026-12-26"
+  },
+  "rsc-90": {
+    "title": "Periodic Table: Thorium",
+    "publisher": "Royal Society of Chemistry",
+    "url": "https://periodic-table.rsc.org/element/90/thorium",
+    "checked": "2026-12-26"
+  },
+  "rsc-91": {
+    "title": "Periodic Table: Protactinium",
+    "publisher": "Royal Society of Chemistry",
+    "url": "https://periodic-table.rsc.org/element/91/protactinium",
     "checked": "2026-12-26"
   },
   "sml-magesyre": {
@@ -455,11 +665,23 @@
     "url": "https://sml.snl.no/magesyre",
     "checked": "2026-12-26"
   },
+  "snl-actinium": {
+    "title": "actinium",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/actinium",
+    "checked": "2026-12-26"
+  },
   "snl-aluminium": {
     "title": "Aluminium",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/aluminium",
     "checked": "2026-12-25"
+  },
+  "snl-amalgam": {
+    "title": "amalgam",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/amalgam",
+    "checked": "2026-12-26"
   },
   "snl-antimon": {
     "title": "antimon",
@@ -489,6 +711,12 @@
     "title": "arsenikk",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/arsenikk",
+    "checked": "2026-12-26"
+  },
+  "snl-astat": {
+    "title": "astat",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/astat",
     "checked": "2026-12-26"
   },
   "snl-atomur": {
@@ -544,6 +772,12 @@
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/bladgull",
     "checked": "2026-12-25"
+  },
+  "snl-bly": {
+    "title": "bly",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/bly",
+    "checked": "2026-12-26"
   },
   "snl-blyant": {
     "title": "Blyant",
@@ -611,6 +845,18 @@
     "url": "https://snl.no/cesium",
     "checked": "2026-12-26"
   },
+  "snl-cisplatin": {
+    "title": "cisplatin",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/cisplatin",
+    "checked": "2026-12-26"
+  },
+  "snl-cleve": {
+    "title": "Per Teodor Cleve",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Per_Teodor_Cleve",
+    "checked": "2026-12-26"
+  },
   "snl-coelestin": {
     "title": "cølestin",
     "publisher": "Store norske leksikon",
@@ -621,6 +867,12 @@
     "title": "daguerreotypi",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/daguerreotypi",
+    "checked": "2026-12-26"
+  },
+  "snl-debierne": {
+    "title": "André Louis Debierne",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Andr%C3%A9_Louis_Debierne",
     "checked": "2026-12-26"
   },
   "snl-dodehavet": {
@@ -641,16 +893,46 @@
     "url": "https://snl.no/dykkersyke",
     "checked": "2026-12-26"
   },
+  "snl-dysprosium": {
+    "title": "dysprosium",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/dysprosium",
+    "checked": "2026-12-26"
+  },
   "snl-eggeskall": {
     "title": "eggeskall",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/eggeskall",
     "checked": "2026-12-26"
   },
+  "snl-erbium": {
+    "title": "erbium",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/erbium",
+    "checked": "2026-12-26"
+  },
+  "snl-esmark": {
+    "title": "Morten Thrane Esmark",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Morten_Thrane_Esmark",
+    "checked": "2026-12-26"
+  },
+  "snl-europium": {
+    "title": "europium",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/europium",
+    "checked": "2026-12-26"
+  },
   "snl-fensfeltet": {
     "title": "Fensfeltet",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Fensfeltet",
+    "checked": "2026-12-26"
+  },
+  "snl-fiberoptikk": {
+    "title": "fiberoptikk",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/fiberoptikk",
     "checked": "2026-12-26"
   },
   "snl-fluor": {
@@ -683,6 +965,12 @@
     "url": "https://snl.no/fosfor",
     "checked": "2026-12-26"
   },
+  "snl-francium": {
+    "title": "francium",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/francium",
+    "checked": "2026-12-26"
+  },
   "snl-fyrstikker": {
     "title": "fyrstikker",
     "publisher": "Store norske leksikon",
@@ -693,6 +981,18 @@
     "title": "fyrverkeri",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/fyrverkeri",
+    "checked": "2026-12-26"
+  },
+  "snl-gadolin": {
+    "title": "Johan Gadolin",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Johan_Gadolin",
+    "checked": "2026-12-26"
+  },
+  "snl-gadolinium": {
+    "title": "gadolinium",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/gadolinium",
     "checked": "2026-12-26"
   },
   "snl-gallium": {
@@ -725,6 +1025,12 @@
     "url": "https://snl.no/glass",
     "checked": "2026-12-25"
   },
+  "snl-glodelampe": {
+    "title": "glødelampe",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/gl%C3%B8delampe",
+    "checked": "2026-12-26"
+  },
   "snl-guano": {
     "title": "guano",
     "publisher": "Store norske leksikon",
@@ -736,6 +1042,12 @@
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/gull",
     "checked": "2026-12-25"
+  },
+  "snl-hafnium": {
+    "title": "hafnium",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/hafnium",
+    "checked": "2026-12-26"
   },
   "snl-helium": {
     "title": "Helium",
@@ -755,10 +1067,22 @@
     "url": "https://snl.no/hemocyaniner",
     "checked": "2026-12-25"
   },
+  "snl-hevesy": {
+    "title": "George de Hevesy",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/George_de_Hevesy",
+    "checked": "2026-12-26"
+  },
   "snl-hofteprotese": {
     "title": "hofteprotese",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/hofteprotese",
+    "checked": "2026-12-26"
+  },
+  "snl-holmium": {
+    "title": "holmium",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/holmium",
     "checked": "2026-12-26"
   },
   "snl-hydrogen": {
@@ -777,6 +1101,12 @@
     "title": "innskuddsmetallene",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/innskuddsmetallene",
+    "checked": "2026-12-26"
+  },
+  "snl-iridium": {
+    "title": "iridium",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/iridium",
     "checked": "2026-12-26"
   },
   "snl-jern": {
@@ -837,6 +1167,12 @@
     "title": "karies",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/karies",
+    "checked": "2026-12-26"
+  },
+  "snl-kilogram": {
+    "title": "kilogram",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/kilogram",
     "checked": "2026-12-26"
   },
   "snl-klor": {
@@ -923,6 +1259,12 @@
     "url": "https://snl.no/krypton",
     "checked": "2026-12-26"
   },
+  "snl-kvikksolv": {
+    "title": "kvikksølv",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/kvikks%C3%B8lv",
+    "checked": "2026-12-26"
+  },
   "snl-lantan": {
     "title": "lantan",
     "publisher": "Store norske leksikon",
@@ -941,10 +1283,22 @@
     "url": "https://snl.no/LHC",
     "checked": "2026-12-26"
   },
+  "snl-lise-meitner": {
+    "title": "Lise Meitner",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Lise_Meitner",
+    "checked": "2026-12-26"
+  },
   "snl-litium": {
     "title": "litium",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/litium",
+    "checked": "2026-12-26"
+  },
+  "snl-lutetium": {
+    "title": "lutetium",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/lutetium",
     "checked": "2026-12-26"
   },
   "snl-lysdiode": {
@@ -975,6 +1329,12 @@
     "title": "manganknoller",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/manganknoller",
+    "checked": "2026-12-26"
+  },
+  "snl-marie-curie": {
+    "title": "Marie Curie",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Marie_Curie",
     "checked": "2026-12-26"
   },
   "snl-messing": {
@@ -1043,6 +1403,12 @@
     "url": "https://snl.no/neon",
     "checked": "2026-12-26"
   },
+  "snl-niels-bohr": {
+    "title": "Niels Bohr",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Niels_Bohr",
+    "checked": "2026-12-26"
+  },
   "snl-nikkel": {
     "title": "nikkel",
     "publisher": "Store norske leksikon",
@@ -1097,6 +1463,18 @@
     "url": "https://snl.no/oksygen",
     "checked": "2026-12-25"
   },
+  "snl-orsdalen": {
+    "title": "Ørsdalen",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/%C3%98rsdalen",
+    "checked": "2026-12-26"
+  },
+  "snl-osmium": {
+    "title": "osmium",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/osmium",
+    "checked": "2026-12-26"
+  },
   "snl-ozon": {
     "title": "Ozon",
     "publisher": "Store norske leksikon",
@@ -1121,6 +1499,18 @@
     "url": "https://snl.no/patina",
     "checked": "2026-12-25"
   },
+  "snl-platina": {
+    "title": "platina",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/platina",
+    "checked": "2026-12-26"
+  },
+  "snl-polonium": {
+    "title": "polonium",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/polonium",
+    "checked": "2026-12-26"
+  },
   "snl-praseodym": {
     "title": "praseodym",
     "publisher": "Store norske leksikon",
@@ -1131,6 +1521,12 @@
     "title": "promethium",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/promethium",
+    "checked": "2026-12-26"
+  },
+  "snl-protactinium": {
+    "title": "protactinium",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/protactinium",
     "checked": "2026-12-26"
   },
   "snl-purpur": {
@@ -1149,6 +1545,36 @@
     "title": "radioaktivt nedfall",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/radioaktivt_nedfall",
+    "checked": "2026-12-26"
+  },
+  "snl-radium": {
+    "title": "radium",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/radium",
+    "checked": "2026-12-26"
+  },
+  "snl-radiumhospitalet": {
+    "title": "Radiumhospitalet",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Radiumhospitalet",
+    "checked": "2026-12-26"
+  },
+  "snl-radon": {
+    "title": "radon",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/radon",
+    "checked": "2026-12-26"
+  },
+  "snl-rhenium": {
+    "title": "rhenium",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/rhenium",
+    "checked": "2026-12-26"
+  },
+  "snl-rhinen": {
+    "title": "Rhinen",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Rhinen",
     "checked": "2026-12-26"
   },
   "snl-rhodium": {
@@ -1229,6 +1655,12 @@
     "url": "https://snl.no/sink",
     "checked": "2026-12-26"
   },
+  "snl-sinober": {
+    "title": "sinober",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/sinober",
+    "checked": "2026-12-26"
+  },
   "snl-skismoring": {
     "title": "skismøring",
     "publisher": "Store norske leksikon",
@@ -1301,6 +1733,18 @@
     "url": "https://snl.no/svovel",
     "checked": "2026-12-26"
   },
+  "snl-tantal": {
+    "title": "tantal",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/tantal",
+    "checked": "2026-12-26"
+  },
+  "snl-tantalos": {
+    "title": "Tantalos",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Tantalos",
+    "checked": "2026-12-26"
+  },
   "snl-technetium": {
     "title": "technetium",
     "publisher": "Store norske leksikon",
@@ -1313,6 +1757,36 @@
     "url": "https://snl.no/tellur",
     "checked": "2026-12-26"
   },
+  "snl-terbium": {
+    "title": "terbium",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/terbium",
+    "checked": "2026-12-26"
+  },
+  "snl-thallium": {
+    "title": "thallium",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/thallium",
+    "checked": "2026-12-26"
+  },
+  "snl-thoritt": {
+    "title": "thoritt",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/thoritt",
+    "checked": "2026-12-26"
+  },
+  "snl-thorium": {
+    "title": "thorium",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/thorium",
+    "checked": "2026-12-26"
+  },
+  "snl-thoriumreaktor": {
+    "title": "thoriumreaktor",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/thoriumreaktor",
+    "checked": "2026-12-26"
+  },
   "snl-thortveititt": {
     "title": "thortveititt",
     "publisher": "Store norske leksikon",
@@ -1323,6 +1797,12 @@
     "title": "thulitt",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/thulitt",
+    "checked": "2026-12-26"
+  },
+  "snl-thulium": {
+    "title": "thulium",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/thulium",
     "checked": "2026-12-26"
   },
   "snl-tinn": {
@@ -1379,6 +1859,12 @@
     "url": "https://snl.no/vanadium",
     "checked": "2026-12-26"
   },
+  "snl-vismut": {
+    "title": "vismut",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/vismut",
+    "checked": "2026-12-26"
+  },
   "snl-vulkanisering": {
     "title": "vulkanisering",
     "publisher": "Store norske leksikon",
@@ -1397,10 +1883,22 @@
     "url": "https://snl.no/Wieliczka",
     "checked": "2026-12-26"
   },
+  "snl-wolfram": {
+    "title": "wolfram",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/wolfram",
+    "checked": "2026-12-26"
+  },
   "snl-xenon": {
     "title": "xenon",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/xenon",
+    "checked": "2026-12-26"
+  },
+  "snl-ytterbium": {
+    "title": "ytterbium",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/ytterbium",
     "checked": "2026-12-26"
   },
   "snl-ytterby": {
@@ -1428,6 +1926,12 @@
     "year": 2025,
     "checked": "2026-12-25"
   },
+  "usgs-bismuth": {
+    "title": "Mineral Commodity Summaries 2026: Bismuth",
+    "publisher": "U.S. Geological Survey",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-bismuth.pdf",
+    "checked": "2026-12-26"
+  },
   "usgs-cobalt": {
     "title": "Mineral Commodity Summaries 2026: Cobalt",
     "publisher": "U.S. Geological Survey",
@@ -1447,11 +1951,29 @@
     "url": "https://www.usgs.gov/faqs/how-much-gold-has-been-found-world",
     "checked": "2026-12-25"
   },
+  "usgs-lead": {
+    "title": "Mineral Commodity Summaries 2026: Lead",
+    "publisher": "U.S. Geological Survey",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-lead.pdf",
+    "checked": "2026-12-26"
+  },
   "usgs-platinum-group": {
     "title": "Mineral Commodity Summaries 2026: Platinum-Group Metals",
     "publisher": "U.S. Geological Survey",
     "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-platinum-group.pdf",
     "year": 2025,
+    "checked": "2026-12-26"
+  },
+  "usgs-rare-earths": {
+    "title": "Mineral Commodity Summaries 2026: Rare earths",
+    "publisher": "U.S. Geological Survey",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-rare-earths.pdf",
+    "checked": "2026-12-26"
+  },
+  "usgs-rhenium": {
+    "title": "Mineral Commodity Summaries 2026: Rhenium",
+    "publisher": "U.S. Geological Survey",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-rhenium.pdf",
     "checked": "2026-12-26"
   },
   "usgs-silicon": {
@@ -1460,5 +1982,11 @@
     "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-silicon.pdf",
     "year": 2025,
     "checked": "2026-12-25"
+  },
+  "usgs-tantalum": {
+    "title": "Mineral Commodity Summaries 2026: Tantalum",
+    "publisher": "U.S. Geological Survey",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-tantalum.pdf",
+    "checked": "2026-12-26"
   }
 }

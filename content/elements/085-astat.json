@@ -1,0 +1,117 @@
+{
+  "id": "85",
+  "number": 85,
+  "status": "draft",
+  "accent": "#b79cf0",
+  "background": "#090710",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Halogen",
+      "sources": [
+        "snl-astat"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Trolig fast stoff",
+      "sources": [
+        "rsc-85"
+      ]
+    },
+    {
+      "label": "Halveringstid",
+      "value": "8,1 timer",
+      "sources": [
+        "rsc-85",
+        "snl-astat"
+      ]
+    },
+    {
+      "label": "Først laget",
+      "value": "1940",
+      "sources": [
+        "rsc-85"
+      ]
+    }
+  ],
+  "image": {
+    "file": "085-astat.webp",
+    "caption": "Strålingen fra 40 milliarddels gram astat lyser blått. Stoffet kan ikke ses.",
+    "credit": "astat"
+  },
+  "facts": [
+    {
+      "id": "astat-1",
+      "title": "Sjeldnest på jorda",
+      "text": "Ikke noe naturlig grunnstoff er sjeldnere enn astat. I den øverste kilometeren av jordskorpa er det bare rundt 44 milligram. Det er omtrent som to riskorn.",
+      "sources": [
+        "snl-astat",
+        "rsc-85"
+      ],
+      "note": "Et riskorn veier rundt 20–25 mg."
+    },
+    {
+      "id": "astat-2",
+      "title": "Ingen har sett det",
+      "text": "Ingen har klart å lage nok astat til at det kan ses. En synlig bit ville blitt så varm av sin egen stråling at den fordampet nesten med en gang.",
+      "sources": [
+        "snl-astat",
+        "rsc-85"
+      ]
+    },
+    {
+      "id": "astat-3",
+      "title": "Ustabilt i navnet",
+      "text": "Astat kommer av det greske ordet for ustabil. Selv av den mest holdbare typen er halvparten borte etter litt over åtte timer. Resten forsvinner enda raskere.",
+      "sources": [
+        "rsc-85",
+        "snl-astat"
+      ]
+    },
+    {
+      "id": "astat-4",
+      "title": "Laget før det ble funnet",
+      "text": "I 1940 skjøt tre forskere i California små partikler på vismut. Slik laget de astat for første gang. Etterpå viste det seg at det også finnes ørsmå mengder i naturen.",
+      "sources": [
+        "rsc-85",
+        "snl-astat"
+      ]
+    },
+    {
+      "id": "astat-5",
+      "title": "Ventet sju år på navnet",
+      "text": "Astat ble laget i 1940, men fikk ikke navn før i 1947. Under krigen måtte forskerne bruke tida på andre ting. De arbeidet med å utvikle atombomben.",
+      "sources": [
+        "snl-astat",
+        "rsc-85"
+      ]
+    },
+    {
+      "id": "astat-6",
+      "title": "Kunne ikke dra hjem",
+      "text": "Emilio Segrè var på besøk i California da det kom lover mot jøder i Italia. Dermed mistet han muligheten til å arbeide ved universitetet hjemme. Han ble værende og var med på å lage astat.",
+      "sources": [
+        "rsc-85"
+      ]
+    },
+    {
+      "id": "astat-7",
+      "title": "Treffer bare de nærmeste",
+      "text": "Strålingen fra en type astat når bare rundt 50 tusendels millimeter inn i kroppen. Forskere håper at den kan ødelegge små klynger av kreftceller og spare de friske rundt.",
+      "sources": [
+        "rsc-85",
+        "snl-astat"
+      ]
+    },
+    {
+      "id": "astat-8",
+      "title": "Fargen må gjettes",
+      "text": "Ingen vet sikkert hvordan astat ser ut. Slektningene klor, brom og jod blir mørkere jo tyngre de er. Derfor ville astat trolig vært enda mørkere fiolett enn jod.",
+      "sources": [
+        "snl-astat",
+        "rsc-85"
+      ]
+    }
+  ]
+}

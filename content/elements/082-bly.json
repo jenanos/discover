@@ -1,0 +1,126 @@
+{
+  "id": "82",
+  "number": 82,
+  "status": "draft",
+  "accent": "#aab6c6",
+  "background": "#08090c",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Metall",
+      "sources": [
+        "snl-bly"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Fast stoff",
+      "sources": [
+        "rsc-82"
+      ]
+    },
+    {
+      "label": "Atommasse",
+      "value": "207,2 u",
+      "sources": [
+        "ciaaw"
+      ]
+    },
+    {
+      "label": "Tetthet",
+      "value": "11,3 g/cm³",
+      "sources": [
+        "rsc-82"
+      ]
+    },
+    {
+      "label": "Smeltepunkt",
+      "value": "327 °C",
+      "sources": [
+        "rsc-82"
+      ]
+    }
+  ],
+  "image": {
+    "file": "082-bly.webp",
+    "caption": "En dråpe svært rent bly som har stivnet, to centimeter bred.",
+    "credit": "bly"
+  },
+  "facts": [
+    {
+      "id": "bly-1",
+      "title": "Rørleggerens latinske navn",
+      "text": "Bly heter «plumbum» på latin. Derfor er symbolet Pb. Romerne laget vannrør av bly, og det lever videre på engelsk: Der heter rørlegger «plumber».",
+      "sources": [
+        "rsc-82",
+        "snl-bly"
+      ]
+    },
+    {
+      "id": "bly-2",
+      "title": "Advarselen fra romertida",
+      "text": "Allerede i romertida mente ingeniøren Vitruvius at vannrør burde lages av brent leire, ikke av bly. Folk visste at metallet kunne være farlig. Likevel ble det brukt i mange hundre år til.",
+      "sources": [
+        "rsc-82"
+      ]
+    },
+    {
+      "id": "bly-3",
+      "title": "Ut av bensinen",
+      "text": "Før ble det blandet bly i bensin for at motorene skulle gå jevnere. Blyet kom ut med eksosen og forurenset lufta. Fra 1980-tallet ble blybensinen faset ut.",
+      "sources": [
+        "snl-bly"
+      ]
+    },
+    {
+      "id": "bly-4",
+      "title": "En frakk av bly",
+      "text": "Bly har høy tetthet og stopper røntgenstråler godt. Derfor kan pasienter få på seg en blyfrakk ved noen undersøkelser, så resten av kroppen er beskyttet.",
+      "sources": [
+        "snl-bly"
+      ]
+    },
+    {
+      "id": "bly-5",
+      "title": "Batteriet i bilen",
+      "text": "Bly brukes i bilbatterier. I USA gikk rundt to tredeler av alt blyet til batterier i 2025. Gamle batterier blir smeltet om, så metallet kan brukes på nytt.",
+      "sources": [
+        "usgs-lead",
+        "snl-bly"
+      ],
+      "note": "67 prosent."
+    },
+    {
+      "id": "bly-6",
+      "title": "Der radioaktiviteten slutter",
+      "text": "Uran og thorium blir sakte om til andre stoffer. Etter mange steg ender de som bly, som er stabilt. Mengden bly kan derfor avsløre hvor gammel en stein er.",
+      "sources": [
+        "snl-bly"
+      ]
+    },
+    {
+      "id": "bly-7",
+      "title": "Blankt på innsiden",
+      "text": "Skjærer du i bly med kniv, er snittet blankt. I fuktig luft blir det fort matt og grått. Det grå laget beskytter metallet under.",
+      "sources": [
+        "snl-bly"
+      ]
+    },
+    {
+      "id": "bly-8",
+      "title": "Sølvet som lå i blyet",
+      "text": "På Konnerud ved Drammen og på Grua på Hadeland ble det drevet gruver etter blyglans. Det var egentlig sølvet i malmen som lokket mest.",
+      "sources": [
+        "snl-bly"
+      ]
+    },
+    {
+      "id": "bly-9",
+      "title": "Drømmen om å lage gull",
+      "text": "Alkymistene prøvde å gjøre bly om til gull. De trodde at bly sakte modnet til finere metaller nede i jorda. De klarte det aldri, men lærte en del kjemi underveis.",
+      "sources": [
+        "rsc-82"
+      ]
+    }
+  ]
+}

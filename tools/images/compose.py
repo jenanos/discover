@@ -71,6 +71,29 @@ SCENES = {
     '060-neodym':    dict(src='cut/neodym.png', bg=(11, 8, 16), glow=(50, 40, 74), box=(820, 610), pos=(565, 705), gain=0.95, gamma=1.15, sat=1.15, tint=(1, 1, 1), light=.5),
     '062-samarium':  dict(src='cut/samarium.png', bg=(12, 11, 8), glow=(58, 54, 38), box=(860, 620), pos=(565, 705), gain=1.1, gamma=1.15, sat=0.7, tint=(1.02, 1, 0.97)),
     '061-promethium': dict(src='cut/promethium.png', bg=(7, 12, 9), glow=(34, 58, 44), box=(900, 560), pos=(565, 660), gain=1.3, gamma=1.1, sat=.9, tint=(1, 1, 1), light=.6),
+    '063-europium': dict(src='cut/europium.png', bg=(13, 8, 9), glow=(60, 36, 38), box=(720, 600), pos=(565, 705), gain=0.95, gamma=1.15, sat=0.7, tint=(1, 1, 1)),
+    '064-gadolinium': dict(src='cut/gadolinium.png', bg=(7, 10, 14), glow=(34, 46, 62), box=(860, 610), pos=(565, 705), gain=1.45, gamma=0.9, sat=0.4, tint=(1, 1, 1)),
+    '065-terbium': dict(src='cut/terbium.png', bg=(7, 13, 8), glow=(34, 60, 38), box=(800, 600), pos=(565, 705), gain=1.1, gamma=1.0, sat=0.6, tint=(1, 1, 1)),
+    '066-dysprosium': dict(src='cut/dysprosium.png', bg=(12, 11, 7), glow=(58, 52, 32), box=(820, 610), pos=(565, 705), gain=1.45, gamma=0.9, sat=0.6, tint=(1, 1, 1)),
+    '067-holmium': dict(src='cut/holmium.png', bg=(13, 11, 6), glow=(62, 50, 26), box=(840, 620), pos=(565, 705), gain=1.15, gamma=1.0, sat=0.8, tint=(1, 1, 1)),
+    '068-erbium': dict(src='cut/erbium.png', bg=(14, 8, 11), glow=(64, 36, 48), box=(700, 610), pos=(565, 705), gain=1.2, gamma=1.0, sat=0.6, tint=(1, 1, 1)),
+    '069-thulium': dict(src='cut/thulium.png', bg=(6, 12, 13), glow=(28, 54, 58), box=(820, 620), pos=(565, 705), gain=1.5, gamma=0.85, sat=0.6, tint=(1, 1, 1)),
+    '070-ytterbium': dict(src='cut/ytterbium.png', bg=(9, 8, 14), glow=(44, 38, 64), box=(780, 620), pos=(565, 705), gain=1.1, gamma=1.0, sat=0.6, tint=(1, 1, 1)),
+    '071-lutetium': dict(src='cut/lutetium.png', bg=(9, 10, 13), glow=(44, 48, 58), box=(620, 610), pos=(565, 705), gain=1.1, gamma=1.05, sat=0.6, tint=(1, 1, 1)),
+    '072-hafnium': dict(src='cut/hafnium.png', bg=(8, 11, 13), glow=(38, 50, 58), box=(840, 620), pos=(565, 705), gain=1.0, gamma=1.15, sat=0.6, tint=(1, 1, 1)),
+    '073-tantal': dict(src='cut/tantal.png', bg=(8, 9, 15), glow=(38, 42, 68), box=(860, 610), pos=(565, 705), gain=1.15, gamma=1.0, sat=0.8, tint=(1, 1, 1)),
+    '074-wolfram': dict(src='cut/wolfram.png', bg=(14, 9, 5), glow=(66, 42, 22), box=(880, 580), pos=(565, 700), gain=1.15, gamma=1.05, sat=0.9, tint=(1, 1, 1)),
+    '075-rhenium': dict(src='cut/rhenium.png', bg=(10, 10, 14), glow=(46, 46, 62), box=(560, 520), pos=(565, 700), gain=1.0, gamma=1.1, sat=0.6, tint=(1, 1, 1)),
+    '076-osmium': dict(src='cut/osmium.png', bg=(6, 9, 15), glow=(28, 42, 70), box=(740, 650), pos=(565, 712), gain=1.35, gamma=0.9, sat=1.0, tint=(1, 1, 1)),
+    '077-iridium': dict(src='cut/iridium.png', bg=(12, 11, 8), glow=(56, 50, 38), box=(880, 640), pos=(565, 700), gain=1.35, gamma=0.9, sat=0.7, tint=(1, 1, 1), floor=False),
+    '078-platina': dict(src='cut/platina.png', bg=(9, 10, 12), glow=(44, 48, 56), box=(900, 620), pos=(565, 710), gain=0.95, gamma=1.35, sat=0.6, tint=(1, 1, 1)),
+    '081-thallium': dict(src='cut/thallium.png', bg=(6, 13, 8), glow=(30, 60, 38), box=(860, 520), pos=(565, 650), gain=0.9, gamma=1.05, sat=0.3, tint=(1, 1, 1)),
+    '082-bly': dict(src='cut/bly.png', bg=(8, 9, 13), glow=(38, 42, 58), box=(820, 620), pos=(565, 705), gain=1.3, gamma=0.95, sat=0.6, tint=(1, 1, 1)),
+    '083-vismut': dict(src='cut/vismut.png', bg=(13, 8, 13), glow=(60, 36, 58), box=(700, 660), pos=(565, 712), gain=1.15, gamma=1.0, sat=1.1, tint=(1, 1, 1)),
+    '084-polonium': dict(src='cut/polonium.png', bg=(6, 10, 16), glow=(28, 46, 72), box=(900, 610), pos=(565, 705), gain=1.25, gamma=1.0, sat=1.0, tint=(1, 1, 1), light=.6),
+    '085-astat': dict(src='cut/astat.png', bg=(8, 7, 15), glow=(34, 30, 72), box=(300, 680), pos=(565, 712), gain=1.1, gamma=1.0, sat=1.0, tint=(1, 1, 1), light=0),
+    '087-francium': dict(src='cut/francium.png', bg=(14, 9, 5), glow=(64, 42, 24), box=(860, 620), pos=(565, 705), gain=1.0, gamma=1.05, sat=0.9, tint=(1, 1, 1)),
+    '090-thorium': dict(src='cut/thorium.png', bg=(12, 10, 6), glow=(58, 48, 28), box=(820, 600), pos=(565, 705), gain=1.45, gamma=0.85, sat=0.9, tint=(1, 1, 1)),
 }
 
 # Lysende gass i rør på svart bakgrunn. Bildet legges oppå lyset bak, uten frilegging.
@@ -80,6 +103,16 @@ TUBES = {
     '018-argon':    dict(src='orig/argon.jpg', bg=(9, 8, 17), glow=(36, 22, 64)),
     '036-krypton':  dict(src='orig/krypton.jpg', bg=(9, 9, 16), glow=(34, 30, 60)),
     '054-xenon':    dict(src='orig/xenon.jpg', bg=(6, 9, 17), glow=(18, 32, 70)),
+}
+
+# Foto som ikke frilegges. Et utsnitt tones ut i alle kanter: enten oppå lyset bak (mørke bilder) eller i stedet for det.
+# utsnitt = (venstre, øvre, høyre, nedre) som del av bildet, plass = (midt x, midt y, bredde, høyde)
+PHOTOS = {
+    '080-kvikksolv':    dict(src='orig/kvikksolv.jpg', bg=(12, 10, 8), glow=(50, 40, 26), utsnitt=(0, .2, .92, .98), plass=(565, 372, 980, 840), gain=.95, sat=.5, tone=.3),
+    '086-radon':        dict(src='orig/radon.jpg', bg=(13, 8, 10), glow=(56, 30, 38), utsnitt=(.3, .08, .98, .95), plass=(585, 375, 1080, 780), gain=1.05, sat=.5, lys=True),
+    '088-radium':       dict(src='orig/radium.jpg', bg=(5, 12, 7), glow=(22, 50, 30), utsnitt=(0, 0, 1, 1), plass=(565, 372, 680, 680), gain=1.35, sat=1, lys=True, skarp=True),
+    '089-actinium':     dict(src='orig/actinium.jpg', bg=(12, 7, 5), glow=(58, 26, 12), utsnitt=(.05, .1, .95, .82), plass=(565, 375, 860, 860), gain=1.25, sat=1),
+    '091-protactinium': dict(src='orig/protactinium.jpg', bg=(10, 9, 8), glow=(44, 38, 30), utsnitt=(.08, .05, .85, .97), plass=(565, 372, 740, 704), gain=.98, sat=0, lys=True, skarp=True, svart=44),
 }
 
 def smooth(a, b, x):
@@ -163,11 +196,26 @@ def tube(src, c, size=720, cx=565, cy=375):
     part[:] = 255 - (255 - part) * (1 - a / 255)
     return img
 
+def photo(src, c):
+    im = Image.open(f"{src}/{c['src']}").convert('RGB'); l, t, r, b = c['utsnitt']; cx, cy, w, h = c['plass']
+    im = im.crop((round(l * im.width), round(t * im.height), round(r * im.width), round(b * im.height)))
+    k = max(w / im.width, h / im.height); im = im.resize((round(im.width * k), round(im.height * k)), Image.LANCZOS)
+    x, y = (im.width - w) // 2, (im.height - h) // 2; a = np.asarray(im.crop((x, y, x + w, y + h))).astype(np.float32)
+    lum = (a @ np.array([.2126, .7152, .0722], np.float32))[..., None]; a = np.clip((lum + (a - lum) * c['sat']) * c['gain'], 0, 255)
+    yy, xx = np.mgrid[0:h, 0:w].astype(np.float32); u, v = abs(xx / w * 2 - 1), abs(yy / h * 2 - 1)
+    A = 1 - smooth(.9, 1, np.maximum(u, v)) if c.get('skarp') else 1 - smooth(c.get('tone', .55), 1, np.sqrt(u * u + v * v))
+    if c.get('lys'): a = np.clip(a * 1.06 - c.get('svart', 10), 0, 255)
+    x0, y0 = cx - w // 2, cy - h // 2; top = max(-y0, 0); a, A = a[top:, :], A[top:, :]; y0 += top
+    img = backdrop(c, cx, cy); part = img[y0:y0 + a.shape[0], x0:x0 + w]; A = (A * (1 - smooth(650, 750, YY[y0:y0 + a.shape[0], x0:x0 + w])))[..., None]
+    part[:] = 255 - (255 - part) * (1 - a * A / 255) if c.get('lys') else part * (1 - A) + a * A
+    return img
+
 def make(args):
     name, src, out = args
     if name == '001-hydrogen': img = sun(src)
     elif name == '008-oksygen': img = aurora(src)
     elif name in TUBES: img = tube(src, TUBES[name])
+    elif name in PHOTOS: img = photo(src, PHOTOS[name])
     else:
         c = dict(SCENES[name]); c['path'] = f"{src}/{c['src']}"
         img = backdrop(c, c['pos'][0], c['pos'][1] - c['box'][1] * .52)
@@ -178,6 +226,6 @@ def make(args):
 
 if __name__ == '__main__':
     src, out, *ids = sys.argv[1:]
-    names = [n for n in ['001-hydrogen', '008-oksygen', *SCENES, *TUBES] if not ids or n[:3] in ids or n in ids]
+    names = [n for n in ['001-hydrogen', '008-oksygen', *SCENES, *TUBES, *PHOTOS] if not ids or n[:3] in ids or n in ids]
     with ProcessPoolExecutor(5) as ex:
         for r in ex.map(make, [(n, src, out) for n in names]): print(r, flush=True)

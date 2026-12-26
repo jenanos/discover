@@ -1,0 +1,120 @@
+{
+  "id": "75",
+  "number": 75,
+  "status": "draft",
+  "accent": "#c8ccd9",
+  "background": "#0a0a0d",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Overgangsmetall",
+      "sources": [
+        "snl-innskuddsmetallene"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Fast stoff",
+      "sources": [
+        "rsc-75"
+      ]
+    },
+    {
+      "label": "Atommasse",
+      "value": "186,21 u",
+      "sources": [
+        "ciaaw"
+      ]
+    },
+    {
+      "label": "Tetthet",
+      "value": "20,8 g/cm³",
+      "sources": [
+        "rsc-75"
+      ]
+    },
+    {
+      "label": "Smeltepunkt",
+      "value": "3185 °C",
+      "sources": [
+        "rsc-75"
+      ]
+    }
+  ],
+  "image": {
+    "file": "075-rhenium.webp",
+    "caption": "En perle av rent rhenium på 21 gram, under to centimeter bred.",
+    "credit": "rhenium"
+  },
+  "facts": [
+    {
+      "id": "rhenium-1",
+      "title": "660 kilo malm for ett gram",
+      "text": "Ida Tacke, Walter Noddack og Otto Berg fant rhenium i 1925. Skulle de få ett eneste gram av metallet, måtte de behandle rundt 660 kilo malm.",
+      "sources": [
+        "rsc-75"
+      ]
+    },
+    {
+      "id": "rhenium-2",
+      "title": "Oppkalt etter en elv",
+      "text": "Elva Rhinen heter Rhenus på latin. Den ga navn til rhenium, som ble funnet i Tyskland. Elva renner gjennom landet på vei fra Sveits til Nordsjøen.",
+      "sources": [
+        "rsc-75",
+        "snl-rhinen"
+      ]
+    },
+    {
+      "id": "rhenium-3",
+      "title": "Det siste stabile",
+      "text": "Rhenium var det siste stabile grunnstoffet som ble funnet i naturen. Alle grunnstoffene som er oppdaget etter 1925, er radioaktive.",
+      "sources": [
+        "rsc-75"
+      ]
+    },
+    {
+      "id": "rhenium-4",
+      "title": "Hadde funnet det likevel",
+      "text": "I 1908 mente Masataka Ogawa fra Japan at han hadde funnet et nytt grunnstoff. Han plasserte det i feil rute, og få trodde på ham. Siden har nye undersøkelser vist at det var rhenium.",
+      "sources": [
+        "rsc-75"
+      ]
+    },
+    {
+      "id": "rhenium-5",
+      "title": "Vokser ved en vulkan",
+      "text": "På 1990-tallet fant russiske forskere et mineral av nesten rent rhenium og svovel. Det vokste ved en vulkan på øya Iturup. Hvordan det blir til, er fortsatt ukjent.",
+      "sources": [
+        "snl-rhenium",
+        "rsc-75"
+      ],
+      "note": "Snl 1994, RSC 1992."
+    },
+    {
+      "id": "rhenium-6",
+      "title": "Sterk i jetmotoren",
+      "text": "Rhenium gjør metallet i turbinblad sterkere når det er over tusen grader. Rundt 80 prosent av rheniumet går til slike deler i flymotorer og andre turbiner.",
+      "sources": [
+        "usgs-rhenium",
+        "rsc-75"
+      ]
+    },
+    {
+      "id": "rhenium-7",
+      "title": "Chile er størst",
+      "text": "I 2025 ble det utvunnet rundt 81 tonn rhenium i hele verden. Chile sto for 30 av dem. Metallet følger med når folk henter ut kobber og molybden.",
+      "sources": [
+        "usgs-rhenium"
+      ]
+    },
+    {
+      "id": "rhenium-8",
+      "title": "Nummer to i varmen",
+      "text": "Bare ett metall har høyere smeltepunkt enn rhenium, og det er wolfram. De to blir gjerne blandet i glødetråder og i deler til røntgenapparater.",
+      "sources": [
+        "rsc-75",
+        "snl-rhenium"
+      ]
+    }
+  ]
+}

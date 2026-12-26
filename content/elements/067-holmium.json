@@ -1,0 +1,120 @@
+{
+  "id": "67",
+  "number": 67,
+  "status": "draft",
+  "accent": "#efd873",
+  "background": "#0c0a05",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Lantanoid",
+      "sources": [
+        "snl-holmium"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Fast stoff",
+      "sources": [
+        "rsc-67"
+      ]
+    },
+    {
+      "label": "Atommasse",
+      "value": "164,93 u",
+      "sources": [
+        "ciaaw"
+      ]
+    },
+    {
+      "label": "Tetthet",
+      "value": "8,80 g/cm³",
+      "sources": [
+        "rsc-67"
+      ]
+    },
+    {
+      "label": "Smeltepunkt",
+      "value": "1472 °C",
+      "sources": [
+        "rsc-67"
+      ]
+    }
+  ],
+  "image": {
+    "file": "067-holmium.webp",
+    "caption": "Et stykke svært rent holmium på 17 gram.",
+    "credit": "holmium"
+  },
+  "facts": [
+    {
+      "id": "holmium-1",
+      "title": "Stockholm i periodesystemet",
+      "text": "Stockholm heter Holmia på latin. Derfor kalte svenske Per Teodor Cleve et nytt grunnstoff holmium. To forskere i Sveits hadde også funnet det, uavhengig av ham.",
+      "sources": [
+        "rsc-67",
+        "snl-holmium"
+      ]
+    },
+    {
+      "id": "holmium-2",
+      "title": "Laser som skjærer i vev",
+      "text": "Kirurger kan bruke lasere med holmium. Lyset kan sendes gjennom optiske fibre og skjærer godt i kroppsvev. Bølgelengden er slik at den ikke skader øynene.",
+      "sources": [
+        "snl-holmium"
+      ]
+    },
+    {
+      "id": "holmium-3",
+      "title": "Jakten på den ene polen",
+      "text": "Magneter har alltid både en nordpol og en sørpol. Franske forskere fant noe som lignet på løse poler i krystaller med holmium. Andre forskere mente at det ikke var ekte enkeltpoler.",
+      "sources": [
+        "rsc-67"
+      ]
+    },
+    {
+      "id": "holmium-4",
+      "title": "Farger falske diamanter",
+      "text": "Kubisk zirkonia ligner på diamant, men er laget av mennesker og koster mye mindre. Holmiumoksid kan brukes til å gi slike kunstige edelsteiner farge.",
+      "sources": [
+        "rsc-67"
+      ]
+    },
+    {
+      "id": "holmium-5",
+      "title": "Ti tonn i året",
+      "text": "Det blir laget rundt ti tonn holmium i året, ifølge Store norske leksikon. Det viktigste stedet er Indre Mongolia i Kina. Stoffet er også funnet på Grønland.",
+      "sources": [
+        "snl-holmium"
+      ],
+      "note": "Årstallet er ikke oppgitt i kilden."
+    },
+    {
+      "id": "holmium-6",
+      "title": "Bare én sort i naturen",
+      "text": "Mange grunnstoffer finnes i flere varianter med ulik vekt. Naturlig holmium finnes bare i én. Hvert atom har 67 protoner og 98 nøytroner i kjernen.",
+      "sources": [
+        "snl-holmium"
+      ],
+      "note": "165 − 67 = 98."
+    },
+    {
+      "id": "holmium-7",
+      "title": "Vekten som ikke stemte",
+      "text": "Per Teodor Cleve la merke til at erbium veide litt ulikt, alt etter hvor det kom fra. Da måtte det være noe mer der. Han fant to nye stoffer: holmium og thulium.",
+      "sources": [
+        "rsc-67",
+        "rsc-69",
+        "snl-cleve"
+      ]
+    },
+    {
+      "id": "holmium-8",
+      "title": "Liker tørr luft best",
+      "text": "Holmium er mykt og sølvblankt. I tørr luft holder det seg ganske godt ved romtemperatur. Men er lufta fuktig, reagerer metallet mye raskere med oksygenet.",
+      "sources": [
+        "snl-holmium"
+      ]
+    }
+  ]
+}

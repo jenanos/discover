@@ -1,0 +1,117 @@
+{
+  "id": "65",
+  "number": 65,
+  "status": "draft",
+  "accent": "#8fe08a",
+  "background": "#070d07",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Lantanoid",
+      "sources": [
+        "snl-terbium"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Fast stoff",
+      "sources": [
+        "rsc-65"
+      ]
+    },
+    {
+      "label": "Atommasse",
+      "value": "158,93 u",
+      "sources": [
+        "ciaaw"
+      ]
+    },
+    {
+      "label": "Tetthet",
+      "value": "8,23 g/cm³",
+      "sources": [
+        "rsc-65"
+      ]
+    },
+    {
+      "label": "Smeltepunkt",
+      "value": "1359 °C",
+      "sources": [
+        "rsc-65"
+      ]
+    }
+  ],
+  "image": {
+    "file": "065-terbium.webp",
+    "caption": "En bit rent terbium på tre gram, én centimeter stor.",
+    "credit": "terbium"
+  },
+  "facts": [
+    {
+      "id": "terbium-1",
+      "title": "Lyser når det knuser",
+      "text": "Noen krystaller med terbium sender ut grønt lys når de brekker. Det kan brukes i følsomme målere som merker trykk, vibrasjoner og belastning.",
+      "sources": [
+        "rsc-65"
+      ]
+    },
+    {
+      "id": "terbium-2",
+      "title": "Vinduet som ble høyttaler",
+      "text": "En legering av terbium, dysprosium og jern endrer form i et magnetfelt. I høyttaleren SoundBug får den et bord eller et vindu til å vibrere. Da blir hele flaten en høyttaler.",
+      "sources": [
+        "rsc-65"
+      ]
+    },
+    {
+      "id": "terbium-3",
+      "title": "Ett gult og ett rosa",
+      "text": "Carl Gustaf Mosander lette etter ukjente stoffer i et pulver fra Ytterby i Sverige. I 1843 kunne han fortelle om to: et gult og et rosa. Det gule var terbium, og det rosa var erbium.",
+      "sources": [
+        "rsc-65",
+        "snl-terbium"
+      ],
+      "note": "Gjelder oksidene."
+    },
+    {
+      "id": "terbium-4",
+      "title": "Øynene ser grønt best",
+      "text": "Øynene våre er ekstra følsomme for grønt. Derfor kan vi se det grønne lyset fra terbium selv når det bare er ørsmå mengder av stoffet.",
+      "sources": [
+        "rsc-65"
+      ]
+    },
+    {
+      "id": "terbium-5",
+      "title": "Signal fra cellene",
+      "text": "Lyset fra terbium varer litt lenger enn det svake lyset fra levende celler. Derfor kan forskere bruke stoffet som et signal når de undersøker medisiner og sykdommer.",
+      "sources": [
+        "rsc-65"
+      ]
+    },
+    {
+      "id": "terbium-6",
+      "title": "Grønt på skjermen",
+      "text": "På 1960-tallet begynte produsentene å bruke terbium i bilderør til fjernsyn. Stoffet ga grønnfargen. Senere kom det også i sparepærer, der grønt blandes med rødt og blått til hvitt lys.",
+      "sources": [
+        "snl-terbium"
+      ]
+    },
+    {
+      "id": "terbium-7",
+      "title": "Mykt, men vanskelig",
+      "text": "Terbium er sølvhvitt og så bløtt at det kan skjæres med kniv. Men det reagerer lett med andre stoffer, så det må behandles i vakuum eller i en gass som ikke reagerer.",
+      "sources": [
+        "snl-terbium"
+      ]
+    },
+    {
+      "id": "terbium-8",
+      "title": "Kortere tid i røntgen",
+      "text": "Terbium er blitt brukt til å gjøre røntgenbilder tryggere. Med stoffet kan bildet bli like godt selv om strålingen varer mye kortere.",
+      "sources": [
+        "rsc-65"
+      ]
+    }
+  ]
+}

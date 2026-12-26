@@ -1,0 +1,122 @@
+{
+  "id": "71",
+  "number": 71,
+  "status": "draft",
+  "accent": "#c9d2dc",
+  "background": "#090a0c",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Lantanoid",
+      "sources": [
+        "snl-lutetium"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Fast stoff",
+      "sources": [
+        "rsc-71"
+      ]
+    },
+    {
+      "label": "Atommasse",
+      "value": "174,97 u",
+      "sources": [
+        "ciaaw"
+      ]
+    },
+    {
+      "label": "Tetthet",
+      "value": "9,84 g/cm³",
+      "sources": [
+        "rsc-71"
+      ]
+    },
+    {
+      "label": "Smeltepunkt",
+      "value": "1663 °C",
+      "sources": [
+        "rsc-71"
+      ]
+    }
+  ],
+  "image": {
+    "file": "071-lutetium.webp",
+    "caption": "Et stykke svært rent lutetium på tre gram, én centimeter stort.",
+    "credit": "lutetium"
+  },
+  "facts": [
+    {
+      "id": "lutetium-1",
+      "title": "Paris på latin",
+      "text": "Romerne kalte Paris for Lutetia. Der arbeidet kjemikeren Georges Urbain da han fant et nytt grunnstoff i 1907. Derfor ga han det navnet lutetium.",
+      "sources": [
+        "rsc-71",
+        "snl-lutetium"
+      ]
+    },
+    {
+      "id": "lutetium-2",
+      "title": "Ventet for lenge",
+      "text": "Charles James i USA hadde laget en god del lutetium i 1907, men ventet med å fortelle om det. Så kom Georges Urbain ham i forkjøpet. James ga seg uten å kreve æren.",
+      "sources": [
+        "snl-lutetium",
+        "rsc-71"
+      ]
+    },
+    {
+      "id": "lutetium-3",
+      "title": "Et dyrt metall",
+      "text": "Rent lutetium er svært vanskelig å lage. Et kilo koster rundt 100 000 kroner, ifølge Store norske leksikon. Derfor blir metallet lite brukt utenfor forskning.",
+      "sources": [
+        "snl-lutetium",
+        "rsc-71"
+      ],
+      "note": "Årstallet for prisen er ikke oppgitt."
+    },
+    {
+      "id": "lutetium-4",
+      "title": "Klokke for meteoritter",
+      "text": "Litt av alt lutetium er radioaktivt. Det brytes ned så sakte at halvparten er igjen etter 36 milliarder år. Derfor kan det brukes til å finne ut hvor gamle meteoritter er.",
+      "sources": [
+        "snl-lutetium"
+      ],
+      "note": "Lutetium-176. Artikkelen skriver 175 ett sted og 176 et annet; bildeteksten med 176 er riktig."
+    },
+    {
+      "id": "lutetium-5",
+      "title": "Medisin i sju døgn",
+      "text": "En radioaktiv type lutetium brukes mot kreft. Strålingen har lite energi, og halvparten av stoffet er borte etter rundt sju døgn. Det gjør den egnet til å behandle svulster.",
+      "sources": [
+        "snl-lutetium",
+        "rsc-71"
+      ]
+    },
+    {
+      "id": "lutetium-6",
+      "title": "Sist i rekka",
+      "text": "Lutetium står sist av lantanoidene og har de minste atomene. Metallet er også det hardeste og tetteste av dem alle.",
+      "sources": [
+        "snl-lutetium",
+        "rsc-71"
+      ]
+    },
+    {
+      "id": "lutetium-7",
+      "title": "Ti ganger så vanlig som sølv",
+      "text": "Lutetium er en av de sjeldneste lantanoidene. Likevel er det rundt ti ganger så mye av det som av sølv i jordskorpa. Det er bare spredt i svært små mengder.",
+      "sources": [
+        "snl-lutetium"
+      ]
+    },
+    {
+      "id": "lutetium-8",
+      "title": "Lett å overse",
+      "text": "Mange av slektningene lager fargerike stoffer. Det gjør ikke lutetium. Det er en av grunnene til at det tok så lang tid før noen la merke til det.",
+      "sources": [
+        "rsc-71"
+      ]
+    }
+  ]
+}

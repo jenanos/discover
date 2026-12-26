@@ -1,0 +1,119 @@
+{
+  "id": "66",
+  "number": 66,
+  "status": "draft",
+  "accent": "#d8cf8a",
+  "background": "#0b0a07",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Lantanoid",
+      "sources": [
+        "snl-dysprosium"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Fast stoff",
+      "sources": [
+        "rsc-66"
+      ]
+    },
+    {
+      "label": "Atommasse",
+      "value": "162,50 u",
+      "sources": [
+        "ciaaw"
+      ]
+    },
+    {
+      "label": "Tetthet",
+      "value": "8,55 g/cm³",
+      "sources": [
+        "rsc-66"
+      ]
+    },
+    {
+      "label": "Smeltepunkt",
+      "value": "1412 °C",
+      "sources": [
+        "rsc-66"
+      ]
+    }
+  ],
+  "image": {
+    "file": "066-dysprosium.webp",
+    "caption": "Svært rent dysprosium. Stykket er to centimeter bredt.",
+    "credit": "dysprosium"
+  },
+  "facts": [
+    {
+      "id": "dysprosium-1",
+      "title": "Vanskelig å få tak i",
+      "text": "Paul-Émile Lecoq de Boisbaudran måtte skille stoffene fra hverandre over 30 ganger før han fant dysprosium i 1886. Navnet kommer av et gresk ord som betyr «vanskelig å få tak i».",
+      "sources": [
+        "rsc-66",
+        "snl-dysprosium"
+      ]
+    },
+    {
+      "id": "dysprosium-2",
+      "title": "Kjemi på peisen",
+      "text": "Da Paul-Émile Lecoq de Boisbaudran lette etter dysprosium, arbeidet han hjemme i Paris. Han gjorde forsøk etter forsøk på marmorplata på peisen sin.",
+      "sources": [
+        "rsc-66"
+      ]
+    },
+    {
+      "id": "dysprosium-3",
+      "title": "Magneter som tåler varme",
+      "text": "Sterke magneter kan miste kraften når de blir varme. Litt dysprosium hjelper dem å tåle det. Derfor brukes stoffet i magnetene i elbiler og vindturbiner.",
+      "sources": [
+        "rsc-66"
+      ]
+    },
+    {
+      "id": "dysprosium-4",
+      "title": "Naboer med rekord",
+      "text": "Dysprosium og naboen holmium har det høyeste magnetiske momentet av alle grunnstoffene. Det sier hvor sterkt atomene virker som små magneter.",
+      "sources": [
+        "snl-dysprosium"
+      ]
+    },
+    {
+      "id": "dysprosium-5",
+      "title": "Lys til filmen",
+      "text": "På et filmsett trengs det sterkt lys som viser fargene riktig. Noen av lampene inneholder dysprosium. Når stoffet er varmt nok, sender det ut et intenst, hvitt lys.",
+      "sources": [
+        "rsc-66",
+        "snl-dysprosium"
+      ]
+    },
+    {
+      "id": "dysprosium-6",
+      "title": "Lyd under vann",
+      "text": "En legering med dysprosium endrer form når den blir utsatt for et magnetfelt. Det brukes i sonarer på skip, som sender ut lyd i vannet og lytter etter ekkoet.",
+      "sources": [
+        "rsc-66",
+        "snl-dysprosium"
+      ]
+    },
+    {
+      "id": "dysprosium-7",
+      "title": "Bremsen i reaktoren",
+      "text": "Dysprosium er svært flinkt til å fange nøytroner, partiklene som holder en atomreaktor i gang. Derfor kan det brukes i stavene som hindrer at reaksjonen kommer ut av kontroll.",
+      "sources": [
+        "rsc-66",
+        "snl-dysprosium"
+      ]
+    },
+    {
+      "id": "dysprosium-8",
+      "title": "Mer enn det er av tinn",
+      "text": "Det er mer dysprosium enn tinn i jordskorpa. Likevel har få hørt om det. Stoffet ligger tynt spredt i mineraler sammen med andre metaller, og det er vanskelig å få tak i.",
+      "sources": [
+        "snl-dysprosium"
+      ]
+    }
+  ]
+}

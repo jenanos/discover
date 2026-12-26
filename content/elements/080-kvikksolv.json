@@ -1,0 +1,134 @@
+{
+  "id": "80",
+  "number": 80,
+  "status": "draft",
+  "accent": "#cfd6dd",
+  "background": "#090a0c",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Metall",
+      "sources": [
+        "snl-kvikksolv"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Væske",
+      "sources": [
+        "rsc-80"
+      ]
+    },
+    {
+      "label": "Atommasse",
+      "value": "200,59 u",
+      "sources": [
+        "ciaaw"
+      ]
+    },
+    {
+      "label": "Tetthet",
+      "value": "13,5 g/cm³",
+      "sources": [
+        "rsc-80"
+      ]
+    },
+    {
+      "label": "Smeltepunkt",
+      "value": "−39 °C",
+      "sources": [
+        "rsc-80"
+      ]
+    },
+    {
+      "label": "Kokepunkt",
+      "value": "357 °C",
+      "sources": [
+        "rsc-80"
+      ]
+    }
+  ],
+  "image": {
+    "file": "080-kvikksolv.webp",
+    "caption": "Kvikksølv helles i en glasskål. Metallet renner som vann, men er mye tyngre.",
+    "credit": "kvikksolv"
+  },
+  "facts": [
+    {
+      "id": "kvikksolv-1",
+      "title": "Flytende i stua",
+      "text": "Kvikksølv er det eneste metallet som er flytende ved vanlig romtemperatur. Det må bli 39 minusgrader før det størkner. På gresk ble det kalt flytende sølv.",
+      "sources": [
+        "snl-kvikksolv",
+        "rsc-80"
+      ]
+    },
+    {
+      "id": "kvikksolv-2",
+      "title": "Å sitte på et kar med metall",
+      "text": "Kvikksølv er over 13 ganger så tungt som vann. I 1972 trykte National Geographic et bilde av en mann som satt oppå et kar fullt av kvikksølv uten å synke.",
+      "sources": [
+        "rsc-80"
+      ]
+    },
+    {
+      "id": "kvikksolv-3",
+      "title": "Forbudt i Norge",
+      "text": "Kvikksølv er en av de farligste miljøgiftene. Siden 2008 har det vært forbudt i de fleste produkter i Norge. I 2023 ble også lysrør og sparepærer med kvikksølv forbudt.",
+      "sources": [
+        "snl-kvikksolv"
+      ]
+    },
+    {
+      "id": "kvikksolv-4",
+      "title": "Gal som en hattemaker",
+      "text": "På engelsk kan man være «gal som en hattemaker». Hattemakere brukte nemlig kvikksølv og kunne bli syke av det. Uttrykket har trolig inspirert hattemakeren i Alice i Eventyrland.",
+      "sources": [
+        "rsc-80",
+        "snl-kvikksolv"
+      ]
+    },
+    {
+      "id": "kvikksolv-5",
+      "title": "Keiseren som ville leve evig",
+      "text": "Kinas første keiser, Qin Shi Huang, trodde at kvikksølv kunne gi evig liv. Det sies at han døde av det. Graven hans skal være omgitt av elver av kvikksølv.",
+      "sources": [
+        "rsc-80"
+      ]
+    },
+    {
+      "id": "kvikksolv-6",
+      "title": "Prisen for en gullkuppel",
+      "text": "Kuppelen på Isak-katedralen i St. Petersburg ble dekket med hundre kilo gull. Arbeiderne brukte kvikksølv for å få det på. Minst 60 av dem døde av kvikksølvforgiftning.",
+      "sources": [
+        "snl-kvikksolv"
+      ]
+    },
+    {
+      "id": "kvikksolv-7",
+      "title": "Rød stein, blankt metall",
+      "text": "Kvikksølv blir hentet ut av sinober, et rødt mineral. For 30 000 år siden ble det brukt som maling i huler i Spania og Frankrike. Når steinen varmes opp, kommer metallet ut som damp.",
+      "sources": [
+        "rsc-80",
+        "snl-sinober"
+      ]
+    },
+    {
+      "id": "kvikksolv-8",
+      "title": "Gjemt i Kongsberg-sølvet",
+      "text": "Sølvet fra gruvene på Kongsberg inneholder gjerne én til to prosent kvikksølv. I noen tilfeller er det målt helt opp til 28 prosent.",
+      "sources": [
+        "snl-amalgam"
+      ]
+    },
+    {
+      "id": "kvikksolv-9",
+      "title": "Derfor teller vi fisk",
+      "text": "Vi får i oss litt kvikksølv med maten hver dag, men så lite at kroppen klarer det. Én type kan samle seg i fisk. Får vi i oss mye av den, kan vi bli syke.",
+      "sources": [
+        "rsc-80"
+      ],
+      "note": "Metylkvikksølv."
+    }
+  ]
+}

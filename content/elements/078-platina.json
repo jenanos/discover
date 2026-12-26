@@ -1,0 +1,122 @@
+{
+  "id": "78",
+  "number": 78,
+  "status": "draft",
+  "accent": "#d5dbe4",
+  "background": "#0a0b0d",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Overgangsmetall",
+      "sources": [
+        "snl-innskuddsmetallene"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Fast stoff",
+      "sources": [
+        "rsc-78"
+      ]
+    },
+    {
+      "label": "Atommasse",
+      "value": "195,08 u",
+      "sources": [
+        "ciaaw"
+      ]
+    },
+    {
+      "label": "Tetthet",
+      "value": "21,5 g/cm³",
+      "sources": [
+        "rsc-78"
+      ]
+    },
+    {
+      "label": "Smeltepunkt",
+      "value": "1768 °C",
+      "sources": [
+        "rsc-78"
+      ]
+    }
+  ],
+  "image": {
+    "file": "078-platina.webp",
+    "caption": "Krystaller av rent platina, laget i et laboratorium.",
+    "credit": "platina"
+  },
+  "facts": [
+    {
+      "id": "platina-1",
+      "title": "Umodent gull",
+      "text": "Spanske erobrere fant et hvitt metall mens de vasket gull i Sør-Amerika. De kalte det «platina», som betyr lite sølv. Noen trodde at det var umodent gull og kastet det tilbake i elva.",
+      "sources": [
+        "rsc-78",
+        "snl-platina"
+      ]
+    },
+    {
+      "id": "platina-2",
+      "title": "Vasker bort giftig gass",
+      "text": "Eksosen fra biler går gjennom en katalysator. Der gjør platina farlige gasser om til mindre skadelige stoffer. Rundt halvparten av all platina blir brukt til dette.",
+      "sources": [
+        "rsc-78",
+        "snl-bilkatalysator",
+        "snl-platina"
+      ],
+      "note": "RSC: rundt 50 prosent av etterspørselen. Snl sier at nær halvparten går til smykker."
+    },
+    {
+      "id": "platina-3",
+      "title": "Bakteriene som sluttet å dele seg",
+      "text": "På 1960-tallet undersøkte Barnett Rosenberg hva strøm gjør med bakterier. Bakteriene sluttet å dele seg. Det skyldtes platina fra utstyret, og funnet førte til kreftmedisinen cisplatin.",
+      "sources": [
+        "rsc-78",
+        "snl-cisplatin"
+      ]
+    },
+    {
+      "id": "platina-4",
+      "title": "Mest fra Sør-Afrika",
+      "text": "I 2025 ble det utvunnet rundt 170 tonn platina i hele verden. 120 av dem kom fra Sør-Afrika. Platina følger også med når nikkel og kobber blir utvunnet.",
+      "sources": [
+        "usgs-platinum-group",
+        "snl-platina"
+      ]
+    },
+    {
+      "id": "platina-5",
+      "title": "Laget i Kristiansand",
+      "text": "Nikkelverket i Kristiansand lager også platina. Små mengder av metallet følger med når nikkel blir framstilt, og de blir skilt ut til slutt.",
+      "sources": [
+        "snl-platina"
+      ]
+    },
+    {
+      "id": "platina-6",
+      "title": "Plata uten platina",
+      "text": "En artist kan få platinaplate når musikken blir solgt eller strømmet svært mye. I Norge må albumet ha solgt 20 000. Men det er ikke platina i selve plata.",
+      "sources": [
+        "snl-platina"
+      ]
+    },
+    {
+      "id": "platina-7",
+      "title": "Meteren lå i en kjeller",
+      "text": "Fra 1889 til 1960 var en stav av platina og iridium fasiten på hvor lang en meter er. Justervesenet i Norge har en lignende stav, som er fra 1875.",
+      "sources": [
+        "snl-platina",
+        "snl-meter"
+      ]
+    },
+    {
+      "id": "platina-8",
+      "title": "Kjent lenge før Columbus",
+      "text": "For rundt 2000 år siden laget folk ved kysten av Sør-Amerika ting av platina. I Europa var metallet nesten ukjent til midten av 1700-tallet.",
+      "sources": [
+        "rsc-78"
+      ]
+    }
+  ]
+}

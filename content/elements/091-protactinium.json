@@ -1,0 +1,125 @@
+{
+  "id": "91",
+  "number": 91,
+  "status": "draft",
+  "accent": "#cdb8a0",
+  "background": "#0b0908",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Aktinoid",
+      "sources": [
+        "snl-protactinium"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Fast stoff",
+      "sources": [
+        "rsc-91"
+      ]
+    },
+    {
+      "label": "Atommasse",
+      "value": "231,04 u",
+      "sources": [
+        "ciaaw"
+      ]
+    },
+    {
+      "label": "Tetthet",
+      "value": "15,4 g/cm³",
+      "sources": [
+        "rsc-91"
+      ]
+    },
+    {
+      "label": "Smeltepunkt",
+      "value": "1572 °C",
+      "sources": [
+        "rsc-91"
+      ]
+    }
+  ],
+  "image": {
+    "file": "091-protactinium.webp",
+    "caption": "Protactinium (det mørke feltet), fotografert i lyset fra sin egen stråling.",
+    "credit": "protactinium"
+  },
+  "facts": [
+    {
+      "id": "protactinium-1",
+      "title": "125 gram til hele verden",
+      "text": "I 1961 hadde britiske forskere skilt ut 125 gram protactinium fra 60 tonn brukt reaktorbrensel. I mange år delte laboratorier over hele verden på denne lille mengden.",
+      "sources": [
+        "rsc-91",
+        "snl-protactinium"
+      ]
+    },
+    {
+      "id": "protactinium-2",
+      "title": "Het brevium først",
+      "text": "Den første typen som ble funnet, i 1913, brøt sammen etter kort tid. Derfor kalte Kasimir Fajans og Oswald Göhring stoffet brevium, etter det latinske ordet for kort.",
+      "sources": [
+        "snl-protactinium",
+        "rsc-91"
+      ]
+    },
+    {
+      "id": "protactinium-3",
+      "title": "Det som kommer før actinium",
+      "text": "Protactinium blir sakte til actinium når det brytes ned. Derav navnet: Den første delen er gresk og betyr «først» eller «før».",
+      "sources": [
+        "rsc-91",
+        "snl-protactinium"
+      ]
+    },
+    {
+      "id": "protactinium-4",
+      "title": "Funnet av Meitner og Hahn",
+      "text": "Lise Meitner og Otto Hahn arbeidet sammen i Berlin i 30 år. Mot slutten av første verdenskrig fant de en type protactinium der halvparten er igjen etter over 32 000 år.",
+      "sources": [
+        "snl-protactinium",
+        "snl-lise-meitner",
+        "rsc-91"
+      ],
+      "note": "RSC 1917 og 1918, 32 500 år. Snl 32 760 år."
+    },
+    {
+      "id": "protactinium-5",
+      "title": "Havstrømmer fra istida",
+      "text": "I slam fra havbunnen finnes det litt protactinium og thorium. Forholdet mellom dem viser forskere hvordan vannet i Nord-Atlanteren strømmet da istida tok slutt.",
+      "sources": [
+        "rsc-91"
+      ]
+    },
+    {
+      "id": "protactinium-6",
+      "title": "Mendelejev så det komme",
+      "text": "I 1871 skrev Dmitrij Mendelejev at det måtte finnes et ukjent grunnstoff mellom thorium og uran. Han fikk rett, men det tok over 40 år før noen fant det.",
+      "sources": [
+        "rsc-91"
+      ],
+      "note": "1913 − 1871 = 42."
+    },
+    {
+      "id": "protactinium-7",
+      "title": "Bare til forskning",
+      "text": "Protactinium er sjeldent, radioaktivt og svært giftig. Derfor blir det ikke brukt til noe annet enn forskning. I et tonn uranmalm er det bare 100–300 milligram.",
+      "sources": [
+        "snl-protactinium",
+        "rsc-91"
+      ]
+    },
+    {
+      "id": "protactinium-8",
+      "title": "Lettere enn stoffet foran",
+      "text": "De fleste grunnstoffene er tyngre enn det som står foran. Men protactinium er litt lettere enn thorium. Det er antallet protoner som bestemmer rekkefølgen, ikke vekten.",
+      "sources": [
+        "rsc-91",
+        "rsc-90"
+      ],
+      "note": "231,04 og 232,04."
+    }
+  ]
+}

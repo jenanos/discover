@@ -1,0 +1,120 @@
+{
+  "id": "63",
+  "number": 63,
+  "status": "draft",
+  "accent": "#f58a7a",
+  "background": "#0e0707",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Lantanoid",
+      "sources": [
+        "snl-europium"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Fast stoff",
+      "sources": [
+        "rsc-63"
+      ]
+    },
+    {
+      "label": "Atommasse",
+      "value": "151,96 u",
+      "sources": [
+        "ciaaw"
+      ]
+    },
+    {
+      "label": "Tetthet",
+      "value": "5,24 g/cm³",
+      "sources": [
+        "rsc-63"
+      ]
+    },
+    {
+      "label": "Smeltepunkt",
+      "value": "822 °C",
+      "sources": [
+        "rsc-63"
+      ]
+    }
+  ],
+  "image": {
+    "file": "063-europium.webp",
+    "caption": "Europium som så vidt er begynt å få et gult belegg.",
+    "credit": "europium"
+  },
+  "facts": [
+    {
+      "id": "europium-1",
+      "title": "Lyser rødt på eurosedlene",
+      "text": "Eurosedler har litt europium i trykket. Under ultrafiolett lys gløder stoffet rødt. Falske sedler kan avsløres fordi de mangler denne gløden.",
+      "sources": [
+        "rsc-63"
+      ]
+    },
+    {
+      "id": "europium-2",
+      "title": "Oppkalt etter Europa",
+      "text": "Franske Eugène-Anatole Demarçay fant stoffet i 1901 og ga det navn etter Europa. Britiske William Crookes hadde sett spor av det tidligere, men klarte aldri å skille det ut.",
+      "sources": [
+        "rsc-63",
+        "snl-europium"
+      ]
+    },
+    {
+      "id": "europium-3",
+      "title": "Det første sterke rødt på TV",
+      "text": "I de første fargefjernsynene var rødfargen svak. Derfor måtte alle de andre fargene dempes. Fra 1964 ble europium brukt i bilderørene, og da ble rødt sterkt nok.",
+      "sources": [
+        "rsc-63",
+        "snl-europium"
+      ]
+    },
+    {
+      "id": "europium-4",
+      "title": "Blått og rødt blir hvitt",
+      "text": "I sparepærer lager europium både blått og rødt lys. Et stoff med terbium lager det grønne. Når de tre fargene blandes, ser lyset hvitt ut.",
+      "sources": [
+        "snl-europium",
+        "rsc-63"
+      ]
+    },
+    {
+      "id": "europium-5",
+      "title": "Månen har mer enn ventet",
+      "text": "Stein fra overflaten på månen inneholder langt mer europium enn forskerne ventet. Hvorfor det er slik, er ikke helt klarlagt. Det kan ha noe å gjøre med hvordan månen ble til.",
+      "sources": [
+        "snl-europium"
+      ]
+    },
+    {
+      "id": "europium-6",
+      "title": "Blir fort gult",
+      "text": "Rent europium er sølvblankt og like mykt som bly. Men metallet reagerer raskt med luft og får en gulaktig overflate. Det er den mest reaktive av alle lantanoidene.",
+      "sources": [
+        "snl-europium",
+        "rsc-63"
+      ]
+    },
+    {
+      "id": "europium-7",
+      "title": "Sjelden, men vanligere enn gull",
+      "text": "Europium er en av de sjeldneste lantanoidene. Likevel er det mer av det i jordskorpa enn av både sølv, gull og platina. Det er bare spredt i små mengder i mange mineraler.",
+      "sources": [
+        "snl-europium"
+      ],
+      "note": "2,0 ppm."
+    },
+    {
+      "id": "europium-8",
+      "title": "Gløden som ga oss et ord",
+      "text": "Noen krystaller av mineralet fluoritt gløder blått i ultrafiolett lys. Det er europium som gjør det. Gløden ga oss ordet fluorescens, som er laget av navnet på mineralet.",
+      "sources": [
+        "rsc-63"
+      ]
+    }
+  ]
+}

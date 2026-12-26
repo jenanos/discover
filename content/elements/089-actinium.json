@@ -1,0 +1,120 @@
+{
+  "id": "89",
+  "number": 89,
+  "status": "draft",
+  "accent": "#7fc4f5",
+  "background": "#060a10",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Aktinoid",
+      "sources": [
+        "snl-actinium"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Fast stoff",
+      "sources": [
+        "rsc-89"
+      ]
+    },
+    {
+      "label": "Halveringstid",
+      "value": "21,8 år",
+      "sources": [
+        "rsc-89",
+        "snl-actinium"
+      ]
+    },
+    {
+      "label": "Smeltepunkt",
+      "value": "1050 °C",
+      "sources": [
+        "rsc-89"
+      ]
+    }
+  ],
+  "image": {
+    "file": "089-actinium.webp",
+    "caption": "Actinium til kreftforskning. Strålingen får lufta rundt til å lyse blått.",
+    "credit": "actinium"
+  },
+  "facts": [
+    {
+      "id": "actinium-1",
+      "title": "Blå glød i mørket",
+      "text": "Actinium er så radioaktivt at det lyser blått i mørket. Strålingen treffer nitrogenet i lufta rundt, og det er nitrogenet som sender ut lyset.",
+      "sources": [
+        "snl-actinium",
+        "rsc-89"
+      ]
+    },
+    {
+      "id": "actinium-2",
+      "title": "Ga navn til en hel familie",
+      "text": "Grunnstoffene fra 89 til 103 kalles aktinoider, etter actinium, som står først. Uran og plutonium hører også til i familien. Alle er radioaktive.",
+      "sources": [
+        "rsc-89",
+        "snl-actinium"
+      ]
+    },
+    {
+      "id": "actinium-3",
+      "title": "150 ganger radium",
+      "text": "Actinium er omtrent 150 ganger så radioaktivt som radium. Derfor forsvinner det også mye fortere. Halvparten er borte etter 22 år, mens radium bruker 1600 år.",
+      "sources": [
+        "snl-actinium",
+        "rsc-89",
+        "snl-radium"
+      ]
+    },
+    {
+      "id": "actinium-4",
+      "title": "Vennen til ekteparet Curie",
+      "text": "André Debierne arbeidet sammen med Marie og Pierre Curie i Paris. I 1899 fant han actinium i bekblende, det samme mineralet som de hadde funnet radium og polonium i.",
+      "sources": [
+        "rsc-89",
+        "snl-debierne",
+        "snl-actinium"
+      ]
+    },
+    {
+      "id": "actinium-5",
+      "title": "Oppdaget to ganger",
+      "text": "Tyske Friedrich Oskar Giesel fant det samme stoffet i 1902. Han kalte det emanium, fordi det lyste. Men han godtok at franske André Debierne hadde vært først.",
+      "sources": [
+        "rsc-89"
+      ]
+    },
+    {
+      "id": "actinium-6",
+      "title": "To stråler på to språk",
+      "text": "Actinium kommer av det greske ordet for stråle. Radium kommer av det latinske. De to stoffene ble funnet i samme mineral, med bare ett års mellomrom.",
+      "sources": [
+        "rsc-89",
+        "rsc-88"
+      ],
+      "note": "1898 og 1899."
+    },
+    {
+      "id": "actinium-7",
+      "title": "Et lite dryss i et tonn",
+      "text": "I et helt tonn bekblende er det bare rundt 150 milligram actinium. Derfor lager forskere det heller selv, ved å treffe radium med nøytroner.",
+      "sources": [
+        "rsc-89",
+        "snl-actinium"
+      ]
+    },
+    {
+      "id": "actinium-8",
+      "title": "Kan bli kreftmedisin",
+      "text": "Forskere undersøker om en type actinium kan brukes mot kreftsvulster. Halvparten av den er borte etter ti døgn. Så langt er actinium lite brukt utenfor forskning.",
+      "sources": [
+        "snl-actinium",
+        "rsc-89"
+      ],
+      "note": "Actinium-225."
+    }
+  ]
+}

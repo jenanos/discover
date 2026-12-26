@@ -1,0 +1,114 @@
+{
+  "id": "87",
+  "number": 87,
+  "status": "draft",
+  "accent": "#f5a56a",
+  "background": "#0f0906",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Alkalimetall",
+      "sources": [
+        "snl-francium"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Trolig fast stoff",
+      "sources": [
+        "rsc-87"
+      ]
+    },
+    {
+      "label": "Halveringstid",
+      "value": "22 minutter",
+      "sources": [
+        "rsc-87",
+        "snl-francium"
+      ]
+    },
+    {
+      "label": "Oppdaget",
+      "value": "1939",
+      "sources": [
+        "rsc-87"
+      ]
+    }
+  ],
+  "image": {
+    "file": "087-francium.webp",
+    "caption": "Mineralet bekblende. I slik uranmalm blir det til ørsmå mengder francium.",
+    "credit": "francium"
+  },
+  "facts": [
+    {
+      "id": "francium-1",
+      "title": "Under 30 gram på hele jorda",
+      "text": "Til enhver tid er det trolig mindre enn 30 gram francium i hele jordskorpa. Stoffet blir til i uranmineraler, men forsvinner igjen nesten med en gang.",
+      "sources": [
+        "snl-francium",
+        "rsc-87"
+      ]
+    },
+    {
+      "id": "francium-2",
+      "title": "Borte på 22 minutter",
+      "text": "Halvparten av litt francium er borte etter 22 minutter. Etter tre timer er det igjen under én prosent. Derfor har stoffet ingen praktisk bruk.",
+      "sources": [
+        "rsc-87",
+        "snl-francium"
+      ],
+      "note": "0,5^(180/22) = 0,3 prosent."
+    },
+    {
+      "id": "francium-3",
+      "title": "Fra assistent til akademiet",
+      "text": "Marguerite Perey var 20 år da Marie Curie ansatte henne som laboratorieassistent. Ti år senere fant hun francium. Hun ble den første kvinnen i Det franske vitenskapsakademiet.",
+      "sources": [
+        "rsc-87"
+      ]
+    },
+    {
+      "id": "francium-4",
+      "title": "Nesten oppkalt etter en katt",
+      "text": "Marguerite Perey ville kalle stoffet catium. Men en av sensorene var redd for at engelsktalende ville tenke på en katt. Da valgte hun francium, etter Frankrike.",
+      "sources": [
+        "rsc-87"
+      ]
+    },
+    {
+      "id": "francium-5",
+      "title": "Det siste i naturen",
+      "text": "Sju ruter var tomme da forskerne forsto hvordan grunnstoffene skulle nummereres. Francium var det siste av dem som ble funnet i naturen. Det skjedde i Paris i 1939.",
+      "sources": [
+        "rsc-87",
+        "snl-francium"
+      ],
+      "note": "Mellom 1 og 92."
+    },
+    {
+      "id": "francium-6",
+      "title": "Glødende røyk",
+      "text": "Ingen har samlet nok francium til at det kan ses som en klump. Selv noen få milligram ville blitt så varme av strålingen at alt endte som glødende røyk.",
+      "sources": [
+        "snl-francium"
+      ]
+    },
+    {
+      "id": "francium-7",
+      "title": "Mange fant det som ikke var der",
+      "text": "På 1920- og 1930-tallet sa flere forskere at de hadde funnet grunnstoff 87. Alle tok feil. Stoffet er radioaktivt og forsvinner fort, så de lette på feil måte.",
+      "sources": [
+        "rsc-87"
+      ]
+    },
+    {
+      "id": "francium-8",
+      "title": "Ikke den villeste likevel",
+      "text": "Alkalimetallene reagerer kraftigere jo lenger ned de står i periodesystemet. Francium står nederst, men holder litt bedre på elektronet sitt enn cesium. Cesium er derfor trolig villere.",
+      "sources": [
+        "rsc-87"
+      ]
+    }
+  ]
+}

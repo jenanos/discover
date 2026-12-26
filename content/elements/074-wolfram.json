@@ -1,0 +1,126 @@
+{
+  "id": "74",
+  "number": 74,
+  "status": "draft",
+  "accent": "#ffc88a",
+  "background": "#0f0a06",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Overgangsmetall",
+      "sources": [
+        "snl-innskuddsmetallene"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Fast stoff",
+      "sources": [
+        "rsc-74"
+      ]
+    },
+    {
+      "label": "Atommasse",
+      "value": "183,84 u",
+      "sources": [
+        "ciaaw"
+      ]
+    },
+    {
+      "label": "Tetthet",
+      "value": "19,3 g/cm³",
+      "sources": [
+        "rsc-74"
+      ]
+    },
+    {
+      "label": "Smeltepunkt",
+      "value": "3414 °C",
+      "sources": [
+        "rsc-74"
+      ]
+    }
+  ],
+  "image": {
+    "file": "074-wolfram.webp",
+    "caption": "En stav av wolfram på 80 gram. Den er bare tre centimeter lang.",
+    "credit": "wolfram"
+  },
+  "facts": [
+    {
+      "id": "wolfram-1",
+      "title": "Tåler mest varme av alle metaller",
+      "text": "Wolfram smelter først ved over 3400 grader. Ingen andre metaller har så høyt smeltepunkt. Jern er flytende lenge før det, ved 1538 grader.",
+      "sources": [
+        "rsc-74",
+        "snl-wolfram",
+        "rsc-26"
+      ],
+      "note": "RSC 3414 °C, snl 3422 °C."
+    },
+    {
+      "id": "wolfram-2",
+      "title": "Tråden i den gamle lyspæra",
+      "text": "I gamle lyspærer lyste en tynn tråd av wolfram. Den ble glødende varm uten å smelte. Men bare rundt fem prosent av energien ble til lys. Resten ble varme.",
+      "sources": [
+        "rsc-74",
+        "snl-wolfram",
+        "snl-glodelampe"
+      ]
+    },
+    {
+      "id": "wolfram-3",
+      "title": "Ulven som slukte tinnet",
+      "text": "Et mineral i tinnmalmen gjorde at gruvefolk fikk ut mindre tinn. De sa at det slukte tinnet, slik en ulv sluker en sau. Trolig er det derfor stoffet heter wolfram.",
+      "sources": [
+        "rsc-74",
+        "snl-wolfram"
+      ]
+    },
+    {
+      "id": "wolfram-4",
+      "title": "Gruva i Ørsdalen",
+      "text": "I Ørsdalen i Bjerkreim ligger en nedlagt gruve. Først ble den drevet for å få molybden. I noen år etter første verdenskrig hentet de ut wolfram i stedet.",
+      "sources": [
+        "snl-wolfram",
+        "snl-orsdalen"
+      ]
+    },
+    {
+      "id": "wolfram-5",
+      "title": "Ett gram, 400 meter",
+      "text": "Rent wolfram er lett å forme. Ett eneste gram kan trekkes ut til en tråd på 400 meter. Det er like langt som en runde på en friidrettsbane.",
+      "sources": [
+        "snl-wolfram"
+      ]
+    },
+    {
+      "id": "wolfram-6",
+      "title": "Piggene i vinterdekkene",
+      "text": "Piggene i piggdekk inneholder wolframkarbid, et svært hardt stoff av wolfram og karbon. Det samme stoffet brukes i borekroner som lager hull i fjell.",
+      "sources": [
+        "snl-wolfram",
+        "rsc-74"
+      ]
+    },
+    {
+      "id": "wolfram-7",
+      "title": "Tung som gull",
+      "text": "På engelsk heter wolfram «tungsten». Det kommer av svensk og betyr tung stein. Navnet passer, for wolfram og gull er omtrent like tunge når bitene er like store.",
+      "sources": [
+        "rsc-74",
+        "rsc-79"
+      ],
+      "note": "Begge 19,3 g/cm³."
+    },
+    {
+      "id": "wolfram-8",
+      "title": "Noen bakterier trenger det",
+      "text": "Wolfram er det tyngste metallet vi vet at noe levende har bruk for. Noen bakterier trenger det. De finnes blant annet ved varme kilder på havbunnen.",
+      "sources": [
+        "rsc-74",
+        "snl-wolfram"
+      ]
+    }
+  ]
+}

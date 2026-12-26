@@ -1,0 +1,121 @@
+{
+  "id": "69",
+  "number": 69,
+  "status": "draft",
+  "accent": "#9fd3d8",
+  "background": "#060b0c",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Lantanoid",
+      "sources": [
+        "snl-thulium"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Fast stoff",
+      "sources": [
+        "rsc-69"
+      ]
+    },
+    {
+      "label": "Atommasse",
+      "value": "168,93 u",
+      "sources": [
+        "ciaaw"
+      ]
+    },
+    {
+      "label": "Tetthet",
+      "value": "9,32 g/cm³",
+      "sources": [
+        "rsc-69"
+      ]
+    },
+    {
+      "label": "Smeltepunkt",
+      "value": "1545 °C",
+      "sources": [
+        "rsc-69"
+      ]
+    }
+  ],
+  "image": {
+    "file": "069-thulium.webp",
+    "caption": "Et stykke svært rent thulium på 22 gram.",
+    "credit": "thulium"
+  },
+  "facts": [
+    {
+      "id": "thulium-1",
+      "title": "Navnet peker mot nord",
+      "text": "Thulium har navn etter Thule, et sted langt mot nord i gamle greske og romerske tekster. Noen mener at det var kysten av Vest-Norge. Andre tror på Shetland, Færøyene eller Island.",
+      "sources": [
+        "snl-thulium"
+      ]
+    },
+    {
+      "id": "thulium-2",
+      "title": "Seks dager med seil",
+      "text": "Thule skulle ligge seks dagers seilas nord for Storbritannia. Svenske Per Teodor Cleve trodde at det var et gammelt navn på Skandinavia. I 1879 ga han navnet til et nytt grunnstoff.",
+      "sources": [
+        "rsc-69",
+        "snl-thulium"
+      ]
+    },
+    {
+      "id": "thulium-3",
+      "title": "Gjort om igjen 15 000 ganger",
+      "text": "Theodore William Richards ville ha helt rent thulium. I 1911 lot han stoffet krystallisere 15 000 ganger. Tre år senere fikk han Nobelprisen for å ha målt vekten på atomer svært nøyaktig.",
+      "sources": [
+        "rsc-69"
+      ],
+      "note": "Nobelprisen i kjemi 1914."
+    },
+    {
+      "id": "thulium-4",
+      "title": "Røntgen man kan bære med seg",
+      "text": "Thulium kan gjøres radioaktivt i en atomreaktor. Da sender det ut røntgenstråler. En bit på størrelse med en knapp er nok til et lett apparat som kan bæres med.",
+      "sources": [
+        "rsc-69",
+        "snl-thulium"
+      ]
+    },
+    {
+      "id": "thulium-5",
+      "title": "Leter etter sprekker",
+      "text": "Strålene fra radioaktivt thulium kan gå gjennom metall. Derfor kan stoffet brukes til å lete etter sprekker og feil i sveisesømmer, uten å ødelegge det man undersøker.",
+      "sources": [
+        "snl-thulium",
+        "rsc-69"
+      ]
+    },
+    {
+      "id": "thulium-6",
+      "title": "Ingen store overraskelser",
+      "text": "En forfatter skrev at det mest overraskende med thulium er at det ikke er noe overraskende ved det. Lenge fantes det andre stoffer som gjorde alt det kunne, både bedre og billigere.",
+      "sources": [
+        "rsc-69"
+      ]
+    },
+    {
+      "id": "thulium-7",
+      "title": "Sjeldent på ordentlig",
+      "text": "Mange av de sjeldne jordmetallene er slett ikke sjeldne. Men thulium er et av dem det finnes minst av. Derfor er det dyrt og har få bruksområder.",
+      "sources": [
+        "rsc-69",
+        "snl-thulium"
+      ]
+    },
+    {
+      "id": "thulium-8",
+      "title": "Usynlig lys til operasjoner",
+      "text": "Krystaller av kunstig granat med litt thulium brukes i lasere. Lyset er infrarødt, så vi kan ikke se det. Bølgelengden passer godt til operasjoner.",
+      "sources": [
+        "rsc-69"
+      ],
+      "note": "Rundt 2000 nanometer."
+    }
+  ]
+}

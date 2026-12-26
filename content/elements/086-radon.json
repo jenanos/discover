@@ -1,0 +1,122 @@
+{
+  "id": "86",
+  "number": 86,
+  "status": "draft",
+  "accent": "#f29aa0",
+  "background": "#0e0708",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Edelgass",
+      "sources": [
+        "snl-radon"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Gass",
+      "sources": [
+        "rsc-86"
+      ]
+    },
+    {
+      "label": "Halveringstid",
+      "value": "3,8 døgn",
+      "sources": [
+        "rsc-86",
+        "snl-radon"
+      ]
+    },
+    {
+      "label": "Tetthet",
+      "value": "9,07 g per liter",
+      "sources": [
+        "rsc-86"
+      ]
+    },
+    {
+      "label": "Kokepunkt",
+      "value": "−62 °C",
+      "sources": [
+        "rsc-86"
+      ]
+    }
+  ],
+  "image": {
+    "file": "086-radon.webp",
+    "caption": "Radon er usynlig, men i et tåkekammer lager strålingen hvite spor.",
+    "credit": "radon"
+  },
+  "facts": [
+    {
+      "id": "radon-1",
+      "title": "Usynlig gjest i kjelleren",
+      "text": "Radon er en usynlig gass uten lukt. Den dannes i bakken og siver inn i hus gjennom sprekker. Den eneste måten å oppdage den på er å måle.",
+      "sources": [
+        "dsa-radon",
+        "dsa-hva-er-radon",
+        "snl-radon"
+      ]
+    },
+    {
+      "id": "radon-2",
+      "title": "Derfor har Norge mye",
+      "text": "Norge er blant landene med mest radon i inneluft. Både berggrunnen og kulda har skylda. Når vi fyrer, stiger varm luft opp, og gass blir sugd inn fra bakken.",
+      "sources": [
+        "dsa-hva-er-radon"
+      ]
+    },
+    {
+      "id": "radon-3",
+      "title": "Bare én av fem har målt",
+      "text": "Radon øker risikoen for lungekreft. Likevel har bare én av fem målt hjemme, ifølge Direktoratet for strålevern og atomsikkerhet. Viser målingen over 100 becquerel, bør man gjøre noe.",
+      "sources": [
+        "dsa-radon"
+      ],
+      "note": "100 Bq per kubikkmeter luft. Grenseverdien er 200."
+    },
+    {
+      "id": "radon-4",
+      "title": "Sju ganger tyngre enn luft",
+      "text": "Radon er den tyngste av alle gassene, sju ganger så tung som luft. Derfor kan den hope seg opp i kjellere og i de nederste etasjene.",
+      "sources": [
+        "snl-radon",
+        "rsc-86"
+      ]
+    },
+    {
+      "id": "radon-5",
+      "title": "Skiferen under Oslo",
+      "text": "Under Oslo sentrum og på Toten ligger det alunskifer. Den svarte steinen kan inneholde mye uran. Når uran brytes ned, blir det dannet radon, som siver opp gjennom bakken.",
+      "sources": [
+        "snl-radon"
+      ]
+    },
+    {
+      "id": "radon-6",
+      "title": "Alarmen gikk på vei inn",
+      "text": "I 1984 utløste en ansatt strålingsalarmen på vei inn til et atomkraftverk i USA. Strålingen kom ikke fra jobben, men hjemmefra. Det var svært mye radon i kjelleren.",
+      "sources": [
+        "rsc-86"
+      ]
+    },
+    {
+      "id": "radon-7",
+      "title": "Forsvinner, men tar aldri slutt",
+      "text": "Halvparten av radongassen er borte etter knapt fire døgn. Men i bakken er det uran og radium, som sakte blir til ny radon. Derfor tar det aldri slutt.",
+      "sources": [
+        "snl-radon",
+        "rsc-86",
+        "dsa-hva-er-radon"
+      ]
+    },
+    {
+      "id": "radon-8",
+      "title": "Leter med gass",
+      "text": "Der det er uran i fjellet, siver det radon opp av bakken. Derfor kan forskere finne uran ved å måle lufta like over. Radon viser også hvor mye grunnvann det er i en bekk.",
+      "sources": [
+        "snl-radon"
+      ]
+    }
+  ]
+}

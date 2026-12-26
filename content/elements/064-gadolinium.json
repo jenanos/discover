@@ -1,0 +1,121 @@
+{
+  "id": "64",
+  "number": 64,
+  "status": "draft",
+  "accent": "#a9c4e0",
+  "background": "#070a0e",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Lantanoid",
+      "sources": [
+        "snl-gadolinium"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Fast stoff",
+      "sources": [
+        "rsc-64"
+      ]
+    },
+    {
+      "label": "Atommasse",
+      "value": "157,25 u",
+      "sources": [
+        "ciaaw"
+      ]
+    },
+    {
+      "label": "Tetthet",
+      "value": "7,90 g/cm³",
+      "sources": [
+        "rsc-64"
+      ]
+    },
+    {
+      "label": "Smeltepunkt",
+      "value": "1313 °C",
+      "sources": [
+        "rsc-64"
+      ]
+    }
+  ],
+  "image": {
+    "file": "064-gadolinium.webp",
+    "caption": "Et stykke svært rent gadolinium på tolv gram, to centimeter bredt.",
+    "credit": "gadolinium"
+  },
+  "facts": [
+    {
+      "id": "gadolinium-1",
+      "title": "Åtte tonn til Lindesnes",
+      "text": "På Lindesnes lager GE Healthcare kontrastmiddel til MR-undersøkelser. Fabrikken bruker over åtte tonn gadolinium i året. Det meste av metallet kommer fra Kina.",
+      "sources": [
+        "snl-gadolinium"
+      ]
+    },
+    {
+      "id": "gadolinium-2",
+      "title": "Gjør blodårene synlige",
+      "text": "Før noen MR-undersøkelser får pasienten sprøytet inn litt gadolinium. Den sterke magneten i maskinen påvirker stoffet. Da blir blodårer og svulster lettere å se på bildene.",
+      "sources": [
+        "rsc-64",
+        "snl-gadolinium"
+      ]
+    },
+    {
+      "id": "gadolinium-3",
+      "title": "Pakket inn for sikkerhets skyld",
+      "text": "Fritt gadolinium kan være giftig, fordi det ligner på kalsium, som kroppen trenger. I kontrastmiddel er hvert atom derfor pakket inn i et større molekyl. Det følger med urinen ut.",
+      "sources": [
+        "rsc-64"
+      ]
+    },
+    {
+      "id": "gadolinium-4",
+      "title": "Et mineral fikk navn først",
+      "text": "Den finske kjemikeren Johan Gadolin undersøkte en svart stein fra Ytterby i Sverige. Mineralet ble kalt gadolinitt etter ham. Grunnstoffet gadolinium ble oppdaget i 1880 og fikk navn etter mineralet.",
+      "sources": [
+        "snl-gadolinium",
+        "rsc-64",
+        "snl-gadolin"
+      ]
+    },
+    {
+      "id": "gadolinium-5",
+      "title": "Magnet i kjølig vær",
+      "text": "Gadolinium er sterkt magnetisk, omtrent som jern, men bare når det er kaldere enn 16 grader. Blir det varmere, forsvinner den sterke magnetismen.",
+      "sources": [
+        "snl-gadolinium"
+      ],
+      "note": "Ferromagnetisk under 16 °C."
+    },
+    {
+      "id": "gadolinium-6",
+      "title": "Kjøleskapet med magnet",
+      "text": "Gadolinium blir varmere i et magnetfelt og kaldere når det kommer ut igjen. Forskere ved et universitet i Iowa har bygd et kjøleskap med et hjul av gadolinium som virker slik.",
+      "sources": [
+        "rsc-64",
+        "snl-gadolinium"
+      ]
+    },
+    {
+      "id": "gadolinium-7",
+      "title": "Én prosent er nok",
+      "text": "Så lite som én prosent gadolinium kan gjøre blandinger av jern og krom lettere å forme. De tåler også høy varme bedre og reagerer mindre med lufta.",
+      "sources": [
+        "rsc-64"
+      ]
+    },
+    {
+      "id": "gadolinium-8",
+      "title": "Tretti ganger dyrere enn lantan",
+      "text": "Noen lantanoider er billige, andre er dyre. I 2025 kostet et kilo gadoliniumoksid rundt 30 dollar. Et kilo lantanoksid kostet bare én dollar.",
+      "sources": [
+        "usgs-rare-earths"
+      ],
+      "note": "USGS MCS 2026: Gd-oksid 30 dollar, La-oksid 1,00 dollar per kg (2025, anslag)."
+    }
+  ]
+}

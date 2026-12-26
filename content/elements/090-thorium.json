@@ -1,0 +1,122 @@
+{
+  "id": "90",
+  "number": 90,
+  "status": "draft",
+  "accent": "#e0bd7a",
+  "background": "#0c0a06",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Aktinoid",
+      "sources": [
+        "snl-thorium"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Fast stoff",
+      "sources": [
+        "rsc-90"
+      ]
+    },
+    {
+      "label": "Atommasse",
+      "value": "232,04 u",
+      "sources": [
+        "ciaaw"
+      ]
+    },
+    {
+      "label": "Tetthet",
+      "value": "11,7 g/cm³",
+      "sources": [
+        "rsc-90"
+      ]
+    },
+    {
+      "label": "Smeltepunkt",
+      "value": "1750 °C",
+      "sources": [
+        "rsc-90"
+      ]
+    }
+  ],
+  "image": {
+    "file": "090-thorium.webp",
+    "caption": "Mineralet thoritt fra Brevik i Telemark, fire centimeter bredt.",
+    "credit": "thorium"
+  },
+  "facts": [
+    {
+      "id": "thorium-1",
+      "title": "Norges eget grunnstoff",
+      "text": "I 2019 ble thorium kåret til Norges nasjonalgrunnstoff. Det ble oppdaget i en stein fra Løvøya ved Brevik og er oppkalt etter guden Tor.",
+      "sources": [
+        "snl-thorium"
+      ]
+    },
+    {
+      "id": "thorium-2",
+      "title": "Presten som fant en rar stein",
+      "text": "I 1828 fant presten Morten Thrane Esmark et brunt mineral på Løvøya ved Brevik. Verken han eller faren, som var geolog, kjente det igjen. Så ble det sendt til en kjemiker i Sverige.",
+      "sources": [
+        "snl-thorium",
+        "snl-esmark"
+      ]
+    },
+    {
+      "id": "thorium-3",
+      "title": "Navnet var alt klart",
+      "text": "Svenske Jöns Jacob Berzelius trodde at han fant et nytt grunnstoff i 1815, og kalte det thorium. Han tok feil. Da den norske steinen kom, brukte han navnet om igjen.",
+      "sources": [
+        "rsc-90"
+      ]
+    },
+    {
+      "id": "thorium-4",
+      "title": "Lyset i storbyens gater",
+      "text": "På slutten av 1800-tallet ble mange byer lyst opp med gass. Rundt flammen var det en liten hette med thorium. Den glødet hvitt og sterkt uten å smelte.",
+      "sources": [
+        "rsc-90",
+        "snl-thoritt"
+      ],
+      "note": "Glødenett fra 1891, thoriumoksid."
+    },
+    {
+      "id": "thorium-5",
+      "title": "Norsk stein til gatelys",
+      "text": "Da thorium ble brukt i gasslamper, var det norske mineralet thoritt svært ettertraktet. Det ble hentet ut flere steder i Norge, til det ble funnet store mengder sand med thorium i Brasil.",
+      "sources": [
+        "snl-thoritt"
+      ]
+    },
+    {
+      "id": "thorium-6",
+      "title": "Skatten i Fensfeltet",
+      "text": "Fensfeltet i Telemark har Norges største forekomst av thorium. Energien i det er trolig minst ti ganger så stor som i all norsk olje og gass. Men anslagene er svært usikre.",
+      "sources": [
+        "snl-thorium",
+        "ngu-thorium"
+      ]
+    },
+    {
+      "id": "thorium-7",
+      "title": "Kan bli kjernekraft",
+      "text": "India og Kina arbeider med kraftverk som skal bruke thorium. Men stoffet kan ikke holde reaksjonen i gang alene. Det må først gjøres om til en type uran inne i reaktoren.",
+      "sources": [
+        "rsc-90",
+        "snl-thoriumreaktor"
+      ]
+    },
+    {
+      "id": "thorium-8",
+      "title": "Eldre enn jorda",
+      "text": "Thoriumet vi finner i dag, fantes før jorda ble til. Det forsvinner svært langsomt. Halvparten er borte etter 14 milliarder år, og jorda er bare 4,5 milliarder år gammel.",
+      "sources": [
+        "rsc-90",
+        "snl-thorium",
+        "snl-jorden"
+      ]
+    }
+  ]
+}

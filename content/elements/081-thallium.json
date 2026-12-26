@@ -1,0 +1,119 @@
+{
+  "id": "81",
+  "number": 81,
+  "status": "draft",
+  "accent": "#86dd95",
+  "background": "#060d08",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Metall",
+      "sources": [
+        "snl-thallium"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Fast stoff",
+      "sources": [
+        "rsc-81"
+      ]
+    },
+    {
+      "label": "Atommasse",
+      "value": "204,38 u",
+      "sources": [
+        "ciaaw"
+      ]
+    },
+    {
+      "label": "Tetthet",
+      "value": "11,8 g/cm³",
+      "sources": [
+        "rsc-81"
+      ]
+    },
+    {
+      "label": "Smeltepunkt",
+      "value": "304 °C",
+      "sources": [
+        "rsc-81"
+      ]
+    }
+  ],
+  "image": {
+    "file": "081-thallium.webp",
+    "caption": "Åtte gram rent thallium, 1,5 centimeter langt.",
+    "credit": "thallium"
+  },
+  "facts": [
+    {
+      "id": "thallium-1",
+      "title": "En grønn kvist av lys",
+      "text": "I 1861 så William Crookes en klar, grønn strek i lyset fra en prøve. Den kom fra et ukjent grunnstoff. Navnet thallium kommer av det greske ordet for en grønn kvist.",
+      "sources": [
+        "rsc-81",
+        "snl-thallium"
+      ]
+    },
+    {
+      "id": "thallium-2",
+      "title": "Krimboka som reddet liv",
+      "text": "I Agatha Christies krimbok «The Pale Horse» fra 1961 er thallium giften. Symptomene er så godt beskrevet at boka skal ha reddet minst to liv.",
+      "sources": [
+        "rsc-81"
+      ]
+    },
+    {
+      "id": "thallium-3",
+      "title": "Rottegift uten smak",
+      "text": "Et salt av thallium ble før brukt mot rotter og maur. Det har verken lukt eller smak. Stoffet er svært giftig for mennesker også, og bruken er nå forbudt i Norge.",
+      "sources": [
+        "snl-thallium",
+        "rsc-81"
+      ]
+    },
+    {
+      "id": "thallium-4",
+      "title": "Lurer cellene",
+      "text": "Kroppen forveksler thallium med kalium, som cellene trenger. Derfor slipper giften rett inn. Der forstyrrer den viktige oppgaver, og det gjør thallium farlig.",
+      "sources": [
+        "rsc-81"
+      ]
+    },
+    {
+      "id": "thallium-5",
+      "title": "Kremen som fjernet hår",
+      "text": "I 1930-årene kunne folk kjøpe en krem med thallium som fjernet hår i ansiktet. Den var ganske populær. Men thallium er giftig, og slike midler er for lengst borte.",
+      "sources": [
+        "snl-thallium"
+      ]
+    },
+    {
+      "id": "thallium-6",
+      "title": "Viser hvor blodet går",
+      "text": "Leger kan sprøyte inn litt radioaktivt thallium for å undersøke hjertet. Strålingen viser hvor blodet kommer fram. Etter tre døgn er halvparten av stoffet borte.",
+      "sources": [
+        "rsc-81",
+        "snl-thallium"
+      ],
+      "note": "Halveringstid 72,5 timer."
+    },
+    {
+      "id": "thallium-7",
+      "title": "Termometer for polarstrøk",
+      "text": "Vanlige kvikksølvtermometre virker bare ned til rundt 40 minusgrader. Med litt thallium i kvikksølvet kan de måle ned til 59. Slike ble brukt i polare strøk.",
+      "sources": [
+        "snl-thallium"
+      ]
+    },
+    {
+      "id": "thallium-8",
+      "title": "To medaljer for ett metall",
+      "text": "Claude-Auguste Lamy fikk medalje for thallium på en utstilling i London i 1862. William Crookes, som så stoffet først, ble rasende. Da ga de ham også en medalje.",
+      "sources": [
+        "rsc-81"
+      ]
+    }
+  ]
+}

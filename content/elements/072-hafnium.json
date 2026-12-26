@@ -1,0 +1,122 @@
+{
+  "id": "72",
+  "number": 72,
+  "status": "draft",
+  "accent": "#b3c7cf",
+  "background": "#080a0b",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Overgangsmetall",
+      "sources": [
+        "snl-innskuddsmetallene"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Fast stoff",
+      "sources": [
+        "rsc-72"
+      ]
+    },
+    {
+      "label": "Atommasse",
+      "value": "178,49 u",
+      "sources": [
+        "ciaaw"
+      ]
+    },
+    {
+      "label": "Tetthet",
+      "value": "13,3 g/cm³",
+      "sources": [
+        "rsc-72"
+      ]
+    },
+    {
+      "label": "Smeltepunkt",
+      "value": "2233 °C",
+      "sources": [
+        "rsc-72"
+      ]
+    }
+  ],
+  "image": {
+    "file": "072-hafnium.webp",
+    "caption": "Et stykke hafnium på 22 gram, tre centimeter bredt.",
+    "credit": "hafnium"
+  },
+  "facts": [
+    {
+      "id": "hafnium-1",
+      "title": "Funnet i norsk stein",
+      "text": "I 1923 fant Dirk Coster og George de Hevesy et ukjent grunnstoff i et mineral fra Norge. De arbeidet i København, som heter Hafnia på latin. Derfor ble det hetende hafnium.",
+      "sources": [
+        "rsc-72",
+        "snl-hafnium",
+        "snl-hevesy"
+      ]
+    },
+    {
+      "id": "hafnium-2",
+      "title": "Også funnet i Kragerø-stein",
+      "text": "Omtrent samtidig fant Victor Moritz Goldschmidt hafnium i stein fra Hidra og Kragerø. Men Dirk Coster og George de Hevesy rakk å publisere funnet først.",
+      "sources": [
+        "snl-hafnium"
+      ]
+    },
+    {
+      "id": "hafnium-3",
+      "title": "Bohr visste hvor de skulle lete",
+      "text": "Mange trodde at grunnstoff 72 var et sjeldent jordmetall. Niels Bohr brukte atomteorien sin og mente at de heller burde lete i mineraler med zirkonium. Han hadde rett.",
+      "sources": [
+        "snl-hafnium",
+        "rsc-72",
+        "snl-niels-bohr"
+      ]
+    },
+    {
+      "id": "hafnium-4",
+      "title": "Tvillingen til zirkonium",
+      "text": "Atomene i hafnium og zirkonium er nesten like store, og stoffene oppfører seg nesten likt. Derfor gjemte hafnium seg lenge i mineraler med zirkonium uten at noen merket det.",
+      "sources": [
+        "snl-hafnium",
+        "rsc-72"
+      ]
+    },
+    {
+      "id": "hafnium-5",
+      "title": "Like, men helt ulike",
+      "text": "I en atomreaktor er tvillingene motsetninger. Hafnium fanger nøytroner 500 ganger bedre enn zirkonium. Derfor er det viktig å skille de to fra hverandre.",
+      "sources": [
+        "snl-hafnium"
+      ]
+    },
+    {
+      "id": "hafnium-6",
+      "title": "Styrer reaktoren i ubåter",
+      "text": "Atomubåter har en reaktor om bord. Stavene som styrer den, kan være laget av hafnium. Metallet er flinkt til å fange nøytroner, og det ruster ikke lett.",
+      "sources": [
+        "rsc-72"
+      ]
+    },
+    {
+      "id": "hafnium-7",
+      "title": "Tåler nesten 4000 grader",
+      "text": "Når hafnium og karbon slår seg sammen, blir det et stoff som ikke smelter før det er nesten 4000 grader. Det er blant de høyeste smeltepunktene som er kjent.",
+      "sources": [
+        "rsc-72",
+        "snl-hafnium"
+      ],
+      "note": "RSC: like under 3990 °C."
+    },
+    {
+      "id": "hafnium-8",
+      "title": "Isolasjon i mikrobrikker",
+      "text": "Mikrobrikkene i datamaskiner har ørsmå strømbaner tett i tett. Et stoff av hafnium og oksygen kan brukes som isolasjon, så strømmen ikke går feil vei.",
+      "sources": [
+        "rsc-72"
+      ]
+    }
+  ]
+}

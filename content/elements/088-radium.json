@@ -1,0 +1,117 @@
+{
+  "id": "88",
+  "number": 88,
+  "status": "draft",
+  "accent": "#9fe88c",
+  "background": "#070e06",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Jordalkalimetall",
+      "sources": [
+        "snl-radium"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Fast stoff",
+      "sources": [
+        "rsc-88"
+      ]
+    },
+    {
+      "label": "Halveringstid",
+      "value": "1600 år",
+      "sources": [
+        "rsc-88",
+        "snl-radium"
+      ]
+    },
+    {
+      "label": "Smeltepunkt",
+      "value": "696 °C",
+      "sources": [
+        "rsc-88"
+      ]
+    }
+  ],
+  "image": {
+    "file": "088-radium.webp",
+    "caption": "Radiummaling på en gammel klokke, fotografert i ultrafiolett lys.",
+    "credit": "radium"
+  },
+  "facts": [
+    {
+      "id": "radium-1",
+      "title": "Tonnevis med stein",
+      "text": "Marie Curie måtte gjennom flere tonn med mineralet bekblende for å få ut radium. I 1902 satt hun igjen med en tidels gram av et salt med stoffet.",
+      "sources": [
+        "snl-radium",
+        "rsc-88"
+      ],
+      "note": "100 mg radiumklorid. Snl: to tonn. RSC: 1 mg fra ti tonn."
+    },
+    {
+      "id": "radium-2",
+      "title": "Penselen i munnen",
+      "text": "Radium ble før brukt i maling som gjorde klokker lesbare i mørket. Kvinnene som malte urskivene, spisset penselen med munnen. De fikk i seg radium, og mange ble alvorlig syke.",
+      "sources": [
+        "rsc-88",
+        "snl-radium"
+      ]
+    },
+    {
+      "id": "radium-3",
+      "title": "Notatbøker i blykasser",
+      "text": "Marie Curies notatbøker er fortsatt radioaktive. De ligger i esker med bly, og de som skal lese dem, må ha på seg verneklær.",
+      "sources": [
+        "rsc-88"
+      ]
+    },
+    {
+      "id": "radium-4",
+      "title": "Stråler i mørket",
+      "text": "Radium har navn etter det latinske ordet for stråle. Strålingen er så sterk at lufta rundt lyser svakt blått i mørket.",
+      "sources": [
+        "snl-radium",
+        "rsc-88"
+      ]
+    },
+    {
+      "id": "radium-5",
+      "title": "Solgt som medisin",
+      "text": "Tidlig på 1900-tallet trodde mange at radium var sunt. Det ble solgt i tannkrem, i styrkedrikker og som middel mot hårtap. Senere ble det klart hvor farlig strålingen er.",
+      "sources": [
+        "rsc-88",
+        "snl-radium"
+      ]
+    },
+    {
+      "id": "radium-6",
+      "title": "Sykehuset med navnet",
+      "text": "Radiumhospitalet i Oslo åpnet i 1932 og behandler kreft. Tidligere ble små rør med radium lagt inntil svulster. I dag brukes det andre metoder, men navnet lever videre.",
+      "sources": [
+        "snl-radiumhospitalet",
+        "snl-radium"
+      ]
+    },
+    {
+      "id": "radium-7",
+      "title": "Lurer seg til skjelettet",
+      "text": "Radium ligner på kalsium, så kroppen bygger det inn i skjelettet. Leger kan bruke én type mot kreft som har spredt seg dit. Strålingen når kort og sparer det meste rundt.",
+      "sources": [
+        "snl-radium",
+        "rsc-88"
+      ]
+    },
+    {
+      "id": "radium-8",
+      "title": "Den første med to nobelpriser",
+      "text": "Marie Curie var den første som fikk Nobelprisen to ganger. I 1903 delte hun prisen i fysikk. I 1911 fikk hun prisen i kjemi for å ha oppdaget radium og polonium.",
+      "sources": [
+        "nobel-curie-kjemi",
+        "snl-marie-curie"
+      ]
+    }
+  ]
+}

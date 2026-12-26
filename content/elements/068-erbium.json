@@ -1,0 +1,120 @@
+{
+  "id": "68",
+  "number": 68,
+  "status": "draft",
+  "accent": "#f3a3c0",
+  "background": "#0e070a",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Lantanoid",
+      "sources": [
+        "snl-erbium"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Fast stoff",
+      "sources": [
+        "rsc-68"
+      ]
+    },
+    {
+      "label": "Atommasse",
+      "value": "167,26 u",
+      "sources": [
+        "ciaaw"
+      ]
+    },
+    {
+      "label": "Tetthet",
+      "value": "9,07 g/cm³",
+      "sources": [
+        "rsc-68"
+      ]
+    },
+    {
+      "label": "Smeltepunkt",
+      "value": "1529 °C",
+      "sources": [
+        "rsc-68"
+      ]
+    }
+  ],
+  "image": {
+    "file": "068-erbium.webp",
+    "caption": "Svært rent erbium på 25 gram, med spor etter sagen.",
+    "credit": "erbium"
+  },
+  "facts": [
+    {
+      "id": "erbium-1",
+      "title": "Rosa glass",
+      "text": "Erbium gir glass en rosa farge. Stoffet tar opp en liten del av det grønne lyset, og da ser resten rosa ut. Det brukes i noen solbriller og i kunstige smykkesteiner.",
+      "sources": [
+        "rsc-68",
+        "snl-erbium"
+      ]
+    },
+    {
+      "id": "erbium-2",
+      "title": "Hjelper internett på vei",
+      "text": "Når lys går langt gjennom en fiberkabel, blir signalet svakere. Fiber med litt erbium i glasset kan forsterke lyset igjen, slik at signalet når lenger.",
+      "sources": [
+        "rsc-68",
+        "snl-erbium",
+        "snl-fiberoptikk"
+      ]
+    },
+    {
+      "id": "erbium-3",
+      "title": "Arbeidet som brant opp",
+      "text": "I tre år undersøkte Robert Bunsen erbium og lignende stoffer. I mai 1874 var han ferdig og gikk til lunsj. En kolbe med vann samlet solstrålene og satte fyr på papirene. Han gjorde alt om igjen.",
+      "sources": [
+        "rsc-68"
+      ]
+    },
+    {
+      "id": "erbium-4",
+      "title": "Krystallene som våknet",
+      "text": "En kjemiker hadde lyserosa krystaller av erbium i lomma. Under lysrørene i gangen ble fargen sterk og glødende. I dagslys bleknet den igjen. Lyset fra rørene passet akkurat til krystallene.",
+      "sources": [
+        "rsc-68"
+      ]
+    },
+    {
+      "id": "erbium-5",
+      "title": "Laser som varmer lite",
+      "text": "Lyset fra en laser med erbium blir tatt godt opp av vann. Derfor er det mindre fare for at vevet blir for varmt når leger bruker en slik laser.",
+      "sources": [
+        "snl-erbium"
+      ]
+    },
+    {
+      "id": "erbium-6",
+      "title": "Holder magneten kald",
+      "text": "Magnetene i MR-maskiner må kjøles med flytende helium. En blanding av erbium og nikkel leder varme godt. Den kan brukes i maskinen for å gjøre driften billigere.",
+      "sources": [
+        "snl-erbium"
+      ]
+    },
+    {
+      "id": "erbium-7",
+      "title": "Briller for sveisere",
+      "text": "Den som sveiser, må beskytte øynene mot sterk stråling. Glass med erbium stopper infrarødt lys. Derfor brukes det av og til i vernebriller for sveisere.",
+      "sources": [
+        "rsc-68"
+      ]
+    },
+    {
+      "id": "erbium-8",
+      "title": "Rent etter nitti år",
+      "text": "Carl Gustaf Mosander fant erbium på 1840-tallet, men det var ikke rent. Først i 1934 klarte Wilhelm Klemm og Heinrich Bommer å lage rent metall av det.",
+      "sources": [
+        "rsc-68",
+        "snl-erbium"
+      ],
+      "note": "RSC 1843, snl 1842."
+    }
+  ]
+}

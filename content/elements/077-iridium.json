@@ -1,0 +1,122 @@
+{
+  "id": "77",
+  "number": 77,
+  "status": "draft",
+  "accent": "#e3dcc8",
+  "background": "#0b0a08",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Overgangsmetall",
+      "sources": [
+        "snl-innskuddsmetallene"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Fast stoff",
+      "sources": [
+        "rsc-77"
+      ]
+    },
+    {
+      "label": "Atommasse",
+      "value": "192,22 u",
+      "sources": [
+        "ciaaw"
+      ]
+    },
+    {
+      "label": "Tetthet",
+      "value": "22,56 g/cm³",
+      "sources": [
+        "rsc-77"
+      ]
+    },
+    {
+      "label": "Smeltepunkt",
+      "value": "2446 °C",
+      "sources": [
+        "rsc-77"
+      ]
+    }
+  ],
+  "image": {
+    "file": "077-iridium.webp",
+    "caption": "Biter av rent iridium. Hver av dem er bare noen millimeter stor.",
+    "credit": "iridium"
+  },
+  "facts": [
+    {
+      "id": "iridium-1",
+      "title": "Sporet etter en asteroide",
+      "text": "Et tynt lag leire fra dinosaurenes siste tid inneholder uvanlig mye iridium. Metallet er vanligere i asteroider enn på jorda. Derfor tror forskere at en asteroide slo ned for 66 millioner år siden.",
+      "sources": [
+        "nhm-dinosaurer",
+        "rsc-77",
+        "snl-dinosaurer"
+      ],
+      "note": "RSC og snl-iridium skriver 65 millioner år, nhm og snl-dinosaurer 66."
+    },
+    {
+      "id": "iridium-2",
+      "title": "Regnbuens gudinne",
+      "text": "Iris var regnbuens gudinne hos grekerne. Iridium har navn etter henne, for stoffene det danner, har mange ulike farger. Selve metallet er sølvhvitt.",
+      "sources": [
+        "rsc-77"
+      ]
+    },
+    {
+      "id": "iridium-3",
+      "title": "Skolesekk på 790 kilo",
+      "text": "Iridium er nesten like tungt som osmium. Hvis en vanlig skolesekk ble fylt med iridium, ville den veid rundt 790 kilo. Ingen kunne ha løftet den.",
+      "sources": [
+        "snl-iridium"
+      ],
+      "note": "35 liter × 22,56 = 790."
+    },
+    {
+      "id": "iridium-4",
+      "title": "Kiloen under glass",
+      "text": "Fra 1889 til 2019 var et lodd ved Paris fasiten på hva ett kilo er. Det er laget av platina og ti prosent iridium. Norge har sin egen kopi på Kjeller, nummer 36.",
+      "sources": [
+        "snl-kilogram",
+        "snl-iridium",
+        "bipm-kilogram"
+      ]
+    },
+    {
+      "id": "iridium-5",
+      "title": "Gir ikke etter",
+      "text": "Iridium er det stoffet vi kjenner som ruster minst. Da kjemikere løste opp platina i en blanding av sterke syrer, ble iridium liggende igjen. Det var slik det ble oppdaget.",
+      "sources": [
+        "rsc-77"
+      ]
+    },
+    {
+      "id": "iridium-6",
+      "title": "Gnisten i motoren",
+      "text": "I en bensinmotor lager tennpluggen gnisten som tenner drivstoffet. Spissen må tåle både varme og slitasje. Derfor kan den være laget av iridium.",
+      "sources": [
+        "rsc-77"
+      ]
+    },
+    {
+      "id": "iridium-7",
+      "title": "Speil for røntgenlys",
+      "text": "Romteleskopet Chandra tar bilder med røntgenstråler. Speilene har et belegg av iridium. Metallet brukes også som beholder for brenselet som gir strøm til noen romsonder.",
+      "sources": [
+        "rsc-77"
+      ]
+    },
+    {
+      "id": "iridium-8",
+      "title": "Skjult dypt nede",
+      "text": "Iridium er et av de sjeldneste grunnstoffene i jordskorpa. Det meste ligger trolig i jordas kjerne. I meteoritter er det mye mer av det enn i vanlig stein.",
+      "sources": [
+        "rsc-77",
+        "snl-iridium"
+      ]
+    }
+  ]
+}

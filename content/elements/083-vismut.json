@@ -1,0 +1,123 @@
+{
+  "id": "83",
+  "number": 83,
+  "status": "draft",
+  "accent": "#e8a0d8",
+  "background": "#0c070c",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Metall",
+      "sources": [
+        "snl-vismut"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Fast stoff",
+      "sources": [
+        "rsc-83"
+      ]
+    },
+    {
+      "label": "Atommasse",
+      "value": "208,98 u",
+      "sources": [
+        "ciaaw"
+      ]
+    },
+    {
+      "label": "Tetthet",
+      "value": "9,79 g/cm³",
+      "sources": [
+        "rsc-83"
+      ]
+    },
+    {
+      "label": "Smeltepunkt",
+      "value": "271 °C",
+      "sources": [
+        "rsc-83"
+      ]
+    }
+  ],
+  "image": {
+    "file": "083-vismut.webp",
+    "caption": "En krystall av vismut. Fargene kommer av et tynt lag oksid.",
+    "credit": "vismut"
+  },
+  "facts": [
+    {
+      "id": "vismut-1",
+      "title": "Trapper i alle farger",
+      "text": "Når smeltet vismut størkner sakte, kan det danne krystaller som ligner små trapper. De skinner i alle regnbuens farger, fordi metallet får et tynt lag oksid.",
+      "sources": [
+        "snl-vismut",
+        "rsc-83",
+        "ioe-vismut"
+      ]
+    },
+    {
+      "id": "vismut-2",
+      "title": "Teskjeen som forsvant",
+      "text": "På 1800-tallet kunne folk lage en spøkeskje av vismut, bly og tinn. Når gjesten rørte i den varme teen, smeltet skjeen og forsvant ned i koppen.",
+      "sources": [
+        "rsc-83"
+      ]
+    },
+    {
+      "id": "vismut-3",
+      "title": "Radioaktivt i det stille",
+      "text": "Vismut er radioaktivt, men så svakt at det ikke er farlig. Halvparten er borte først etter en milliard ganger så lang tid som universet har eksistert.",
+      "sources": [
+        "snl-vismut",
+        "rsc-83"
+      ],
+      "note": "1,9 · 10¹⁹ år."
+    },
+    {
+      "id": "vismut-4",
+      "title": "Flyter på seg selv",
+      "text": "De fleste stoffer krymper når de størkner. Vismut utvider seg i stedet, akkurat som vann som blir til is. Derfor flyter en bit fast vismut på smeltet vismut.",
+      "sources": [
+        "snl-vismut",
+        "rsc-83"
+      ]
+    },
+    {
+      "id": "vismut-5",
+      "title": "Metallet som utløser vannet",
+      "text": "Noen blandinger med vismut smelter allerede ved rundt 70 grader. De brukes i sprinkleranlegg. Når det brenner, smelter metallet, og vannet slipper ut.",
+      "sources": [
+        "snl-vismut",
+        "usgs-bismuth",
+        "rsc-83"
+      ]
+    },
+    {
+      "id": "vismut-6",
+      "title": "Perlemor på leppene",
+      "text": "Mange sminkeprodukter skinner som perlemor på grunn av vismut. Stoffer med vismut kan brukes i neglelakk, leppestift og øyenskygge. Det ser ikke ut til å være skadelig.",
+      "sources": [
+        "snl-vismut",
+        "rsc-83"
+      ]
+    },
+    {
+      "id": "vismut-7",
+      "title": "Snill nabo i farlig strøk",
+      "text": "Thallium og antimon står nær vismut i periodesystemet og er svært giftige. Vismut er ikke det. Stoffer med vismut er blitt brukt mot magesår siden rundt 1780.",
+      "sources": [
+        "snl-vismut"
+      ]
+    },
+    {
+      "id": "vismut-8",
+      "title": "Lamaen fra Machu Picchu",
+      "text": "I inkabyen Machu Picchu er det funnet en kniv med et lamahode på skaftet. Skaftet er av bronse med 18 prosent vismut. Det var neppe en tilfeldighet.",
+      "sources": [
+        "rsc-83"
+      ]
+    }
+  ]
+}

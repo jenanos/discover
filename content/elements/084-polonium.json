@@ -1,0 +1,123 @@
+{
+  "id": "84",
+  "number": 84,
+  "status": "draft",
+  "accent": "#8fc0f2",
+  "background": "#060a10",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Metall",
+      "sources": [
+        "snl-polonium"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Fast stoff",
+      "sources": [
+        "rsc-84"
+      ]
+    },
+    {
+      "label": "Halveringstid",
+      "value": "138 døgn",
+      "sources": [
+        "rsc-84",
+        "snl-polonium"
+      ]
+    },
+    {
+      "label": "Tetthet",
+      "value": "9,20 g/cm³",
+      "sources": [
+        "rsc-84"
+      ]
+    },
+    {
+      "label": "Smeltepunkt",
+      "value": "254 °C",
+      "sources": [
+        "rsc-84"
+      ]
+    }
+  ],
+  "image": {
+    "file": "084-polonium.webp",
+    "caption": "En børste med litt polonium, som fjerner statisk elektrisitet.",
+    "credit": "polonium"
+  },
+  "facts": [
+    {
+      "id": "polonium-1",
+      "title": "Oppkalt etter et delt land",
+      "text": "Marie og Pierre Curie fant polonium i 1898. Det fikk navn etter Polen, der Marie Curie var født. Landet var da delt mellom andre stater, og hjembyen Warszawa var under russisk styre.",
+      "sources": [
+        "snl-polonium",
+        "snl-marie-curie",
+        "rsc-84"
+      ]
+    },
+    {
+      "id": "polonium-2",
+      "title": "500 grader av seg selv",
+      "text": "Strålingen fra polonium er så kraftig at metallet varmer seg selv. Ett enkelt gram kan bli rundt 500 grader varmt, helt uten strøm eller ild.",
+      "sources": [
+        "snl-polonium",
+        "rsc-84"
+      ]
+    },
+    {
+      "id": "polonium-3",
+      "title": "Ovnen i månebilen",
+      "text": "Sovjetunionen sendte kjøretøyer til månen. De het Lunokhod og ble brukt til å utforske overflaten. Varmen fra polonium hindret at delene inni ble for kalde.",
+      "sources": [
+        "snl-polonium",
+        "rsc-84"
+      ]
+    },
+    {
+      "id": "polonium-4",
+      "title": "Farlig når det kommer inn",
+      "text": "Strålingen fra polonium stanses av en lukket beholder. Men får noen stoffet i seg, er selv en ørliten mengde dødelig. Det er blant de farligste grunnstoffene vi kjenner.",
+      "sources": [
+        "rsc-84",
+        "snl-polonium"
+      ]
+    },
+    {
+      "id": "polonium-5",
+      "title": "Fjerner statisk strøm",
+      "text": "Når papir og plastfolie lages i store maskiner, kan det bygge seg opp statisk elektrisitet. En liten strålekilde med polonium kan fjerne den.",
+      "sources": [
+        "snl-polonium",
+        "rsc-84"
+      ]
+    },
+    {
+      "id": "polonium-6",
+      "title": "Mer stråling enn uran",
+      "text": "Mineralet bekblende var fire ganger så radioaktivt som rent uran. Ekteparet Curie skjønte at det måtte skjule noe ukjent. Det første de fant, var polonium.",
+      "sources": [
+        "snl-polonium"
+      ]
+    },
+    {
+      "id": "polonium-7",
+      "title": "Litt i alle kropper",
+      "text": "Alle har ørsmå mengder polonium i kroppen. Når den radioaktive gassen radon brytes ned, blir den til polonium. Skjer det mens vi puster inn, kan litt havne i lungene.",
+      "sources": [
+        "snl-polonium"
+      ]
+    },
+    {
+      "id": "polonium-8",
+      "title": "Lages av vismut",
+      "text": "I naturen er det nesten ikke polonium. Derfor lages det i atomreaktorer av vismut. Det blir under hundre gram i året, og det aller meste kommer fra Russland.",
+      "sources": [
+        "snl-polonium",
+        "rsc-84"
+      ]
+    }
+  ]
+}

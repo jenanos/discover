@@ -1,0 +1,121 @@
+{
+  "id": "76",
+  "number": 76,
+  "status": "draft",
+  "accent": "#9db8e6",
+  "background": "#070a0f",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Overgangsmetall",
+      "sources": [
+        "snl-innskuddsmetallene"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Fast stoff",
+      "sources": [
+        "rsc-76"
+      ]
+    },
+    {
+      "label": "Atommasse",
+      "value": "190,23 u",
+      "sources": [
+        "ciaaw"
+      ]
+    },
+    {
+      "label": "Tetthet",
+      "value": "22,59 g/cm³",
+      "sources": [
+        "rsc-76"
+      ]
+    },
+    {
+      "label": "Smeltepunkt",
+      "value": "3033 °C",
+      "sources": [
+        "rsc-76"
+      ]
+    }
+  ],
+  "image": {
+    "file": "076-osmium.webp",
+    "caption": "Krystaller av osmium, laget i et laboratorium.",
+    "credit": "osmium"
+  },
+  "facts": [
+    {
+      "id": "osmium-1",
+      "title": "Tetteste av alle",
+      "text": "En liter osmium veier 22,6 kilo. Det er dobbelt så mye som en liter bly. Ingen andre grunnstoffer er så tette, men iridium er nesten likt.",
+      "sources": [
+        "rsc-76",
+        "snl-osmium"
+      ]
+    },
+    {
+      "id": "osmium-2",
+      "title": "Metallet som stinker",
+      "text": "Navnet kommer av det greske ordet for lukt. Når osmium reagerer med luft, dannes det et oksid som lukter stikkende. Dampen er svært giftig og kan skade øyne, hud og lunger.",
+      "sources": [
+        "rsc-76",
+        "snl-osmium"
+      ]
+    },
+    {
+      "id": "osmium-3",
+      "title": "Lyspærene fra Osram",
+      "text": "Osram er satt sammen av osmium og wolfram. Det tyske firmaet fikk navnet i 1906 og brukte de to metallene i glødetråden i lyspærene sine.",
+      "sources": [
+        "rsc-76",
+        "snl-osmium"
+      ]
+    },
+    {
+      "id": "osmium-4",
+      "title": "På sporet av fingeravtrykk",
+      "text": "Et oksid av osmium er blitt brukt til å få fram fingeravtrykk. De som gjør det, må være svært forsiktige, for stoffet er giftig og kan skade øyne og lunger.",
+      "sources": [
+        "rsc-76"
+      ]
+    },
+    {
+      "id": "osmium-5",
+      "title": "Kula i pennespissen",
+      "text": "I spissen på noen fyllepenner sitter en liten kule av osmium og iridium. Den er ekstremt hard, og blekket får den ikke til å ruste.",
+      "sources": [
+        "snl-osmium",
+        "rsc-76"
+      ]
+    },
+    {
+      "id": "osmium-6",
+      "title": "Mindre enn en stor tiger",
+      "text": "Hele verden lager mindre enn tusen kilo osmium i året. Noen har anslått at det bare er rundt hundre kilo. Det er mindre enn en stor tiger veier.",
+      "sources": [
+        "snl-osmium",
+        "rsc-76"
+      ]
+    },
+    {
+      "id": "osmium-7",
+      "title": "Funnet i en svart rest",
+      "text": "I 1803 løste Smithson Tennant opp platina i sterk syre. En svart rest ble liggende igjen. Andre trodde det var grafitt, men Tennant fant to nye metaller: osmium og iridium.",
+      "sources": [
+        "rsc-76",
+        "snl-osmium"
+      ]
+    },
+    {
+      "id": "osmium-8",
+      "title": "Hardt, men sprøtt",
+      "text": "Osmium er blågrått og svært hardt, men det er også sprøtt. Derfor blir det helst blandet med andre metaller. Da gjør det dem hardere.",
+      "sources": [
+        "snl-osmium"
+      ]
+    }
+  ]
+}

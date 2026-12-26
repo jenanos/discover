@@ -625,5 +625,285 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
     "sourceUrl": "https://images-of-elements.com/samarium.php",
     "changes": "Frilagt fra glassrøret på ny bakgrunn, justert lys og farge."
+  },
+  "europium": {
+    "subject": "Europium",
+    "title": "Weakly oxidized europium",
+    "creator": "Jurii, images-of-elements.com",
+    "display": "Foto: images-of-elements.com, CC BY 3.0",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://images-of-elements.com/europium.php",
+    "changes": "Frilagt fra glassrøret på ny bakgrunn, justert lys og farge."
+  },
+  "gadolinium": {
+    "subject": "Gadolinium",
+    "title": "Ultrapure amorphous gadolinium",
+    "creator": "Jurii, images-of-elements.com",
+    "display": "Foto: images-of-elements.com, CC BY 3.0",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://images-of-elements.com/gadolinium.php",
+    "changes": "Frilagt på ny bakgrunn, gjort lysere, justert farge."
+  },
+  "terbium": {
+    "subject": "Terbium",
+    "title": "Pure terbium",
+    "creator": "Jurii, images-of-elements.com",
+    "display": "Foto: images-of-elements.com, CC BY 3.0",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://images-of-elements.com/terbium.php",
+    "changes": "Frilagt på ny bakgrunn, justert lys og farge."
+  },
+  "dysprosium": {
+    "subject": "Krystaller av dysprosium",
+    "title": "Ultrapure dysprosium dendrites",
+    "creator": "Jurii, images-of-elements.com",
+    "display": "Foto: images-of-elements.com, CC BY 3.0",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://images-of-elements.com/dysprosium.php",
+    "changes": "Frilagt på ny bakgrunn, gjort lysere, justert farge."
+  },
+  "holmium": {
+    "subject": "Holmium",
+    "title": "Ultrapure holmium",
+    "creator": "Jurii, images-of-elements.com",
+    "display": "Foto: images-of-elements.com, CC BY 3.0",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://images-of-elements.com/holmium.php",
+    "changes": "Frilagt på ny bakgrunn, justert lys og farge."
+  },
+  "erbium": {
+    "subject": "Erbium",
+    "title": "Ultrapure erbium with cut traces",
+    "creator": "Jurii, images-of-elements.com",
+    "display": "Foto: images-of-elements.com, CC BY 3.0",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://images-of-elements.com/erbium.php",
+    "changes": "Frilagt på ny bakgrunn, justert lys og farge."
+  },
+  "thulium": {
+    "subject": "Thulium",
+    "title": "Ultrapure crystalline thulium",
+    "creator": "Jurii, images-of-elements.com",
+    "display": "Foto: images-of-elements.com, CC BY 3.0",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://images-of-elements.com/thulium.php",
+    "changes": "Frilagt på ny bakgrunn, gjort lysere, justert farge."
+  },
+  "ytterbium": {
+    "subject": "Ytterbium",
+    "title": "Ultrapure ytterbium",
+    "creator": "Jurii, images-of-elements.com",
+    "display": "Foto: images-of-elements.com, CC BY 3.0",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://images-of-elements.com/ytterbium.php",
+    "changes": "Frilagt på ny bakgrunn, justert lys og farge."
+  },
+  "lutetium": {
+    "subject": "Lutetium",
+    "title": "Ultrapure piece of lutetium",
+    "creator": "Jurii, images-of-elements.com",
+    "display": "Foto: images-of-elements.com, CC BY 3.0",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://images-of-elements.com/lutetium.php",
+    "changes": "Frilagt på ny bakgrunn, justert lys og farge."
+  },
+  "hafnium": {
+    "subject": "Hafnium",
+    "title": "Electrolytic hafnium",
+    "creator": "Jurii, images-of-elements.com",
+    "display": "Foto: images-of-elements.com, CC BY 3.0",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://images-of-elements.com/hafnium.php",
+    "changes": "Frilagt på ny bakgrunn, justert lys og farge."
+  },
+  "tantal": {
+    "subject": "Tantal",
+    "title": "Large chunk of tantalum",
+    "creator": "Jurii, images-of-elements.com",
+    "display": "Foto: images-of-elements.com, CC BY 3.0",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://images-of-elements.com/tantalum.php",
+    "changes": "Frilagt på ny bakgrunn, justert lys og farge."
+  },
+  "wolfram": {
+    "subject": "Stav av wolfram",
+    "title": "Tungsten rod with oxidized surface",
+    "creator": "Jurii, images-of-elements.com",
+    "display": "Foto: images-of-elements.com, CC BY 3.0",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://images-of-elements.com/tungsten.php",
+    "changes": "Frilagt på ny bakgrunn, justert lys og farge."
+  },
+  "rhenium": {
+    "subject": "Rhenium",
+    "title": "Pure rhenium bead, arc melted",
+    "creator": "Jurii, images-of-elements.com",
+    "display": "Foto: images-of-elements.com, CC BY 3.0",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://images-of-elements.com/rhenium.php",
+    "changes": "Frilagt på ny bakgrunn, justert lys og farge."
+  },
+  "osmium": {
+    "subject": "Krystaller av osmium",
+    "title": "Osmium cluster",
+    "creator": "Periodictableru",
+    "display": "Foto: Periodictableru, CC BY 3.0",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Osmium_cluster.jpg",
+    "changes": "Frilagt på ny bakgrunn, gjort lysere, justert farge."
+  },
+  "iridium": {
+    "subject": "Biter av iridium",
+    "title": "Pieces of pure iridium",
+    "creator": "Jurii, images-of-elements.com",
+    "display": "Foto: images-of-elements.com, CC BY 3.0",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://images-of-elements.com/iridium.php",
+    "changes": "Frilagt på ny bakgrunn, gjort lysere, justert farge."
+  },
+  "platina": {
+    "subject": "Krystaller av platina",
+    "title": "Platinum crystals",
+    "creator": "Periodictableru",
+    "display": "Foto: Periodictableru, CC BY 3.0",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Platinum_crystals.jpg",
+    "changes": "Frilagt på ny bakgrunn, justert lys og farge."
+  },
+  "kvikksolv": {
+    "subject": "Kvikksølv",
+    "title": "Pouring liquid mercury bionerd",
+    "creator": "Bionerd",
+    "display": "Foto: Bionerd, CC BY 3.0",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pouring_liquid_mercury_bionerd.jpg",
+    "changes": "Beskåret og tonet ut i kantene, dempet farge."
+  },
+  "thallium": {
+    "subject": "Thallium",
+    "title": "8 grams pure thallium under argon",
+    "creator": "Jurii, images-of-elements.com",
+    "display": "Foto: images-of-elements.com, CC BY 3.0",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://images-of-elements.com/thallium.php",
+    "changes": "Frilagt fra glassrøret på ny bakgrunn, justert lys og farge."
+  },
+  "bly": {
+    "subject": "Bly",
+    "title": "Ultrapure lead bead",
+    "creator": "Jurii, images-of-elements.com",
+    "display": "Foto: images-of-elements.com, CC BY 3.0",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://images-of-elements.com/lead.php",
+    "changes": "Frilagt på ny bakgrunn, justert lys og farge."
+  },
+  "vismut": {
+    "subject": "Krystall av vismut",
+    "title": "Bismuth crystal, slightly oxidized",
+    "creator": "Jurii, images-of-elements.com",
+    "display": "Foto: images-of-elements.com, CC BY 3.0",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://images-of-elements.com/bismuth.php",
+    "changes": "Frilagt på ny bakgrunn, justert lys og farge."
+  },
+  "polonium": {
+    "subject": "Børste med polonium",
+    "title": "Polonium.staticmaster",
+    "creator": "ArsusGomz",
+    "display": "Foto: ArsusGomz, CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Polonium.staticmaster.jpg",
+    "changes": "Frilagt på ny bakgrunn, justert lys og farge. Den bearbeidede versjonen deles under samme lisens."
+  },
+  "astat": {
+    "subject": "Lys fra en prøve med astat",
+    "title": "Glow from a sample of astatine",
+    "creator": "NuclearAlex",
+    "display": "Foto: NuclearAlex, CC BY 4.0",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Glow_from_a_sample_of_astatine_%28cropped%29.jpg",
+    "changes": "Frilagt på ny bakgrunn, justert lys og farge."
+  },
+  "radon": {
+    "subject": "Spor etter radon i et tåkekammer",
+    "title": "Radon decay in a cloud chamber",
+    "creator": "Nuledo",
+    "display": "Foto: Nuledo, CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Radon_decay_in_a_cloud_chamber.jpg",
+    "changes": "Beskåret, tonet ut i kantene, dempet farge. Den bearbeidede versjonen deles under samme lisens."
+  },
+  "francium": {
+    "subject": "Bekblende",
+    "title": "Blenda smolista5",
+    "creator": "Jędrzej Pełka",
+    "display": "Foto: Jędrzej Pełka, fri bruk",
+    "license": "Fri bruk (public domain)",
+    "licenseUrl": "",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blenda_smolista5.jpg",
+    "changes": "Frilagt på ny bakgrunn, justert lys og farge."
+  },
+  "radium": {
+    "subject": "Klokke med radiummaling",
+    "title": "Radium paint on the face and hands of an old clock",
+    "creator": "Jurii, images-of-elements.com",
+    "display": "Foto: images-of-elements.com, CC BY 3.0",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://images-of-elements.com/radium.php",
+    "changes": "Svart bakgrunn byttet ut, gjort lysere."
+  },
+  "actinium": {
+    "subject": "Prøve med actinium",
+    "title": "Actinium sample",
+    "creator": "Oak Ridge National Laboratory",
+    "display": "Foto: Oak Ridge National Laboratory, CC BY 2.0",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Actinium_sample_%2831481701837%29.png",
+    "changes": "Beskåret og tonet ut i kantene, gjort lysere."
+  },
+  "thorium": {
+    "subject": "Thoritt fra Brevik",
+    "title": "Thorite boxed",
+    "creator": "Weirdmeister",
+    "display": "Foto: Weirdmeister, CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thorite_boxed.jpg",
+    "changes": "Frilagt på ny bakgrunn, gjort lysere, justert farge. Den bearbeidede versjonen deles under samme lisens."
+  },
+  "protactinium": {
+    "subject": "Protactinium-233",
+    "title": "Protactinium-233",
+    "creator": "U.S. Department of Energy",
+    "display": "Foto: U.S. Department of Energy",
+    "license": "Offentlig eie (USAs energidepartement)",
+    "licenseUrl": "",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Protactinium-233.jpg",
+    "changes": "Beskåret og tonet ut i kantene."
   }
 }
