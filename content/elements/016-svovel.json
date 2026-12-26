@@ -1,0 +1,125 @@
+{
+  "id": "16",
+  "number": 16,
+  "status": "draft",
+  "accent": "#ecd94f",
+  "background": "#0b0a05",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Ikke-metall",
+      "sources": [
+        "snl-svovel"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Fast stoff",
+      "sources": [
+        "rsc-16"
+      ]
+    },
+    {
+      "label": "Atommasse",
+      "value": "32,06 u",
+      "sources": [
+        "ciaaw"
+      ]
+    },
+    {
+      "label": "Tetthet",
+      "value": "2,07 g/cm³",
+      "sources": [
+        "rsc-16"
+      ]
+    },
+    {
+      "label": "Smeltepunkt",
+      "value": "115 °C",
+      "sources": [
+        "rsc-16"
+      ]
+    }
+  ],
+  "image": {
+    "file": "016-svovel.webp",
+    "caption": "Svovel.",
+    "credit": "svovel"
+  },
+  "facts": [
+    {
+      "id": "svovel-1",
+      "title": "Gult gull fra vulkanen",
+      "text": "Rundt vulkaner og varme kilder kan det ligge klare, gule krystaller. Det er rent svovel, et av de få stoffene du kan finne helt ublandet i naturen. Folk har brukt det siden oldtiden.",
+      "sources": [
+        "snl-svovel",
+        "rsc-16"
+      ],
+      "note": "RSC: kjent av de gamle grekerne og nevnt i Bibelen."
+    },
+    {
+      "id": "svovel-2",
+      "title": "Lukten som skal varsle deg",
+      "text": "Naturgass lukter ingenting, så en lekkasje er vanskelig å oppdage. Derfor blir gassen ofte tilsatt bittelitt av et stoff med svovel. Det stinker så mye at ingen kan unngå å merke det.",
+      "sources": [
+        "rsc-16"
+      ]
+    },
+    {
+      "id": "svovel-3",
+      "title": "Hva gjør bildekket sterkt?",
+      "text": "Rågummi er klebrig og myk. I 1839 fant amerikaneren Charles Goodyear ut at gummien ble sterk og elastisk når den ble varmet opp med svovel. Svovelet binder molekylene sammen med små broer.",
+      "sources": [
+        "snl-vulkanisering",
+        "snl-svovel"
+      ]
+    },
+    {
+      "id": "svovel-4",
+      "title": "Regnet som drepte fisken",
+      "text": "Kull og olje inneholder svovel. Når de brennes, kan regnet bli surt. I 1990 var mer enn 9000 norske fiskebestander borte. Siden har renere utslipp og kalk i vannet gjort det bedre.",
+      "sources": [
+        "snl-sur-nedbor",
+        "snl-svovel",
+        "rsc-16"
+      ],
+      "note": "Anslag fra 1990: over 9000 fiskebestander tapt. Skadene har avtatt siden."
+    },
+    {
+      "id": "svovel-5",
+      "title": "Verdens mest brukte kjemikalie",
+      "text": "Ingen andre kjemikalier lages det så mye av som svovelsyre. Rundt 80 prosent av alt svovel går til den. Syren brukes mest til å lage gjødsel, men også til å rense metall og olje.",
+      "sources": [
+        "snl-svovel",
+        "rsc-16"
+      ]
+    },
+    {
+      "id": "svovel-6",
+      "title": "Svovel i håret ditt",
+      "text": "Hår, negler, fjær og hover er bygd av et protein med mye svovel i. Et voksent menneske har rundt 140 gram svovel i kroppen. Vi får det fra mat med protein, for eksempel egg.",
+      "sources": [
+        "snl-svovel",
+        "rsc-16"
+      ]
+    },
+    {
+      "id": "svovel-7",
+      "title": "Hvorfor stinker råtne egg?",
+      "text": "Når egg råtner, dannes det en gass av hydrogen og svovel. Nesen vår er svært følsom for den. Fem milliondels gram i en liter luft er nok til at vi rynker på nesen.",
+      "sources": [
+        "snl-svovel"
+      ],
+      "note": "Fem mikrogram per liter luft."
+    },
+    {
+      "id": "svovel-8",
+      "title": "Narregull fra norske gruver",
+      "text": "Mineralet svovelkis glinser som gull, men er bare jern og svovel. I Norge var det likevel verdifullt. Fra rundt 1900 til 1960-årene var svovelkis blant det viktigste norske gruver leverte.",
+      "sources": [
+        "snl-svovel"
+      ],
+      "note": "Snl: pyritt, «grunnlaget for Norges viktigste bergverksdrift». Løkken, Sulitjelma, Joma m.fl."
+    }
+  ]
+}

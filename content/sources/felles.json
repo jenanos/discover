@@ -24,6 +24,13 @@
     "year": 2025,
     "checked": "2026-12-25"
   },
+  "usgs-lithium": {
+    "title": "Mineral Commodity Summaries 2026: Lithium",
+    "publisher": "U.S. Geological Survey",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-lithium.pdf",
+    "year": 2025,
+    "checked": "2026-12-26"
+  },
   "usgs-silver": {
     "title": "Mineral Commodity Summaries 2026: Silver",
     "publisher": "U.S. Geological Survey",

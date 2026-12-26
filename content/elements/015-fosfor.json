@@ -1,0 +1,127 @@
+{
+  "id": "15",
+  "number": 15,
+  "status": "draft",
+  "accent": "#ee8f7c",
+  "background": "#0d0807",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Ikke-metall",
+      "sources": [
+        "snl-fosfor"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Fast stoff",
+      "sources": [
+        "rsc-15"
+      ]
+    },
+    {
+      "label": "Atommasse",
+      "value": "30,974 u",
+      "sources": [
+        "ciaaw"
+      ]
+    },
+    {
+      "label": "Tetthet, hvit form",
+      "value": "1,82 g/cm³",
+      "sources": [
+        "rsc-15"
+      ]
+    },
+    {
+      "label": "Smeltepunkt",
+      "value": "44 °C",
+      "sources": [
+        "rsc-15"
+      ]
+    }
+  ],
+  "image": {
+    "file": "015-fosfor.webp",
+    "caption": "Fyrstikk.",
+    "credit": "fosfor"
+  },
+  "facts": [
+    {
+      "id": "fosfor-1",
+      "title": "Skatten i en bøtte med tiss",
+      "text": "I 1669 kokte tyskeren Hennig Brandt inn store mengder tiss. Han håpet å lage gull, men fikk et stoff som lyste i mørket. Det var fosfor. Navnet betyr lysbærer på gresk.",
+      "sources": [
+        "rsc-15",
+        "snl-fosfor"
+      ],
+      "note": "RSC: han trodde han hadde funnet de vises stein."
+    },
+    {
+      "id": "fosfor-2",
+      "title": "Hemmeligheten på siden av esken",
+      "text": "Det er ikke fosfor i hodet på en vanlig fyrstikk. Det rødbrune feltet på siden av esken inneholder rødt fosfor. Når du stryker fyrstikken mot det, tennes den.",
+      "sources": [
+        "snl-fosfor",
+        "snl-fyrstikker",
+        "rsc-15"
+      ]
+    },
+    {
+      "id": "fosfor-3",
+      "title": "Ryggraden i arvestoffet",
+      "text": "DNA ser ut som en vridd stige. Langs sidene sitter det fosfor hele veien, i hver eneste celle i kroppen din. Uten fosfor kunne verken planter, dyr eller mennesker ha eksistert.",
+      "sources": [
+        "rsc-15",
+        "snl-fosfor"
+      ],
+      "note": "Sukker-fosfat-ryggraden."
+    },
+    {
+      "id": "fosfor-4",
+      "title": "Hvitt, rødt eller svart",
+      "text": "Fosfor finnes i ulike former. Hvitt fosfor er giftig, lyser i mørket og kan ta fyr av seg selv i lufta. Rødt fosfor er ikke giftig og mye roligere. Likevel er atomene helt like.",
+      "sources": [
+        "rsc-15",
+        "snl-fosfor"
+      ]
+    },
+    {
+      "id": "fosfor-5",
+      "title": "Sterke tenner og harde knokler",
+      "text": "Et voksent menneske har rundt 750 gram fosfor i kroppen. Det meste sitter i skjelettet og tennene, der det er bundet sammen med kalsium. Vi får fosfor fra blant annet egg, ost, fisk og kylling.",
+      "sources": [
+        "rsc-15"
+      ],
+      "note": "Sida skriver «store about 750 grams»."
+    },
+    {
+      "id": "fosfor-6",
+      "title": "Fuglebæsj var god butikk",
+      "text": "På tørre øyer utenfor Sør-Amerika har sjøfugl lagt igjen flere meter tykke lag med bæsj, kalt guano. Den er full av fosfor og ble gravd ut og fraktet til Europa som gjødsel.",
+      "sources": [
+        "snl-guano",
+        "snl-fosfor"
+      ]
+    },
+    {
+      "id": "fosfor-7",
+      "title": "Mat på bordet trenger fosfor",
+      "text": "Når bonden høster poteter, følger det fosfor med ut av jorda. Det må erstattes med gjødsel. Mer enn 60 prosent av de kjente reservene i verden ligger i ett land, nemlig Marokko.",
+      "sources": [
+        "snl-fosfor"
+      ],
+      "note": "Reserver av fosforitt, 2023."
+    },
+    {
+      "id": "fosfor-8",
+      "title": "Fyrstikkene som gjorde folk syke",
+      "text": "De første fosforfyrstikkene ble laget av giftig fosfor. Arbeiderne pustet inn dampen, og mange fikk ødelagt kjeven. Tidlig på 1900-tallet ble slike fyrstikker forbudt i de fleste land.",
+      "sources": [
+        "rsc-15",
+        "snl-fyrstikker"
+      ],
+      "note": "RSC: «eventually banned in the early 1900s». Snl: «etter hvert forbudt i nesten hele verden»."
+    }
+  ]
+}

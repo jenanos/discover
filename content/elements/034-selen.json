@@ -1,0 +1,121 @@
+{
+  "id": "34",
+  "number": 34,
+  "status": "draft",
+  "accent": "#e08a86",
+  "background": "#0d0808",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Ikke-metall",
+      "sources": [
+        "snl-selen"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Fast stoff",
+      "sources": [
+        "rsc-34"
+      ]
+    },
+    {
+      "label": "Atommasse",
+      "value": "78,971 u",
+      "sources": [
+        "ciaaw"
+      ]
+    },
+    {
+      "label": "Tetthet",
+      "value": "4,81 g/cm³",
+      "sources": [
+        "rsc-34"
+      ]
+    },
+    {
+      "label": "Smeltepunkt",
+      "value": "221 °C",
+      "sources": [
+        "rsc-34"
+      ]
+    }
+  ],
+  "image": {
+    "file": "034-selen.webp",
+    "caption": "Selen.",
+    "credit": "selen"
+  },
+  "facts": [
+    {
+      "id": "selen-1",
+      "title": "Oppkalt etter månen",
+      "text": "Svensken Jöns Jacob Berzelius oppdaget selen i 1817. Det lignet på grunnstoffet tellur, som har navn etter jorda. Derfor kalte han det nye stoffet opp etter Selene, månen på gresk.",
+      "sources": [
+        "snl-selen",
+        "rsc-34"
+      ]
+    },
+    {
+      "id": "selen-2",
+      "title": "Oppdageren fikk dårlig ånde",
+      "text": "Berzelius fant selen i et rødbrunt slam på en svovelsyrefabrikk. Når stoffet ble varmet opp, luktet det reddik. Han fikk det også i kroppen, og da luktet det vondt av pusten hans.",
+      "sources": [
+        "rsc-34"
+      ]
+    },
+    {
+      "id": "selen-3",
+      "title": "Hjelp mot flass",
+      "text": "I noen typer flassjampo er det et stoff med selen. Det virker mot soppen i hodebunnen som gir flass. I små mengder er det trygt, men store mengder selen er giftig.",
+      "sources": [
+        "rsc-34"
+      ]
+    },
+    {
+      "id": "selen-4",
+      "title": "En million atomer i hver celle",
+      "text": "Du har bare rundt 14 milligram selen i hele kroppen. Likevel er det over en million selenatomer i hver eneste celle. Det sier litt om hvor små atomer er.",
+      "sources": [
+        "rsc-34"
+      ]
+    },
+    {
+      "id": "selen-5",
+      "title": "Glass rødt som rubin",
+      "text": "Litt selen kan gi glass en dyp rødfarge. I små mengder gjør det motsatt nytte: Da fjerner det grønnskjæret fra vanlig glass. Det meste av verdens selen har gått til glass.",
+      "sources": [
+        "snl-selen",
+        "rsc-34"
+      ],
+      "note": "«The biggest use of selenium is as an additive to glass»."
+    },
+    {
+      "id": "selen-6",
+      "title": "Stoffet som merker lys",
+      "text": "Grått selen leder strøm bedre når det lyser på det. Derfor ble det brukt i lysmålere, i gamle kopimaskiner og i brytere som kunne slå på lampene når det ble mørkt.",
+      "sources": [
+        "rsc-34",
+        "snl-selen"
+      ]
+    },
+    {
+      "id": "selen-7",
+      "title": "Dyrene som ble rare av vikker",
+      "text": "Vikke er en plante som kan suge opp mye selen fra jorda. Allerede i 1295 ble det fortalt om dyr som spiste vikke og oppførte seg merkelig. De var forgiftet av selen.",
+      "sources": [
+        "snl-selen"
+      ]
+    },
+    {
+      "id": "selen-8",
+      "title": "Sjeldnere enn sølv",
+      "text": "Det er mindre selen enn sølv i jordskorpa. Ingen gruver graver etter det alene. Det meste blir til overs når kobber skal renses, og nesten halvparten av verdens selen lages i Kina.",
+      "sources": [
+        "snl-selen",
+        "rsc-34"
+      ],
+      "note": "Tall for 2023."
+    }
+  ]
+}

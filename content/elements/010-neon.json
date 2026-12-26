@@ -1,0 +1,125 @@
+{
+  "id": "10",
+  "number": 10,
+  "status": "draft",
+  "accent": "#ff9474",
+  "background": "#0d0707",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Edelgass",
+      "sources": [
+        "snl-neon"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Gass",
+      "sources": [
+        "rsc-10"
+      ]
+    },
+    {
+      "label": "Atommasse",
+      "value": "20,180 u",
+      "sources": [
+        "ciaaw"
+      ]
+    },
+    {
+      "label": "Tetthet ved 25 °C",
+      "value": "0,83 g per liter",
+      "sources": [
+        "rsc-10"
+      ]
+    },
+    {
+      "label": "Kokepunkt",
+      "value": "−246 °C",
+      "sources": [
+        "rsc-10"
+      ]
+    }
+  ],
+  "image": {
+    "file": "010-neon.webp",
+    "caption": "Neon i et glassrør.",
+    "credit": "neon"
+  },
+  "facts": [
+    {
+      "id": "neon-1",
+      "title": "Ekte neon lyser rødt",
+      "text": "Bare de oransjerøde neonskiltene er fylt med ren neon. Blått, grønt og rosa kommer av andre gasser, litt kvikksølv eller farget glass. Vi kaller dem neonlys likevel.",
+      "sources": [
+        "snl-neon",
+        "rsc-10"
+      ]
+    },
+    {
+      "id": "neon-2",
+      "title": "Paris så det første neonlyset",
+      "text": "I desember 1910 viste franskmannen Georges Claude fram den første neonlampen på en utstilling i Paris. Folk ville ikke ha rødt lys hjemme i stua, men til reklame ble det en suksess.",
+      "sources": [
+        "rsc-10"
+      ],
+      "note": "11. desember 1910 ifølge RSC. Reklameskilt fra 1923."
+    },
+    {
+      "id": "neon-3",
+      "title": "Atomet som vil være i fred",
+      "text": "Neon reagerer ikke med noe som helst. Atomene slår seg ikke engang sammen med hverandre, men flyr rundt ett og ett. Ingen har funnet et eneste kjemisk stoff der neon er med.",
+      "sources": [
+        "snl-neon",
+        "rsc-10"
+      ]
+    },
+    {
+      "id": "neon-4",
+      "title": "Vanlig i rommet, sjelden her",
+      "text": "Neon er det femte vanligste grunnstoffet i universet. På jorda er det lite av det. I tusen liter luft er det bare 18 milliliter neon, litt mer enn det som går i en spiseskje.",
+      "sources": [
+        "snl-neon",
+        "rsc-10"
+      ],
+      "note": "18,2 ppm av volumet: 1000 l × 18,2/1 000 000 = 18,2 ml. En spiseskje er 15 ml."
+    },
+    {
+      "id": "neon-5",
+      "title": "Gassen som heter ny",
+      "text": "I 1898 lette William Ramsay og Morris Travers etter en gass som manglet i det periodiske systemet. Da de satte strøm på prøven, lyste den kraftig rødt. De kalte den neon, etter det greske ordet for ny.",
+      "sources": [
+        "rsc-10",
+        "snl-neon"
+      ]
+    },
+    {
+      "id": "neon-6",
+      "title": "Hva får røret til å lyse?",
+      "text": "I et neonrør er det gass og nesten tomt rom, men ingen glødetråd. Når strømmen går gjennom, får gassen energi og begynner å lyse. Hver gass har sin egen farge, og neon er oransjerød.",
+      "sources": [
+        "snl-neon",
+        "snl-lysror",
+        "snl-natriumlampe"
+      ],
+      "note": "Trykket er bare noen få pascal."
+    },
+    {
+      "id": "neon-7",
+      "title": "En lett gass i tung luft",
+      "text": "Neon er lettere enn luft. En ballong med neon ville faktisk ha steget, men ikke like godt som en med helium. Høyt oppe i atmosfæren er det flere hundre ganger mer neon, regnet som andel, enn her nede.",
+      "sources": [
+        "snl-neon"
+      ],
+      "note": "200–300 ganger høyere konsentrasjon flere hundre km oppe."
+    },
+    {
+      "id": "neon-8",
+      "title": "Neon på månen",
+      "text": "Månen har nesten ingen luft, men helt tomt er det ikke. Den bittelille gasskappa består mest av helium, argon og neon. Det meste har kommet dit med solvinden, en strøm av partikler fra sola.",
+      "sources": [
+        "snl-neon"
+      ]
+    }
+  ]
+}

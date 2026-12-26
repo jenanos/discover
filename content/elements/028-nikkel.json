@@ -1,0 +1,125 @@
+{
+  "id": "28",
+  "number": 28,
+  "status": "draft",
+  "accent": "#b9c79a",
+  "background": "#0a0b08",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Overgangsmetall",
+      "sources": [
+        "snl-overgangsgrunnstoffer",
+        "snl-periodesystemet"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Fast stoff",
+      "sources": [
+        "rsc-28"
+      ]
+    },
+    {
+      "label": "Atommasse",
+      "value": "58,693 u",
+      "sources": [
+        "ciaaw"
+      ]
+    },
+    {
+      "label": "Tetthet",
+      "value": "8,90 g/cm³",
+      "sources": [
+        "rsc-28"
+      ]
+    },
+    {
+      "label": "Smeltepunkt",
+      "value": "1455 °C",
+      "sources": [
+        "rsc-28"
+      ]
+    }
+  ],
+  "image": {
+    "file": "028-nikkel.webp",
+    "caption": "Nikkel.",
+    "credit": "nikkel"
+  },
+  "facts": [
+    {
+      "id": "nikkel-1",
+      "title": "Kronestykket er mest kobber",
+      "text": "Den blanke kronemynten ser ut som nikkel, men tre fjerdedeler er kobber. Bare 25 prosent er nikkel. Likevel er det nok til at det rødlige kobberet blir helt sølvfarget.",
+      "sources": [
+        "snl-nikkel"
+      ]
+    },
+    {
+      "id": "nikkel-2",
+      "title": "Djevelens kobber",
+      "text": "Tyske gruvearbeidere fant en rødlig malm som så ut som kobbermalm, men de fikk aldri kobber ut av den. De mente underjordiske vesener sto bak, og kalte den «Kupfernickel». Nikkel er resten av navnet.",
+      "sources": [
+        "snl-nikkel",
+        "rsc-28"
+      ]
+    },
+    {
+      "id": "nikkel-3",
+      "title": "Gruven som kom fra himmelen",
+      "text": "Ved Sudbury i Canada finnes en av verdens store nikkelforekomster. Forskere tror at en enorm meteoritt slo ned her i jordas tidlige historie. Også meteoritter av jern inneholder nesten alltid nikkel.",
+      "sources": [
+        "snl-nikkel",
+        "rsc-28"
+      ],
+      "note": "Snl: «stammer antagelig fra en gigantisk meteorittkollisjon». Jernmeteoritter har 5–20 %."
+    },
+    {
+      "id": "nikkel-4",
+      "title": "Hvorfor klør øreringen?",
+      "text": "Noen får utslett av nikkel i smykker, knapper og klokker. I Norge gjelder det minst ti prosent av kvinnene og én prosent av mennene. Får du nikkelallergi, blir du sjelden kvitt den.",
+      "sources": [
+        "snl-nikkelallergi",
+        "snl-nikkel"
+      ]
+    },
+    {
+      "id": "nikkel-5",
+      "title": "Nikkel fra Kristiansand",
+      "text": "I Kristiansand ligger et stort nikkelverk. Det får råvarer fra blant annet Canada og lager rent metall. Norge har også hatt egne nikkelgruver, for eksempel i Ballangen i Nordland.",
+      "sources": [
+        "snl-nikkel"
+      ],
+      "note": "Glencore Nikkelverk, råmatte importert fra Canada."
+    },
+    {
+      "id": "nikkel-6",
+      "title": "Trådene som gløder i brødristeren",
+      "text": "De glødende trådene i brødristeren er ofte laget av nikkel og krom. De fleste metaller ville ha blitt ødelagt av lufta når de er rødglødende. Denne blandingen holder ut, frokost etter frokost.",
+      "sources": [
+        "rsc-28"
+      ],
+      "note": "Nikrom."
+    },
+    {
+      "id": "nikkel-7",
+      "title": "Skatten vi aldri når fram til",
+      "text": "Det meste av jordas nikkel er helt umulig å hente. Det ligger i kjernen, tusenvis av kilometer under oss. Forskere regner med at omtrent ti prosent av kjernen er nikkel. Resten er mest jern.",
+      "sources": [
+        "snl-nikkel",
+        "snl-jern"
+      ],
+      "note": "Kjernen begynner på 2900 km dyp."
+    },
+    {
+      "id": "nikkel-8",
+      "title": "Hjelperen i margarinen",
+      "text": "Nikkelpulver har lenge blitt brukt til å gjøre flytende planteolje om til fast margarin. Metallet setter fart på reaksjonen uten å bli brukt opp. Slike hjelpere kalles katalysatorer.",
+      "sources": [
+        "snl-nikkel",
+        "rsc-28"
+      ]
+    }
+  ]
+}

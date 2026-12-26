@@ -1,0 +1,126 @@
+{
+  "id": "19",
+  "number": 19,
+  "status": "draft",
+  "accent": "#c59be6",
+  "background": "#0b0810",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Alkalimetall",
+      "sources": [
+        "snl-kalium"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Fast stoff",
+      "sources": [
+        "rsc-19"
+      ]
+    },
+    {
+      "label": "Atommasse",
+      "value": "39,098 u",
+      "sources": [
+        "ciaaw"
+      ]
+    },
+    {
+      "label": "Tetthet",
+      "value": "0,89 g/cm³",
+      "sources": [
+        "rsc-19"
+      ]
+    },
+    {
+      "label": "Smeltepunkt",
+      "value": "64 °C",
+      "sources": [
+        "rsc-19"
+      ]
+    }
+  ],
+  "image": {
+    "file": "019-kalium.webp",
+    "caption": "Kalium.",
+    "credit": "kalium"
+  },
+  "facts": [
+    {
+      "id": "kalium-1",
+      "title": "Mer enn i bananen",
+      "text": "Mange kjenner bananen for kaliumet sitt, og den har rundt 400 milligram per 100 gram. Avokado har enda mer, nesten 600. Hjertet, musklene og nervene trenger stoffet for å virke.",
+      "sources": [
+        "snl-banan",
+        "snl-kalium"
+      ],
+      "note": "Spisebanan 395 mg, avokado 583 mg."
+    },
+    {
+      "id": "kalium-2",
+      "title": "Aske i en gryte",
+      "text": "Før ble vedaske blandet med vann og kokt i gryter for å lage pottaske. I 1807 brukte Humphry Davy et slikt stoff til å lage et nytt metall. På engelsk heter det fortsatt potassium.",
+      "sources": [
+        "rsc-19",
+        "snl-kalium"
+      ]
+    },
+    {
+      "id": "kalium-3",
+      "title": "Litt radioaktive, alle sammen",
+      "text": "En liten del av alt kalium er svakt radioaktivt, også det du har i kroppen. Slik har det alltid vært. Strålingen er svak og kommer fra helt vanlig mat som poteter, nøtter og sjokolade.",
+      "sources": [
+        "rsc-19"
+      ],
+      "note": "Kalium-40. RSC omtaler radioaktiviteten som «mild»."
+    },
+    {
+      "id": "kalium-4",
+      "title": "Fjellet har sin egen klokke",
+      "text": "Noen kaliumatomer blir sakte til gassen argon, som kan sitte fanget i steinen. Når forskere måler hvor mye argon som har samlet seg, kan de regne ut hvor gammelt fjellet er.",
+      "sources": [
+        "snl-kalium",
+        "snl-argon"
+      ],
+      "note": "Kalium-argon-datering."
+    },
+    {
+      "id": "kalium-5",
+      "title": "Fast eller flytende såpe?",
+      "text": "Romerne kokte såpe av geitetalg og enten soda eller pottaske. Med natrium fra soda ble såpen hard. Med kalium fra pottaske ble den flytende. Den forskjellen utnytter vi fortsatt.",
+      "sources": [
+        "snl-natrium",
+        "rsc-19"
+      ],
+      "note": "RSC: kaliumhydroksid brukes i flytende såpe."
+    },
+    {
+      "id": "kalium-6",
+      "title": "Metallet som setter fyr på vann",
+      "text": "Kalium er så lett at det kan flyte på vann. Men i samme øyeblikk reagerer det voldsomt og kan eksplodere. Det kan til og med brenne seg gjennom is.",
+      "sources": [
+        "rsc-19",
+        "snl-kalium"
+      ]
+    },
+    {
+      "id": "kalium-7",
+      "title": "Lager frisk luft i maska",
+      "text": "Noen oksygenmasker har et stoff med kalium. Det fanger karbondioksidet du puster ut og gir oksygen tilbake. Derfor kan slikt utstyr være mindre og lettere enn en vanlig gassflaske.",
+      "sources": [
+        "snl-kalium"
+      ],
+      "note": "Kaliumhyperoksid, KO2."
+    },
+    {
+      "id": "kalium-8",
+      "title": "Skinnende flak på turen",
+      "text": "Kråkesølv er de blanke, tynne flakene du kan finne i stein på tur. Det er et mineral med kalium. Når fjellet smuldrer opp, blir kaliumet i jorda, der plantene kan hente det med røttene.",
+      "sources": [
+        "snl-kalium"
+      ],
+      "note": "Muskovitt."
+    }
+  ]
+}

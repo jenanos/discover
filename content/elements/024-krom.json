@@ -1,0 +1,125 @@
+{
+  "id": "24",
+  "number": 24,
+  "status": "draft",
+  "accent": "#f07a55",
+  "background": "#0d0705",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Overgangsmetall",
+      "sources": [
+        "snl-overgangsgrunnstoffer",
+        "snl-periodesystemet"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Fast stoff",
+      "sources": [
+        "rsc-24"
+      ]
+    },
+    {
+      "label": "Atommasse",
+      "value": "51,996 u",
+      "sources": [
+        "ciaaw"
+      ]
+    },
+    {
+      "label": "Tetthet",
+      "value": "7,15 g/cm³",
+      "sources": [
+        "rsc-24"
+      ]
+    },
+    {
+      "label": "Smeltepunkt",
+      "value": "1907 °C",
+      "sources": [
+        "rsc-24"
+      ]
+    }
+  ],
+  "image": {
+    "file": "024-krom.webp",
+    "caption": "Krokoitt fra Tasmania. Krom gir krystallene den sterke fargen.",
+    "credit": "krom"
+  },
+  "facts": [
+    {
+      "id": "krom-1",
+      "title": "Hvorfor ruster ikke gaffelen?",
+      "text": "I rustfritt stål er minst ett av ni kilo krom. Krommet danner en usynlig hinne som holder vann og oksygen ute. Får gaffelen en ripe, reparerer hinnen seg selv.",
+      "sources": [
+        "snl-rustfritt-stal",
+        "rsc-24"
+      ],
+      "note": "Minst 11–12 vektprosent: 1/9 = 11,1 %."
+    },
+    {
+      "id": "krom-2",
+      "title": "Rød rubin og grønn smaragd",
+      "text": "Det er krom som gjør rubinen rød. Det er også krom som gjør smaragden grønn. Forskjellen er steinen rundt: Den samme typen atom slipper ut ulikt lys i to forskjellige mineraler.",
+      "sources": [
+        "rsc-24",
+        "snl-krom",
+        "snl-rubin"
+      ]
+    },
+    {
+      "id": "krom-3",
+      "title": "Metallet som heter farge",
+      "text": "Rent krom er grått og blankt. Likevel er navnet laget av det greske ordet for farge. Grunnen er at stoffer med krom kan være gule, oransje, røde, grønne og blå.",
+      "sources": [
+        "rsc-24",
+        "snl-krom"
+      ]
+    },
+    {
+      "id": "krom-4",
+      "title": "Derfor er skolebussen gul",
+      "text": "De gule skolebussene i USA fikk fargen sin i 1939. Den ble laget med krom og er lett å se i skumringen. Fargestoffet var giftig, så i dag er det stort sett byttet ut med andre.",
+      "sources": [
+        "rsc-24"
+      ]
+    },
+    {
+      "id": "krom-5",
+      "title": "Blank som et speil",
+      "text": "Motorsykler og gamle biler har deler som skinner. De er ofte dekket av et tynt lag krom, som er hardt, blankt og ikke ruster. Under ligger det gjerne et annet, billigere metall.",
+      "sources": [
+        "snl-forkromming",
+        "snl-krom",
+        "rsc-24"
+      ]
+    },
+    {
+      "id": "krom-6",
+      "title": "Krom fra Røros",
+      "text": "Røros er kjent for kobber, men i Feragen like ved ble det også gravd ut krommalm. Den ble fraktet til Trondheim, der en fabrikk ved Leirfossen laget kromsalter av den.",
+      "sources": [
+        "snl-krom"
+      ]
+    },
+    {
+      "id": "krom-7",
+      "title": "Hva har krom med sko å gjøre?",
+      "text": "Skinn råtner hvis det ikke blir garvet. Omtrent 90 prosent av alt lær blir garvet med krom. Avfallet fra garvingen er giftig, så forskere leter etter bedre måter å gjøre det på.",
+      "sources": [
+        "rsc-24"
+      ]
+    },
+    {
+      "id": "krom-8",
+      "title": "Det røde blyet fra Sibir",
+      "text": "I en gruve i Sibir fant noen i 1766 et knallrødt mineral. Alle trodde det bare var en slags blymalm. I 1798 fant franskmannen Louis Nicolas Vauquelin et nytt metall i det: krom.",
+      "sources": [
+        "rsc-24",
+        "snl-krokoitt",
+        "snl-krom"
+      ]
+    }
+  ]
+}

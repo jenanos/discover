@@ -1,0 +1,129 @@
+{
+  "id": "27",
+  "number": 27,
+  "status": "draft",
+  "accent": "#7ea2f2",
+  "background": "#070912",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Overgangsmetall",
+      "sources": [
+        "snl-overgangsgrunnstoffer",
+        "snl-periodesystemet"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Fast stoff",
+      "sources": [
+        "rsc-27"
+      ]
+    },
+    {
+      "label": "Atommasse",
+      "value": "58,933 u",
+      "sources": [
+        "ciaaw"
+      ]
+    },
+    {
+      "label": "Tetthet",
+      "value": "8,86 g/cm³",
+      "sources": [
+        "rsc-27"
+      ]
+    },
+    {
+      "label": "Smeltepunkt",
+      "value": "1495 °C",
+      "sources": [
+        "rsc-27"
+      ]
+    }
+  ],
+  "image": {
+    "file": "027-kobolt.webp",
+    "caption": "Koboltblått.",
+    "credit": "kobolt"
+  },
+  "facts": [
+    {
+      "id": "kobolt-1",
+      "title": "Metallet med navn etter et troll",
+      "text": "Tyske gruvearbeidere fant malm som så verdifull ut, men som bare ga giftig røyk. De ga skylden til «kobolden», et slags troll i fjellet. Derfra kommer navnet kobolt.",
+      "sources": [
+        "rsc-27"
+      ],
+      "note": "Arsen i malmen ga giftige damper."
+    },
+    {
+      "id": "kobolt-2",
+      "title": "Modum farget verden blå",
+      "text": "På Modum i Buskerud ble det gravd ut kobolt fra 1776 til 1898. I en periode kom 80 prosent av verdens blåfarge av kobolt herfra. Rundt 1840 var verket Norges største industribedrift.",
+      "sources": [
+        "snl-blaafarvevaerket",
+        "snl-kobolt"
+      ],
+      "note": "«Forsynte 80 prosent av verdensmarkedet med dette produktet». 1200 ansatte."
+    },
+    {
+      "id": "kobolt-3",
+      "title": "Faraoens blå glass",
+      "text": "I graven til farao Tutankhamon lå det en liten gjenstand av dypblått glass. Fargen kom fra kobolt. Den ble lagt der for over 3300 år siden, og den er fortsatt like blå.",
+      "sources": [
+        "rsc-27"
+      ],
+      "note": "1352 f.Kr. + 2026 = rundt 3380 år. At den er like blå er min formulering."
+    },
+    {
+      "id": "kobolt-4",
+      "title": "Vitaminet med metall i midten",
+      "text": "Midt i vitamin B12 sitter det ett atom kobolt. Kroppen trenger vitaminet for å lage nye blodceller. Vi har bare rundt ett milligram kobolt i kroppen, og får B12 fra blant annet kjøtt, fisk og melk.",
+      "sources": [
+        "rsc-27",
+        "snl-kobalamin"
+      ]
+    },
+    {
+      "id": "kobolt-5",
+      "title": "Et omstridt metall i lomma",
+      "text": "Mange batterier til mobiler og biler inneholder kobolt. I 2025 kom 73 prosent av verdens kobolt fra Kongo, der mange har jobbet under dårlige forhold. Derfor lages det nå batterier med mindre kobolt.",
+      "sources": [
+        "usgs-cobalt",
+        "snl-kobolt"
+      ],
+      "note": "Kongo-Kinshasa. Snl: «konflikt og uverdige arbeidsforhold»."
+    },
+    {
+      "id": "kobolt-6",
+      "title": "Hemmelig skrift",
+      "text": "Et stoff med kobolt ble før brukt som usynlig blekk. På papiret var skriften nesten umulig å se. Men når arket ble varmet opp, forsvant vannet, og teksten kom fram i blått.",
+      "sources": [
+        "snl-kobolt"
+      ],
+      "note": "Koboltklorid."
+    },
+    {
+      "id": "kobolt-7",
+      "title": "Et av få magnetiske metaller",
+      "text": "Jern, nikkel og kobolt er magnetiske i ren form ved vanlig temperatur. De står ved siden av hverandre i det periodiske systemet. Blandet med aluminium og nikkel gir kobolt svært sterke magneter.",
+      "sources": [
+        "snl-kobolt",
+        "rsc-27",
+        "snl-nikkel"
+      ],
+      "note": "Jerntriaden, alnico."
+    },
+    {
+      "id": "kobolt-8",
+      "title": "Stråler som kan hjelpe",
+      "text": "En radioaktiv type kobolt sender ut kraftig stråling. Den kan brukes mot kreft og til å drepe bakterier i krydder. Industrien bruker den også til å se etter skjulte sprekker i metall.",
+      "sources": [
+        "snl-kobolt",
+        "rsc-27"
+      ],
+      "note": "Kobolt-60. «Undersøke metalldeler for skader»."
+    }
+  ]
+}

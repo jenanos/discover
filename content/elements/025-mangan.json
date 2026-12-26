@@ -1,0 +1,127 @@
+{
+  "id": "25",
+  "number": 25,
+  "status": "draft",
+  "accent": "#e79ab8",
+  "background": "#0d080a",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Overgangsmetall",
+      "sources": [
+        "snl-overgangsgrunnstoffer",
+        "snl-periodesystemet"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Fast stoff",
+      "sources": [
+        "rsc-25"
+      ]
+    },
+    {
+      "label": "Atommasse",
+      "value": "54,938 u",
+      "sources": [
+        "ciaaw"
+      ]
+    },
+    {
+      "label": "Tetthet",
+      "value": "7,3 g/cm³",
+      "sources": [
+        "rsc-25"
+      ]
+    },
+    {
+      "label": "Smeltepunkt",
+      "value": "1246 °C",
+      "sources": [
+        "rsc-25"
+      ]
+    }
+  ],
+  "image": {
+    "file": "025-mangan.webp",
+    "caption": "Rhodokrositt. Mangan gir steinen den rosa fargen.",
+    "credit": "mangan"
+  },
+  "facts": [
+    {
+      "id": "mangan-1",
+      "title": "Rosa som nasjonalsteinen",
+      "text": "Smykkesteinen thulitt er rosa og blir ofte kalt Norges nasjonalstein. Det er mangan som gir den fargen. Metallet selv er grått og så sprøtt at det nesten ikke kan brukes alene.",
+      "sources": [
+        "snl-thulitt",
+        "snl-mangan",
+        "rsc-25"
+      ]
+    },
+    {
+      "id": "mangan-2",
+      "title": "Steinpoteter på havbunnen",
+      "text": "På bunnen av dyphavet ligger det mørke klumper av mangan og jern på størrelse med små poteter. De vokser bare noen millimeter på en million år. Midt inni kan det sitte en gammel haitann.",
+      "sources": [
+        "snl-manganknoller",
+        "snl-mangan"
+      ],
+      "note": "Snl er uenig med seg selv: noen få mm (manganknoller) eller 1 cm (mangan) per million år."
+    },
+    {
+      "id": "mangan-3",
+      "title": "Hva er pengeskapet laget av?",
+      "text": "Med rundt 13 prosent mangan blir stål ekstremt slitesterkt. Slikt stål brukes i pengeskap, togskinner og gitteret i fengsler. Også tennene på gravemaskiner er laget av manganstål.",
+      "sources": [
+        "rsc-25",
+        "snl-mangan"
+      ]
+    },
+    {
+      "id": "mangan-4",
+      "title": "Uten mangan, ingen pust",
+      "text": "Når planter lager oksygen, deler de vannmolekyler. Selve delingen skjer ved hjelp av fire atomer mangan. Så hver gang du trekker pusten, har mangan i blader og alger gjort en jobb for deg.",
+      "sources": [
+        "rsc-25"
+      ]
+    },
+    {
+      "id": "mangan-5",
+      "title": "Steinaldermenneskets svarte maling",
+      "text": "I den franske hulen Lascaux malte steinaldermennesker dyr på veggene. En del av det svarte fargestoffet var et mineral med mangan. Bildene er fra istiden, lenge før noen dyrket jorda.",
+      "sources": [
+        "rsc-25",
+        "snl-mangan"
+      ],
+      "note": "RSC: rundt 30 000 år. Snl: maling med mangan for cirka 17 000 år siden. Alderen er derfor holdt åpen."
+    },
+    {
+      "id": "mangan-6",
+      "title": "Såpe for glass",
+      "text": "Vanlig glass får lett et grønnskjær fra jern i sanden. Litt mangan fjerner fargen, og glasset blir klart. Mineralet har derfor blitt kalt glassmakerens såpe. Tar man for mye, blir glasset fiolett.",
+      "sources": [
+        "snl-mangan",
+        "rsc-25"
+      ],
+      "note": "Sapo vitri."
+    },
+    {
+      "id": "mangan-7",
+      "title": "Sauda leverer til verdens stål",
+      "text": "I Sauda og Porsgrunn lages det mangan til stålverk over hele verden. Malmen kommer fra andre land, blant annet fra Gabon i Afrika. Nesten alt stål inneholder litt mangan.",
+      "sources": [
+        "snl-mangan"
+      ],
+      "note": "Ferromangan fra Eramet. Minst 0,5 prosent i nesten alle stållegeringer."
+    },
+    {
+      "id": "mangan-8",
+      "title": "Litt mangan i brusboksen",
+      "text": "En brusboks er av aluminium, men ikke bare det. Rundt 1,5 prosent mangan er blandet inn, slik at metallet tåler mer uten å bli ødelagt av brusen.",
+      "sources": [
+        "rsc-25"
+      ],
+      "note": "«To improve resistance to corrosion»."
+    }
+  ]
+}

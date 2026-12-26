@@ -1,0 +1,125 @@
+{
+  "id": "31",
+  "number": 31,
+  "status": "draft",
+  "accent": "#b4c3dd",
+  "background": "#090a0e",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Metall",
+      "sources": [
+        "snl-gallium"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Fast stoff",
+      "sources": [
+        "rsc-31"
+      ]
+    },
+    {
+      "label": "Atommasse",
+      "value": "69,723 u",
+      "sources": [
+        "ciaaw"
+      ]
+    },
+    {
+      "label": "Tetthet",
+      "value": "5,91 g/cm³",
+      "sources": [
+        "rsc-31"
+      ]
+    },
+    {
+      "label": "Smeltepunkt",
+      "value": "30 °C",
+      "sources": [
+        "rsc-31"
+      ]
+    }
+  ],
+  "image": {
+    "file": "031-gallium.webp",
+    "caption": "Gallium.",
+    "credit": "gallium"
+  },
+  "facts": [
+    {
+      "id": "gallium-1",
+      "title": "Metallet som smelter i hånda",
+      "text": "Gallium smelter ved 30 grader. Holder du en klump i hånda, blir den snart til en blank dam. Den må varmes opp til over 2200 grader før den koker.",
+      "sources": [
+        "rsc-31",
+        "snl-gallium"
+      ],
+      "note": "29,8 °C og 2229 °C (RSC). Snl skriver 2403 °C."
+    },
+    {
+      "id": "gallium-2",
+      "title": "Gjettet nesten på desimalen",
+      "text": "Før gallium var funnet, regnet Dmitrij Mendelejev ut hvor tungt det måtte være: 5,9 gram per kubikkcentimeter. Da det ble oppdaget i 1875, viste det seg å være 5,91.",
+      "sources": [
+        "rsc-31",
+        "snl-gallium"
+      ]
+    },
+    {
+      "id": "gallium-3",
+      "title": "Hanen eller Frankrike?",
+      "text": "Oppdageren het Lecoq de Boisbaudran, og metallet fikk navn etter Gallia, det gamle navnet på Frankrike. Men hane heter «gallus» på latin og «le coq» på fransk. Kanskje kalte han det opp etter seg selv?",
+      "sources": [
+        "rsc-31",
+        "snl-gallium"
+      ]
+    },
+    {
+      "id": "gallium-4",
+      "title": "Lyset som erstattet lyspæra",
+      "text": "LED-lys inneholder ofte gallium. Når det går strøm gjennom stoffet, sender det ut lys uten å bli glovarmt. Det blå LED-lyset kom rundt 1990, og da kunne LED brukes til mye mer.",
+      "sources": [
+        "snl-gallium",
+        "snl-lysdiode",
+        "rsc-31"
+      ]
+    },
+    {
+      "id": "gallium-5",
+      "title": "Metall under skiene",
+      "text": "Noen typer skismøring inneholder bittesmå korn av gallium. De støter bort vann og hindrer at det blir statisk elektrisitet under skiene. Kornene blir hardere når det blir kaldere.",
+      "sources": [
+        "snl-gallium"
+      ]
+    },
+    {
+      "id": "gallium-6",
+      "title": "Metallet som sprenger flasken",
+      "text": "De fleste metaller krymper når de stivner. Gallium gjør som vann og utvider seg, rundt tre prosent. Derfor kan en glassflaske sprekke hvis metallet smelter og så blir fast igjen.",
+      "sources": [
+        "snl-gallium",
+        "rsc-31"
+      ]
+    },
+    {
+      "id": "gallium-7",
+      "title": "Feller for spøkelsespartikler",
+      "text": "Fra sola strømmer det partikler som går tvers gjennom nesten alt. De kalles nøytrinoer. I Russland har forskere brukt rundt 60 tonn flytende gallium for å fange noen få av dem.",
+      "sources": [
+        "snl-gallium"
+      ],
+      "note": "SAGE. «Noen få» er min formulering, sjekkes."
+    },
+    {
+      "id": "gallium-8",
+      "title": "Strøm til robotene på Mars",
+      "text": "Kjøretøyene Spirit og Opportunity utforsket Mars med strøm fra solceller. I cellene var det et stoff av gallium og arsen, som gjør lys om til strøm bedre enn vanlig silisium.",
+      "sources": [
+        "rsc-31",
+        "nasa-spirit"
+      ],
+      "note": "RSC: «Solar panels on the Mars Exploration Rover contained gallium arsenide»."
+    }
+  ]
+}

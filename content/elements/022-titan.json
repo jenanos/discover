@@ -1,0 +1,128 @@
+{
+  "id": "22",
+  "number": 22,
+  "status": "draft",
+  "accent": "#a9b4c4",
+  "background": "#090a0d",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Overgangsmetall",
+      "sources": [
+        "snl-overgangsgrunnstoffer",
+        "snl-periodesystemet"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Fast stoff",
+      "sources": [
+        "rsc-22"
+      ]
+    },
+    {
+      "label": "Atommasse",
+      "value": "47,867 u",
+      "sources": [
+        "ciaaw"
+      ]
+    },
+    {
+      "label": "Tetthet",
+      "value": "4,51 g/cm³",
+      "sources": [
+        "rsc-22"
+      ]
+    },
+    {
+      "label": "Smeltepunkt",
+      "value": "1670 °C",
+      "sources": [
+        "rsc-22"
+      ]
+    }
+  ],
+  "image": {
+    "file": "022-titan.webp",
+    "caption": "Titan.",
+    "credit": "titan"
+  },
+  "facts": [
+    {
+      "id": "titan-metall-1",
+      "title": "Sterkt som stål, men mye lettere",
+      "text": "Titan er like sterkt som stål, men veier bare litt over halvparten. Derfor brukes det der hvert kilo teller. Rundt to tredeler av verdens titanmetall går til flyindustrien.",
+      "sources": [
+        "rsc-22",
+        "snl-titan-metall",
+        "rsc-26"
+      ],
+      "note": "4,51 mot 7,87 g/cm³ for jern: 57 %."
+    },
+    {
+      "id": "titan-metall-2",
+      "title": "Nye hofter av metall",
+      "text": "Kroppen godtar titan, og beinet kan vokse fast i det. Derfor brukes metallet i kunstige hofter, skruer og tannrøtter. I Norge settes det inn rundt 10 000 hofteproteser hvert år.",
+      "sources": [
+        "snl-titan-metall",
+        "rsc-22",
+        "snl-hofteprotese"
+      ],
+      "note": "Ikke alle hofteproteser er av titan, så setningene er holdt fra hverandre."
+    },
+    {
+      "id": "titan-metall-3",
+      "title": "Hvorfor er malingen så hvit?",
+      "text": "Det meste av titanet blir ikke til metall, men til et kritthvitt pulver. Titandioksid dekker bedre enn noe annet hvitt fargestoff. Du finner det i maling, papir, plast og tannkrem.",
+      "sources": [
+        "snl-titandioksid",
+        "rsc-22"
+      ]
+    },
+    {
+      "id": "titan-metall-4",
+      "title": "En av verdens største titangruver",
+      "text": "Ved Tellnes i Sokndal i Rogaland graves det ut titanmalm i et stort dagbrudd. Forekomsten er en av de største i verden. Malmen er et svart mineral, men blir til hvit farge.",
+      "sources": [
+        "snl-titania",
+        "snl-titan-metall",
+        "snl-titandioksid"
+      ]
+    },
+    {
+      "id": "titan-metall-5",
+      "title": "Verdens hviteste oppfinnelse",
+      "text": "To nordmenn fant ut hvordan man lager hvitt fargestoff av svart titanmalm. Den første fabrikken åpnet i Fredrikstad i 1918, og det lages fortsatt titanhvitt der i dag.",
+      "sources": [
+        "snl-titandioksid"
+      ],
+      "note": "Peder Farup og Gustav Jebsen, sulfatmetoden."
+    },
+    {
+      "id": "titan-metall-6",
+      "title": "Metallet som husker",
+      "text": "En blanding av titan og nikkel kan bøyes og så gå tilbake til den gamle formen når den blir varm. Slikt minnemetall brukes blant annet i bøyler som retter på tennene.",
+      "sources": [
+        "snl-titan-metall"
+      ]
+    },
+    {
+      "id": "titan-metall-7",
+      "title": "Presten som fant noe i sanden",
+      "text": "I 1791 undersøkte presten William Gregor en svart sand fra Cornwall i England. Den var magnetisk og inneholdt et ukjent metall. Senere fikk det navn etter titanene, kjempene i greske myter.",
+      "sources": [
+        "snl-titan-metall",
+        "rsc-22"
+      ]
+    },
+    {
+      "id": "titan-metall-8",
+      "title": "Et skjold mot sola",
+      "text": "Solkrem kan inneholde ørsmå korn av titandioksid. De stopper ultrafiolett lys før det når huden. Er kornene små nok, ser du dem ikke, og du slipper å bli hvit i ansiktet.",
+      "sources": [
+        "rsc-22",
+        "snl-titandioksid"
+      ]
+    }
+  ]
+}

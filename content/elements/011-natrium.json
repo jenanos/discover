@@ -1,0 +1,122 @@
+{
+  "id": "11",
+  "number": 11,
+  "status": "draft",
+  "accent": "#f2b65c",
+  "background": "#0d0905",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Alkalimetall",
+      "sources": [
+        "snl-natrium"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Fast stoff",
+      "sources": [
+        "rsc-11"
+      ]
+    },
+    {
+      "label": "Atommasse",
+      "value": "22,990 u",
+      "sources": [
+        "ciaaw"
+      ]
+    },
+    {
+      "label": "Tetthet",
+      "value": "0,97 g/cm³",
+      "sources": [
+        "rsc-11"
+      ]
+    },
+    {
+      "label": "Smeltepunkt",
+      "value": "98 °C",
+      "sources": [
+        "rsc-11"
+      ]
+    }
+  ],
+  "image": {
+    "file": "011-natrium.webp",
+    "caption": "Salt.",
+    "credit": "natrium"
+  },
+  "facts": [
+    {
+      "id": "natrium-1",
+      "title": "Metallet i saltbøssa",
+      "text": "Bordsalt er laget av to farlige stoffer: natrium, et metall som reagerer voldsomt med vann, og klor, en giftig gass. Sammen blir de til salt, som både mennesker og dyr trenger for å leve.",
+      "sources": [
+        "snl-natrium",
+        "snl-natriumklorid",
+        "snl-klor"
+      ]
+    },
+    {
+      "id": "natrium-2",
+      "title": "Et metall du kan skjære med kniv",
+      "text": "Rent natrium er mykt nok til å deles med en vanlig kniv. Snittet er blankt som sølv, men blir matt på sekunder i lufta. Derfor oppbevares metallet i olje.",
+      "sources": [
+        "rsc-11",
+        "snl-natrium"
+      ]
+    },
+    {
+      "id": "natrium-3",
+      "title": "Det gule lyset i gatene",
+      "text": "Gatelys med natriumdamp gir et varmt, gult lys og bruker lite strøm. Nå forsvinner de mange steder, fordi de byttes ut med LED. Neste gang du kjører i mørket, kan du se etter forskjellen.",
+      "sources": [
+        "snl-natriumlampe"
+      ]
+    },
+    {
+      "id": "natrium-4",
+      "title": "Hva får svelene til å heve seg?",
+      "text": "Natron er et stoff med natrium. Når det møter noe surt, for eksempel surmelk, blir det til små bobler av gass. Boblene gjør svelene luftige. Bakepulver virker på samme måte.",
+      "sources": [
+        "snl-natron",
+        "snl-natrium"
+      ]
+    },
+    {
+      "id": "natrium-5",
+      "title": "Saltet som tørket mumiene",
+      "text": "I det gamle Egypt ble døde kropper dekket med natron, et salt fra uttørkede innsjøer. Det trakk til seg vannet, slik at kroppen ikke råtnet. Symbolet Na kommer fra dette ordet.",
+      "sources": [
+        "snl-natrium",
+        "rsc-11"
+      ],
+      "note": "RSC: natron, «we can see where the abbreviated form came from». Natrondalen i Egypt."
+    },
+    {
+      "id": "natrium-6",
+      "title": "En kirke av salt",
+      "text": "I saltgruven Wieliczka i Polen har gruvearbeidere hogget ut et helt kapell, 101 meter under bakken. Her holdes det brylluper. Gangene i gruven er til sammen over 200 kilometer lange.",
+      "sources": [
+        "snl-wieliczka"
+      ],
+      "note": "«Over 20 mil»."
+    },
+    {
+      "id": "natrium-7",
+      "title": "Beskjeden går med salt",
+      "text": "Når du tenker eller løfter en finger, sender nervene signaler. Da strømmer natrium inn i nervecellene og blir pumpet ut igjen etterpå. Uten salt i kroppen ville det blitt helt stille.",
+      "sources": [
+        "rsc-11"
+      ]
+    },
+    {
+      "id": "natrium-8",
+      "title": "Havet som ble til salt",
+      "text": "Alt fast salt på jorda kommer fra havet, også det som graves ut av fjellet. For lenge siden ble havbukter stengt av og tørket inn. Igjen lå tykke lag av salt.",
+      "sources": [
+        "snl-natriumklorid"
+      ]
+    }
+  ]
+}

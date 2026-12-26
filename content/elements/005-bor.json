@@ -1,0 +1,129 @@
+{
+  "id": "5",
+  "number": 5,
+  "status": "draft",
+  "accent": "#c9c0a6",
+  "background": "#0b0a08",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Halvmetall",
+      "sources": [
+        "snl-bor"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Fast stoff",
+      "sources": [
+        "rsc-5"
+      ]
+    },
+    {
+      "label": "Atommasse",
+      "value": "10,81 u",
+      "sources": [
+        "ciaaw"
+      ]
+    },
+    {
+      "label": "Tetthet",
+      "value": "2,34 g/cm³",
+      "sources": [
+        "rsc-5"
+      ]
+    },
+    {
+      "label": "Smeltepunkt",
+      "value": "2077 °C",
+      "sources": [
+        "rsc-5"
+      ]
+    }
+  ],
+  "image": {
+    "file": "005-bor.webp",
+    "caption": "Boraks.",
+    "credit": "bor"
+  },
+  "facts": [
+    {
+      "id": "bor-1",
+      "title": "Glasset som tåler et sjokk",
+      "text": "Vanlig glass kan sprekke når det blir fort varmt eller kaldt. Med bor i blandingen tåler glasset mye mer. Derfor finnes bor i ildfaste former på kjøkkenet og i kolber på laboratoriet.",
+      "sources": [
+        "snl-bor",
+        "rsc-5"
+      ],
+      "note": "Borsilikatglass, for eksempel Pyrex."
+    },
+    {
+      "id": "bor-2",
+      "title": "Nummer to etter diamanten",
+      "text": "Bare ett grunnstoff er hardere enn bor, og det er karbon i form av diamant. Bor er svart og blankt, og det kan brukes i boreverktøy og til å slipe og polere andre harde ting.",
+      "sources": [
+        "snl-bor"
+      ]
+    },
+    {
+      "id": "bor-3",
+      "title": "Hvorfor blir raketten grønn?",
+      "text": "Når bor brenner, blir flammen grønn. Derfor brukes stoffet i fyrverkeri og nødbluss. Andre grunnstoffer gir andre farger: Natrium gir gult og litium gir rødt.",
+      "sources": [
+        "snl-bor",
+        "rsc-5",
+        "snl-natrium",
+        "snl-litium"
+      ]
+    },
+    {
+      "id": "bor-4",
+      "title": "Byen som heter Boron",
+      "text": "I Mojaveørkenen i California ligger byen Boron. Den har fått navn etter grunnstoffet, for her er det store forekomster av bormineraler. De aller største reservene i verden ligger likevel i Tyrkia.",
+      "sources": [
+        "snl-bor",
+        "rsc-5"
+      ],
+      "note": "Tyrkia: nær 950 av 1300 millioner tonn."
+    },
+    {
+      "id": "bor-5",
+      "title": "Bremsen i kjernekraftverket",
+      "text": "I en kjernereaktor flyr det nøytroner som holder prosessen i gang. Bor er svært flink til å fange dem. Derfor kan stoffet brukes til å styre reaktoren, nesten som en bremsepedal.",
+      "sources": [
+        "snl-bor",
+        "rsc-5"
+      ],
+      "note": "Isotopen bor-10."
+    },
+    {
+      "id": "bor-6",
+      "title": "Tre kjemikere på ti dager",
+      "text": "I 1808 klarte to franskmenn å lage bor for første gang. Bare ti dager senere fikk briten Humphry Davy det til også. Ingen av dem hadde rent bor. Det tok rundt hundre år før noen klarte det.",
+      "sources": [
+        "snl-bor",
+        "rsc-5"
+      ],
+      "note": "Snl: 99,8 % rent først i 1909."
+    },
+    {
+      "id": "bor-7",
+      "title": "Uten bor vokser ikke planten",
+      "text": "Planter trenger bittesmå mengder bor for å bygge veggene rundt cellene sine. Får de for lite, blir det dårligere med både frukt og frø. Kålrot kan råtne innenfra.",
+      "sources": [
+        "snl-bor",
+        "rsc-5"
+      ]
+    },
+    {
+      "id": "bor-8",
+      "title": "Et gammelt stoff i vaskepulveret",
+      "text": "Boraks er et hvitt mineral med bor. Gullsmeder har brukt det i hundrevis av år når de lodder metall. Lignende stoffer brukes i vaskepulver, der de hjelper til med å fjerne flekker.",
+      "sources": [
+        "rsc-5",
+        "snl-bor"
+      ],
+      "note": "RSC: brukt av gullsmeder, i århundrer hentet fra Tibet."
+    }
+  ]
+}

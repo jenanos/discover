@@ -1,0 +1,125 @@
+{
+  "id": "33",
+  "number": 33,
+  "status": "draft",
+  "accent": "#c3cc7a",
+  "background": "#0a0b07",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Halvmetall",
+      "sources": [
+        "snl-arsen"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Fast stoff",
+      "sources": [
+        "rsc-33"
+      ]
+    },
+    {
+      "label": "Atommasse",
+      "value": "74,922 u",
+      "sources": [
+        "ciaaw"
+      ]
+    },
+    {
+      "label": "Tetthet",
+      "value": "5,75 g/cm³",
+      "sources": [
+        "rsc-33"
+      ]
+    },
+    {
+      "label": "Blir til gass ved",
+      "value": "616 °C",
+      "sources": [
+        "rsc-33"
+      ]
+    }
+  ],
+  "image": {
+    "file": "033-arsen.webp",
+    "caption": "Arsen.",
+    "credit": "arsen"
+  },
+  "facts": [
+    {
+      "id": "arsen-1",
+      "title": "Giften i krimbøkene",
+      "text": "Arsenikk er et stoff med arsen, og det er kjent fra mange kriminalhistorier. På 1800-tallet var det vanskelig å oppdage. Så kom det i 1836 en test som avslørte selv ørsmå mengder.",
+      "sources": [
+        "snl-arsen",
+        "snl-arsenikk"
+      ]
+    },
+    {
+      "id": "arsen-2",
+      "title": "Det farlige grønne tapetet",
+      "text": "På 1800-tallet var sterke grønnfarger på moten. Noen av dem inneholdt arsen, og tapetene kunne gjøre folk syke. Det finnes eksempler på at noen døde. I dag er slike farger ikke lenger i bruk.",
+      "sources": [
+        "snl-arsen",
+        "snl-schweinfurtergrønt"
+      ]
+    },
+    {
+      "id": "arsen-3",
+      "title": "Hva håret til ismannen fortalte",
+      "text": "Ismannen Ötzi lå i en isbre i Alpene i 5300 år. I håret hans var det svært mye arsen. Kanskje smeltet han kobber, for da kan det komme arsen i røyken. Håret husker det vi har pustet inn.",
+      "sources": [
+        "snl-arsen",
+        "rsc-33"
+      ],
+      "note": "Snl: «Man tror derfor kanskje at Ötzi var kobbersmed»."
+    },
+    {
+      "id": "arsen-4",
+      "title": "Arsen i rekesmørbrødet",
+      "text": "Reker inneholder overraskende mye arsen, men i en form som ikke er farlig. Den går rett gjennom kroppen. Det viser at det ikke bare er stoffet som teller, men hva det er bundet til.",
+      "sources": [
+        "rsc-33",
+        "snl-arsen"
+      ]
+    },
+    {
+      "id": "arsen-5",
+      "title": "Det kongelige gule",
+      "text": "Nederlandske malere på 1600-tallet brukte et sterkt gult mineral som fargestoff. Det ble kalt kongelig gult og var laget av arsen og svovel. Navnet arsen kommer trolig fra dette mineralet.",
+      "sources": [
+        "snl-arsen",
+        "rsc-33"
+      ],
+      "note": "Auripigment. RSC: «thought to come from arsenikon»."
+    },
+    {
+      "id": "arsen-6",
+      "title": "Mineralet fra Modum",
+      "text": "I 1845 ble det oppdaget et nytt mineral på Skuterud i Modum. Det er laget av kobolt og arsen og heter skutteruditt over hele verden. Forskere tester slike stoffer til å lage strøm av varme.",
+      "sources": [
+        "snl-arsen"
+      ],
+      "note": "Termoelektriske innretninger."
+    },
+    {
+      "id": "arsen-7",
+      "title": "Planten som vasker jorda",
+      "text": "Jord med for mye arsen er vanskelig å rense. En kinesisk plante kan gjøre jobben: Den suger opp giften gjennom røttene. Opptil fem prosent av den tørkede planten kan være arsen.",
+      "sources": [
+        "snl-arsen"
+      ],
+      "note": "Pteris vittata."
+    },
+    {
+      "id": "arsen-8",
+      "title": "Hopper over det flytende",
+      "text": "Varmer du opp is, blir den først vann og så damp. Arsen gjør det annerledes. Ved 616 grader går det rett fra fast stoff til gass, uten å bli flytende underveis.",
+      "sources": [
+        "rsc-33"
+      ],
+      "note": "Sublimerer ved vanlig trykk."
+    }
+  ]
+}

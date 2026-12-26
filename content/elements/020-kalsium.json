@@ -1,0 +1,122 @@
+{
+  "id": "20",
+  "number": 20,
+  "status": "draft",
+  "accent": "#d9cdb0",
+  "background": "#0b0a08",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Jordalkalimetall",
+      "sources": [
+        "snl-kalsium"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Fast stoff",
+      "sources": [
+        "rsc-20"
+      ]
+    },
+    {
+      "label": "Atommasse",
+      "value": "40,078 u",
+      "sources": [
+        "ciaaw"
+      ]
+    },
+    {
+      "label": "Tetthet",
+      "value": "1,54 g/cm³",
+      "sources": [
+        "rsc-20"
+      ]
+    },
+    {
+      "label": "Smeltepunkt",
+      "value": "842 °C",
+      "sources": [
+        "rsc-20"
+      ]
+    }
+  ],
+  "image": {
+    "file": "020-kalsium.webp",
+    "caption": "Kalsium.",
+    "credit": "kalsium"
+  },
+  "facts": [
+    {
+      "id": "kalsium-1",
+      "title": "Et kilo metall i kroppen",
+      "text": "Du bærer på mer kalsium enn noe annet metall. En voksen har rundt ett kilo, og nesten alt sitter i skjelettet og tennene. Melk, ost, fisk og grønne grønnsaker er gode kilder.",
+      "sources": [
+        "rsc-20",
+        "snl-kalsium"
+      ],
+      "note": "RSC 1 kg, 99 % i bein. Snl 1–1,5 kg."
+    },
+    {
+      "id": "kalsium-2",
+      "title": "Et rom av kalk rundt kyllingen",
+      "text": "Eggeskall er nesten bare kalk, altså et stoff med kalsium. Skallet er hardt, men fullt av ørsmå hull. Gjennom dem slipper det gasser inn og ut, slik at kyllingen kan puste.",
+      "sources": [
+        "snl-eggeskall"
+      ],
+      "note": "Kalsiumkarbonat som kalsitt. «Gassutveksling mellom egget og omgivelsene»."
+    },
+    {
+      "id": "kalsium-3",
+      "title": "Du kan gå på tak av kalsium",
+      "text": "Utsiden av Operaen i Oslo er kledd med marmor. Marmor er kalkstein som har blitt forvandlet dypt i jorda. Når folk spaserer på operataket, går de altså på et stoff fullt av kalsium.",
+      "sources": [
+        "snl-kalsium",
+        "snl-kalkstein"
+      ]
+    },
+    {
+      "id": "kalsium-4",
+      "title": "Steinistapper i Nord-Norge",
+      "text": "I noen norske grotter henger det istapper av stein. De lages når vann med kalk drypper fra taket, litt etter litt. Målinger i Nord-Norge viser at noen av dem har overlevd flere istider.",
+      "sources": [
+        "snl-dryppstein"
+      ]
+    },
+    {
+      "id": "kalsium-5",
+      "title": "Et fjell av gamle skjell",
+      "text": "Mye kalkstein er laget av skall fra muslinger, koraller og ørsmå dyr. Da de døde, samlet skallene seg på havbunnen og ble til stein. En klippe kan altså være en kirkegård for sjødyr.",
+      "sources": [
+        "snl-kalkstein",
+        "snl-kalsium"
+      ]
+    },
+    {
+      "id": "kalsium-6",
+      "title": "Hvor kommer rampelyset fra?",
+      "text": "På 1800-tallet ble skuespillere lyst opp med glødende kalk. En varm flamme mot kalken ga et kraftig, hvitt lys. På engelsk heter det fortsatt å stå i «limelight», kalklyset.",
+      "sources": [
+        "snl-kalsium"
+      ]
+    },
+    {
+      "id": "kalsium-7",
+      "title": "Krepsen som smaker seg til et hus",
+      "text": "Eremittkrepsen bor i tomme sneglehus og må flytte når den vokser. Den kan kjenne igjen et godt hus blant annet ved å merke de bittesmå mengdene kalk som løser seg i vannet rundt.",
+      "sources": [
+        "rsc-20"
+      ]
+    },
+    {
+      "id": "kalsium-8",
+      "title": "Hvordan holdes et brukket bein?",
+      "text": "Gips er et mykt mineral med kalsium. Blir det varmet opp og så blandet med vann, stivner det til en hard masse. Allerede for over tusen år siden ble gips brukt rundt brukne bein.",
+      "sources": [
+        "rsc-20",
+        "snl-gips"
+      ],
+      "note": "RSC: skrifter fra år 975."
+    }
+  ]
+}

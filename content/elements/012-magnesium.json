@@ -1,0 +1,126 @@
+{
+  "id": "12",
+  "number": 12,
+  "status": "draft",
+  "accent": "#b5d68a",
+  "background": "#080b07",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Jordalkalimetall",
+      "sources": [
+        "snl-magnesium"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Fast stoff",
+      "sources": [
+        "rsc-12"
+      ]
+    },
+    {
+      "label": "Atommasse",
+      "value": "24,305 u",
+      "sources": [
+        "ciaaw"
+      ]
+    },
+    {
+      "label": "Tetthet",
+      "value": "1,74 g/cm³",
+      "sources": [
+        "rsc-12"
+      ]
+    },
+    {
+      "label": "Smeltepunkt",
+      "value": "650 °C",
+      "sources": [
+        "rsc-12"
+      ]
+    }
+  ],
+  "image": {
+    "file": "012-magnesium.webp",
+    "caption": "Magnesium.",
+    "credit": "magnesium"
+  },
+  "facts": [
+    {
+      "id": "magnesium-1",
+      "title": "Metallet som gjør bladene grønne",
+      "text": "Midt i det grønne stoffet i blader, klorofyll, sitter det ett atom magnesium. Det hjelper planten å fange sollys og lage sukker. Uten magnesium ville verken gresset eller maten vår vokst.",
+      "sources": [
+        "rsc-12",
+        "snl-magnesium"
+      ]
+    },
+    {
+      "id": "magnesium-2",
+      "title": "Blitsen som brant",
+      "text": "Magnesium brenner med et blendende hvitt lys. Før tente fotografer på magnesiumpulver når de skulle ta bilder i mørke rom. Senere kom små blitslamper med magnesiumtråd inni.",
+      "sources": [
+        "snl-magnesium",
+        "rsc-12"
+      ]
+    },
+    {
+      "id": "magnesium-3",
+      "title": "Brannen vann ikke slokker",
+      "text": "Brenner magnesium, hjelper det ikke å helle på vann. Metallet reagerer med vannet og lager hydrogen, som også brenner. Løsningen er å dekke det med tørr sand.",
+      "sources": [
+        "snl-magnesium",
+        "rsc-12"
+      ]
+    },
+    {
+      "id": "magnesium-4",
+      "title": "Kyrne som ikke ville drikke",
+      "text": "Den tørre sommeren 1618 fant en bonde i Epsom i England en dam som kyrne holdt seg unna. Vannet smakte bittert. Det var fullt av et magnesiumsalt som senere ble solgt som avføringsmiddel.",
+      "sources": [
+        "rsc-12",
+        "snl-magnesium"
+      ]
+    },
+    {
+      "id": "magnesium-5",
+      "title": "En tredel lettere enn aluminium",
+      "text": "Magnesium er blant de letteste metallene vi bygger med. Det brukes i bilseter, kameraer, bærbare PC-er og verktøy. Oftest blandes det med litt aluminium for å bli sterkere.",
+      "sources": [
+        "rsc-12",
+        "snl-magnesium"
+      ],
+      "note": "1,74 mot 2,70 g/cm³: 36 % lettere."
+    },
+    {
+      "id": "magnesium-6",
+      "title": "Metall hentet fra havet",
+      "text": "I hver liter sjøvann er det litt over ett gram magnesium. Norsk Hydro brukte sjøvann som råstoff og laget metallet på Herøya ved Porsgrunn. Nå er fabrikken lagt ned.",
+      "sources": [
+        "snl-magnesium",
+        "rsc-12"
+      ],
+      "note": "0,13 vektprosent = 1,3 g per kg sjøvann."
+    },
+    {
+      "id": "magnesium-7",
+      "title": "Fjell av magnesium",
+      "text": "Fjellkjeden Dolomittene i Italia består mye av bergarten dolomitt, der magnesium er en viktig del. De takkede fjelltoppene inneholder altså enorme mengder av det samme stoffet som gjør bladene grønne.",
+      "sources": [
+        "snl-magnesium",
+        "rsc-12"
+      ]
+    },
+    {
+      "id": "magnesium-8",
+      "title": "Et lager i skjelettet",
+      "text": "Du har rundt 20 gram magnesium i kroppen, og omtrent halvparten ligger i skjelettet. Vi får det i oss fra blant annet nøtter, bønner, kli og sjokolade.",
+      "sources": [
+        "snl-magnesium",
+        "rsc-12"
+      ],
+      "note": "Snl 19 g, RSC 20 g (sida) og 25 g (podkasten)."
+    }
+  ]
+}

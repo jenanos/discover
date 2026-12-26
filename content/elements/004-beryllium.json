@@ -1,0 +1,122 @@
+{
+  "id": "4",
+  "number": 4,
+  "status": "draft",
+  "accent": "#7fd0ae",
+  "background": "#060b0a",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Jordalkalimetall",
+      "sources": [
+        "snl-beryllium"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Fast stoff",
+      "sources": [
+        "rsc-4"
+      ]
+    },
+    {
+      "label": "Atommasse",
+      "value": "9,012 u",
+      "sources": [
+        "ciaaw"
+      ]
+    },
+    {
+      "label": "Tetthet",
+      "value": "1,85 g/cm³",
+      "sources": [
+        "rsc-4"
+      ]
+    },
+    {
+      "label": "Smeltepunkt",
+      "value": "1287 °C",
+      "sources": [
+        "rsc-4"
+      ]
+    }
+  ],
+  "image": {
+    "file": "004-beryllium.webp",
+    "caption": "Smaragd.",
+    "credit": "beryllium"
+  },
+  "facts": [
+    {
+      "id": "beryllium-1",
+      "title": "Speilet som ser bakover i tid",
+      "text": "Under gullbelegget på James Webb-teleskopet er speilene laget av beryllium. Metallet er lett, sterkt og holder formen i sterk kulde. Hovedspeilet er satt sammen av 18 sekskanter.",
+      "sources": [
+        "nasa-webb"
+      ]
+    },
+    {
+      "id": "beryllium-2",
+      "title": "Hva gjør smaragden grønn?",
+      "text": "En smaragd er mineralet beryll med ørsmå mengder krom eller vanadium i. Det er de få fremmede atomene som gir den dype grønnfargen. Blå beryll kalles akvamarin.",
+      "sources": [
+        "snl-smaragd",
+        "snl-beryll"
+      ]
+    },
+    {
+      "id": "beryllium-3",
+      "title": "Smaragder fra Minnesund",
+      "text": "Norge har hatt sin egen smaragdgruve. Ved Byrud nær Minnesund, ved sørenden av Mjøsa, ble det gravd etter de grønne steinene fra 1899 til 1909. Andre norske beryller er blå, gule og rosa.",
+      "sources": [
+        "snl-smaragd",
+        "snl-beryll"
+      ],
+      "note": "Snl: gruvedrift 1899–1909. Akvamarin fra Hurum og Iveland, gul fra Evje, blekrød fra Tørdal."
+    },
+    {
+      "id": "beryllium-4",
+      "title": "Edelsteinen i ordet briller",
+      "text": "Ordet briller kan spores tilbake til beryll. I middelalderen ble navnet brukt om alle slags klare krystaller, og de første brillene ble slipt av slike. Beryllium har fått navnet sitt fra samme stein.",
+      "sources": [
+        "snl-beryllium"
+      ]
+    },
+    {
+      "id": "beryllium-5",
+      "title": "Det søte og giftige metallet",
+      "text": "Da beryllium ble oppdaget i 1798, fikk det først navn etter det greske ordet for søt, fordi stoffene smakte søtt. Ingen smaker på det i dag. Støv av beryllium kan gi alvorlig lungesykdom.",
+      "sources": [
+        "rsc-4",
+        "snl-beryllium"
+      ]
+    },
+    {
+      "id": "beryllium-6",
+      "title": "Metallet som avslørte nøytronet",
+      "text": "I 1932 skjøt fysikeren James Chadwick små partikler mot beryllium. Ut kom noe ukjent, uten elektrisk ladning. Det var nøytronet, en av byggesteinene i nesten alle atomer rundt deg.",
+      "sources": [
+        "rsc-4"
+      ]
+    },
+    {
+      "id": "beryllium-7",
+      "title": "Verktøy som ikke slår gnister",
+      "text": "På et oljeraffineri kan én gnist være nok til å starte en eksplosjon. Der brukes verktøy av kobber med litt beryllium. Det er sterkt, men slår ikke gnister når det treffer noe hardt.",
+      "sources": [
+        "rsc-4",
+        "snl-beryllium"
+      ]
+    },
+    {
+      "id": "beryllium-8",
+      "title": "Sola skriver dagbok i isen",
+      "text": "Stråling fra verdensrommet lager en sjelden type beryllium i lufta. Den havner i isen på Grønland. Når sola er svært aktiv, blir det mindre av den, og derfor kan forskere lese solas historie i isen.",
+      "sources": [
+        "snl-beryllium",
+        "rsc-4"
+      ],
+      "note": "Be-10, halveringstid 1,5 millioner år ifølge begge kildene."
+    }
+  ]
+}

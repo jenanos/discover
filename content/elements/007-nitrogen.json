@@ -1,0 +1,124 @@
+{
+  "id": "7",
+  "number": 7,
+  "status": "draft",
+  "accent": "#8fb8e6",
+  "background": "#070a10",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Ikke-metall",
+      "sources": [
+        "snl-nitrogen"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Gass",
+      "sources": [
+        "rsc-7"
+      ]
+    },
+    {
+      "label": "Atommasse",
+      "value": "14,007 u",
+      "sources": [
+        "ciaaw"
+      ]
+    },
+    {
+      "label": "Tetthet ved 25 °C",
+      "value": "1,15 g per liter",
+      "sources": [
+        "rsc-7"
+      ]
+    },
+    {
+      "label": "Kokepunkt",
+      "value": "−196 °C",
+      "sources": [
+        "rsc-7"
+      ]
+    }
+  ],
+  "image": {
+    "file": "007-nitrogen.webp",
+    "caption": "Flytende nitrogen.",
+    "credit": "nitrogen"
+  },
+  "facts": [
+    {
+      "id": "nitrogen-1",
+      "title": "Du puster inn mest nitrogen",
+      "text": "Av ti liter luft er nesten åtte liter nitrogen. Kroppen bruker ikke gassen, så du puster den bare rett ut igjen. Oksygenet, som du trenger, er omtrent to av de ti literne.",
+      "sources": [
+        "snl-nitrogen"
+      ],
+      "note": "78 % nitrogen og 21 % oksygen."
+    },
+    {
+      "id": "nitrogen-2",
+      "title": "Nordmennene som fanget lufta",
+      "text": "Kristian Birkeland og Sam Eyde brukte kraftige lysbuer til å hente nitrogen ut av lufta og lage gjødsel. Det ble starten på Norsk Hydro. Birkeland ble nominert til Nobelprisen sju ganger, men vant aldri.",
+      "sources": [
+        "snl-kristian-birkeland",
+        "snl-nitrogen"
+      ]
+    },
+    {
+      "id": "nitrogen-3",
+      "title": "Lynet gjødsler jorda",
+      "text": "Planter trenger nitrogen, men kan ikke ta det rett fra lufta. Et lyn har nok energi til å dele gassen, slik at det dannes stoffer som plantene kan bruke. Hvert tordenvær gir altså litt gjødsel.",
+      "sources": [
+        "snl-nitrogenfiksering",
+        "rsc-7"
+      ]
+    },
+    {
+      "id": "nitrogen-4",
+      "title": "Kløverens små hjelpere",
+      "text": "På røttene til kløver og erter kan det sitte små knuter fulle av bakterier. De tar nitrogen fra lufta og lager næring til planten. Få andre levende ting på jorda klarer det kunststykket.",
+      "sources": [
+        "snl-nitrogenfiksering",
+        "snl-nitrogen"
+      ],
+      "note": "Belgplanter. Kløver og erter er belgvekster."
+    },
+    {
+      "id": "nitrogen-5",
+      "title": "Iskrem ved 196 kuldegrader",
+      "text": "Flytende nitrogen koker ved −196 grader. Det kan brukes til å lage iskrem og til å fryse mat så raskt at smak og farge holder seg. Forskere bruker det til å ta vare på celler.",
+      "sources": [
+        "snl-nitrogen",
+        "rsc-7"
+      ]
+    },
+    {
+      "id": "nitrogen-6",
+      "title": "Puten som fylles på et øyeblikk",
+      "text": "Når en bil krasjer, kan et stoff i kollisjonsputen brytes ned til nitrogengass. 130 gram blir til 67 liter gass på tre hundredels sekund. Det er fortere enn du klarer å blunke.",
+      "sources": [
+        "snl-nitrogen"
+      ],
+      "note": "Natriumazid, 0,03 sekund. Et blunk tar rundt 0,1 sekund eller mer."
+    },
+    {
+      "id": "nitrogen-7",
+      "title": "Hvorfor er det gass i matposen?",
+      "text": "Mat blir dårlig fortere når den ligger i luft med oksygen. Derfor pakkes en del matvarer i nitrogen i stedet. Gassen reagerer nesten ikke med noe, og maten holder seg lenger.",
+      "sources": [
+        "snl-nitrogen",
+        "rsc-7"
+      ]
+    },
+    {
+      "id": "nitrogen-8",
+      "title": "Hvorfor må dykkere ta pauser?",
+      "text": "Dypt nede presses mer nitrogen inn i blodet. Stiger dykkeren for fort, kan gassen danne bobler, omtrent som når du åpner en brus. Derfor stopper dykkere på vei opp og venter litt.",
+      "sources": [
+        "snl-dykkersyke",
+        "snl-nitrogen"
+      ]
+    }
+  ]
+}

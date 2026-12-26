@@ -29,6 +29,12 @@
     "url": "https://science.nasa.gov/sun/facts/",
     "checked": "2026-12-25"
   },
+  "nasa-spirit": {
+    "title": "Mars Exploration Rovers: Spirit and Opportunity",
+    "publisher": "NASA",
+    "url": "https://science.nasa.gov/mission/mars-exploration-rovers-spirit-and-opportunity/",
+    "checked": "2026-12-26"
+  },
   "nasa-webb": {
     "title": "Webb's Mirrors",
     "publisher": "NASA",
@@ -53,6 +59,24 @@
     "url": "https://periodic-table.rsc.org/element/1/hydrogen",
     "checked": "2026-12-25"
   },
+  "rsc-10": {
+    "title": "Periodic Table: Neon",
+    "publisher": "Royal Society of Chemistry",
+    "url": "https://periodic-table.rsc.org/element/10/neon",
+    "checked": "2026-12-26"
+  },
+  "rsc-11": {
+    "title": "Periodic Table: Sodium",
+    "publisher": "Royal Society of Chemistry",
+    "url": "https://periodic-table.rsc.org/element/11/sodium",
+    "checked": "2026-12-26"
+  },
+  "rsc-12": {
+    "title": "Periodic Table: Magnesium",
+    "publisher": "Royal Society of Chemistry",
+    "url": "https://periodic-table.rsc.org/element/12/magnesium",
+    "checked": "2026-12-26"
+  },
   "rsc-13": {
     "title": "Periodic Table: Aluminium",
     "publisher": "Royal Society of Chemistry",
@@ -65,11 +89,77 @@
     "url": "https://periodic-table.rsc.org/element/14/silicon",
     "checked": "2026-12-25"
   },
+  "rsc-15": {
+    "title": "Periodic Table: Phosphorus",
+    "publisher": "Royal Society of Chemistry",
+    "url": "https://periodic-table.rsc.org/element/15/phosphorus",
+    "checked": "2026-12-26"
+  },
+  "rsc-16": {
+    "title": "Periodic Table: Sulfur",
+    "publisher": "Royal Society of Chemistry",
+    "url": "https://periodic-table.rsc.org/element/16/sulfur",
+    "checked": "2026-12-26"
+  },
+  "rsc-17": {
+    "title": "Periodic Table: Chlorine",
+    "publisher": "Royal Society of Chemistry",
+    "url": "https://periodic-table.rsc.org/element/17/chlorine",
+    "checked": "2026-12-26"
+  },
+  "rsc-18": {
+    "title": "Periodic Table: Argon",
+    "publisher": "Royal Society of Chemistry",
+    "url": "https://periodic-table.rsc.org/element/18/argon",
+    "checked": "2026-12-26"
+  },
+  "rsc-19": {
+    "title": "Periodic Table: Potassium",
+    "publisher": "Royal Society of Chemistry",
+    "url": "https://periodic-table.rsc.org/element/19/potassium",
+    "checked": "2026-12-26"
+  },
   "rsc-2": {
     "title": "Periodic Table: Helium",
     "publisher": "Royal Society of Chemistry",
     "url": "https://periodic-table.rsc.org/element/2/helium",
     "checked": "2026-12-25"
+  },
+  "rsc-20": {
+    "title": "Periodic Table: Calcium",
+    "publisher": "Royal Society of Chemistry",
+    "url": "https://periodic-table.rsc.org/element/20/calcium",
+    "checked": "2026-12-26"
+  },
+  "rsc-21": {
+    "title": "Periodic Table: Scandium",
+    "publisher": "Royal Society of Chemistry",
+    "url": "https://periodic-table.rsc.org/element/21/scandium",
+    "checked": "2026-12-26"
+  },
+  "rsc-22": {
+    "title": "Periodic Table: Titanium",
+    "publisher": "Royal Society of Chemistry",
+    "url": "https://periodic-table.rsc.org/element/22/titanium",
+    "checked": "2026-12-26"
+  },
+  "rsc-23": {
+    "title": "Periodic Table: Vanadium",
+    "publisher": "Royal Society of Chemistry",
+    "url": "https://periodic-table.rsc.org/element/23/vanadium",
+    "checked": "2026-12-26"
+  },
+  "rsc-24": {
+    "title": "Periodic Table: Chromium",
+    "publisher": "Royal Society of Chemistry",
+    "url": "https://periodic-table.rsc.org/element/24/chromium",
+    "checked": "2026-12-26"
+  },
+  "rsc-25": {
+    "title": "Periodic Table: Manganese",
+    "publisher": "Royal Society of Chemistry",
+    "url": "https://periodic-table.rsc.org/element/25/manganese",
+    "checked": "2026-12-26"
   },
   "rsc-26": {
     "title": "Periodic Table: Iron",
@@ -77,11 +167,65 @@
     "url": "https://periodic-table.rsc.org/element/26/iron",
     "checked": "2026-12-25"
   },
+  "rsc-27": {
+    "title": "Periodic Table: Cobalt",
+    "publisher": "Royal Society of Chemistry",
+    "url": "https://periodic-table.rsc.org/element/27/cobalt",
+    "checked": "2026-12-26"
+  },
+  "rsc-28": {
+    "title": "Periodic Table: Nickel",
+    "publisher": "Royal Society of Chemistry",
+    "url": "https://periodic-table.rsc.org/element/28/nickel",
+    "checked": "2026-12-26"
+  },
   "rsc-29": {
     "title": "Periodic Table: Copper",
     "publisher": "Royal Society of Chemistry",
     "url": "https://periodic-table.rsc.org/element/29/copper",
     "checked": "2026-12-25"
+  },
+  "rsc-3": {
+    "title": "Periodic Table: Lithium",
+    "publisher": "Royal Society of Chemistry",
+    "url": "https://periodic-table.rsc.org/element/3/lithium",
+    "checked": "2026-12-26"
+  },
+  "rsc-30": {
+    "title": "Periodic Table: Zinc",
+    "publisher": "Royal Society of Chemistry",
+    "url": "https://periodic-table.rsc.org/element/30/zinc",
+    "checked": "2026-12-26"
+  },
+  "rsc-31": {
+    "title": "Periodic Table: Gallium",
+    "publisher": "Royal Society of Chemistry",
+    "url": "https://periodic-table.rsc.org/element/31/gallium",
+    "checked": "2026-12-26"
+  },
+  "rsc-32": {
+    "title": "Periodic Table: Germanium",
+    "publisher": "Royal Society of Chemistry",
+    "url": "https://periodic-table.rsc.org/element/32/germanium",
+    "checked": "2026-12-26"
+  },
+  "rsc-33": {
+    "title": "Periodic Table: Arsenic",
+    "publisher": "Royal Society of Chemistry",
+    "url": "https://periodic-table.rsc.org/element/33/arsenic",
+    "checked": "2026-12-26"
+  },
+  "rsc-34": {
+    "title": "Periodic Table: Selenium",
+    "publisher": "Royal Society of Chemistry",
+    "url": "https://periodic-table.rsc.org/element/34/selenium",
+    "checked": "2026-12-26"
+  },
+  "rsc-4": {
+    "title": "Periodic Table: Beryllium",
+    "publisher": "Royal Society of Chemistry",
+    "url": "https://periodic-table.rsc.org/element/4/beryllium",
+    "checked": "2026-12-26"
   },
   "rsc-47": {
     "title": "Periodic Table: Silver",
@@ -89,11 +233,23 @@
     "url": "https://periodic-table.rsc.org/element/47/silver",
     "checked": "2026-12-25"
   },
+  "rsc-5": {
+    "title": "Periodic Table: Boron",
+    "publisher": "Royal Society of Chemistry",
+    "url": "https://periodic-table.rsc.org/element/5/boron",
+    "checked": "2026-12-26"
+  },
   "rsc-6": {
     "title": "Periodic Table: Carbon",
     "publisher": "Royal Society of Chemistry",
     "url": "https://periodic-table.rsc.org/element/6/carbon",
     "checked": "2026-12-25"
+  },
+  "rsc-7": {
+    "title": "Periodic Table: Nitrogen",
+    "publisher": "Royal Society of Chemistry",
+    "url": "https://periodic-table.rsc.org/element/7/nitrogen",
+    "checked": "2026-12-26"
   },
   "rsc-79": {
     "title": "Periodic Table: Gold",
@@ -107,6 +263,18 @@
     "url": "https://periodic-table.rsc.org/element/8/oxygen",
     "checked": "2026-12-25"
   },
+  "rsc-9": {
+    "title": "Periodic Table: Fluorine",
+    "publisher": "Royal Society of Chemistry",
+    "url": "https://periodic-table.rsc.org/element/9/fluorine",
+    "checked": "2026-12-26"
+  },
+  "sml-magesyre": {
+    "title": "magesyre",
+    "publisher": "Store medisinske leksikon",
+    "url": "https://sml.snl.no/magesyre",
+    "checked": "2026-12-26"
+  },
   "snl-aluminium": {
     "title": "Aluminium",
     "publisher": "Store norske leksikon",
@@ -119,6 +287,48 @@
     "url": "https://snl.no/Argentina",
     "checked": "2026-12-25"
   },
+  "snl-argon": {
+    "title": "argon",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/argon",
+    "checked": "2026-12-26"
+  },
+  "snl-arsen": {
+    "title": "arsen",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/arsen",
+    "checked": "2026-12-26"
+  },
+  "snl-arsenikk": {
+    "title": "arsenikk",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/arsenikk",
+    "checked": "2026-12-26"
+  },
+  "snl-banan": {
+    "title": "banan",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/banan",
+    "checked": "2026-12-26"
+  },
+  "snl-beryll": {
+    "title": "beryll",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/beryll",
+    "checked": "2026-12-26"
+  },
+  "snl-beryllium": {
+    "title": "beryllium",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/beryllium",
+    "checked": "2026-12-26"
+  },
+  "snl-blaafarvevaerket": {
+    "title": "Blaafarveværket",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Blaafarvev%C3%A6rket",
+    "checked": "2026-12-26"
+  },
   "snl-bladgull": {
     "title": "Bladgull",
     "publisher": "Store norske leksikon",
@@ -130,6 +340,18 @@
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/blyant",
     "checked": "2026-12-25"
+  },
+  "snl-boliden-odda": {
+    "title": "Boliden Odda",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Boliden_Odda",
+    "checked": "2026-12-26"
+  },
+  "snl-bor": {
+    "title": "bor - grunnstoff",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/bor_-_grunnstoff",
+    "checked": "2026-12-26"
   },
   "snl-brennhar": {
     "title": "Brennhår",
@@ -149,11 +371,89 @@
     "url": "https://snl.no/C-14-datering",
     "checked": "2026-12-25"
   },
+  "snl-dryppstein": {
+    "title": "dryppstein",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/dryppstein",
+    "checked": "2026-12-26"
+  },
+  "snl-dykkersyke": {
+    "title": "dykkersyke",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/dykkersyke",
+    "checked": "2026-12-26"
+  },
+  "snl-eggeskall": {
+    "title": "eggeskall",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/eggeskall",
+    "checked": "2026-12-26"
+  },
+  "snl-fluor": {
+    "title": "fluor",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/fluor",
+    "checked": "2026-12-26"
+  },
+  "snl-fluorescens": {
+    "title": "fluorescens",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/fluorescens",
+    "checked": "2026-12-26"
+  },
+  "snl-fluoritt": {
+    "title": "fluoritt",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/fluoritt",
+    "checked": "2026-12-26"
+  },
+  "snl-forkromming": {
+    "title": "forkromming",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/forkromming",
+    "checked": "2026-12-26"
+  },
+  "snl-fosfor": {
+    "title": "fosfor",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/fosfor",
+    "checked": "2026-12-26"
+  },
+  "snl-fyrstikker": {
+    "title": "fyrstikker",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/fyrstikker",
+    "checked": "2026-12-26"
+  },
+  "snl-gallium": {
+    "title": "gallium",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/gallium",
+    "checked": "2026-12-26"
+  },
+  "snl-germanium": {
+    "title": "germanium",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/germanium",
+    "checked": "2026-12-26"
+  },
+  "snl-gips": {
+    "title": "gips",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/gips",
+    "checked": "2026-12-26"
+  },
   "snl-glass": {
     "title": "Glass",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/glass",
     "checked": "2026-12-25"
+  },
+  "snl-guano": {
+    "title": "guano",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/guano",
+    "checked": "2026-12-26"
   },
   "snl-gull": {
     "title": "Gull",
@@ -179,6 +479,12 @@
     "url": "https://snl.no/hemocyaniner",
     "checked": "2026-12-25"
   },
+  "snl-hofteprotese": {
+    "title": "hofteprotese",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/hofteprotese",
+    "checked": "2026-12-26"
+  },
   "snl-hydrogen": {
     "title": "Hydrogen",
     "publisher": "Store norske leksikon",
@@ -190,6 +496,24 @@
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/jern",
     "checked": "2026-12-25"
+  },
+  "snl-kalium": {
+    "title": "kalium",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/kalium",
+    "checked": "2026-12-26"
+  },
+  "snl-kalkstein": {
+    "title": "kalkstein",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/kalkstein",
+    "checked": "2026-12-26"
+  },
+  "snl-kalsium": {
+    "title": "kalsium",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/kalsium",
+    "checked": "2026-12-26"
   },
   "snl-karbon": {
     "title": "Karbon",
@@ -203,11 +527,41 @@
     "url": "https://snl.no/karbonfiber",
     "checked": "2026-12-25"
   },
+  "snl-karies": {
+    "title": "karies",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/karies",
+    "checked": "2026-12-26"
+  },
+  "snl-klor": {
+    "title": "klor",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/klor",
+    "checked": "2026-12-26"
+  },
+  "snl-klorgass": {
+    "title": "klorgass",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/klorgass",
+    "checked": "2026-12-26"
+  },
+  "snl-kobalamin": {
+    "title": "kobalamin",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/kobalamin",
+    "checked": "2026-12-26"
+  },
   "snl-kobber": {
     "title": "Kobber",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/kobber",
     "checked": "2026-12-25"
+  },
+  "snl-kobolt": {
+    "title": "kobolt",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/kobolt",
+    "checked": "2026-12-26"
   },
   "snl-kongsberg": {
     "title": "Kongsberg Sølvverk",
@@ -221,6 +575,60 @@
     "url": "https://snl.no/korund",
     "checked": "2026-12-25"
   },
+  "snl-kristian-birkeland": {
+    "title": "Kristian Birkeland",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Kristian_Birkeland",
+    "checked": "2026-12-26"
+  },
+  "snl-krokoitt": {
+    "title": "krokoitt",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/krokoitt",
+    "checked": "2026-12-26"
+  },
+  "snl-krom": {
+    "title": "krom",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/krom",
+    "checked": "2026-12-26"
+  },
+  "snl-litium": {
+    "title": "litium",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/litium",
+    "checked": "2026-12-26"
+  },
+  "snl-lysdiode": {
+    "title": "lysdiode",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/lysdiode",
+    "checked": "2026-12-26"
+  },
+  "snl-lysror": {
+    "title": "lysrør",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/lysr%C3%B8r",
+    "checked": "2026-12-26"
+  },
+  "snl-magnesium": {
+    "title": "magnesium",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/magnesium",
+    "checked": "2026-12-26"
+  },
+  "snl-mangan": {
+    "title": "mangan",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/mangan",
+    "checked": "2026-12-26"
+  },
+  "snl-manganknoller": {
+    "title": "manganknoller",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/manganknoller",
+    "checked": "2026-12-26"
+  },
   "snl-messing": {
     "title": "Messing",
     "publisher": "Store norske leksikon",
@@ -232,6 +640,60 @@
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/myrmalm",
     "checked": "2026-12-25"
+  },
+  "snl-natrium": {
+    "title": "natrium",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/natrium",
+    "checked": "2026-12-26"
+  },
+  "snl-natriumklorid": {
+    "title": "natriumklorid",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/natriumklorid",
+    "checked": "2026-12-26"
+  },
+  "snl-natriumlampe": {
+    "title": "natriumlampe",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/natriumlampe",
+    "checked": "2026-12-26"
+  },
+  "snl-natron": {
+    "title": "natron",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/natron",
+    "checked": "2026-12-26"
+  },
+  "snl-neon": {
+    "title": "neon",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/neon",
+    "checked": "2026-12-26"
+  },
+  "snl-nikkel": {
+    "title": "nikkel",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/nikkel",
+    "checked": "2026-12-26"
+  },
+  "snl-nikkelallergi": {
+    "title": "nikkelallergi",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/nikkelallergi",
+    "checked": "2026-12-26"
+  },
+  "snl-nitrogen": {
+    "title": "nitrogen",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/nitrogen",
+    "checked": "2026-12-26"
+  },
+  "snl-nitrogenfiksering": {
+    "title": "nitrogenfiksering",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/nitrogenfiksering",
+    "checked": "2026-12-26"
   },
   "snl-nordlys": {
     "title": "Nordlys",
@@ -245,11 +707,23 @@
     "url": "https://snl.no/oksygen",
     "checked": "2026-12-25"
   },
+  "snl-overgangsgrunnstoffer": {
+    "title": "overgangsgrunnstoffer",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/overgangsgrunnstoffer",
+    "checked": "2026-12-26"
+  },
   "snl-ozon": {
     "title": "Ozon",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/ozon",
     "checked": "2026-12-25"
+  },
+  "snl-ozonhull": {
+    "title": "ozonhull",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/ozonhull",
+    "checked": "2026-12-26"
   },
   "snl-patina": {
     "title": "Patina",
@@ -257,11 +731,29 @@
     "url": "https://snl.no/patina",
     "checked": "2026-12-25"
   },
+  "snl-periodesystemet": {
+    "title": "periodesystemet",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/periodesystemet",
+    "checked": "2026-12-26"
+  },
+  "snl-pvc": {
+    "title": "polyvinylklorid",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/polyvinylklorid",
+    "checked": "2026-12-26"
+  },
   "snl-roros": {
     "title": "Røros Kobberverk",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/R%C3%B8ros_kobberverk",
     "checked": "2026-12-25"
+  },
+  "snl-rubin": {
+    "title": "rubin",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/rubin",
+    "checked": "2026-12-26"
   },
   "snl-rust": {
     "title": "Rust",
@@ -269,11 +761,53 @@
     "url": "https://snl.no/rust",
     "checked": "2026-12-25"
   },
+  "snl-rustfritt-stal": {
+    "title": "rustfritt stål",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/rustfritt_st%C3%A5l",
+    "checked": "2026-12-26"
+  },
+  "snl-scandium": {
+    "title": "scandium",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/scandium",
+    "checked": "2026-12-26"
+  },
+  "snl-schweinfurtergrønt": {
+    "title": "schweinfurtergrønt",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/schweinfurtergr%C3%B8nt",
+    "checked": "2026-12-26"
+  },
+  "snl-selen": {
+    "title": "selen",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/selen",
+    "checked": "2026-12-26"
+  },
   "snl-silisium": {
     "title": "Silisium",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/silisium",
     "checked": "2026-12-25"
+  },
+  "snl-sink": {
+    "title": "sink",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/sink",
+    "checked": "2026-12-26"
+  },
+  "snl-skismoring": {
+    "title": "skismøring",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/skism%C3%B8ring",
+    "checked": "2026-12-26"
+  },
+  "snl-smaragd": {
+    "title": "smaragd",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/smaragd",
+    "checked": "2026-12-26"
   },
   "snl-solceller": {
     "title": "Solceller",
@@ -293,11 +827,77 @@
     "url": "https://snl.no/st%C3%A5l",
     "checked": "2026-12-25"
   },
+  "snl-sur-nedbor": {
+    "title": "sur nedbør",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/sur_nedb%C3%B8r",
+    "checked": "2026-12-26"
+  },
+  "snl-svovel": {
+    "title": "svovel",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/svovel",
+    "checked": "2026-12-26"
+  },
+  "snl-thortveititt": {
+    "title": "thortveititt",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/thortveititt",
+    "checked": "2026-12-26"
+  },
+  "snl-thulitt": {
+    "title": "thulitt",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/thulitt",
+    "checked": "2026-12-26"
+  },
+  "snl-titan-metall": {
+    "title": "titan",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/titan",
+    "checked": "2026-12-26"
+  },
+  "snl-titandioksid": {
+    "title": "titandioksid",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/titandioksid",
+    "checked": "2026-12-26"
+  },
+  "snl-titania": {
+    "title": "Titania",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Titania",
+    "checked": "2026-12-26"
+  },
+  "snl-transistor": {
+    "title": "transistor",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/transistor",
+    "checked": "2026-12-26"
+  },
+  "snl-vanadium": {
+    "title": "vanadium",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/vanadium",
+    "checked": "2026-12-26"
+  },
+  "snl-vulkanisering": {
+    "title": "vulkanisering",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/vulkanisering",
+    "checked": "2026-12-26"
+  },
   "snl-widmanstatten": {
     "title": "Widmanstättenstruktur",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/widmanst%C3%A4ttenstruktur",
     "checked": "2026-12-25"
+  },
+  "snl-wieliczka": {
+    "title": "Wieliczka",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Wieliczka",
+    "checked": "2026-12-26"
   },
   "usgs-aluminum": {
     "title": "Mineral Commodity Summaries 2026: Aluminum",
@@ -305,6 +905,12 @@
     "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-aluminum.pdf",
     "year": 2025,
     "checked": "2026-12-25"
+  },
+  "usgs-cobalt": {
+    "title": "Mineral Commodity Summaries 2026: Cobalt",
+    "publisher": "U.S. Geological Survey",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-cobalt.pdf",
+    "checked": "2026-12-26"
   },
   "usgs-gold": {
     "title": "Mineral Commodity Summaries 2026: Gold",

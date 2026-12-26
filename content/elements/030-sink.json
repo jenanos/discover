@@ -1,0 +1,129 @@
+{
+  "id": "30",
+  "number": 30,
+  "status": "draft",
+  "accent": "#a9c4d3",
+  "background": "#080b0d",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Overgangsmetall",
+      "sources": [
+        "snl-overgangsgrunnstoffer",
+        "snl-periodesystemet"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Fast stoff",
+      "sources": [
+        "rsc-30"
+      ]
+    },
+    {
+      "label": "Atommasse",
+      "value": "65,38 u",
+      "sources": [
+        "ciaaw"
+      ]
+    },
+    {
+      "label": "Tetthet",
+      "value": "7,13 g/cm³",
+      "sources": [
+        "rsc-30"
+      ]
+    },
+    {
+      "label": "Smeltepunkt",
+      "value": "420 °C",
+      "sources": [
+        "rsc-30"
+      ]
+    }
+  ],
+  "image": {
+    "file": "030-sink.webp",
+    "caption": "Sink.",
+    "credit": "sink"
+  },
+  "facts": [
+    {
+      "id": "sink-1",
+      "title": "Metallet som ofrer seg",
+      "text": "Lyktestolper, autovern og bøtter er ofte dekket av sink. Sinken holder vann og luft ute. Kommer det en ripe, ruster sinken først og sparer jernet. Et tynt lag kan verne i 50 år.",
+      "sources": [
+        "snl-sink",
+        "rsc-30"
+      ],
+      "note": "100 mikrometer med 2 mikrometer per år = 50 år."
+    },
+    {
+      "id": "sink-2",
+      "title": "Sinkbyen ved Sørfjorden",
+      "text": "I Odda innerst i Sørfjorden har det blitt laget sink i rundt hundre år. Fabrikken heter nå Boliden Odda og kan lage 200 000 tonn i året. Malmen kommer fra andre land.",
+      "sources": [
+        "snl-sink",
+        "snl-boliden-odda"
+      ],
+      "note": "Det Norske Zinkkompani stiftet i 1924. Nå svenskeid."
+    },
+    {
+      "id": "sink-3",
+      "title": "Hva hjelper såret å gro?",
+      "text": "Kroppen har to til tre gram sink, og stoffet er viktig når sår skal gro. Sinksalve har vært brukt på huden i lang tid. Vi får sink fra blant annet kjøtt, ost, sild og grovt brød.",
+      "sources": [
+        "snl-sink",
+        "rsc-30"
+      ],
+      "note": "RSC 2,5 g, snl opptil 3 g."
+    },
+    {
+      "id": "sink-4",
+      "title": "Skatten i et sunket skip",
+      "text": "I 1745 sank et skip utenfor Sverige på vei fra Kina. Ombord var det blokker av nesten rent sink. Kineserne kunne altså lage metallet lenge før det ble vanlig i Europa.",
+      "sources": [
+        "rsc-30"
+      ],
+      "note": "«An East India Company ship which sank off the coast of Sweden in 1745»."
+    },
+    {
+      "id": "sink-5",
+      "title": "Falskt gull til dørhåndtaket",
+      "text": "Bland sink og kobber, og du får messing, som skinner nesten som gull. Allerede romerne laget messing, uten å vite at sink var et eget metall. Vi bruker det i dørhåndtak, trompeter og pynt.",
+      "sources": [
+        "rsc-30",
+        "snl-sink"
+      ]
+    },
+    {
+      "id": "sink-6",
+      "title": "Batteriet i lommelykta",
+      "text": "Mange vanlige batterier er fulle av sink. Når lommelykta lyser, reagerer sinken sakte og sender elektroner av gårde som strøm. Når det meste av sinken er brukt opp, er batteriet flatt.",
+      "sources": [
+        "rsc-30",
+        "snl-sink"
+      ],
+      "note": "«Zinc casing acting as the anode», pulver i alkaliske batterier."
+    },
+    {
+      "id": "sink-7",
+      "title": "Hvit nese på stranda",
+      "text": "Et hvitt pulver av sink og oksygen kan legges på huden for å stoppe solstråler. Det brukes også i maling, gummi og sminke. Gammeldags rosa kløesalve er laget av det samme stoffet.",
+      "sources": [
+        "rsc-30",
+        "snl-sink"
+      ],
+      "note": "Kalamin. RSC: «sun block often contains a suspension of tiny zinc oxide particles»."
+    },
+    {
+      "id": "sink-8",
+      "title": "Oppkalt etter taggene",
+      "text": "Navnet sink er tysk og ble brukt om mineraler med taggete form på 1500-tallet. Andre mener at det stammer fra et persisk ord for stein. Ingen vet helt sikkert.",
+      "sources": [
+        "snl-sink",
+        "rsc-30"
+      ]
+    }
+  ]
+}

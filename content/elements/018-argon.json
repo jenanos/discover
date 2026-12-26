@@ -1,0 +1,124 @@
+{
+  "id": "18",
+  "number": 18,
+  "status": "draft",
+  "accent": "#a88ff0",
+  "background": "#090811",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Edelgass",
+      "sources": [
+        "snl-argon"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Gass",
+      "sources": [
+        "rsc-18"
+      ]
+    },
+    {
+      "label": "Atommasse",
+      "value": "39,95 u",
+      "sources": [
+        "ciaaw"
+      ]
+    },
+    {
+      "label": "Tetthet ved 25 °C",
+      "value": "1,63 g per liter",
+      "sources": [
+        "rsc-18"
+      ]
+    },
+    {
+      "label": "Kokepunkt",
+      "value": "−186 °C",
+      "sources": [
+        "rsc-18"
+      ]
+    }
+  ],
+  "image": {
+    "file": "018-argon.webp",
+    "caption": "Argon.",
+    "credit": "argon"
+  },
+  "facts": [
+    {
+      "id": "argon-1",
+      "title": "Gassen som er for lat",
+      "text": "Argon er oppkalt etter det greske ordet for doven. Gassen reagerer nesten aldri med noe. Først i 2000 klarte finske forskere å få argon inn i et kjemisk stoff, og det holdt bare i ekstrem kulde.",
+      "sources": [
+        "rsc-18",
+        "snl-argon"
+      ],
+      "note": "HArF, stabil under −246 °C."
+    },
+    {
+      "id": "argon-2",
+      "title": "Du puster det inn akkurat nå",
+      "text": "Etter nitrogen og oksygen er argon den vanligste gassen i tørr luft. Nesten én prosent av hvert åndedrag er argon. Det skjer ingenting med den, så den kommer rett ut igjen.",
+      "sources": [
+        "rsc-18",
+        "snl-argon"
+      ],
+      "note": "0,94 prosent av volumet. Vanndamp er holdt utenfor."
+    },
+    {
+      "id": "argon-3",
+      "title": "Lufta som kom fra fjellet",
+      "text": "Nesten all argon i lufta kommer fra kalium. En sjelden type kaliumatomer i stein blir sakte omdannet til argon, og gassen siver ut. Slik har det bygd seg opp gjennom milliarder av år.",
+      "sources": [
+        "rsc-18",
+        "snl-argon"
+      ]
+    },
+    {
+      "id": "argon-4",
+      "title": "Vokter et berømt dokument",
+      "text": "USAs uavhengighetserklæring ligger i et monter fylt med argon. Oksygen i vanlig luft kunne ha skadet det gamle dokumentet. Argon lar det være i fred.",
+      "sources": [
+        "snl-argon"
+      ]
+    },
+    {
+      "id": "argon-5",
+      "title": "Usynlig vinterjakke for huset",
+      "text": "Mellom glassene i et isolerende vindu er det ofte argon. Gassen leder varme dårligere enn vanlig luft, så mer av varmen blir værende inne i stua.",
+      "sources": [
+        "rsc-18",
+        "snl-argon"
+      ],
+      "note": "17,7 mot 26 mW per meter og grad."
+    },
+    {
+      "id": "argon-6",
+      "title": "Skjold for sveiseren",
+      "text": "Når metall blir glohett, kan oksygen fra lufta ødelegge det. Derfor blåser mange sveisere argon rundt flammen eller lysbuen. Gassen legger seg som et lokk over det smeltede metallet.",
+      "sources": [
+        "snl-argon",
+        "rsc-18"
+      ]
+    },
+    {
+      "id": "argon-7",
+      "title": "Gassen som veide for mye",
+      "text": "I 1894 var det noe som ikke stemte. Nitrogen fra lufta var litt tyngre enn nitrogen fra andre kilder. Lord Rayleigh og William Ramsay fant årsaken: en ukjent gass som gjemte seg i lufta.",
+      "sources": [
+        "rsc-18",
+        "snl-argon"
+      ]
+    },
+    {
+      "id": "argon-8",
+      "title": "Funnet i en eksplodert stjerne",
+      "text": "I 2013 fant astronomer et molekyl med argon i Krabbetåka, restene av en stjerne som eksploderte for rundt tusen år siden. Aldri før var et molekyl med en edelgass påvist i verdensrommet.",
+      "sources": [
+        "snl-argon"
+      ]
+    }
+  ]
+}

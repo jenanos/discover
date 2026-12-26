@@ -1,0 +1,128 @@
+{
+  "id": "17",
+  "number": 17,
+  "status": "draft",
+  "accent": "#cfe06e",
+  "background": "#0a0b06",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Halogen",
+      "sources": [
+        "snl-klor"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Gass",
+      "sources": [
+        "rsc-17"
+      ]
+    },
+    {
+      "label": "Atommasse",
+      "value": "35,45 u",
+      "sources": [
+        "ciaaw"
+      ]
+    },
+    {
+      "label": "Tetthet ved 25 °C",
+      "value": "2,90 g per liter",
+      "sources": [
+        "rsc-17"
+      ]
+    },
+    {
+      "label": "Kokepunkt",
+      "value": "−34 °C",
+      "sources": [
+        "rsc-17"
+      ]
+    }
+  ],
+  "image": {
+    "file": "017-klor.webp",
+    "caption": "Klor.",
+    "credit": "klor"
+  },
+  "facts": [
+    {
+      "id": "klor-1",
+      "title": "Vakten i svømmebassenget",
+      "text": "Når mange bader i samme vann, må bakteriene holdes unna. Litt klor er nok til å drepe dem. Klor brukes også i drikkevann, og det har hindret mye sykdom, som kolera og tyfus.",
+      "sources": [
+        "snl-klor",
+        "rsc-17"
+      ]
+    },
+    {
+      "id": "klor-2",
+      "title": "Oppkalt etter fargen",
+      "text": "Klor er en av få gasser du kan se. Den er gulgrønn, og navnet kommer av et gresk ord for nettopp den fargen. Svensken Carl Wilhelm Scheele laget gassen først, i 1774.",
+      "sources": [
+        "rsc-17",
+        "snl-klor"
+      ],
+      "note": "Scheele var født i Stralsund, da under Sverige; snl kaller ham svensk."
+    },
+    {
+      "id": "klor-3",
+      "title": "Syren i magen din",
+      "text": "Magen lager saltsyre, et stoff av hydrogen og klor. Den dreper mange bakterier og hjelper til med å bryte ned maten. Kloret får du fra vanlig salt.",
+      "sources": [
+        "sml-magesyre",
+        "snl-klor",
+        "rsc-17"
+      ]
+    },
+    {
+      "id": "klor-4",
+      "title": "Rørene under vasken",
+      "text": "Rundt 20 prosent av alt klor som lages, blir til plasten PVC. Den finnes i vannrør, gulvbelegg, vindusrammer og bankkort. Også gamle LP-plater er laget av plast med klor.",
+      "sources": [
+        "rsc-17",
+        "snl-klor",
+        "snl-pvc"
+      ]
+    },
+    {
+      "id": "klor-5",
+      "title": "Gassen som lagde hull i himmelen",
+      "text": "Kjøleskap og spraybokser inneholdt før gasser med klor. Høyt oppe i atmosfæren brøt kloret ned ozonlaget, som beskytter oss mot solstråler. I 1984 ble ozonhullet oppdaget, og nå er gassene forbudt.",
+      "sources": [
+        "snl-klor",
+        "snl-ozonhull",
+        "rsc-17"
+      ]
+    },
+    {
+      "id": "klor-6",
+      "title": "Et våpen i skyttergravene",
+      "text": "I 1915 slapp tyske soldater ut klorgass, som vinden førte mot motstanderne. Klorgass er tyngre enn luft og la seg nede i skyttergravene. Etter det ble gassmasker en del av krigen.",
+      "sources": [
+        "snl-klor",
+        "snl-klorgass"
+      ],
+      "note": "2,5 ganger så tung som luft."
+    },
+    {
+      "id": "klor-7",
+      "title": "Bland aldri disse to",
+      "text": "Klorin er vann med et klorstoff som bleker og dreper bakterier. Blandes det med eddik eller annen syre, dannes giftig klorgass. De to flaskene må derfor aldri brukes sammen.",
+      "sources": [
+        "snl-klorgass",
+        "snl-klor"
+      ]
+    },
+    {
+      "id": "klor-8",
+      "title": "Klor i hver bølge",
+      "text": "Havet er fullt av klor, men her er det bundet i salt og helt ufarlig. I en liter sjøvann er det nesten 20 gram. Voksne har rundt 75 gram i kroppen.",
+      "sources": [
+        "snl-klor"
+      ],
+      "note": "Nær to vektprosent klorid."
+    }
+  ]
+}

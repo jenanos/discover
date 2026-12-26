@@ -1,0 +1,125 @@
+{
+  "id": "32",
+  "number": 32,
+  "status": "draft",
+  "accent": "#bdb6c9",
+  "background": "#0a090c",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Halvmetall",
+      "sources": [
+        "snl-germanium"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Fast stoff",
+      "sources": [
+        "rsc-32"
+      ]
+    },
+    {
+      "label": "Atommasse",
+      "value": "72,630 u",
+      "sources": [
+        "ciaaw"
+      ]
+    },
+    {
+      "label": "Tetthet",
+      "value": "5,32 g/cm³",
+      "sources": [
+        "rsc-32"
+      ]
+    },
+    {
+      "label": "Smeltepunkt",
+      "value": "938 °C",
+      "sources": [
+        "rsc-32"
+      ]
+    }
+  ],
+  "image": {
+    "file": "032-germanium.webp",
+    "caption": "Germanium.",
+    "credit": "germanium"
+  },
+  "facts": [
+    {
+      "id": "germanium-1",
+      "title": "Starten på dataalderen",
+      "text": "Den første transistoren ble laget av germanium i 1947. En transistor er en ørliten bryter for strøm. I dag kan det være flere milliarder av dem i én databrikke, men nå er de laget av silisium.",
+      "sources": [
+        "snl-germanium",
+        "snl-transistor",
+        "rsc-32"
+      ],
+      "note": "Snl om transistor sier 1948; snl om germanium sier 1947."
+    },
+    {
+      "id": "germanium-2",
+      "title": "Sju prosent manglet",
+      "text": "I 1885 fant en gruvearbeider en uvanlig malm i en tysk sølvgruve. Kjemikeren Clemens Winkler fant sølv og svovel, men sju prosent kunne han ikke forklare. Det var et nytt grunnstoff.",
+      "sources": [
+        "rsc-32",
+        "snl-germanium"
+      ]
+    },
+    {
+      "id": "germanium-3",
+      "title": "Ikke en blomst",
+      "text": "Germanium høres ut som geranium, men er ingen plante. Navnet kommer fra Germania, det latinske ordet for Tyskland. Der bodde og arbeidet Clemens Winkler, som oppdaget stoffet i 1886.",
+      "sources": [
+        "rsc-32",
+        "snl-germanium"
+      ]
+    },
+    {
+      "id": "germanium-4",
+      "title": "Linsen som ser varme",
+      "text": "For øynene våre ser germanium ut som et blankt, grått metall. Men for infrarødt lys er det som et vindu. Derfor brukes stoffet i varmekameraer og nattkikkerter.",
+      "sources": [
+        "rsc-32",
+        "snl-germanium"
+      ]
+    },
+    {
+      "id": "germanium-5",
+      "title": "Blant det reneste som er laget",
+      "text": "Til elektronikk må germanium være nesten helt rent. Forskere har klart å få det så rent at bare ett av ti milliarder atomer er feil. Det er som én person på hele jorda, og vel så det.",
+      "sources": [
+        "snl-germanium"
+      ],
+      "note": "99,99999999 prosent. Jorda har rundt 8 milliarder mennesker."
+    },
+    {
+      "id": "germanium-6",
+      "title": "Vidvinkel med hemmelig stoff",
+      "text": "Glass med litt germanium bøyer lyset kraftig. Da kan en kameralinse få med seg mer av utsikten i ett bilde. Stoffet brukes også i mikroskoper og i fiberkabler for internett.",
+      "sources": [
+        "rsc-32",
+        "snl-germanium"
+      ]
+    },
+    {
+      "id": "germanium-7",
+      "title": "Sølv som ikke blir svart",
+      "text": "Sølvtøy må pusses fordi det mørkner med tiden. Blander man inn bare én prosent germanium, holder sølvet seg blankt. Da får pusseskapet fri.",
+      "sources": [
+        "rsc-32"
+      ],
+      "note": "«Adding 1% germanium to silver stops it from tarnishing»."
+    },
+    {
+      "id": "germanium-8",
+      "title": "Funnet i røyk og aske",
+      "text": "Nesten ingen gruver graver etter germanium. Det hentes i stedet fra støvet i sinkverk og fra aske av kull. I noen typer kull kan det være opptil to prosent av stoffet.",
+      "sources": [
+        "snl-germanium",
+        "rsc-32"
+      ]
+    }
+  ]
+}

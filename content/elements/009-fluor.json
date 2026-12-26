@@ -1,0 +1,125 @@
+{
+  "id": "9",
+  "number": 9,
+  "status": "draft",
+  "accent": "#b79be8",
+  "background": "#0a0810",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Halogen",
+      "sources": [
+        "snl-fluor"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Gass",
+      "sources": [
+        "rsc-9"
+      ]
+    },
+    {
+      "label": "Atommasse",
+      "value": "18,998 u",
+      "sources": [
+        "ciaaw"
+      ]
+    },
+    {
+      "label": "Tetthet ved 25 °C",
+      "value": "1,55 g per liter",
+      "sources": [
+        "rsc-9"
+      ]
+    },
+    {
+      "label": "Kokepunkt",
+      "value": "−188 °C",
+      "sources": [
+        "rsc-9"
+      ]
+    }
+  ],
+  "image": {
+    "file": "009-fluor.webp",
+    "caption": "Fluoritt.",
+    "credit": "fluor"
+  },
+  "facts": [
+    {
+      "id": "fluor-1",
+      "title": "Gassen som angriper nesten alt",
+      "text": "Fluor er det mest reaktive av alle grunnstoffer. Rører gassen ved stålull, tar ullen fyr. Bare edelgassene helium og neon får være helt i fred. Derfor finnes ikke fluor fritt i naturen.",
+      "sources": [
+        "rsc-9",
+        "snl-fluor"
+      ]
+    },
+    {
+      "id": "fluor-2",
+      "title": "Hva gjør tannkremen?",
+      "text": "Bakterier i munnen lager syre som tærer på tennene. Litt fluor i tannkremen bygger seg inn i emaljen og gjør den mer motstandsdyktig. Derfor er rådet å pusse to ganger om dagen.",
+      "sources": [
+        "snl-karies",
+        "snl-fluor",
+        "rsc-9"
+      ]
+    },
+    {
+      "id": "fluor-3",
+      "title": "Forbudt i skisporet",
+      "text": "Fluor i skismøringen ga svært god glid, men stoffene er skadelige for miljøet og kan skade helsa. Tidlig på 2020-tallet ble fluor forbudt i konkurranser i langrenn.",
+      "sources": [
+        "snl-skismoring",
+        "snl-fluor"
+      ]
+    },
+    {
+      "id": "fluor-4",
+      "title": "Hvorfor slipper stekepannen?",
+      "text": "Belegget Teflon er en plast av karbon og fluor. De to atomene holder så hardt på hverandre at nesten ingenting annet får feste. Derfor kan du ofte steke et egg uten at det henger fast.",
+      "sources": [
+        "rsc-9",
+        "snl-fluor"
+      ]
+    },
+    {
+      "id": "fluor-5",
+      "title": "Jakken som puster",
+      "text": "I jakker av Gore-Tex ligger det en tynn film av Teflon med ørsmå hull. Hullene er for små for regndråper, men store nok til at damp fra svetten slipper ut.",
+      "sources": [
+        "rsc-9",
+        "snl-fluor"
+      ]
+    },
+    {
+      "id": "fluor-6",
+      "title": "Livsfarlig jakt på et grunnstoff",
+      "text": "Flere kjemikere ble skadet eller døde da de prøvde å lage ren fluorgass. I 1886 klarte franskmannen Henri Moissan det med utstyr av platina. Tjue år senere fikk han Nobelprisen.",
+      "sources": [
+        "rsc-9",
+        "snl-fluor"
+      ],
+      "note": "Nobelprisen i kjemi 1906."
+    },
+    {
+      "id": "fluor-7",
+      "title": "Steinen som har gitt lyset navn",
+      "text": "Mineralet fluoritt kan lyse blått eller i andre farger når det treffes av ultrafiolett lys. Slikt lys heter fluorescens, etter mineralet. I Norge har det vært gruver for fluoritt ved Kongsberg og i Telemark.",
+      "sources": [
+        "snl-fluoritt",
+        "snl-fluorescens"
+      ]
+    },
+    {
+      "id": "fluor-8",
+      "title": "Sukkeret som finner sykdom",
+      "text": "Leger kan feste radioaktivt fluor til sukker og sprøyte litt inn i pasienten. Kreftceller tar opp mer av sukkeret enn andre celler. På bildet lyser de derfor opp, og legen ser hvor de er.",
+      "sources": [
+        "snl-fluor"
+      ],
+      "note": "FDG med fluor-18 i PET."
+    }
+  ]
+}

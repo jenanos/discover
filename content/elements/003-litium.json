@@ -1,0 +1,126 @@
+{
+  "id": "3",
+  "number": 3,
+  "status": "draft",
+  "accent": "#e8909a",
+  "background": "#0c080a",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Alkalimetall",
+      "sources": [
+        "snl-litium"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Fast stoff",
+      "sources": [
+        "rsc-3"
+      ]
+    },
+    {
+      "label": "Atommasse",
+      "value": "6,94 u",
+      "sources": [
+        "ciaaw"
+      ]
+    },
+    {
+      "label": "Tetthet",
+      "value": "0,53 g/cm³",
+      "sources": [
+        "rsc-3"
+      ]
+    },
+    {
+      "label": "Smeltepunkt",
+      "value": "181 °C",
+      "sources": [
+        "rsc-3"
+      ]
+    }
+  ],
+  "image": {
+    "file": "003-litium.webp",
+    "caption": "Rosa krystaller av litiummineral.",
+    "credit": "litium"
+  },
+  "facts": [
+    {
+      "id": "litium-1",
+      "title": "Metallet som flyter",
+      "text": "Litium er det letteste av alle metaller. En liter veier bare litt over et halvt kilo, omtrent halvparten av en liter vann. Derfor flyter det, men samtidig reagerer det med vannet og lager gass.",
+      "sources": [
+        "rsc-3",
+        "snl-litium"
+      ],
+      "note": "0,534 g/cm³ mot 1,0 for vann."
+    },
+    {
+      "id": "litium-2",
+      "title": "Kraftpakken i lomma",
+      "text": "Mobilen, PC-en og elbilen får strøm fra litiumionbatterier. Litium er lett og gir høy spenning, så batteriene blir mindre og lettere enn andre. I 2025 gikk 88 prosent av verdens litium til batterier.",
+      "sources": [
+        "snl-litium",
+        "usgs-lithium"
+      ]
+    },
+    {
+      "id": "litium-3",
+      "title": "Laget i de første minuttene",
+      "text": "Bare tre grunnstoffer ble laget i det store smellet: hydrogen, helium og litt litium. Noe av litiumet i et mobilbatteri kan derfor være nesten like gammelt som selve universet.",
+      "sources": [
+        "rsc-3",
+        "snl-litium"
+      ],
+      "note": "«One of the three elements ... created in the Big Bang». Forsiktig: «kan», siden noe litium er laget senere."
+    },
+    {
+      "id": "litium-4",
+      "title": "Funnet i en svensk stein",
+      "text": "På øya Utö sør for Stockholm fant en besøkende brasilianer et ukjent mineral. I 1817 oppdaget svensken Johan August Arfvedson et nytt grunnstoff i det. Navnet litium kommer av det greske ordet for stein.",
+      "sources": [
+        "snl-litium",
+        "rsc-3"
+      ]
+    },
+    {
+      "id": "litium-5",
+      "title": "Hvorfor blir flammen rød?",
+      "text": "Kaster du et mineral med litium på bålet, kan flammen bli kraftig rød. Fargen er som en signatur: Kjemikere kan bruke den til å kjenne igjen litium uten å se selve metallet.",
+      "sources": [
+        "rsc-3",
+        "snl-litium"
+      ]
+    },
+    {
+      "id": "litium-6",
+      "title": "Fett for sørpolfarere",
+      "text": "Vanlig smørefett kan inneholde en litiumsåpe som virker både i varme og kulde. Slikt fett fungerer helt ned til 60 kuldegrader, og det har vært brukt i kjøretøy i Antarktis.",
+      "sources": [
+        "rsc-3"
+      ],
+      "note": "Litiumstearat: «most greases contain it», −60 °C."
+    },
+    {
+      "id": "litium-7",
+      "title": "En brus med litium",
+      "text": "Da brusen 7UP kom i salg i 1929, inneholdt den et stoff med litium. Før 1950 var det litium i flere typer mineralvann. I dag er litium en medisin som bare skal brukes sammen med lege.",
+      "sources": [
+        "snl-litium"
+      ],
+      "note": "7 mg litiumsitrat. Litiumkarbonat brukes ved bipolar lidelse."
+    },
+    {
+      "id": "litium-8",
+      "title": "Saltsjøer blir til batterier",
+      "text": "Mye av verdens litium ligger i salt vann høyt oppe i Andesfjellene, blant annet i Chile og Argentina. Der hentes det ut fra saltsjøer. I Australia graves det fram fra stein i stedet.",
+      "sources": [
+        "snl-litium",
+        "usgs-lithium"
+      ],
+      "note": "USGS: fire saltlakeanlegg i Argentina, to i Chile, sju mineralgruver i Australia."
+    }
+  ]
+}
