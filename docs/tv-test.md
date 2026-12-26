@@ -8,7 +8,7 @@ Dette er ikke gjort ennå. Alt som er testet så langt, er testet i nettleser p�
 4. Vent i fire minutter. Faktateksten skal byttes hvert 30. sekund, mens navn, bilde og tall ligger i ro.
 5. Se om bildet glir jevnt. Hakker det, bruk `?motion=off`.
 6. Cast `…/elements/?interval=60` i ti minutter. Hvert bytte skal være rolig, uten svart skjerm.
-7. La siden stå i minst en time, helst forbi midnatt med vanlig lenke. Kommer Chromecastens egen skjermsparer, eller faller castingen ut? Da ligger årsaken i Homey-appen eller Chromecasten, ikke på siden.
+7. La siden stå i litt over en time med vanlig lenke. Etter en time skal neste grunnstoff komme av seg selv. Kommer Chromecastens egen skjermsparer, eller faller castingen ut? Da ligger årsaken i Homey-appen eller Chromecasten, ikke på siden.
 8. Cast til slutt samme lenke to dager på rad. Grunnstoffet skal være et nytt.
 
 ## Noter dette

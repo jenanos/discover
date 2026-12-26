@@ -3,8 +3,8 @@ import type { Order } from './selection';
 export const LIMITS = {
   /** Sekunder mellom faktatekster. */
   facts: { fallback: 30, min: 10, max: 3600 },
-  /** Sekunder mellom oppslag. Uten gyldig verdi vises ett oppslag per dag. */
-  interval: { min: 60, max: 86_400 },
+  /** Sekunder mellom oppslag. Største verdi, ett døgn, betyr ett oppslag per kalenderdag. */
+  interval: { fallback: 3600, min: 60, max: 86_400 },
 } as const;
 
 export interface Settings {
@@ -31,11 +31,13 @@ export function parseSettings(search: string, publishedIds: readonly string[]): 
   const id = (params.get('id') || '').trim();
   const facts = seconds(params.get('facts'), LIMITS.facts.min, LIMITS.facts.max);
   const interval = seconds(params.get('interval'), LIMITS.interval.min, LIMITS.interval.max);
+  const every = interval === null ? LIMITS.interval.fallback : interval;
   return {
     order: order === 'shuffle' || order === 'random' ? order : 'sequential',
     id: publishedIds.indexOf(id) >= 0 ? id : null,
     factsMs: (facts === null ? LIMITS.facts.fallback : facts) * 1000,
-    intervalMs: interval === null ? null : interval * 1000,
+    // Kalenderdager kan vare 23 eller 25 timer, så «per dag» styres av midnatt og ikke av en varighet.
+    intervalMs: every >= LIMITS.interval.max ? null : every * 1000,
     motion: (params.get('motion') || '').trim().toLowerCase() !== 'off',
   };
 }

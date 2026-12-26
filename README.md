@@ -1,6 +1,6 @@
 # Discover
 
-En illustrert faktabok for TV. Hver dag viser den ett grunnstoff med et stort motiv, noen nøkkeltall og korte faktatekster som byttes av seg selv. Siden er laget for å åpnes på en Chromecast fra Homey og trenger verken klikk, lyd eller innlogging.
+En illustrert faktabok for TV. Den viser ett grunnstoff i en time, med et stort motiv, noen nøkkeltall og korte faktatekster som byttes av seg selv. Så kommer det neste. Siden er laget for å åpnes på en Chromecast fra Homey og trenger verken klikk, lyd eller innlogging.
 
 Første versjon er **Elements**: ti grunnstoffer (H, He, C, O, Al, Si, Fe, Cu, Ag og Au) med åtte faktatekster hver, og hele periodesystemet.
 
@@ -14,10 +14,11 @@ La Homey åpne én av disse på Chromecasten. Ingenting annet må settes opp.
 
 | Lenke | Hva den gjør |
 | --- | --- |
-| `https://jenanos.github.io/discover/elements/` | Dagens grunnstoff, ny faktatekst hvert 30. sekund |
+| `https://jenanos.github.io/discover/elements/` | Dagens grunnstoff først, så et nytt hver time. Ny faktatekst hvert 30. sekund |
 | `…/elements/?order=shuffle` | Blandet rekkefølge, alle én gang per runde |
-| `…/elements/?order=random` | Tilfeldig valg hver dag |
+| `…/elements/?order=random` | Tilfeldig valg hver gang |
 | `…/elements/?interval=300` | Nytt grunnstoff hvert femte minutt |
+| `…/elements/?interval=86400` | Samme grunnstoff hele dagen |
 | `…/elements/?id=79` | Hold gull på skjermen |
 | `…/elements/?id=29&facts=20&motion=off` | Kobber, ny tekst hvert 20. sekund, ingen bevegelse |
 
@@ -30,7 +31,7 @@ La Homey åpne én av disse på Chromecasten. Ingenting annet må settes opp.
 | `order` | `sequential`, `shuffle`, `random` | `sequential` | |
 | `id` | atomnummeret til et ferdig oppslag | dagens | |
 | `facts` | sekunder per faktatekst | 30 | 10–3600 |
-| `interval` | sekunder per grunnstoff | ett per dag | 60–86 400 |
+| `interval` | sekunder per grunnstoff | 3600 (en time) | 60–86 400. Største verdi gir ett per kalenderdag |
 | `motion` | `off` slår av all animasjon | på | |
 
 - Tall utenfor grensene flyttes til nærmeste grense. Null, negative tall og tekst ignoreres.
@@ -38,12 +39,12 @@ La Homey åpne én av disse på Chromecasten. Ingenting annet må settes opp.
 - En gyldig `id` går foran dato, `order` og `interval`.
 - Har systemet slått på redusert bevegelse, byttes tekstene uten overgang.
 
-### Slik velges dagens oppslag
+### Slik velges oppslaget
 
-- Datoen er alltid kalenderdatoen i Oslo, også når enheten bruker en annen tidssone. Oppslaget skifter ved midnatt.
+- Siden starter på dagens oppslag og går til det neste etter en time, regnet fra den ble åpnet. Åpnes den på nytt, begynner den på dagens oppslag igjen.
+- Ved midnatt begynner den på det nye døgnets oppslag. Datoen er alltid kalenderdatoen i Oslo, også når enheten bruker en annen tidssone.
 - Sekvensen starter 1. januar 2027 med hydrogen. Datoen settes i [`src/config.ts`](src/config.ts). Tidligere datoer teller bakover.
 - Valget regnes ut fra dato, rekkefølge og lista over ferdige oppslag. Ingenting lagres på enheten.
-- Med `interval` starter siden på dagens oppslag og går videre fra det. Ved midnatt begynner den på det nye døgnets oppslag.
 - **Når du legger til et oppslag, endres rekkefølgen.** Plassen regnes som «dager siden start» delt på antall oppslag, så dagens stoff kan hoppe den dagen du publiserer. Etterpå er alt stabilt igjen.
 
 ## Kjøre lokalt

@@ -44,7 +44,7 @@ export function shuffledRound(ids: readonly string[], seed: string, round: numbe
 /**
  * Velger oppslag.
  * @param day  dager siden startdatoen (kan være negativ)
- * @param step antall bytter siden dagens oppslag, 0 uten intervallmodus
+ * @param step antall bytter siden dagens oppslag, 0 med ett oppslag per dag
  */
 export function pick(ids: readonly string[], order: Order, seed: string, day: number, step = 0): string {
   const n = ids.length;

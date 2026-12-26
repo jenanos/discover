@@ -30,8 +30,28 @@ test('første åpning er godt under 1 MB', async ({ page }) => {
   expect(bytes).toBeLessThan(400_000);
 });
 
+test('viser ett grunnstoff i en time og går så til det neste', async ({ page }) => {
+  const problems = watch(page);
+  await open(page, 'elements/', '2027-01-01T07:20:00+01:00');
+  const titles = new Set<string>();
+  await page.clock.runFor(10_000); // les midt i hver tekst, ikke under overgangen
+  for (let i = 0; i < 8; i++) {
+    titles.add((await title(page).textContent())!);
+    await page.clock.runFor(30_000);
+  }
+  expect(titles.size).toBe(8);
+  await page.clock.runFor(55 * 60_000);
+  await expectItem(page, '1');
+  await page.clock.runFor(61_000);
+  await expectItem(page, '2');
+  await page.clock.runFor(2_000);
+  await expect(page.locator('#name')).toHaveText('Helium');
+  await expect(page.locator('.scene')).toHaveCount(1);
+  expect(problems).toEqual([]);
+});
+
 test('bytter oppslag ved midnatt og etter dvale', async ({ page }) => {
-  await open(page, 'elements/', '2027-01-01T23:59:20+01:00');
+  await open(page, 'elements/?interval=86400', '2027-01-01T23:59:20+01:00');
   await expectItem(page, '1');
   await page.clock.runFor(41_000);
   await expectItem(page, '2');
