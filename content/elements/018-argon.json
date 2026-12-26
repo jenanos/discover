@@ -1,7 +1,7 @@
 {
   "id": "18",
   "number": 18,
-  "status": "draft",
+  "status": "published",
   "accent": "#a88ff0",
   "background": "#090811",
   "properties": [
@@ -49,7 +49,7 @@
   "facts": [
     {
       "id": "argon-1",
-      "title": "Gassen som er for lat",
+      "title": "Den late gassen",
       "text": "Argon er oppkalt etter det greske ordet for doven. Gassen reagerer nesten aldri med noe. Først i 2000 klarte finske forskere å få argon inn i et kjemisk stoff, og det holdt bare i ekstrem kulde.",
       "sources": [
         "rsc-18",
@@ -70,10 +70,11 @@
     {
       "id": "argon-3",
       "title": "Lufta som kom fra fjellet",
-      "text": "Nesten all argon i lufta kommer fra kalium. En sjelden type kaliumatomer i stein blir sakte omdannet til argon, og gassen siver ut. Slik har det bygd seg opp gjennom milliarder av år.",
+      "text": "Nesten all argon i lufta kommer fra kalium. Noen få kaliumatomer er radioaktive, og en del av dem blir sakte til argon. Slik har gassen bygd seg opp i lufta gjennom milliarder av år.",
       "sources": [
         "rsc-18",
-        "snl-argon"
+        "snl-argon",
+        "snl-kalium"
       ]
     },
     {
@@ -97,7 +98,7 @@
     {
       "id": "argon-6",
       "title": "Skjold for sveiseren",
-      "text": "Når metall blir glohett, kan oksygen fra lufta ødelegge det. Derfor blåser mange sveisere argon rundt flammen eller lysbuen. Gassen legger seg som et lokk over det smeltede metallet.",
+      "text": "Når metall blir glohett, kan oksygen fra lufta ødelegge det. Derfor lar mange sveisere argon strømme rundt lysbuen. Gassen holder lufta borte fra det smeltede metallet.",
       "sources": [
         "snl-argon",
         "rsc-18"
@@ -106,7 +107,7 @@
     {
       "id": "argon-7",
       "title": "Gassen som veide for mye",
-      "text": "I 1894 var det noe som ikke stemte. Nitrogen fra lufta var litt tyngre enn nitrogen fra andre kilder. Lord Rayleigh og William Ramsay fant årsaken: en ukjent gass som gjemte seg i lufta.",
+      "text": "Nitrogen fra lufta var litt tyngre enn nitrogen fra andre kilder. Det stemte ikke. I 1894 fant Lord Rayleigh og William Ramsay årsaken: en ukjent gass som gjemte seg i lufta.",
       "sources": [
         "rsc-18",
         "snl-argon"
@@ -115,7 +116,7 @@
     {
       "id": "argon-8",
       "title": "Funnet i en eksplodert stjerne",
-      "text": "I 2013 fant astronomer et molekyl med argon i Krabbetåka, restene av en stjerne som eksploderte for rundt tusen år siden. Aldri før var et molekyl med en edelgass påvist i verdensrommet.",
+      "text": "I 2013 fant astronomer et molekyl med argon i Krabbetåka, restene av en stjerne som eksploderte for rundt tusen år siden. Aldri før hadde et molekyl med en edelgass blitt påvist i verdensrommet.",
       "sources": [
         "snl-argon"
       ]

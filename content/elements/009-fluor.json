@@ -1,7 +1,7 @@
 {
   "id": "9",
   "number": 9,
-  "status": "draft",
+  "status": "published",
   "accent": "#b79be8",
   "background": "#0a0810",
   "properties": [
@@ -50,7 +50,7 @@
     {
       "id": "fluor-1",
       "title": "Gassen som angriper nesten alt",
-      "text": "Fluor er det mest reaktive av alle grunnstoffer. Rører gassen ved stålull, tar ullen fyr. Bare edelgassene helium og neon får være helt i fred. Derfor finnes ikke fluor fritt i naturen.",
+      "text": "Fluor er det mest reaktive av alle grunnstoffer. Rører gassen ved stålull, tar ullen fyr. Bare edelgassene helium og neon får være helt i fred. Derfor finnes fluor nesten aldri fritt i naturen.",
       "sources": [
         "rsc-9",
         "snl-fluor"
@@ -115,7 +115,7 @@
     {
       "id": "fluor-8",
       "title": "Sukkeret som finner sykdom",
-      "text": "Leger kan feste radioaktivt fluor til sukker og sprøyte litt inn i pasienten. Kreftceller tar opp mer av sukkeret enn andre celler. På bildet lyser de derfor opp, og legen ser hvor de er.",
+      "text": "Leger kan sprøyte inn litt sukker som er merket med radioaktivt fluor. Kreftceller tar opp mer av sukkeret enn de fleste andre celler. På bildet lyser de derfor opp, og legen ser hvor de er.",
       "sources": [
         "snl-fluor"
       ],

@@ -1,7 +1,7 @@
 {
   "id": "33",
   "number": 33,
-  "status": "draft",
+  "status": "published",
   "accent": "#c3cc7a",
   "background": "#0a0b07",
   "properties": [
@@ -50,7 +50,7 @@
     {
       "id": "arsen-1",
       "title": "Giften i krimbøkene",
-      "text": "Arsenikk er et stoff med arsen, og det er kjent fra mange kriminalhistorier. På 1800-tallet var det vanskelig å oppdage. Så kom det i 1836 en test som avslørte selv ørsmå mengder.",
+      "text": "Arsenikk er et stoff med arsen, og det er kjent fra mange kriminalhistorier. Lenge var det vanskelig å oppdage giften. Så kom det i 1836 en test som avslørte selv ørsmå mengder.",
       "sources": [
         "snl-arsen",
         "snl-arsenikk"
@@ -68,7 +68,7 @@
     {
       "id": "arsen-3",
       "title": "Hva håret til ismannen fortalte",
-      "text": "Ismannen Ötzi lå i en isbre i Alpene i 5300 år. I håret hans var det svært mye arsen. Kanskje smeltet han kobber, for da kan det komme arsen i røyken. Håret husker det vi har pustet inn.",
+      "text": "Ismannen Ötzi ble funnet i en isbre i Alpene, 5300 år gammel. I håret hans var det svært mye arsen. Kanskje laget han kobber, for kobbermalm har ofte arsen i seg. I kroppen fester stoffet seg i håret.",
       "sources": [
         "snl-arsen",
         "rsc-33"
@@ -78,7 +78,7 @@
     {
       "id": "arsen-4",
       "title": "Arsen i rekesmørbrødet",
-      "text": "Reker inneholder overraskende mye arsen, men i en form som ikke er farlig. Den går rett gjennom kroppen. Det viser at det ikke bare er stoffet som teller, men hva det er bundet til.",
+      "text": "Reker inneholder overraskende mye arsen, men i en form som ikke er farlig. Kroppen kvitter seg lett med den når vi tisser. Det viser at det ikke bare er stoffet som teller, men hva det er bundet til.",
       "sources": [
         "rsc-33",
         "snl-arsen"
@@ -97,20 +97,21 @@
     {
       "id": "arsen-6",
       "title": "Mineralet fra Modum",
-      "text": "I 1845 ble det oppdaget et nytt mineral på Skuterud i Modum. Det er laget av kobolt og arsen og heter skutteruditt over hele verden. Forskere tester slike stoffer til å lage strøm av varme.",
+      "text": "I 1845 ble det oppdaget et nytt mineral på Skuterud i Modum. Det er laget av kobolt og arsen og heter skutteruditt etter stedet. Slike stoffer kan brukes til å lage strøm av varme.",
       "sources": [
-        "snl-arsen"
+        "snl-arsen",
+        "snl-skutteruditt"
       ],
       "note": "Termoelektriske innretninger."
     },
     {
       "id": "arsen-7",
       "title": "Planten som vasker jorda",
-      "text": "Jord med for mye arsen er vanskelig å rense. En kinesisk plante kan gjøre jobben: Den suger opp giften gjennom røttene. Opptil fem prosent av den tørkede planten kan være arsen.",
+      "text": "Jord med for mye arsen kan renses med en kinesisk bregne. Den vokser fort og suger opp giften. Etter en stund kan noen prosent av den tørkede planten være arsen.",
       "sources": [
         "snl-arsen"
       ],
-      "note": "Pteris vittata."
+      "note": "Pteris vittata. Snl: klatreplante, opptil fem prosent. Det er en bregne, og målinger ligger rundt 2,7 prosent."
     },
     {
       "id": "arsen-8",

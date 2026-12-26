@@ -431,6 +431,12 @@
     "url": "https://snl.no/gallium",
     "checked": "2026-12-26"
   },
+  "snl-garving": {
+    "title": "garving",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/garving",
+    "checked": "2026-12-26"
+  },
   "snl-germanium": {
     "title": "germanium",
     "publisher": "Store norske leksikon",
@@ -491,11 +497,23 @@
     "url": "https://snl.no/hydrogen",
     "checked": "2026-12-25"
   },
+  "snl-innskuddsmetallene": {
+    "title": "innskuddsmetallene",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/innskuddsmetallene",
+    "checked": "2026-12-26"
+  },
   "snl-jern": {
     "title": "Jern",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/jern",
     "checked": "2026-12-25"
+  },
+  "snl-jorden": {
+    "title": "Jorden",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Jorden",
+    "checked": "2026-12-26"
   },
   "snl-kalium": {
     "title": "kalium",
@@ -574,6 +592,12 @@
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/korund",
     "checked": "2026-12-25"
+  },
+  "snl-krakesolv": {
+    "title": "kråkesølv",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/kr%C3%A5kes%C3%B8lv",
+    "checked": "2026-12-26"
   },
   "snl-kristian-birkeland": {
     "title": "Kristian Birkeland",
@@ -701,17 +725,17 @@
     "url": "https://snl.no/nordlys",
     "checked": "2026-12-25"
   },
+  "snl-noytrino": {
+    "title": "nøytrino",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/n%C3%B8ytrino",
+    "checked": "2026-12-26"
+  },
   "snl-oksygen": {
     "title": "Oksygen",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/oksygen",
     "checked": "2026-12-25"
-  },
-  "snl-overgangsgrunnstoffer": {
-    "title": "overgangsgrunnstoffer",
-    "publisher": "Store norske leksikon",
-    "url": "https://snl.no/overgangsgrunnstoffer",
-    "checked": "2026-12-26"
   },
   "snl-ozon": {
     "title": "Ozon",
@@ -730,12 +754,6 @@
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/patina",
     "checked": "2026-12-25"
-  },
-  "snl-periodesystemet": {
-    "title": "periodesystemet",
-    "publisher": "Store norske leksikon",
-    "url": "https://snl.no/periodesystemet",
-    "checked": "2026-12-26"
   },
   "snl-pvc": {
     "title": "polyvinylklorid",
@@ -801,6 +819,12 @@
     "title": "skismøring",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/skism%C3%B8ring",
+    "checked": "2026-12-26"
+  },
+  "snl-skutteruditt": {
+    "title": "skutteruditt",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/skutteruditt",
     "checked": "2026-12-26"
   },
   "snl-smaragd": {

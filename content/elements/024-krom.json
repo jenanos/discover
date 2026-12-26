@@ -1,7 +1,7 @@
 {
   "id": "24",
   "number": 24,
-  "status": "draft",
+  "status": "published",
   "accent": "#8cc9d1",
   "background": "#070b0c",
   "properties": [
@@ -9,8 +9,7 @@
       "label": "Stoffgruppe",
       "value": "Overgangsmetall",
       "sources": [
-        "snl-overgangsgrunnstoffer",
-        "snl-periodesystemet"
+        "snl-innskuddsmetallene"
       ]
     },
     {
@@ -61,7 +60,7 @@
     {
       "id": "krom-2",
       "title": "Rød rubin og grønn smaragd",
-      "text": "Det er krom som gjør rubinen rød. Det er også krom som gjør smaragden grønn. Forskjellen er steinen rundt: Den samme typen atom slipper ut ulikt lys i to forskjellige mineraler.",
+      "text": "Det er krom som gjør rubinen rød. Det er også krom som gjør smaragden grønn. Forskjellen er steinen rundt: Den avgjør hvilke farger i lyset kromatomene sluker, og hvilke vi får se.",
       "sources": [
         "rsc-24",
         "snl-krom",
@@ -88,7 +87,7 @@
     {
       "id": "krom-5",
       "title": "Blank som et speil",
-      "text": "Motorsykler og gamle biler har deler som skinner. De er ofte dekket av et tynt lag krom, som er hardt, blankt og ikke ruster. Under ligger det gjerne et annet, billigere metall.",
+      "text": "Motorsykler og gamle biler har deler som skinner. De er ofte dekket av et tynt lag krom, som er hardt, blankt og ikke ruster. Kromet beskytter metallet som ligger under.",
       "sources": [
         "snl-forkromming",
         "snl-krom",
@@ -105,16 +104,17 @@
     },
     {
       "id": "krom-7",
-      "title": "Hva har krom med sko å gjøre?",
-      "text": "Skinn råtner hvis det ikke blir garvet. Omtrent 90 prosent av alt lær blir garvet med krom. Avfallet fra garvingen er giftig, så forskere leter etter bedre måter å gjøre det på.",
+      "title": "Hva har krom med lær å gjøre?",
+      "text": "Lær er skinn som er garvet, slik at det holder seg. Omtrent 90 prosent av alt lær blir garvet med krom. Avfallet fra garvingen er giftig, så forskere leter etter bedre måter å gjøre det på.",
       "sources": [
-        "rsc-24"
+        "rsc-24",
+        "snl-garving"
       ]
     },
     {
       "id": "krom-8",
       "title": "Det røde blyet fra Sibir",
-      "text": "I en gruve i Sibir fant noen i 1766 et knallrødt mineral. Alle trodde det bare var en slags blymalm. I 1798 fant franskmannen Louis Nicolas Vauquelin et nytt metall i det: krom.",
+      "text": "I en gullgruve i Sibir ble det i 1766 funnet et knallrødt mineral. Det ble kalt rødt bly fra Sibir, og det var bly i det. I 1798 fant franskmannen Louis Nicolas Vauquelin noe mer: et nytt metall, krom.",
       "sources": [
         "rsc-24",
         "snl-krokoitt",

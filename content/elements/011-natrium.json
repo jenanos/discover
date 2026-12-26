@@ -1,7 +1,7 @@
 {
   "id": "11",
   "number": 11,
-  "status": "draft",
+  "status": "published",
   "accent": "#f2b65c",
   "background": "#0d0905",
   "properties": [
@@ -69,7 +69,7 @@
     {
       "id": "natrium-3",
       "title": "Det gule lyset i gatene",
-      "text": "Gatelys med natriumdamp gir et varmt, gult lys og bruker lite strøm. Nå forsvinner de mange steder, fordi de byttes ut med LED. Neste gang du kjører i mørket, kan du se etter forskjellen.",
+      "text": "Gatelys med natriumdamp gir et varmt, gult lys. Nå byttes de mange steder ut med LED, som bruker enda mindre strøm og gir hvitere lys. Neste gang du kjører i mørket, kan du se etter forskjellen.",
       "sources": [
         "snl-natriumlampe"
       ]
@@ -86,7 +86,7 @@
     {
       "id": "natrium-5",
       "title": "Saltet som tørket mumiene",
-      "text": "I det gamle Egypt ble døde kropper dekket med natron, et salt fra uttørkede innsjøer. Det trakk til seg vannet, slik at kroppen ikke råtnet. Symbolet Na kommer fra dette ordet.",
+      "text": "I det gamle Egypt ble døde kropper dekket med natron, et naturlig salt som ikke er helt likt natronet på kjøkkenet. Det trakk til seg vannet, slik at kroppen ikke råtnet. Symbolet Na kommer fra dette ordet.",
       "sources": [
         "snl-natrium",
         "rsc-11"
@@ -96,7 +96,7 @@
     {
       "id": "natrium-6",
       "title": "En kirke av salt",
-      "text": "I saltgruven Wieliczka i Polen har gruvearbeidere hogget ut et helt kapell, 101 meter under bakken. Her holdes det brylluper. Gangene i gruven er til sammen over 200 kilometer lange.",
+      "text": "I saltgruven Wieliczka i Polen ligger det et helt kapell 101 meter under bakken. Her holdes det brylluper. Gangene i gruven er til sammen over 200 kilometer lange.",
       "sources": [
         "snl-wieliczka"
       ],
@@ -113,7 +113,7 @@
     {
       "id": "natrium-8",
       "title": "Havet som ble til salt",
-      "text": "Alt fast salt på jorda kommer fra havet, også det som graves ut av fjellet. For lenge siden ble havbukter stengt av og tørket inn. Igjen lå tykke lag av salt.",
+      "text": "Nesten alt fast salt på jorda kommer fra havet, også det som graves ut av fjellet. For lenge siden ble havbukter stengt av og tørket inn. Igjen lå tykke lag av salt.",
       "sources": [
         "snl-natriumklorid"
       ]

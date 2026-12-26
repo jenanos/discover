@@ -1,7 +1,7 @@
 {
   "id": "21",
   "number": 21,
-  "status": "draft",
+  "status": "published",
   "accent": "#d6bfa6",
   "background": "#0b0908",
   "properties": [
@@ -9,8 +9,7 @@
       "label": "Stoffgruppe",
       "value": "Overgangsmetall",
       "sources": [
-        "snl-overgangsgrunnstoffer",
-        "snl-periodesystemet"
+        "snl-innskuddsmetallene"
       ]
     },
     {
@@ -51,7 +50,7 @@
     {
       "id": "scandium-1",
       "title": "Grunnstoffet som heter Skandinavia",
-      "text": "Svensken Lars Fredrik Nilson oppdaget scandium i 1870-årene. Han fant det i mineraler som bare var kjent fra Norden, og kalte det opp etter Skandinavia.",
+      "text": "Svensken Lars Fredrik Nilson oppdaget scandium i 1870-årene. Han fant det i mineraler som den gangen bare var kjent fra Skandinavia. Derfor kalte han opp grunnstoffet etter området.",
       "sources": [
         "snl-scandium",
         "rsc-21"
@@ -61,7 +60,7 @@
     {
       "id": "scandium-2",
       "title": "Skatten i Iveland",
-      "text": "I Iveland i Setesdal ble det rundt 1911 beskrevet et ukjent, grågrønt mineral fullt av scandium. Det fikk navnet thortveititt, etter Olaus Thortveit. En tid var det verdens dyreste mineral.",
+      "text": "I 1911 ble det beskrevet et ukjent, grålig mineral fra Iveland i Setesdal. Det var fullt av scandium og fikk navnet thortveititt, etter Olaus Thortveit. En tid var det verdens dyreste mineral.",
       "sources": [
         "snl-thortveititt",
         "snl-scandium"
@@ -79,7 +78,7 @@
     {
       "id": "scandium-4",
       "title": "Lett krydder i jagerflyet",
-      "text": "Litt scandium gjør aluminium mye sterkere uten at det blir tyngre. I noen russiske jagerfly er det bare 0,3 prosent av metallet. Også sykkelrammer og balltrær har vært laget slik.",
+      "text": "Litt scandium gjør aluminium mye sterkere uten at det blir tyngre. I noen russiske jagerfly er bare 0,3 prosent av aluminiumsblandingen scandium. Også sykkelrammer og baseballkøller har vært laget slik.",
       "sources": [
         "snl-scandium",
         "rsc-21"
@@ -96,15 +95,16 @@
     },
     {
       "id": "scandium-6",
-      "title": "Mer på sola enn på jorda",
-      "text": "På lista over de vanligste grunnstoffene på sola er scandium nummer 31. For hele jorda er det nummer 50. Likevel er det mer av det i jordskorpa enn det er av sølv og gull.",
+      "title": "Scandium finnes på sola også",
+      "text": "Allerede i 1908 så to forskere tegn til scandium på sola. Stoffet finnes på jorda også, men er spredt tynt utover. Likevel er det mer av det i jordskorpa enn det er av sølv og gull.",
       "sources": [
         "snl-scandium"
-      ]
+      ],
+      "note": "Crookes og Eberhard. 22 ppm i jordskorpa."
     },
     {
       "id": "scandium-7",
-      "title": "Metallet i tekoppen",
+      "title": "Metall i tebladene",
       "text": "Teplanten trenger aluminium fra jorda. Scandium ligner så mye på aluminium at planten tar opp litt av det også. Derfor kan forskere måle scandium i vanlige teblader.",
       "sources": [
         "snl-scandium"
@@ -113,12 +113,12 @@
     {
       "id": "scandium-8",
       "title": "Vanlig, men nesten umulig å samle",
-      "text": "Scandium finnes i over 800 mineraler, men nesten alltid i bittesmå mengder. Først i 1960-årene klarte noen å lage en klump på et halvt kilo av rent metall.",
+      "text": "Scandium finnes i over 800 mineraler, men nesten alltid i bittesmå mengder. Først i 1960-årene klarte noen å lage nesten et halvt kilo av svært rent metall.",
       "sources": [
         "snl-scandium",
         "rsc-21"
       ],
-      "note": "«The first pound, or 450 grams, of high purity scandium»."
+      "note": "450 gram."
     }
   ]
 }

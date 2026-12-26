@@ -1,7 +1,7 @@
 {
   "id": "23",
   "number": 23,
-  "status": "draft",
+  "status": "published",
   "accent": "#f08c62",
   "background": "#0d0806",
   "properties": [
@@ -9,8 +9,7 @@
       "label": "Stoffgruppe",
       "value": "Overgangsmetall",
       "sources": [
-        "snl-overgangsgrunnstoffer",
-        "snl-periodesystemet"
+        "snl-innskuddsmetallene"
       ]
     },
     {
@@ -78,7 +77,7 @@
     },
     {
       "id": "vanadium-4",
-      "title": "Med på å bygge folkebilen",
+      "title": "Metallet som ble med i T-Forden",
       "text": "Vanadium gjør stål sterkt, så det tåler støt og risting. Det var viktig da Ford begynte å masseprodusere bilen Modell T tidlig på 1900-tallet. Fortsatt går det meste av vanadiumet til stål.",
       "sources": [
         "rsc-23"
@@ -88,7 +87,7 @@
     {
       "id": "vanadium-5",
       "title": "En regnbue i reagensrøret",
-      "text": "Når vanadium løses i vann, kan det få mange ulike farger, alt etter hvordan atomene er ladet. Mannen som først fant det i Mexico, ville derfor kalle stoffet «pancromo», det mangefargede.",
+      "text": "Når stoffer med vanadium løses i vann, kan de få mange ulike farger, alt etter hvordan atomene er ladet. Mannen som først fant grunnstoffet i Mexico, kalte det derfor «pancromo», det mangefargede.",
       "sources": [
         "snl-vanadium",
         "rsc-23"
@@ -98,7 +97,7 @@
     {
       "id": "vanadium-6",
       "title": "Sjødyret som samler metall",
-      "text": "Noen sekkdyr i havet samler på vanadium. De kan ha opptil en million ganger mer av metallet i kroppen enn det er i vannet rundt. Forskerne vet fortsatt ikke helt hvorfor.",
+      "text": "Noen sekkdyr i havet samler på vanadium. I kroppen deres kan konsentrasjonen være opptil en million ganger så høy som i vannet rundt. Forskerne vet fortsatt ikke helt hvorfor.",
       "sources": [
         "rsc-23",
         "snl-vanadium"
@@ -116,11 +115,11 @@
     {
       "id": "vanadium-8",
       "title": "Kjempebatteriet for vindkraft",
-      "text": "Når det blåser mye, lages det mer strøm enn vi trenger. En type batteri med vanadium i store tanker kan ta vare på overskuddet. Slike batterier passer til strømnettet, ikke til mobilen.",
+      "text": "Når det blåser mye, kan vi lage mer strøm enn vi trenger. En type store batterier med vanadium kan ta vare på overskuddet. Slike batterier passer til strømnettet, ikke til mobilen.",
       "sources": [
         "snl-vanadium"
       ],
-      "note": "Vanadium-redoks-flytbatteri. Vind er mitt eksempel på overskuddskraft."
+      "note": "Vind er mitt eksempel på overskuddskraft."
     }
   ]
 }

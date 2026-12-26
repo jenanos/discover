@@ -1,7 +1,7 @@
 {
   "id": "32",
   "number": 32,
-  "status": "draft",
+  "status": "published",
   "accent": "#bdb6c9",
   "background": "#0a090c",
   "properties": [
@@ -49,7 +49,7 @@
   "facts": [
     {
       "id": "germanium-1",
-      "title": "Starten på dataalderen",
+      "title": "Den første transistoren",
       "text": "Den første transistoren ble laget av germanium i 1947. En transistor er en ørliten bryter for strøm. I dag kan det være flere milliarder av dem i én databrikke, men nå er de laget av silisium.",
       "sources": [
         "snl-germanium",
@@ -88,11 +88,11 @@
     {
       "id": "germanium-5",
       "title": "Blant det reneste som er laget",
-      "text": "Til elektronikk må germanium være nesten helt rent. Forskere har klart å få det så rent at bare ett av ti milliarder atomer er feil. Det er som én person på hele jorda, og vel så det.",
+      "text": "Til elektronikk må germanium være nesten helt rent. Det kan lages så rent at bare ett av ti milliarder atomer er feil. Til sammenligning bor det rundt åtte milliarder mennesker på hele jorda.",
       "sources": [
         "snl-germanium"
       ],
-      "note": "99,99999999 prosent. Jorda har rundt 8 milliarder mennesker."
+      "note": "99,99999999 prosent."
     },
     {
       "id": "germanium-6",
@@ -106,7 +106,7 @@
     {
       "id": "germanium-7",
       "title": "Sølv som ikke blir svart",
-      "text": "Sølvtøy må pusses fordi det mørkner med tiden. Blander man inn bare én prosent germanium, holder sølvet seg blankt. Da får pusseskapet fri.",
+      "text": "Sølvtøy må pusses fordi det mørkner med tiden. Blander man inn bare én prosent germanium, holder sølvet seg blankt. Da blir det mye mindre å pusse før jul og 17. mai.",
       "sources": [
         "rsc-32"
       ],
@@ -115,11 +115,12 @@
     {
       "id": "germanium-8",
       "title": "Funnet i røyk og aske",
-      "text": "Nesten ingen gruver graver etter germanium. Det hentes i stedet fra støvet i sinkverk og fra aske av kull. I noen typer kull kan det være opptil to prosent av stoffet.",
+      "text": "Nesten ingen gruver graver etter germanium. Det hentes i stedet fra støvet i sinkverk og fra aske av kull. Noen typer kull har nemlig mye mer germanium enn vanlig stein.",
       "sources": [
         "snl-germanium",
         "rsc-32"
-      ]
+      ],
+      "note": "Snl skriver opptil to prosent i kull. Andre kilder sier 1,6 prosent i kullaske, så tallet er utelatt."
     }
   ]
 }

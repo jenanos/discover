@@ -1,7 +1,7 @@
 {
   "id": "12",
   "number": 12,
-  "status": "draft",
+  "status": "published",
   "accent": "#b5d68a",
   "background": "#080b07",
   "properties": [
@@ -43,7 +43,7 @@
   ],
   "image": {
     "file": "012-magnesium.webp",
-    "caption": "Krystaller av rent magnesium.",
+    "caption": "Krystaller av magnesium.",
     "credit": "magnesium"
   },
   "facts": [
@@ -68,7 +68,7 @@
     {
       "id": "magnesium-3",
       "title": "Brannen vann ikke slokker",
-      "text": "Brenner magnesium, hjelper det ikke å helle på vann. Metallet reagerer med vannet og lager hydrogen, som også brenner. Løsningen er å dekke det med tørr sand.",
+      "text": "Hell aldri vann på brennende magnesium. Metallet reagerer med vannet og lager hydrogen, som også brenner, så brannen blir verre. Brannfolk må kvele den, for eksempel med tørr sand.",
       "sources": [
         "snl-magnesium",
         "rsc-12"
@@ -96,7 +96,7 @@
     {
       "id": "magnesium-6",
       "title": "Metall hentet fra havet",
-      "text": "I hver liter sjøvann er det litt over ett gram magnesium. Norsk Hydro brukte sjøvann som råstoff og laget metallet på Herøya ved Porsgrunn. Nå er fabrikken lagt ned.",
+      "text": "I hver liter sjøvann er det litt over ett gram magnesium. Norsk Hydro brukte sjøvann som råstoff og laget metallet på Herøya i Porsgrunn. Nå er fabrikken lagt ned.",
       "sources": [
         "snl-magnesium",
         "rsc-12"
@@ -105,8 +105,8 @@
     },
     {
       "id": "magnesium-7",
-      "title": "Fjell av magnesium",
-      "text": "Fjellkjeden Dolomittene i Italia består mye av bergarten dolomitt, der magnesium er en viktig del. De takkede fjelltoppene inneholder altså enorme mengder av det samme stoffet som gjør bladene grønne.",
+      "title": "Fjellene med magnesium i",
+      "text": "Fjellkjeden Dolomittene i Italia består for en stor del av bergarten dolomitt, der magnesium er en viktig del. De takkede fjelltoppene inneholder altså enorme mengder av det samme stoffet som gjør bladene grønne.",
       "sources": [
         "snl-magnesium",
         "rsc-12"

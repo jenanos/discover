@@ -1,7 +1,7 @@
 {
   "id": "17",
   "number": 17,
-  "status": "draft",
+  "status": "published",
   "accent": "#cfe06e",
   "background": "#0a0b06",
   "properties": [
@@ -59,7 +59,7 @@
     {
       "id": "klor-2",
       "title": "Oppkalt etter fargen",
-      "text": "Klor er en av få gasser du kan se. Den er gulgrønn, og navnet kommer av et gresk ord for nettopp den fargen. Svensken Carl Wilhelm Scheele laget gassen først, i 1774.",
+      "text": "Klor er en gass du kan se. Den er gulgrønn, og navnet kommer av et gresk ord for nettopp den fargen. Svensken Carl Wilhelm Scheele laget gassen først, i 1774.",
       "sources": [
         "rsc-17",
         "snl-klor"
@@ -78,7 +78,7 @@
     },
     {
       "id": "klor-4",
-      "title": "Rørene under vasken",
+      "title": "Plasten som er laget med klor",
       "text": "Rundt 20 prosent av alt klor som lages, blir til plasten PVC. Den finnes i vannrør, gulvbelegg, vindusrammer og bankkort. Også gamle LP-plater er laget av plast med klor.",
       "sources": [
         "rsc-17",
@@ -89,7 +89,7 @@
     {
       "id": "klor-5",
       "title": "Gassen som lagde hull i himmelen",
-      "text": "Kjøleskap og spraybokser inneholdt før gasser med klor. Høyt oppe i atmosfæren brøt kloret ned ozonlaget, som beskytter oss mot solstråler. I 1984 ble ozonhullet oppdaget, og nå er gassene forbudt.",
+      "text": "Kjøleskap og spraybokser inneholdt før gasser med klor. Høyt oppe brøt kloret ned ozonlaget, som verner oss mot ultrafiolett lys. Ozonhullet ble oppdaget i 1984, og nå er gassene forbudt.",
       "sources": [
         "snl-klor",
         "snl-ozonhull",
@@ -118,7 +118,7 @@
     {
       "id": "klor-8",
       "title": "Klor i hver bølge",
-      "text": "Havet er fullt av klor, men her er det bundet i salt og helt ufarlig. I en liter sjøvann er det nesten 20 gram. Voksne har rundt 75 gram i kroppen.",
+      "text": "Havet er fullt av klor, men det er ikke gass. Kloret er bundet i salt, og i en liter sjøvann er det nesten 20 gram. Også du har klor i kroppen. Hos voksne er det rundt 75 gram.",
       "sources": [
         "snl-klor"
       ],

@@ -6,11 +6,11 @@ Les [`AGENTS.md`](../AGENTS.md) først. Den har reglene og erfaringene. Denne fi
 
 | Samling | Nå | Ferdig | Nye |
 | --- | --- | --- | --- |
-| Elements | 10 | 118 | 108 |
+| Elements | 36 | 118 | 82 |
 | Cosmos | 40 | 40 | 0 |
 | Atlas | 10 | 196 | 186 |
 
-Planen begynte med 324 nye oppslag og rundt 2600 faktatekster, fordelt på elleve puljer med omtrent 30 oppslag i hver. Etter pulje 1 gjenstår 294.
+Planen begynte med 324 nye oppslag og rundt 2600 faktatekster, fordelt på elleve puljer med omtrent 30 oppslag i hver. Etter pulje 1 og 2 gjenstår 268.
 
 ## Valg som ligger til grunn
 
@@ -42,7 +42,7 @@ Hver pulje begynner med de vanskeligste oppslagene. Da kommer problemene fram f�
   - Kartet må få et ekstra nivå for steder utenfor solsystemet. Gjør det først.
   - Eris, Haumea og Makemake finnes ikke på nære bilder. Bruk illustrasjoner fra NASA eller ESA, og si det i bildeteksten.
   - Skal rekkefølgen bli en reise utover, må `order` og filnavnene på de ti første endres.
-- [ ] **2. Elements 3–34**, 26 nye. Begynn med neon, natrium, klor og titan.
+- [x] **2. Elements 3–34**, 26 nye (ferdig 26. desember 2026).
 - [ ] **3. Elements 35–62**, 27 nye. Begynn med krypton, technetium og promethium.
 - [ ] **4. Elements 63–91**, 28 nye. Begynn med kvikksølv, astat og francium.
 - [ ] **5. Elements 92–118**, 27 nye. Begynn med uran, einsteinium og oganesson.

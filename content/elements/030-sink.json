@@ -1,16 +1,15 @@
 {
   "id": "30",
   "number": 30,
-  "status": "draft",
+  "status": "published",
   "accent": "#a9c4d3",
   "background": "#080b0d",
   "properties": [
     {
       "label": "Stoffgruppe",
-      "value": "Overgangsmetall",
+      "value": "Metall",
       "sources": [
-        "snl-overgangsgrunnstoffer",
-        "snl-periodesystemet"
+        "snl-sink"
       ]
     },
     {
@@ -51,7 +50,7 @@
     {
       "id": "sink-1",
       "title": "Metallet som ofrer seg",
-      "text": "Lyktestolper, autovern og bøtter er ofte dekket av sink. Sinken holder vann og luft ute. Kommer det en ripe, ruster sinken først og sparer jernet. Et tynt lag kan verne i 50 år.",
+      "text": "Lyktestolper, autovern og bøtter er ofte dekket av sink. Sinken holder vann og luft ute. Kommer det en ripe, tæres sinken bort først og sparer jernet. Et tynt lag kan verne i 50 år.",
       "sources": [
         "snl-sink",
         "rsc-30"
@@ -81,7 +80,7 @@
     {
       "id": "sink-4",
       "title": "Skatten i et sunket skip",
-      "text": "I 1745 sank et skip utenfor Sverige på vei fra Kina. Ombord var det blokker av nesten rent sink. Kineserne kunne altså lage metallet lenge før det ble vanlig i Europa.",
+      "text": "I 1745 sank et skip utenfor Sverige med blokker av nesten rent sink fra Kina. Der laget de metallet i stor skala allerede på 1500-tallet, lenge før det ble vanlig i Europa.",
       "sources": [
         "rsc-30"
       ],
@@ -99,17 +98,17 @@
     {
       "id": "sink-6",
       "title": "Batteriet i lommelykta",
-      "text": "Mange vanlige batterier er fulle av sink. Når lommelykta lyser, reagerer sinken sakte og sender elektroner av gårde som strøm. Når det meste av sinken er brukt opp, er batteriet flatt.",
+      "text": "Mange vanlige batterier inneholder sink. Når lommelykta lyser, reagerer sinken sakte og sender elektroner av gårde som strøm. Når stoffene i batteriet er brukt opp, er det flatt.",
       "sources": [
         "rsc-30",
         "snl-sink"
       ],
-      "note": "«Zinc casing acting as the anode», pulver i alkaliske batterier."
+      "note": "«Zinc casing acting as the anode», pulver i alkaliske batterier. At batteriet blir flatt er en forenkling."
     },
     {
       "id": "sink-7",
       "title": "Hvit nese på stranda",
-      "text": "Et hvitt pulver av sink og oksygen kan legges på huden for å stoppe solstråler. Det brukes også i maling, gummi og sminke. Gammeldags rosa kløesalve er laget av det samme stoffet.",
+      "text": "Mange solkremer inneholder bittesmå korn av sink og oksygen. De stopper mye av UV-lyset fra sola. Det samme hvite stoffet brukes i maling, gummi og sminke, og i gammeldags rosa lotion mot kløe.",
       "sources": [
         "rsc-30",
         "snl-sink"
@@ -119,7 +118,7 @@
     {
       "id": "sink-8",
       "title": "Oppkalt etter taggene",
-      "text": "Navnet sink er tysk og ble brukt om mineraler med taggete form på 1500-tallet. Andre mener at det stammer fra et persisk ord for stein. Ingen vet helt sikkert.",
+      "text": "Navnet sink er tysk. På 1500-tallet ble det brukt om mineraler med taggete form. Noen tror at det tyske ordet kan komme fra et persisk ord for stein. Ingen vet helt sikkert.",
       "sources": [
         "snl-sink",
         "rsc-30"

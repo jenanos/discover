@@ -1,7 +1,7 @@
 {
   "id": "5",
   "number": 5,
-  "status": "draft",
+  "status": "published",
   "accent": "#c9c0a6",
   "background": "#0b0a08",
   "properties": [
@@ -43,7 +43,7 @@
   ],
   "image": {
     "file": "005-bor.webp",
-    "caption": "Krystaller av bor, nesten like harde som diamant.",
+    "caption": "Krystaller av bor. Bare diamant er et hardere grunnstoff.",
     "credit": "bor"
   },
   "facts": [
@@ -79,7 +79,7 @@
     {
       "id": "bor-4",
       "title": "Byen som heter Boron",
-      "text": "I Mojaveørkenen i California ligger byen Boron. Den har fått navn etter grunnstoffet, for her er det store forekomster av bormineraler. De aller største reservene i verden ligger likevel i Tyrkia.",
+      "text": "I Mojaveørkenen i California ligger byen Boron. Den har fått navn etter de store forekomstene av bormineraler i området. De aller største reservene i verden ligger likevel i Tyrkia.",
       "sources": [
         "snl-bor",
         "rsc-5"

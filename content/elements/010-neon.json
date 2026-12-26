@@ -1,7 +1,7 @@
 {
   "id": "10",
   "number": 10,
-  "status": "draft",
+  "status": "published",
   "accent": "#ff9474",
   "background": "#0d0707",
   "properties": [
@@ -50,7 +50,7 @@
     {
       "id": "neon-1",
       "title": "Ekte neon lyser rødt",
-      "text": "Bare de oransjerøde neonskiltene er fylt med ren neon. Blått, grønt og rosa kommer av andre gasser, litt kvikksølv eller farget glass. Vi kaller dem neonlys likevel.",
+      "text": "Bare de oransjerøde neonskiltene er fylt med ren neon. Blått, grønt og andre farger kommer av andre gasser, litt kvikksølv eller farget glass. Vi kaller dem neonlys likevel.",
       "sources": [
         "snl-neon",
         "rsc-10"
@@ -68,7 +68,7 @@
     {
       "id": "neon-3",
       "title": "Atomet som vil være i fred",
-      "text": "Neon reagerer ikke med noe som helst. Atomene slår seg ikke engang sammen med hverandre, men flyr rundt ett og ett. Ingen har funnet et eneste kjemisk stoff der neon er med.",
+      "text": "Neon reagerer ikke med noe som helst. Atomene slår seg ikke engang sammen med hverandre, men flyr rundt ett og ett. Ingen har klart å lage et stabilt kjemisk stoff der neon er med.",
       "sources": [
         "snl-neon",
         "rsc-10"
@@ -96,7 +96,7 @@
     {
       "id": "neon-6",
       "title": "Hva får røret til å lyse?",
-      "text": "I et neonrør er det gass og nesten tomt rom, men ingen glødetråd. Når strømmen går gjennom, får gassen energi og begynner å lyse. Hver gass har sin egen farge, og neon er oransjerød.",
+      "text": "I et neonrør er det bare litt gass og ingen glødetråd. Når strømmen går gjennom, får gassen energi og begynner å lyse. Hver gass har sin egen farge, og neon er oransjerød.",
       "sources": [
         "snl-neon",
         "snl-lysror",

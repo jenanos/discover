@@ -10,17 +10,17 @@ Arbeidsfila legges utenfor repoet eller i `.data/`. Slik ser den ut:
 ```json
 {
   "collection": "elements",
-  "sources": { "snl-neon": { "title": "neon", "publisher": "Store norske leksikon", "url": "https://snl.no/neon", "checked": "2026-12-26" } },
-  "credits": { "neon-ror": { "subject": "…", "title": "…", "creator": "…", "display": "Foto: …", "license": "CC BY 3.0", "licenseUrl": "https://…", "sourceUrl": "https://…", "changes": "…" } },
+  "sources": { "snl-brom": { "title": "brom", "publisher": "Store norske leksikon", "url": "https://snl.no/brom", "checked": "2026-12-26" } },
+  "credits": { "brom": { "subject": "…", "title": "…", "creator": "…", "display": "Foto: …", "license": "CC BY 3.0", "licenseUrl": "https://…", "sourceUrl": "https://…", "changes": "…" } },
   "entries": [{
-    "id": "10", "number": 10, "name": "neon", "accent": "#ff9a7a", "background": "#0c0809",
-    "properties": [["Stoffgruppe", "Edelgass", ["snl-neon"]]],
-    "image": ["010-neon.webp", "Bildetekst", "neon-ror"],
-    "facts": [["Tittel", "Tekst på 20–45 ord.", ["snl-neon"], "Regnestykke eller merknad, vises ikke"]]
+    "id": "35", "number": 35, "name": "brom", "accent": "#e08a5a", "background": "#0c0806",
+    "properties": [["Stoffgruppe", "Halogen", ["snl-brom"]]],
+    "image": ["035-brom.webp", "Bildetekst", "brom"],
+    "facts": [["Tittel", "Tekst på 20–45 ord.", ["snl-brom"], "Regnestykke eller merknad, vises ikke"]]
   }]
 }
 ```
 
-For grunnstoffer brukes `name` bare til filnavnet. Cosmos og Atlas har `order`, `name`, `label` og `place` i stedet for `number`. `"status": "draft"` holder et oppslag utenfor siden til det er klart.
+For grunnstoffer brukes `name` til filnavnet og til id-ene på faktaene. Er navnet brukt i en annen samling, som titan og månen Titan, setter du `factId` i tillegg, for eksempel `"titan-metall"`. Cosmos og Atlas har `order`, `name`, `label` og `place` i stedet for `number`. `"status": "draft"` holder et oppslag utenfor siden til det er klart.
 
 Skriptet overskriver oppslagsfiler med samme navn og kilder med samme nøkkel. Rett derfor enten i arbeidsfila eller i `content/`, ikke begge steder.

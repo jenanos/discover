@@ -1,7 +1,7 @@
 {
   "id": "25",
   "number": 25,
-  "status": "draft",
+  "status": "published",
   "accent": "#e79ab8",
   "background": "#0d080a",
   "properties": [
@@ -9,8 +9,7 @@
       "label": "Stoffgruppe",
       "value": "Overgangsmetall",
       "sources": [
-        "snl-overgangsgrunnstoffer",
-        "snl-periodesystemet"
+        "snl-innskuddsmetallene"
       ]
     },
     {
@@ -51,7 +50,7 @@
     {
       "id": "mangan-1",
       "title": "Rosa som nasjonalsteinen",
-      "text": "Smykkesteinen thulitt er rosa og blir ofte kalt Norges nasjonalstein. Det er mangan som gir den fargen. Metallet selv er grått og så sprøtt at det nesten ikke kan brukes alene.",
+      "text": "Smykkesteinen thulitt er rosa, og noen kaller den Norges nasjonalstein. Det er mangan som gir den fargen. Metallet selv er gråhvitt og så sprøtt at det nesten ikke kan brukes alene.",
       "sources": [
         "snl-thulitt",
         "snl-mangan",
@@ -98,7 +97,7 @@
     {
       "id": "mangan-6",
       "title": "Såpe for glass",
-      "text": "Vanlig glass får lett et grønnskjær fra jern i sanden. Litt mangan fjerner fargen, og glasset blir klart. Mineralet har derfor blitt kalt glassmakerens såpe. Tar man for mye, blir glasset fiolett.",
+      "text": "Vanlig glass får lett et grønnskjær av jern. Litt manganoksid fjerner fargen, og glasset blir klart. Et mineral med mangan har derfor blitt kalt glassåpe. Tar man for mye, blir glasset fiolett.",
       "sources": [
         "snl-mangan",
         "rsc-25"
@@ -117,7 +116,7 @@
     {
       "id": "mangan-8",
       "title": "Litt mangan i brusboksen",
-      "text": "En brusboks er av aluminium, men ikke bare det. Rundt 1,5 prosent mangan er blandet inn, slik at metallet tåler mer uten å bli ødelagt av brusen.",
+      "text": "En brusboks er av aluminium, men ikke bare det. Rundt 1,5 prosent mangan er blandet inn. Det gjør at metallet holder seg bedre og ikke så lett tæres bort.",
       "sources": [
         "rsc-25"
       ],

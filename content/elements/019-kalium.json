@@ -1,7 +1,7 @@
 {
   "id": "19",
   "number": 19,
-  "status": "draft",
+  "status": "published",
   "accent": "#c59be6",
   "background": "#0b0810",
   "properties": [
@@ -50,7 +50,7 @@
     {
       "id": "kalium-1",
       "title": "Mer enn i bananen",
-      "text": "Mange kjenner bananen for kaliumet sitt, og den har rundt 400 milligram per 100 gram. Avokado har enda mer, nesten 600. Hjertet, musklene og nervene trenger stoffet for å virke.",
+      "text": "Mange vet at det er mye kalium i banan, rundt 400 milligram per 100 gram. Avokado har enda mer, nesten 600. Hjertet, musklene og nervene trenger stoffet for å virke.",
       "sources": [
         "snl-banan",
         "snl-kalium"
@@ -60,7 +60,7 @@
     {
       "id": "kalium-2",
       "title": "Aske i en gryte",
-      "text": "Før ble vedaske blandet med vann og kokt i gryter for å lage pottaske. I 1807 brukte Humphry Davy et slikt stoff til å lage et nytt metall. På engelsk heter det fortsatt potassium.",
+      "text": "Før ble vedaske blandet med vann og kokt i gryter for å lage pottaske, på engelsk «potash». I 1807 laget Humphry Davy et nytt metall av et stoff fra pottaske. Derfor heter kalium potassium på engelsk.",
       "sources": [
         "rsc-19",
         "snl-kalium"
@@ -69,7 +69,7 @@
     {
       "id": "kalium-3",
       "title": "Litt radioaktive, alle sammen",
-      "text": "En liten del av alt kalium er svakt radioaktivt, også det du har i kroppen. Slik har det alltid vært. Strålingen er svak og kommer fra helt vanlig mat som poteter, nøtter og sjokolade.",
+      "text": "En liten del av alt kalium er svakt radioaktivt, også det du har i kroppen. Slik har det alltid vært. Kaliumet får vi i oss med helt vanlig mat, som poteter, nøtter og sjokolade.",
       "sources": [
         "rsc-19"
       ],
@@ -97,7 +97,7 @@
     },
     {
       "id": "kalium-6",
-      "title": "Metallet som setter fyr på vann",
+      "title": "Metallet som tar fyr i vann",
       "text": "Kalium er så lett at det kan flyte på vann. Men i samme øyeblikk reagerer det voldsomt og kan eksplodere. Det kan til og med brenne seg gjennom is.",
       "sources": [
         "rsc-19",
@@ -116,9 +116,10 @@
     {
       "id": "kalium-8",
       "title": "Skinnende flak på turen",
-      "text": "Kråkesølv er de blanke, tynne flakene du kan finne i stein på tur. Det er et mineral med kalium. Når fjellet smuldrer opp, blir kaliumet i jorda, der plantene kan hente det med røttene.",
+      "text": "Kråkesølv er de blanke, tynne flakene du kan finne i stein på tur. Det er et mineral med kalium. Når fjellet smuldrer opp, blir kaliumet værende i jorda, der plantene kan hente det med røttene.",
       "sources": [
-        "snl-kalium"
+        "snl-kalium",
+        "snl-krakesolv"
       ],
       "note": "Muskovitt."
     }

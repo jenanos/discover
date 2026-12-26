@@ -1,7 +1,7 @@
 {
   "id": "3",
   "number": 3,
-  "status": "draft",
+  "status": "published",
   "accent": "#e8909a",
   "background": "#0c080a",
   "properties": [
@@ -68,7 +68,7 @@
     },
     {
       "id": "litium-3",
-      "title": "Laget i de første minuttene",
+      "title": "Laget i det store smellet",
       "text": "Bare tre grunnstoffer ble laget i det store smellet: hydrogen, helium og litt litium. Noe av litiumet i et mobilbatteri kan derfor være nesten like gammelt som selve universet.",
       "sources": [
         "rsc-3",
@@ -88,7 +88,7 @@
     {
       "id": "litium-5",
       "title": "Hvorfor blir flammen rød?",
-      "text": "Kaster du et mineral med litium på bålet, kan flammen bli kraftig rød. Fargen er som en signatur: Kjemikere kan bruke den til å kjenne igjen litium uten å se selve metallet.",
+      "text": "Et mineral med litium kan gi flammene i et bål en kraftig rød farge. Fargen er som en signatur: Kjemikere kan bruke den til å kjenne igjen litium uten å se selve metallet.",
       "sources": [
         "rsc-3",
         "snl-litium"
@@ -96,7 +96,7 @@
     },
     {
       "id": "litium-6",
-      "title": "Fett for sørpolfarere",
+      "title": "Fettet som tåler Antarktis",
       "text": "Vanlig smørefett kan inneholde en litiumsåpe som virker både i varme og kulde. Slikt fett fungerer helt ned til 60 kuldegrader, og det har vært brukt i kjøretøy i Antarktis.",
       "sources": [
         "rsc-3"
@@ -106,7 +106,7 @@
     {
       "id": "litium-7",
       "title": "En brus med litium",
-      "text": "Da brusen 7UP kom i salg i 1929, inneholdt den et stoff med litium. Før 1950 var det litium i flere typer mineralvann. I dag er litium en medisin som bare skal brukes sammen med lege.",
+      "text": "Da brusen 7UP kom i salg i 1929, inneholdt den et stoff med litium. Før 1950 var det litium i flere typer mineralvann. Nå vet vi at for mye er giftig. Litium brukes som medisin, og legen bestemmer dosen.",
       "sources": [
         "snl-litium"
       ],

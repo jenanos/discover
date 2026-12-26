@@ -1,5 +1,41 @@
 # Rapport
 
+## Elements 3–34, 26. desember 2026
+
+Elements har fått 26 nye oppslag og har nå 36: de 34 første grunnstoffene, sølv og gull.
+
+| Kontroll | Resultat |
+| --- | --- |
+| Innholdskontroll | 86 oppslag og 719 faktatekster til sammen, 288 av dem i Elements |
+| Enhetstester | 163 bestått |
+| Nettlesertester mot produksjonsbygget | 375 bestått. Alle tekster er målt på begge sider i 720p og 1080p |
+| Eldre nettleser | Sju av de nye oppslagene vist i Chromium 61 fra 2017, uten feil |
+| Skjermbilder sett på | Alle 26 nye oppslag, med ett faktum hver |
+| Faktakontroll | Tre agenter uten forhistorie sjekket 208 fakta, 130 egenskaper og 26 bildetekster mot kildene. Rundt 90 punkter ble rettet eller presisert |
+
+Alt er testet i nettleser på PC. **De nye oppslagene er ikke testet på Chromecast.** Bildeteksten i Elements er gjort litt smalere, fordi markeringen i gruppe 2 kom borti den.
+
+### Der kildene er uenige eller tar feil
+
+- **Hydrogensulfid:** Store norske leksikon (SNL) sier at fem mikrogram per liter luft er nok til å lukte råtne egg. Andre kilder oppgir langt mindre, så tallet er utelatt.
+- **Selen:** SNL sier at vikke samler selen. Det er trolig en feil oversettelse av mjelt. Teksten sier bare «noen planter».
+- **Arsen:** SNL kaller bregnen Pteris vittata en klatreplante og oppgir opptil fem prosent arsen. Målinger ligger rundt 2,7, så teksten sier «noen prosent». Arsen går over til gass ved 616 °C (RSC) eller 613 °C (SNL).
+- **Germanium:** SNL oppgir opptil to prosent i kull. Andre oppgir 1,6 prosent i kullaske. Tallet er utelatt. Transistoren er datert til 1947 eller 1948, og vi bruker 1947.
+- **Scandium:** Oppdaget i 1879 (RSC) eller 1876 (SNL). Teksten sier 1870-årene. Tall for årlig produksjon spriker fra 50 kg metall til 60 tonn oksid og er utelatt.
+- **Manganknoller:** Noen få millimeter eller én centimeter på en million år, begge hos SNL. Vi bruker den første, fra artikkelen om knollene.
+- **Titan:** RSC sier like sterkt som stål, SNL sier at det gjelder legeringer. Teksten sier legeringer. Tellnes er omtalt som størst i verden og størst i Europa. Vi skriver «en av de største i verden».
+- **Gallium:** Kokepunktet er 2229 °C (RSC) eller 2237 og 2403 °C (SNL). Teksten sier over 2200.
+- **Fluor i skismøring:** SNL oppgir sesongen 2020/2021, men forbudet ble utsatt. Teksten sier «tidlig på 2020-tallet».
+- **Modum Blaafarveværk:** SNL oppgir både 1776 og 1778. Vi bruker 1776.
+
+### Verdt å vite
+
+- De fleste bildene er fra images-of-elements.com, med fri lisens (CC BY 3.0). Bildet av fluorgass der er en fotomontasje, så fluor vises med flusspat.
+- Kalsium, kobolt, mangan og vanadium vises som skjell, glass og mineraler. Bildetekstene sier det.
+- Sink har stoffgruppen «Metall». SNL regner det ikke med til overgangsmetallene.
+- Tallet for fosfat i Marokko kan omfatte Vest-Sahara. Det er ikke avklart.
+- Litium, kobolt, fosfor og selen har tall fra 2023 og 2025 som bør fornyes.
+
 ## Cosmos er fullført, 26. desember 2026
 
 Cosmos har fått 30 nye oppslag og er ferdig med 40. Rekkefølgen er en reise utover, fra sola til den kosmiske bakgrunnsstrålingen. Kartet har tre nivåer: solsystemet, stjernene og tåkene i Melkeveien, og galaksene utenfor.

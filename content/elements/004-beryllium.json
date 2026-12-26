@@ -1,7 +1,7 @@
 {
   "id": "4",
   "number": 4,
-  "status": "draft",
+  "status": "published",
   "accent": "#7fd0ae",
   "background": "#060b0a",
   "properties": [
@@ -85,7 +85,7 @@
     {
       "id": "beryllium-5",
       "title": "Det søte og giftige metallet",
-      "text": "Da beryllium ble oppdaget i 1798, fikk det først navn etter det greske ordet for søt, fordi stoffene smakte søtt. Ingen smaker på det i dag. Støv av beryllium kan gi alvorlig lungesykdom.",
+      "text": "Da beryllium ble oppdaget i 1798, fikk det først navn etter det greske ordet for søt, fordi stoffene smakte søtt. Nå vet vi at de er giftige. Støv av beryllium kan gi alvorlig lungesykdom.",
       "sources": [
         "rsc-4",
         "snl-beryllium"
@@ -94,7 +94,7 @@
     {
       "id": "beryllium-6",
       "title": "Metallet som avslørte nøytronet",
-      "text": "I 1932 skjøt fysikeren James Chadwick små partikler mot beryllium. Ut kom noe ukjent, uten elektrisk ladning. Det var nøytronet, en av byggesteinene i nesten alle atomer rundt deg.",
+      "text": "I 1932 skjøt fysikeren James Chadwick små partikler mot beryllium. Ut kom noe ukjent, uten elektrisk ladning. Det var nøytronet, en av byggesteinene som atomer er laget av.",
       "sources": [
         "rsc-4"
       ]

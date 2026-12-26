@@ -1,7 +1,7 @@
 {
   "id": "22",
   "number": 22,
-  "status": "draft",
+  "status": "published",
   "accent": "#a9b4c4",
   "background": "#090a0d",
   "properties": [
@@ -9,8 +9,7 @@
       "label": "Stoffgruppe",
       "value": "Overgangsmetall",
       "sources": [
-        "snl-overgangsgrunnstoffer",
-        "snl-periodesystemet"
+        "snl-innskuddsmetallene"
       ]
     },
     {
@@ -51,7 +50,7 @@
     {
       "id": "titan-metall-1",
       "title": "Sterkt som stål, men mye lettere",
-      "text": "Titan er like sterkt som stål, men veier bare litt over halvparten. Derfor brukes det der hvert kilo teller. Rundt to tredeler av verdens titanmetall går til flyindustrien.",
+      "text": "Legeringer av titan kan være like sterke som stål, men veier bare litt over halvparten. Derfor brukes de der hvert kilo teller. Rundt to tredeler av verdens titanmetall går til flyindustrien.",
       "sources": [
         "rsc-22",
         "snl-titan-metall",
@@ -118,7 +117,7 @@
     {
       "id": "titan-metall-8",
       "title": "Et skjold mot sola",
-      "text": "Solkrem kan inneholde ørsmå korn av titandioksid. De stopper ultrafiolett lys før det når huden. Er kornene små nok, ser du dem ikke, og du slipper å bli hvit i ansiktet.",
+      "text": "Solkrem kan inneholde ørsmå korn av titandioksid. De hindrer mye av det ultrafiolette lyset i å nå huden. Er kornene små nok, ser du dem ikke, og du slipper å bli hvit i ansiktet.",
       "sources": [
         "rsc-22",
         "snl-titandioksid"

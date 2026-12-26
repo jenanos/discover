@@ -1,7 +1,7 @@
 {
   "id": "28",
   "number": 28,
-  "status": "draft",
+  "status": "published",
   "accent": "#b9c79a",
   "background": "#0a0b08",
   "properties": [
@@ -9,8 +9,7 @@
       "label": "Stoffgruppe",
       "value": "Overgangsmetall",
       "sources": [
-        "snl-overgangsgrunnstoffer",
-        "snl-periodesystemet"
+        "snl-innskuddsmetallene"
       ]
     },
     {
@@ -67,13 +66,13 @@
     },
     {
       "id": "nikkel-3",
-      "title": "Gruven som kom fra himmelen",
-      "text": "Ved Sudbury i Canada finnes en av verdens store nikkelforekomster. Forskere tror at en enorm meteoritt slo ned her i jordas tidlige historie. Også meteoritter av jern inneholder nesten alltid nikkel.",
+      "title": "Nikkel der meteoritten slo ned",
+      "text": "Ved Sudbury i Canada finnes en av verdens store nikkelforekomster. Forskere tror den ble til da en enorm meteoritt slo ned. Også meteoritter av jern har nikkel i seg, 5 til 20 prosent.",
       "sources": [
         "snl-nikkel",
         "rsc-28"
       ],
-      "note": "Snl: «stammer antagelig fra en gigantisk meteorittkollisjon». Jernmeteoritter har 5–20 %."
+      "note": "Snl: «stammer antagelig fra en gigantisk meteorittkollisjon»."
     },
     {
       "id": "nikkel-4",
@@ -87,7 +86,7 @@
     {
       "id": "nikkel-5",
       "title": "Nikkel fra Kristiansand",
-      "text": "I Kristiansand ligger et stort nikkelverk. Det får råvarer fra blant annet Canada og lager rent metall. Norge har også hatt egne nikkelgruver, for eksempel i Ballangen i Nordland.",
+      "text": "I Kristiansand ligger det et nikkelverk som får råvarer fra Canada og lager rent metall. Norge har også hatt egne nikkelgruver, for eksempel i Ballangen i Nordland.",
       "sources": [
         "snl-nikkel"
       ],
@@ -96,7 +95,7 @@
     {
       "id": "nikkel-6",
       "title": "Trådene som gløder i brødristeren",
-      "text": "De glødende trådene i brødristeren er ofte laget av nikkel og krom. De fleste metaller ville ha blitt ødelagt av lufta når de er rødglødende. Denne blandingen holder ut, frokost etter frokost.",
+      "text": "De glødende trådene i brødristeren er ofte laget av nikkel og krom. Blandingen tåler å være rødglødende i lufta uten å bli ødelagt. Slik holder den ut, frokost etter frokost.",
       "sources": [
         "rsc-28"
       ],
@@ -108,14 +107,15 @@
       "text": "Det meste av jordas nikkel er helt umulig å hente. Det ligger i kjernen, tusenvis av kilometer under oss. Forskere regner med at omtrent ti prosent av kjernen er nikkel. Resten er mest jern.",
       "sources": [
         "snl-nikkel",
-        "snl-jern"
+        "snl-jern",
+        "snl-jorden"
       ],
       "note": "Kjernen begynner på 2900 km dyp."
     },
     {
       "id": "nikkel-8",
       "title": "Hjelperen i margarinen",
-      "text": "Nikkelpulver har lenge blitt brukt til å gjøre flytende planteolje om til fast margarin. Metallet setter fart på reaksjonen uten å bli brukt opp. Slike hjelpere kalles katalysatorer.",
+      "text": "Nikkelpulver ble lenge brukt til å gjøre flytende planteolje om til fast margarin. Metallet setter fart på reaksjonen uten å bli brukt opp. Slike hjelpere kalles katalysatorer.",
       "sources": [
         "snl-nikkel",
         "rsc-28"

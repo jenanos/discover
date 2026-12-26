@@ -1,7 +1,7 @@
 {
   "id": "27",
   "number": 27,
-  "status": "draft",
+  "status": "published",
   "accent": "#7ea2f2",
   "background": "#070912",
   "properties": [
@@ -9,8 +9,7 @@
       "label": "Stoffgruppe",
       "value": "Overgangsmetall",
       "sources": [
-        "snl-overgangsgrunnstoffer",
-        "snl-periodesystemet"
+        "snl-innskuddsmetallene"
       ]
     },
     {
@@ -70,11 +69,11 @@
     {
       "id": "kobolt-3",
       "title": "Faraoens blå glass",
-      "text": "I graven til farao Tutankhamon lå det en liten gjenstand av dypblått glass. Fargen kom fra kobolt. Den ble lagt der for over 3300 år siden, og den er fortsatt like blå.",
+      "text": "I graven til farao Tutankhamon lå det en liten gjenstand av dypblått glass. Fargen kom fra kobolt. Den ble lagt der for over 3300 år siden. I Kina kjente de koboltblått enda tidligere.",
       "sources": [
         "rsc-27"
       ],
-      "note": "1352 f.Kr. + 2026 = rundt 3380 år. At den er like blå er min formulering."
+      "note": "1352 f.Kr. + 2026 = rundt 3380 år."
     },
     {
       "id": "kobolt-4",
@@ -88,7 +87,7 @@
     {
       "id": "kobolt-5",
       "title": "Et omstridt metall i lomma",
-      "text": "Mange batterier til mobiler og biler inneholder kobolt. I 2025 kom 73 prosent av verdens kobolt fra Kongo, der mange har jobbet under dårlige forhold. Derfor lages det nå batterier med mindre kobolt.",
+      "text": "Mange batterier til mobiler og biler inneholder kobolt. I 2025 kom rundt 73 prosent av verdens kobolt fra Kongo-Kinshasa, der mange har jobbet under dårlige forhold. Nå lages det også batterier med mindre kobolt.",
       "sources": [
         "usgs-cobalt",
         "snl-kobolt"
@@ -118,7 +117,7 @@
     {
       "id": "kobolt-8",
       "title": "Stråler som kan hjelpe",
-      "text": "En radioaktiv type kobolt sender ut kraftig stråling. Den kan brukes mot kreft og til å drepe bakterier i krydder. Industrien bruker den også til å se etter skjulte sprekker i metall.",
+      "text": "En radioaktiv type kobolt sender ut kraftig stråling. Den kan brukes mot kreft og til å drepe bakterier i krydder. Industrien bruker den også til å undersøke om metalldeler har skader.",
       "sources": [
         "snl-kobolt",
         "rsc-27"

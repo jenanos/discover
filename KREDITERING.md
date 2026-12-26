@@ -461,6 +461,240 @@ Samme opplysninger følger med nettstedet i `kreditering.txt`. Kilden er `conten
 - Kilde: <https://commons.wikimedia.org/wiki/File:Gold_nugget_(Australia)_4_(16848647509).jpg>
 - Endringer: Frilagt på ny bakgrunn, justert lys og farge.
 
+### Biter av litium
+
+- Fil: `content/images/003-litium.webp`
+- Tittel: Lithium under argon
+- Opphav: Jurii, images-of-elements.com
+- Lisens: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+- Kilde: <https://images-of-elements.com/lithium.php>
+- Endringer: Frilagt fra glassrøret på ny bakgrunn, gjort lysere, justert farge.
+
+### Klump av beryllium
+
+- Fil: `content/images/004-beryllium.webp`
+- Tittel: Pure beryllium bead
+- Opphav: Jurii, images-of-elements.com
+- Lisens: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+- Kilde: <https://images-of-elements.com/beryllium.php>
+- Endringer: Frilagt på ny bakgrunn, justert lys og farge.
+
+### Krystallinsk bor
+
+- Fil: `content/images/005-bor.webp`
+- Tittel: Pure crystalline boron
+- Opphav: Jurii, images-of-elements.com
+- Lisens: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+- Kilde: <https://images-of-elements.com/boron.php>
+- Endringer: Frilagt på ny bakgrunn, gjort lysere, justert farge.
+
+### Lysende nitrogen i glassrør
+
+- Fil: `content/images/007-nitrogen.webp`
+- Tittel: Vial of glowing ultrapure nitrogen
+- Opphav: Jurii, images-of-elements.com
+- Lisens: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+- Kilde: <https://images-of-elements.com/nitrogen.php>
+- Endringer: Svart bakgrunn byttet ut, justert lys.
+
+### Slipt flusspat
+
+- Fil: `content/images/009-fluor.webp`
+- Tittel: Natural fluorite
+- Opphav: Jurii, images-of-elements.com
+- Lisens: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+- Kilde: <https://images-of-elements.com/fluorine.php>
+- Endringer: Frilagt på ny bakgrunn, justert lys og farge.
+
+### Lysende neon i glassrør
+
+- Fil: `content/images/010-neon.webp`
+- Tittel: Vial of glowing ultrapure neon
+- Opphav: Jurii, images-of-elements.com
+- Lisens: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+- Kilde: <https://images-of-elements.com/neon.php>
+- Endringer: Svart bakgrunn byttet ut, justert lys.
+
+### Natrium
+
+- Fil: `content/images/011-natrium.webp`
+- Tittel: Na (Sodium)
+- Opphav: Dnn87
+- Lisens: [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+- Kilde: <https://commons.wikimedia.org/wiki/File:Na_%28Sodium%29.jpg>
+- Endringer: Frilagt på ny bakgrunn, justert lys og farge. Den bearbeidede versjonen deles under samme lisens.
+
+### Krystaller av magnesium
+
+- Fil: `content/images/012-magnesium.webp`
+- Tittel: CSIRO ScienceImage 2893 Crystalised magnesium
+- Opphav: Mark Fergus, CSIRO
+- Lisens: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+- Kilde: <https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_2893_Crystalised_magnesium.jpg>
+- Endringer: Frilagt på ny bakgrunn, justert lys og farge.
+
+### Flytende klor i glassrør
+
+- Fil: `content/images/017-klor.webp`
+- Tittel: Pure liquid chlorine under a pressure of 8 bars
+- Opphav: Jurii, images-of-elements.com
+- Lisens: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+- Kilde: <https://images-of-elements.com/chlorine.php>
+- Endringer: Frilagt på ny bakgrunn, tonet ut øverst, justert lys.
+
+### Titankrystaller
+
+- Fil: `content/images/022-titan.webp`
+- Tittel: Titanium crystal made with the van Arkel-de Boer process
+- Opphav: Jurii, images-of-elements.com
+- Lisens: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+- Kilde: <https://images-of-elements.com/titanium.php>
+- Endringer: Frilagt på ny bakgrunn, justert lys og farge.
+
+### Rødt fosfor
+
+- Fil: `content/images/015-fosfor.webp`
+- Tittel: Red phosphorus as powder
+- Opphav: Jurii, images-of-elements.com
+- Lisens: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+- Kilde: <https://images-of-elements.com/phosphorus.php>
+- Endringer: Frilagt på ny bakgrunn, gjort lysere, justert farge. Løse korn er fjernet.
+
+### Svovelkrystaller
+
+- Fil: `content/images/016-svovel.webp`
+- Tittel: Natural sulfur crystal
+- Opphav: Jurii, images-of-elements.com
+- Lisens: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+- Kilde: <https://images-of-elements.com/sulfur.php>
+- Endringer: Frilagt på ny bakgrunn, justert lys og farge.
+
+### Lysende argon i glassrør
+
+- Fil: `content/images/018-argon.webp`
+- Tittel: Vial of glowing ultrapure argon
+- Opphav: Jurii, images-of-elements.com
+- Lisens: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+- Kilde: <https://images-of-elements.com/argon.php>
+- Endringer: Svart bakgrunn byttet ut, justert lys.
+
+### Kalium
+
+- Fil: `content/images/019-kalium.webp`
+- Tittel: Potassium
+- Opphav: Dnn87
+- Lisens: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+- Kilde: <https://commons.wikimedia.org/wiki/File:Potassium.JPG>
+- Endringer: Frilagt på ny bakgrunn, justert lys og farge.
+
+### Kamskjell
+
+- Fil: `content/images/020-kalsium.webp`
+- Tittel: A seashell is largely made of calcium carbonate
+- Opphav: Jurii, images-of-elements.com
+- Lisens: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+- Kilde: <https://images-of-elements.com/calcium.php>
+- Endringer: Frilagt på ny bakgrunn, justert lys og farge.
+
+### Scandium, lett oksidert
+
+- Fil: `content/images/021-scandium.webp`
+- Tittel: Scandium, slightly oxidized in air
+- Opphav: Jurii, images-of-elements.com
+- Lisens: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+- Kilde: <https://images-of-elements.com/scandium.php>
+- Endringer: Frilagt på ny bakgrunn, justert lys og farge.
+
+### Vanadinitt
+
+- Fil: `content/images/023-vanadium.webp`
+- Tittel: Natural vanadinite
+- Opphav: Jurii, images-of-elements.com
+- Lisens: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+- Kilde: <https://images-of-elements.com/vanadium.php>
+- Endringer: Frilagt på ny bakgrunn, justert lys og farge.
+
+### Krom
+
+- Fil: `content/images/024-krom.webp`
+- Tittel: Pure chromium piece
+- Opphav: Jurii, images-of-elements.com
+- Lisens: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+- Kilde: <https://images-of-elements.com/chromium.php>
+- Endringer: Frilagt på ny bakgrunn, justert lys og farge.
+
+### Rhodokrositt fra Colorado, USA
+
+- Fil: `content/images/025-mangan.webp`
+- Tittel: Rhodochrosite (Oligocene, 27.6 to 30.6 Ma; Sweet Home Mine, Mosquito Range, Colorado, USA) 9
+- Opphav: James St. John
+- Lisens: [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)
+- Kilde: <https://commons.wikimedia.org/wiki/File:Rhodochrosite_%28Oligocene%2C_27.6_to_30.6_Ma%3B_Sweet_Home_Mine%2C_Mosquito_Range%2C_Colorado%2C_USA%29_9_%2849186539197%29.jpg>
+- Endringer: Frilagt på ny bakgrunn, justert lys og farge.
+
+### Flaske av koboltglass
+
+- Fil: `content/images/027-kobolt.webp`
+- Tittel: Flask made of cobalt glass
+- Opphav: Jurii, images-of-elements.com
+- Lisens: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+- Kilde: <https://images-of-elements.com/cobalt.php>
+- Endringer: Frilagt på ny bakgrunn, justert lys og farge.
+
+### Nikkel
+
+- Fil: `content/images/028-nikkel.webp`
+- Tittel: Pure nickel button, obtained by electrolysis
+- Opphav: Jurii, images-of-elements.com
+- Lisens: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+- Kilde: <https://images-of-elements.com/nickel.php>
+- Endringer: Frilagt på ny bakgrunn, gjort lysere, justert farge.
+
+### Sink
+
+- Fil: `content/images/030-sink.webp`
+- Tittel: 30 grams zinc
+- Opphav: Jurii, images-of-elements.com
+- Lisens: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+- Kilde: <https://images-of-elements.com/zinc.php>
+- Endringer: Frilagt på ny bakgrunn, justert lys og farge.
+
+### Gallium
+
+- Fil: `content/images/031-gallium.webp`
+- Tittel: Solid gallium after some time at room temperature
+- Opphav: Jurii, images-of-elements.com
+- Lisens: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+- Kilde: <https://images-of-elements.com/gallium.php>
+- Endringer: Frilagt på ny bakgrunn, justert lys og farge.
+
+### Germanium
+
+- Fil: `content/images/032-germanium.webp`
+- Tittel: Ultrapure chunk of polycrystalline germanium
+- Opphav: Jurii, images-of-elements.com
+- Lisens: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+- Kilde: <https://images-of-elements.com/germanium.php>
+- Endringer: Frilagt på ny bakgrunn, justert lys og farge.
+
+### Arsen i glassrør
+
+- Fil: `content/images/033-arsen.webp`
+- Tittel: Ultrapure metallic arsenic under argon
+- Opphav: Jurii, images-of-elements.com
+- Lisens: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+- Kilde: <https://images-of-elements.com/arsenic.php>
+- Endringer: Frilagt på ny bakgrunn, tonet ut øverst, justert lys og farge.
+
+### Svart selen
+
+- Fil: `content/images/034-selen.webp`
+- Tittel: Ultrapure black, amorphous selenium
+- Opphav: Jurii, images-of-elements.com
+- Lisens: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+- Kilde: <https://images-of-elements.com/selenium.php>
+- Endringer: Frilagt på ny bakgrunn, gjort lysere, justert farge.
+
 NASA og ESA har ikke godkjent eller støttet dette prosjektet.
 
 ## Fonter

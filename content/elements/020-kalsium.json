@@ -1,7 +1,7 @@
 {
   "id": "20",
   "number": 20,
-  "status": "draft",
+  "status": "published",
   "accent": "#d9cdb0",
   "background": "#0b0a08",
   "properties": [
@@ -49,11 +49,12 @@
   "facts": [
     {
       "id": "kalsium-1",
-      "title": "Et kilo metall i kroppen",
+      "title": "Ett kilo metall i kroppen",
       "text": "Du bærer på mer kalsium enn noe annet metall. En voksen har rundt ett kilo, og nesten alt sitter i skjelettet og tennene. Melk, ost, fisk og grønne grønnsaker er gode kilder.",
       "sources": [
         "rsc-20",
-        "snl-kalsium"
+        "snl-kalsium",
+        "rsc-19"
       ],
       "note": "RSC 1 kg, 99 % i bein. Snl 1–1,5 kg."
     },
@@ -68,8 +69,8 @@
     },
     {
       "id": "kalsium-3",
-      "title": "Du kan gå på tak av kalsium",
-      "text": "Utsiden av Operaen i Oslo er kledd med marmor. Marmor er kalkstein som har blitt forvandlet dypt i jorda. Når folk spaserer på operataket, går de altså på et stoff fullt av kalsium.",
+      "title": "Et tak med kalsium du kan gå på",
+      "text": "Utsiden av Operaen i Oslo er kledd med marmor. Marmor er kalkstein som har blitt omdannet, slik at den har fått tydelige krystaller. På operataket går folk altså på et stoff fullt av kalsium.",
       "sources": [
         "snl-kalsium",
         "snl-kalkstein"
@@ -86,7 +87,7 @@
     {
       "id": "kalsium-5",
       "title": "Et fjell av gamle skjell",
-      "text": "Mye kalkstein er laget av skall fra muslinger, koraller og ørsmå dyr. Da de døde, samlet skallene seg på havbunnen og ble til stein. En klippe kan altså være en kirkegård for sjødyr.",
+      "text": "Mye kalkstein er laget av skall fra muslinger, koraller og bitte små organismer. Da de døde, samlet skallene seg på havbunnen og ble til stein. En klippe kan altså være en kirkegård for livet i havet.",
       "sources": [
         "snl-kalkstein",
         "snl-kalsium"
@@ -94,7 +95,7 @@
     },
     {
       "id": "kalsium-6",
-      "title": "Hvor kommer rampelyset fra?",
+      "title": "Da skuespillerne sto i kalklys",
       "text": "På 1800-tallet ble skuespillere lyst opp med glødende kalk. En varm flamme mot kalken ga et kraftig, hvitt lys. På engelsk heter det fortsatt å stå i «limelight», kalklyset.",
       "sources": [
         "snl-kalsium"
@@ -103,14 +104,14 @@
     {
       "id": "kalsium-7",
       "title": "Krepsen som smaker seg til et hus",
-      "text": "Eremittkrepsen bor i tomme sneglehus og må flytte når den vokser. Den kan kjenne igjen et godt hus blant annet ved å merke de bittesmå mengdene kalk som løser seg i vannet rundt.",
+      "text": "Eremittkrepsen bor i tomme sneglehus og må flytte når den vokser. Den ser ut til å kjenne igjen et godt hus blant annet ved å merke de bittesmå mengdene kalk som løser seg i vannet rundt.",
       "sources": [
         "rsc-20"
       ]
     },
     {
       "id": "kalsium-8",
-      "title": "Hvordan holdes et brukket bein?",
+      "title": "Hva holder et brukket bein på plass?",
       "text": "Gips er et mykt mineral med kalsium. Blir det varmet opp og så blandet med vann, stivner det til en hard masse. Allerede for over tusen år siden ble gips brukt rundt brukne bein.",
       "sources": [
         "rsc-20",

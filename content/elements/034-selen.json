@@ -1,7 +1,7 @@
 {
   "id": "34",
   "number": 34,
-  "status": "draft",
+  "status": "published",
   "accent": "#e08a86",
   "background": "#0d0808",
   "properties": [
@@ -43,7 +43,7 @@
   ],
   "image": {
     "file": "034-selen.webp",
-    "caption": "Svart selen, den ene av flere former stoffet kan ha.",
+    "caption": "Svart selen, en av flere former stoffet kan ha.",
     "credit": "selen"
   },
   "facts": [
@@ -83,7 +83,7 @@
     {
       "id": "selen-5",
       "title": "Glass rødt som rubin",
-      "text": "Litt selen kan gi glass en dyp rødfarge. I små mengder gjør det motsatt nytte: Da fjerner det grønnskjæret fra vanlig glass. Det meste av verdens selen har gått til glass.",
+      "text": "Litt selen kan gi glass en dyp rødfarge. Stoffet kan også gjøre det motsatte og fjerne grønnskjæret fra vanlig glass. Det er i glass verden bruker mest selen.",
       "sources": [
         "snl-selen",
         "rsc-34"
@@ -93,7 +93,7 @@
     {
       "id": "selen-6",
       "title": "Stoffet som merker lys",
-      "text": "Grått selen leder strøm bedre når det lyser på det. Derfor ble det brukt i lysmålere, i gamle kopimaskiner og i brytere som kunne slå på lampene når det ble mørkt.",
+      "text": "Selen leder strøm bedre når det treffes av lys. Derfor ble det brukt i lysmålere, i gamle kopimaskiner og i brytere som kunne slå på lampene når det ble mørkt.",
       "sources": [
         "rsc-34",
         "snl-selen"
@@ -101,16 +101,17 @@
     },
     {
       "id": "selen-7",
-      "title": "Dyrene som ble rare av vikker",
-      "text": "Vikke er en plante som kan suge opp mye selen fra jorda. Allerede i 1295 ble det fortalt om dyr som spiste vikke og oppførte seg merkelig. De var forgiftet av selen.",
+      "title": "Dyrene som ble rare av maten",
+      "text": "Noen planter kan suge opp mye selen fra jorda. Allerede i 1295 ble det fortalt om dyr som beitet på slike planter og oppførte seg merkelig. De var forgiftet av selen.",
       "sources": [
         "snl-selen"
-      ]
+      ],
+      "note": "Snl skriver vikke, trolig feil for Astragalus (mjelt)."
     },
     {
       "id": "selen-8",
       "title": "Sjeldnere enn sølv",
-      "text": "Det er mindre selen enn sølv i jordskorpa. Ingen gruver graver etter det alene. Det meste blir til overs når kobber skal renses, og nesten halvparten av verdens selen lages i Kina.",
+      "text": "Det er mindre selen enn sølv i jordskorpa. Rene selenmineraler er sjeldne, så det meste hentes fra slam som blir til overs når kobber renses. I 2023 kom nesten halvparten fra Kina.",
       "sources": [
         "snl-selen",
         "rsc-34"

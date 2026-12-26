@@ -1,7 +1,7 @@
 {
   "id": "31",
   "number": 31,
-  "status": "draft",
+  "status": "published",
   "accent": "#b4c3dd",
   "background": "#090a0e",
   "properties": [
@@ -59,12 +59,13 @@
     },
     {
       "id": "gallium-2",
-      "title": "Gjettet nesten på desimalen",
-      "text": "Før gallium var funnet, regnet Dmitrij Mendelejev ut hvor tungt det måtte være: 5,9 gram per kubikkcentimeter. Da det ble oppdaget i 1875, viste det seg å være 5,91.",
+      "title": "Spådommen som stemte",
+      "text": "Før gallium var funnet, regnet Dmitrij Mendelejev ut hvor tungt det måtte være: 5,9 gram per kubikkcentimeter. Metallet ble oppdaget i 1875, og i dag vet vi at det riktige tallet er 5,91.",
       "sources": [
         "rsc-31",
         "snl-gallium"
-      ]
+      ],
+      "note": "Boisbaudrans første måling skal ha vært for lav, så teksten sammenligner med dagens verdi."
     },
     {
       "id": "gallium-3",
@@ -107,7 +108,8 @@
       "title": "Feller for spøkelsespartikler",
       "text": "Fra sola strømmer det partikler som går tvers gjennom nesten alt. De kalles nøytrinoer. I Russland har forskere brukt rundt 60 tonn flytende gallium for å fange noen få av dem.",
       "sources": [
-        "snl-gallium"
+        "snl-gallium",
+        "snl-noytrino"
       ],
       "note": "SAGE. «Noen få» er min formulering, sjekkes."
     },

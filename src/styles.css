@@ -109,7 +109,7 @@ h1.is-longer { font-size: 3.4rem; line-height: 5.4rem; }
 .cell-current rect { fill: var(--accent); stroke: #fff; stroke-width: 4; }
 .cell-current text { fill: #0a0908; font-weight: 600; font-size: 40px; }
 
-.caption { position: absolute; left: 5.1rem; bottom: 8.85rem; width: 21.6rem; text-align: center; }
+.caption { position: absolute; left: 5.5rem; bottom: 8.85rem; width: 20.8rem; text-align: center; }
 .caption p { font-size: 1.1rem; line-height: 1.25; color: #ddd6ca; text-wrap: balance; }
 .caption .credit { margin-top: .2rem; font-size: .82rem; color: #9d968b; }
 
