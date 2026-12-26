@@ -5,6 +5,7 @@ Dette er ikke gjort ennå. Alt som er testet så langt, er testet i nettleser p�
 1. La Homey caste `https://jenanos.github.io/discover/elements/`. Siden skal komme opp av seg selv og fylle hele skjermen, uten kanter eller rullefelt.
 2. Sett deg der dere spiser. Kan du lese faktateksten uten å anstrenge deg? Ser du hvilken rute som lyser i periodesystemet?
 3. Se på kantene. Er noe kuttet, står TV-en trolig med overscan. Slå på «Just Scan», «Skjermtilpasning» eller lignende.
+   Gjør det samme med `https://jenanos.github.io/discover/cosmos/`. Se særlig om navnene og tallene på kartet er store nok.
 4. Vent i fire minutter. Faktateksten skal byttes hvert 30. sekund, mens navn, bilde og tall ligger i ro.
 5. Se om bildet glir jevnt. Hakker det, bruk `?motion=off`.
 6. Cast `…/elements/?interval=60` i ti minutter. Hvert bytte skal være rolig, uten svart skjerm.

@@ -1,7 +1,10 @@
 import { expect, test } from '@playwright/test';
 import { expectItem, item, open, title, watch } from './helpers';
 
-for (const path of ['', 'elements/', 'elements/?id=79&motion=off']) {
+for (const [path, id, image] of [
+  ['', '1', '001-hydrogen'], ['elements/', '1', '001-hydrogen'], ['elements/?id=79&motion=off', '79', '079-gull'],
+  ['cosmos/', 'merkur', '01-merkur'], ['cosmos/?id=saturn', 'saturn', '07-saturn'],
+] as const) {
   test(`«${path || '/'}» laster alt fra prosjektstien`, async ({ page }) => {
     const problems = watch(page);
     const urls: string[] = [];
@@ -9,19 +12,20 @@ for (const path of ['', 'elements/', 'elements/?id=79&motion=off']) {
     await open(page, path);
     await expect(page.locator('.scene img')).toHaveCount(1);
     expect(await page.locator('.scene img').evaluate((i: HTMLImageElement) => i.naturalWidth)).toBe(1920);
-    await expectItem(page, path.includes('79') ? '79' : '1');
+    await expectItem(page, id);
+    await expect(page).toHaveTitle(path.startsWith('cosmos') ? 'Discover: Cosmos' : 'Discover: Elements');
     await page.reload();
     await page.waitForSelector('.is-ready .scene img');
     expect(problems).toEqual([]);
     expect(urls.filter((u) => !u.startsWith('http://localhost:4173/discover/') && !u.startsWith('data:'))).toEqual([]);
-    expect(urls.filter((u) => u.endsWith('.webp')).every((u) => u.includes(path.includes('79') ? '079-gull' : '001-hydrogen'))).toBe(true);
+    expect(urls.filter((u) => u.endsWith('.webp')).every((u) => u.includes(image))).toBe(true);
   });
 }
 
-test('første åpning er godt under 1 MB', async ({ page }) => {
+for (const url of ['elements/?id=79', 'cosmos/?id=andromeda']) test(`første åpning av ${url} er godt under 1 MB`, async ({ page }) => {
   const sizes: Promise<number>[] = [];
   page.on('requestfinished', (r) => { if (!r.url().startsWith('data:')) sizes.push(r.sizes().then((s) => s.responseBodySize)); });
-  await open(page, 'elements/?id=79');
+  await open(page, url);
   await expect(page.locator('.scene img')).toHaveCount(1);
   await page.waitForLoadState('networkidle');
   const bytes = (await Promise.all(sizes)).reduce((a, b) => a + b, 0);
@@ -140,4 +144,27 @@ test('en enhet i en annen tidssone følger datoen i Oslo', async ({ browser }) =
   await open(page, 'http://localhost:4173/discover/elements/', '2027-01-01T23:30:00Z');
   await expectItem(page, '2');
   await context.close();
+});
+
+test('Cosmos reiser videre utover hver time', async ({ page }) => {
+  const problems = watch(page);
+  await open(page, 'cosmos/', '2027-01-01T07:20:00+01:00');
+  const names = ['Merkur', 'Venus', 'Jorda', 'Månen', 'Mars'];
+  for (const [i, name] of names.entries()) {
+    await expect(page.locator('#name')).toHaveText(name);
+    await expect(page.locator('.stop-current text')).toHaveText(name);
+    if (i === names.length - 1) break;
+    await page.clock.runFor(i === 0 ? 3_601_000 : 3_600_000);
+    await expect.poll(() => item(page)).not.toBeNull();
+    await page.waitForTimeout(150); // la bildet lastes
+    await page.clock.runFor(1_000);
+  }
+  expect(problems).toEqual([]);
+});
+
+test('Cosmos klarer seg uten innholdsfil', async ({ page }) => {
+  await page.route('**/07-saturn-*.json', (r) => r.fulfill({ status: 404 }));
+  await open(page, 'cosmos/?id=saturn');
+  await expect(page.locator('#name')).toHaveText('Saturn');
+  await expect(page.locator('.stop-current text')).toHaveText('Saturn');
 });

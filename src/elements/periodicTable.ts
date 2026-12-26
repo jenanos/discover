@@ -1,4 +1,4 @@
-import type { TableElement } from './types';
+import type { TableElement } from '../collections/types';
 
 const CELL_W = 100;
 const CELL_H = 58;

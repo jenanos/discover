@@ -1,0 +1,124 @@
+{
+  "id": "manen",
+  "order": 4,
+  "name": "Månen",
+  "label": "Jordas eneste måne",
+  "place": "månen",
+  "status": "published",
+  "accent": "#d9d2c4",
+  "background": "#0a0a0b",
+  "properties": [
+    {
+      "label": "Diameter",
+      "value": "3475 km",
+      "sources": [
+        "nasa-planettabell"
+      ]
+    },
+    {
+      "label": "Avstand fra jorda",
+      "value": "384 400 km",
+      "sources": [
+        "nasa-manen"
+      ]
+    },
+    {
+      "label": "Runde rundt jorda",
+      "value": "27 døgn",
+      "sources": [
+        "nasa-planettabell",
+        "nasa-manen"
+      ]
+    },
+    {
+      "label": "Tyngdekraft",
+      "value": "En sjettedel av jordas",
+      "sources": [
+        "nasa-manen"
+      ]
+    },
+    {
+      "label": "Middeltemperatur",
+      "value": "−20 °C",
+      "sources": [
+        "nasa-planettabell"
+      ]
+    }
+  ],
+  "image": {
+    "file": "cosmos-manen.webp",
+    "caption": "Månen sett fra romsonden Galileo i 1992. Strålene nederst kommer fra krateret Tycho.",
+    "credit": "manen-galileo"
+  },
+  "facts": [
+    {
+      "id": "manen-1",
+      "title": "Vi ser alltid samme side",
+      "text": "Månen snurrer én gang rundt seg selv på samme tid som den går én gang rundt jorda. Derfor vender den alltid samme side mot oss. Ingen hadde sett baksiden før en romsonde fløy forbi i 1959.",
+      "sources": [
+        "nasa-manen"
+      ]
+    },
+    {
+      "id": "manen-2",
+      "title": "Lengst hjemmefra noen gang",
+      "text": "I april 2026 fløy fire astronauter rundt månen med Artemis II. På det meste var de nesten 407 000 kilometer fra jorda. Ingen mennesker har noen gang vært så langt hjemmefra.",
+      "sources": [
+        "nasa-artemis2"
+      ],
+      "note": "252 756 miles = 406 771 km."
+    },
+    {
+      "id": "manen-3",
+      "title": "Plass til 30 jordkloder",
+      "text": "I bøker tegnes månen nesten alltid altfor nær. I virkeligheten er det plass til omtrent 30 jordkloder på rad mellom oss og månen. Lyset bruker litt over ett sekund på turen.",
+      "sources": [
+        "nasa-manen"
+      ],
+      "note": "384 400 km / 299 792 km/s = 1,28 s."
+    },
+    {
+      "id": "manen-4",
+      "title": "Månen er på vei bort",
+      "text": "Hvert år flytter månen seg rundt fire centimeter lenger bort fra jorda. Det er tidevannet som gir den et lite puff framover. I løpet av et langt liv blir det omtrent tre meter.",
+      "sources": [
+        "snl-manen"
+      ],
+      "note": "NASA oppgir «about an inch», SNL rundt fire cm."
+    },
+    {
+      "id": "manen-5",
+      "title": "Født i en kollisjon",
+      "text": "For flere milliarder år siden krasjet trolig en klode på størrelse med Mars i den unge jorda. Restene ble kastet ut i rommet og samlet seg. Slik tror forskerne at månen ble til.",
+      "sources": [
+        "nasa-manen",
+        "snl-manen"
+      ]
+    },
+    {
+      "id": "manen-6",
+      "title": "Havene uten vann",
+      "text": "De mørke flekkene på månen kalles hav, men de er knusktørre. Det er store sletter av størknet lava. Den fylte groper etter kjempestore nedslag for milliarder av år siden.",
+      "sources": [
+        "nasa-manen"
+      ]
+    },
+    {
+      "id": "manen-7",
+      "title": "Seks ganger lettere",
+      "text": "Tyngdekraften på månen er bare en sjettedel av jordas. Et barn som veier 30 kilo hjemme, ville kjent seg like lett som et på fem kilo. Derfor spretter astronautene bortover på filmene.",
+      "sources": [
+        "nasa-manen"
+      ]
+    },
+    {
+      "id": "manen-8",
+      "title": "Bare tolv har gått der",
+      "text": "Tolv mennesker har gått på månen, alle under Apollo-ferdene for over femti år siden. De tok med seg 382 kilo stein og støv hjem. Forskerne studerer det fremdeles.",
+      "sources": [
+        "snl-manen",
+        "nasa-manen"
+      ]
+    }
+  ]
+}

@@ -1,7 +1,7 @@
-import type { ElementEntry, ManifestItem } from './types';
+import type { Entry, ManifestItem } from './types';
 
 export interface LoadedEntry {
-  entry: ElementEntry;
+  entry: Entry;
   /** null når bildet ikke lot seg laste. Resten av visningen skal fungere likevel. */
   image: HTMLImageElement | null;
 }
@@ -31,7 +31,7 @@ function loadImage(url: string): Promise<HTMLImageElement | null> {
 export function loadEntry(root: string, item: ManifestItem): Promise<LoadedEntry> {
   const data = fetch(root + item.data).then((response) => {
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
-    return response.json() as Promise<ElementEntry>;
+    return response.json() as Promise<Entry>;
   });
   return Promise.all([Promise.race([data, timeout(DATA_TIMEOUT)]), loadImage(root + item.image)]).then(
     ([entry, image]) => ({ entry, image }),

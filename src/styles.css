@@ -66,9 +66,11 @@ body { font-family: 'Source Sans 3', Roboto, 'Noto Sans', Arial, sans-serif; }
 }
 h1, h2 { font-family: Marcellus, Georgia, 'Noto Serif', serif; font-weight: 400; }
 h1 { font-size: 5.4rem; line-height: 1; letter-spacing: -.01em; white-space: nowrap; margin-left: -.02em; }
-.identity { display: flex; align-items: baseline; margin-top: .5rem; color: var(--accent); }
+.identity { display: flex; align-items: baseline; margin-top: .5rem; height: 2.6rem; color: var(--accent); }
+.symbol:empty { display: none; }
+.symbol:empty + .label { margin-top: .85rem; }
 .symbol { font-family: Marcellus, Georgia, serif; font-size: 2.6rem; line-height: 1; margin-right: 1rem; }
-.number { font-size: 1.5rem; line-height: 1; }
+.label { font-size: 1.5rem; line-height: 1; }
 
 .properties { margin-top: 1.4rem; height: 9.5rem; }
 .properties div { display: flex; height: 1.9rem; align-items: baseline; font-size: 1.35rem; line-height: 1.9rem; white-space: nowrap; }
@@ -86,7 +88,7 @@ h1 { font-size: 5.4rem; line-height: 1; letter-spacing: -.01em; white-space: now
 .fact h2 { font-size: 2.15rem; line-height: 1.16; color: var(--accent); }
 .fact p { margin-top: .65rem; font-size: 1.62rem; line-height: 1.38; }
 
-/* Periodesystemet og bildeteksten */
+/* Kartet og bildeteksten */
 .foot { position: absolute; left: 4.2rem; bottom: 2.1rem; width: 41rem; transition: opacity .28s ease; }
 .foot svg { display: block; width: 100%; height: auto; }
 .cell rect { fill: rgba(255, 255, 255, .05); stroke: rgba(255, 255, 255, .17); stroke-width: 1.5; }
@@ -101,6 +103,19 @@ h1 { font-size: 5.4rem; line-height: 1; letter-spacing: -.01em; white-space: now
 .caption { position: absolute; left: 5.1rem; bottom: 8.85rem; width: 21.6rem; text-align: center; }
 .caption p { font-size: 1.1rem; line-height: 1.25; color: #ddd6ca; text-wrap: balance; }
 .caption .credit { margin-top: .2rem; font-size: .82rem; color: #9d968b; }
+
+/* Cosmos: reisekartet fra sola og utover */
+.orbit { fill: none; stroke: rgba(255, 255, 255, .16); stroke-width: 2; }
+.route { stroke: rgba(255, 255, 255, .3); stroke-width: 3; stroke-dasharray: 3 11; stroke-linecap: round; }
+.stop-name, .stop-light, .stop-current text { font-family: 'Source Sans 3', Roboto, Arial, sans-serif; text-anchor: middle; }
+.stop-name { font-size: 44px; fill: #c9c3b8; }
+.stop-light { font-size: 38px; fill: #a09a8f; }
+.stop-current rect { fill: var(--accent); stroke: #fff; stroke-width: 4; }
+.stop-current text { font-size: 46px; font-weight: 600; fill: #0a0908; }
+.stop-halo { fill: none; stroke: var(--accent); stroke-width: 5; }
+[data-collection="cosmos"] .foot { bottom: 2.4rem; }
+[data-collection="cosmos"] .foot svg { overflow: visible; }
+[data-collection="cosmos"] .caption { left: 3rem; bottom: 8.95rem; width: 35rem; }
 
 .is-out { opacity: 0; }
 

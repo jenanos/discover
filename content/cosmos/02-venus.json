@@ -1,0 +1,123 @@
+{
+  "id": "venus",
+  "order": 2,
+  "name": "Venus",
+  "label": "Planet nummer 2 fra sola",
+  "place": "venus",
+  "status": "published",
+  "accent": "#eab45c",
+  "background": "#0d0905",
+  "properties": [
+    {
+      "label": "Diameter",
+      "value": "12 104 km",
+      "sources": [
+        "nasa-planettabell"
+      ]
+    },
+    {
+      "label": "Avstand fra sola",
+      "value": "108 millioner km",
+      "sources": [
+        "nasa-planettabell"
+      ]
+    },
+    {
+      "label": "Et døgn",
+      "value": "117 jorddøgn",
+      "sources": [
+        "nasa-planettabell"
+      ]
+    },
+    {
+      "label": "Et år",
+      "value": "225 jorddøgn",
+      "sources": [
+        "nasa-planettabell",
+        "nasa-venus"
+      ]
+    },
+    {
+      "label": "Middeltemperatur",
+      "value": "464 °C",
+      "sources": [
+        "nasa-planettabell"
+      ]
+    }
+  ],
+  "image": {
+    "file": "cosmos-venus.webp",
+    "caption": "Overflaten på Venus, kartlagt med radar gjennom skyene. Fargene er lagt til etterpå.",
+    "credit": "venus-magellan"
+  },
+  "facts": [
+    {
+      "id": "venus-1",
+      "title": "Varmere enn Merkur",
+      "text": "Venus er den varmeste planeten, selv om Merkur ligger nærmere sola. Den tykke lufta av karbondioksid fanger varmen. På bakken er det over 460 grader, nok til å smelte bly.",
+      "sources": [
+        "nasa-venus",
+        "nasa-planettabell"
+      ]
+    },
+    {
+      "id": "venus-2",
+      "title": "Sola står opp i vest",
+      "text": "Venus snurrer motsatt vei av jorda. Derfor ville du sett sola stå opp i vest og gå ned i øst. Men du måtte vært tålmodig: Det går 117 jorddøgn mellom hver soloppgang.",
+      "sources": [
+        "nasa-venus",
+        "nasa-planettabell"
+      ]
+    },
+    {
+      "id": "venus-3",
+      "title": "Som å stå på dypt vann",
+      "text": "Lufta på Venus er så tung at trykket ved bakken er rundt 93 ganger høyere enn hjemme hos oss. Det tilsvarer å være mer enn 900 meter under vann på jorda.",
+      "sources": [
+        "nasa-venus"
+      ]
+    },
+    {
+      "id": "venus-4",
+      "title": "To timer, så var det slutt",
+      "text": "I 1982 landet den sovjetiske sonden Venera 13 på Venus og tok de første fargebildene derfra. Så ble heten og trykket for mye. Den holdt ut i litt over to timer, og ingen sonde har klart seg lenger.",
+      "sources": [
+        "snl-venus"
+      ]
+    },
+    {
+      "id": "venus-5",
+      "title": "Morgenstjerna er ingen stjerne",
+      "text": "Bare sola og månen lyser sterkere på himmelen enn Venus. I gamle dager trodde mange at morgenstjerna og aftenstjerna var to ulike stjerner. Begge er planeten Venus.",
+      "sources": [
+        "snl-venus",
+        "nasa-venus"
+      ]
+    },
+    {
+      "id": "venus-6",
+      "title": "Skyer av syre",
+      "text": "Venus er pakket inn i tette skyer av svovelsyre, som blåser rundt planeten i opptil 360 kilometer i timen. Femti kilometer oppe er det merkelig nok ganske lunt, mellom 30 og 70 grader.",
+      "sources": [
+        "nasa-venus"
+      ]
+    },
+    {
+      "id": "venus-7",
+      "title": "Jordas hissige tvilling",
+      "text": "Venus og jorda er nesten like store, og begge har en kjerne av jern. Trolig hadde Venus også hav en gang. I dag er den ene full av liv, og den andre er en glovarm ørken.",
+      "sources": [
+        "nasa-venus"
+      ]
+    },
+    {
+      "id": "venus-8",
+      "title": "Den tregeste piruetten",
+      "text": "Venus bruker 243 jorddøgn på å snurre én gang rundt seg selv. En hel runde rundt sola tar bare 225. Ingen annen planet snurrer så langsomt.",
+      "sources": [
+        "nasa-venus",
+        "nasa-planettabell"
+      ]
+    }
+  ]
+}

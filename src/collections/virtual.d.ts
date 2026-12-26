@@ -1,5 +1,5 @@
 /** Lages av build/plugin.ts fra filene i content/. */
-declare module 'virtual:elements' {
-  export const manifest: unknown;
+declare module 'virtual:content' {
+  export const manifests: unknown;
   export const table: unknown;
 }

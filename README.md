@@ -1,12 +1,17 @@
 # Discover
 
-En illustrert faktabok for TV. Den viser ett grunnstoff i en time, med et stort motiv, noen nøkkeltall og korte faktatekster som byttes av seg selv. Så kommer det neste. Siden er laget for å åpnes på en Chromecast fra Homey og trenger verken klikk, lyd eller innlogging.
+En illustrert faktabok for TV. Den viser ett tema i en time, med et stort motiv, noen nøkkeltall og korte faktatekster som byttes av seg selv. Så kommer det neste. Siden er laget for å åpnes på en Chromecast fra Homey og trenger verken klikk, lyd eller innlogging.
 
-Første versjon er **Elements**: ti grunnstoffer (H, He, C, O, Al, Si, Fe, Cu, Ag og Au) med åtte faktatekster hver, og hele periodesystemet.
+Den har to samlinger, med ti oppslag i hver og åtte faktatekster per oppslag:
+
+- **Elements**: grunnstoffene H, He, C, O, Al, Si, Fe, Cu, Ag og Au, med hele periodesystemet.
+- **Cosmos**: en reise fra Merkur til Andromedagalaksen, med et kart som viser hvor vi er.
 
 **Nettsted:** <https://jenanos.github.io/discover/>
 
 ![Gull](docs/skjermbilder/gull-1080p.png)
+
+![Saturn](docs/skjermbilder/saturn-1080p.png)
 
 ## Lenker til Homey
 
@@ -15,6 +20,8 @@ La Homey åpne én av disse på Chromecasten. Ingenting annet må settes opp.
 | Lenke | Hva den gjør |
 | --- | --- |
 | `https://jenanos.github.io/discover/elements/` | Dagens grunnstoff først, så et nytt hver time. Ny faktatekst hvert 30. sekund |
+| `https://jenanos.github.io/discover/cosmos/` | Dagens sted i verdensrommet først, så et nytt hver time |
+| `…/cosmos/?id=saturn` | Hold Saturn på skjermen |
 | `…/elements/?order=shuffle` | Blandet rekkefølge, alle én gang per runde |
 | `…/elements/?order=random` | Tilfeldig valg hver gang |
 | `…/elements/?interval=300` | Nytt grunnstoff hvert femte minutt |
@@ -22,16 +29,16 @@ La Homey åpne én av disse på Chromecasten. Ingenting annet må settes opp.
 | `…/elements/?id=79` | Hold gull på skjermen |
 | `…/elements/?id=29&facts=20&motion=off` | Kobber, ny tekst hvert 20. sekund, ingen bevegelse |
 
-`/discover/` viser det samme som `/discover/elements/`, men skal senere bli en felles morgenvisning. Bruk `/elements/` hvis du alltid vil ha grunnstoffer.
+`/discover/` viser det samme som `/discover/elements/`, men skal senere bli en felles morgenvisning. Bruk `/elements/` hvis du alltid vil ha grunnstoffer. Alle parameterne under virker i begge samlingene.
 
 ### Parametere
 
 | Navn | Verdier | Standard | Grenser |
 | --- | --- | --- | --- |
 | `order` | `sequential`, `shuffle`, `random` | `sequential` | |
-| `id` | atomnummeret til et ferdig oppslag | dagens | |
+| `id` | atomnummeret i Elements. I Cosmos: `merkur`, `venus`, `jorda`, `manen`, `mars`, `jupiter`, `saturn`, `uranus`, `neptun` eller `andromeda` | dagens | |
 | `facts` | sekunder per faktatekst | 30 | 10–3600 |
-| `interval` | sekunder per grunnstoff | 3600 (en time) | 60–86 400. Største verdi gir ett per kalenderdag |
+| `interval` | sekunder per oppslag | 3600 (en time) | 60–86 400. Største verdi gir ett per kalenderdag |
 | `motion` | `off` slår av all animasjon | på | |
 
 - Tall utenfor grensene flyttes til nærmeste grense. Null, negative tall og tekst ignoreres.
@@ -43,9 +50,9 @@ La Homey åpne én av disse på Chromecasten. Ingenting annet må settes opp.
 
 - Siden starter på dagens oppslag og går til det neste etter en time, regnet fra den ble åpnet. Åpnes den på nytt, begynner den på dagens oppslag igjen.
 - Ved midnatt begynner den på det nye døgnets oppslag. Datoen er alltid kalenderdatoen i Oslo, også når enheten bruker en annen tidssone.
-- Sekvensen starter 1. januar 2027 med hydrogen. Datoen settes i [`src/config.ts`](src/config.ts). Tidligere datoer teller bakover.
+- Sekvensene starter 1. januar 2027 med hydrogen og Merkur. Datoen settes i [`src/config.ts`](src/config.ts). Tidligere datoer teller bakover.
 - Valget regnes ut fra dato, rekkefølge og lista over ferdige oppslag. Ingenting lagres på enheten.
-- **Når du legger til et oppslag, endres rekkefølgen.** Plassen regnes som «dager siden start» delt på antall oppslag, så dagens stoff kan hoppe den dagen du publiserer. Etterpå er alt stabilt igjen.
+- **Når du legger til et oppslag, endres rekkefølgen.** Plassen regnes som «dager siden start» delt på antall oppslag, så dagens oppslag kan hoppe den dagen du publiserer. Etterpå er alt stabilt igjen.
 
 ## Kjøre lokalt
 
@@ -71,9 +78,22 @@ Eksempel: neon, atomnummer 10. Visningskoden skal ikke endres.
 2. Legg inn opphav og lisens i `content/credits.json`.
 3. Kopier `content/elements/079-gull.json` til `content/elements/010-neon.json`. Endre `id`, `number`, farger, 3–5 egenskaper, bilde og minst åtte faktatekster.
 4. Hver egenskap og faktatekst må vise til minst én kilde i `content/sources.json`. Legg til nye kilder der.
-5. Kjør `npm run check` og `npm run test:e2e`, og se på `/elements/?id=10`. Legg også `'10'` inn i `IDS` i `tests/e2e/helpers.ts` og tallet i lista i `tests/unit/content.test.ts`.
+5. Kjør `npm run check` og `npm run test:e2e`, og se på `/elements/?id=10`. Nettlesertestene finner nye oppslag av seg selv.
 
 Navn og symbol hentes fra `content/periodic-table.json`. Sett `"status": "draft"` for å jobbe med et oppslag uten å vise det. Kontrollen stopper bygget ved manglende kilde, manglende bilde, for lange tekster, lav kontrast og desimalpunktum.
+
+## Legge til et sted i Cosmos
+
+Framgangsmåten er den samme, men fila heter for eksempel `content/cosmos/11-titan.json`. Den har noen egne felter:
+
+| Felt | Innhold |
+| --- | --- |
+| `id` | Kort navn til lenken, bare a–z, tall og bindestrek |
+| `order` | Plassen i rekkefølgen. Filnavnet begynner med samme tall |
+| `name` og `label` | Navnet og linja under det |
+| `place` | Hvor på kartet oppslaget hører til: en planet, `månen` eller `andromeda`. Titan bruker `saturn` |
+
+Nye steder på selve kartet legges til i `src/cosmos/map.ts`.
 
 ## Publisering på GitHub Pages
 
@@ -86,8 +106,9 @@ Bygget bruker bare relative adresser. Det virker derfor både under `/discover/`
 | Sted | Innhold |
 | --- | --- |
 | `content/` | Oppslag, periodesystem, kilder, krediteringer og bilder |
-| `src/core/` | Dato, valg av oppslag, tidsplan og URL-parametere. Vet ingenting om grunnstoffer |
-| `src/elements/` | Visningen av grunnstoffer |
+| `src/core/` | Dato, valg av oppslag, tidsplan og URL-parametere. Vet ingenting om innholdet |
+| `src/collections/` | Visning og lasting som samlingene deler |
+| `src/elements/`, `src/cosmos/` | Kartet i hver samling |
 | `build/` | Innholdskontroll, Vite-plugin og lokal server |
 | `tools/images/` | Skriptene som lagde bildene |
 | `docs/` | [Prøving på TV](docs/tv-test.md), [sluttrapport](docs/rapport.md) og skjermbilder |
@@ -98,4 +119,4 @@ JavaScript bygges til ES2015 i ett vanlig skript, og CSS til det Chrome 60 forst
 
 ## Lisenser
 
-Bildene kommer fra NASA, Wikimedia Commons og Flickr, eller er laget til prosjektet. Se [KREDITERING.md](KREDITERING.md). To av bildene, silisium og kobber, er delt under CC BY-SA 3.0, og det gjelder også de bearbeidede versjonene. Det er ikke valgt lisens for koden og tekstene ennå.
+Bildene kommer fra NASA, ESA, Wikimedia Commons og Flickr, eller er laget til prosjektet. Se [KREDITERING.md](KREDITERING.md). To av bildene, silisium og kobber, er delt under CC BY-SA 3.0, og det gjelder også de bearbeidede versjonene. Det er ikke valgt lisens for koden og tekstene ennå.

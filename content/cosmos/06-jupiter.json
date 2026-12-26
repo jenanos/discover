@@ -1,0 +1,122 @@
+{
+  "id": "jupiter",
+  "order": 6,
+  "name": "Jupiter",
+  "label": "Planet nummer 5 fra sola",
+  "place": "jupiter",
+  "status": "published",
+  "accent": "#eeb989",
+  "background": "#0c0907",
+  "properties": [
+    {
+      "label": "Diameter",
+      "value": "142 984 km",
+      "sources": [
+        "nasa-planettabell"
+      ]
+    },
+    {
+      "label": "Avstand fra sola",
+      "value": "779 millioner km",
+      "sources": [
+        "nasa-planettabell"
+      ]
+    },
+    {
+      "label": "Et døgn",
+      "value": "9,9 timer",
+      "sources": [
+        "nasa-planettabell"
+      ]
+    },
+    {
+      "label": "Et år",
+      "value": "12 jordår",
+      "sources": [
+        "nasa-planettabell",
+        "nasa-jupiter"
+      ]
+    },
+    {
+      "label": "Middeltemperatur",
+      "value": "−110 °C",
+      "sources": [
+        "nasa-planettabell"
+      ]
+    }
+  ],
+  "image": {
+    "file": "cosmos-jupiter.webp",
+    "caption": "Jupiter sett av romteleskopet Hubble i 2019. Den store røde flekken er en storm.",
+    "credit": "jupiter-hubble"
+  },
+  "facts": [
+    {
+      "id": "jupiter-1",
+      "title": "Tusen jordkloder",
+      "text": "Jupiter er størst av alle planetene. Var den hul, ville det vært plass til tusen jordkloder inni. Den veier mer enn dobbelt så mye som alle de andre planetene til sammen.",
+      "sources": [
+        "nasa-jupiter"
+      ]
+    },
+    {
+      "id": "jupiter-2",
+      "title": "En storm større enn jorda",
+      "text": "Den store røde flekken er en storm som kunne slukt hele jorda. Den har rast i minst 150 år. Nye bilder fra Hubble viser at den dirrer litt, omtrent som gelé.",
+      "sources": [
+        "nasa-rode-flekk"
+      ]
+    },
+    {
+      "id": "jupiter-3",
+      "title": "Et døgn på under ti timer",
+      "text": "Jupiter snurrer raskere enn noen annen planet. Et helt døgn er over på under ti timer. Den voldsomme farten er med på å dra skyene ut i lange striper.",
+      "sources": [
+        "nasa-jupiter",
+        "nasa-planettabell"
+      ]
+    },
+    {
+      "id": "jupiter-4",
+      "title": "Ingen steder å lande",
+      "text": "Jupiter har ingen fast bakke. Den er en enorm kule av gass og væske, mest hydrogen og helium. En romsonde som dykker ned, blir til slutt knust og smeltet av trykket og varmen.",
+      "sources": [
+        "nasa-jupiter"
+      ]
+    },
+    {
+      "id": "jupiter-5",
+      "title": "Fire lyspunkter i 1610",
+      "text": "I 1610 oppdaget Galileo Galilei fire måner rundt Jupiter med et tidlig teleskop. Før det visste ingen at andre planeter hadde måner. I dag kjenner vi mer enn 90 av dem.",
+      "sources": [
+        "nasa-jupiter",
+        "nasa-manen",
+        "nasa-planettabell"
+      ]
+    },
+    {
+      "id": "jupiter-6",
+      "title": "Et hav under isen",
+      "text": "Under isen på månen Europa ligger det trolig et salt hav. Kanskje kan noe leve der. Romsonden Europa Clipper ble skutt opp i 2024 for å undersøke månen på nært hold.",
+      "sources": [
+        "nasa-europa"
+      ]
+    },
+    {
+      "id": "jupiter-7",
+      "title": "Månen full av vulkaner",
+      "text": "Jupiters måne Io har hundrevis av vulkaner, og noen spruter lava mange kilometer til værs. Månen blir dratt og klemt av Jupiter og nabomånene. Det holder den glovarm inni.",
+      "sources": [
+        "nasa-io"
+      ]
+    },
+    {
+      "id": "jupiter-8",
+      "title": "En måne større enn en planet",
+      "text": "Ganymedes er den største månen i solsystemet, større enn planeten Merkur. Den er også den eneste månen vi vet har sitt eget magnetfelt. Derfor har den polarlys.",
+      "sources": [
+        "nasa-ganymedes"
+      ]
+    }
+  ]
+}

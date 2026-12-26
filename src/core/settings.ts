@@ -28,7 +28,7 @@ function seconds(raw: string | null, min: number, max: number): number | null {
 export function parseSettings(search: string, publishedIds: readonly string[]): Settings {
   const params = new URLSearchParams(search);
   const order = (params.get('order') || '').trim().toLowerCase();
-  const id = (params.get('id') || '').trim();
+  const id = (params.get('id') || '').trim().toLowerCase();
   const facts = seconds(params.get('facts'), LIMITS.facts.min, LIMITS.facts.max);
   const interval = seconds(params.get('interval'), LIMITS.interval.min, LIMITS.interval.max);
   const every = interval === null ? LIMITS.interval.fallback : interval;

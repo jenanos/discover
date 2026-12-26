@@ -23,17 +23,161 @@
     "url": "https://www.ebi.ac.uk/pdbe/node/22848",
     "checked": "2026-12-25"
   },
+  "esa-bepicolombo": {
+    "title": "BepiColombo",
+    "publisher": "ESA",
+    "url": "https://www.esa.int/Science_Exploration/Space_Science/BepiColombo",
+    "checked": "2026-12-26"
+  },
+  "esa-olympus": {
+    "title": "At the foot of the Red Planet's giant volcano",
+    "publisher": "ESA",
+    "url": "https://www.esa.int/Our_Activities/Space_Science/Mars_Express/At_the_foot_of_the_Red_Planet_s_giant_volcano",
+    "checked": "2026-12-26"
+  },
+  "nasa-artemis2": {
+    "title": "NASA Welcomes Record-Setting Artemis II Moonfarers Back to Earth",
+    "publisher": "NASA",
+    "url": "https://www.nasa.gov/news-release/nasa-welcomes-record-setting-artemis-ii-moonfarers-back-to-earth/",
+    "checked": "2026-12-26"
+  },
+  "nasa-enceladus": {
+    "title": "Enceladus",
+    "publisher": "NASA",
+    "url": "https://science.nasa.gov/saturn/moons/enceladus/",
+    "checked": "2026-12-26"
+  },
+  "nasa-europa": {
+    "title": "Europa",
+    "publisher": "NASA",
+    "url": "https://science.nasa.gov/jupiter/jupiter-moons/europa/",
+    "checked": "2026-12-26"
+  },
+  "nasa-ganymedes": {
+    "title": "Ganymede",
+    "publisher": "NASA",
+    "url": "https://science.nasa.gov/jupiter/jupiter-moons/ganymede/",
+    "checked": "2026-12-26"
+  },
+  "nasa-ingenuity": {
+    "title": "Ingenuity Mars Helicopter",
+    "publisher": "NASA",
+    "url": "https://science.nasa.gov/mission/mars-2020-perseverance/ingenuity-mars-helicopter/",
+    "checked": "2026-12-26"
+  },
+  "nasa-io": {
+    "title": "Io",
+    "publisher": "NASA",
+    "url": "https://science.nasa.gov/jupiter/jupiter-moons/io/",
+    "checked": "2026-12-26"
+  },
+  "nasa-iss": {
+    "title": "Space Station Facts and Figures",
+    "publisher": "NASA",
+    "url": "https://www.nasa.gov/international-space-station/space-station-facts-and-figures/",
+    "checked": "2026-12-26"
+  },
+  "nasa-jorda": {
+    "title": "Earth: Facts",
+    "publisher": "NASA",
+    "url": "https://science.nasa.gov/earth/facts/",
+    "checked": "2026-12-26"
+  },
   "nasa-jupiter": {
     "title": "Jupiter: Facts",
     "publisher": "NASA",
-    "url": "https://science.nasa.gov/jupiter/jupiter-facts/",
-    "checked": "2026-12-25"
+    "url": "https://science.nasa.gov/jupiter/facts/",
+    "checked": "2026-12-26"
+  },
+  "nasa-lysebla-prikk": {
+    "title": "Voyager 1's Pale Blue Dot",
+    "publisher": "NASA",
+    "url": "https://science.nasa.gov/mission/voyager/voyager-1s-pale-blue-dot/",
+    "checked": "2026-12-26"
+  },
+  "nasa-m31": {
+    "title": "Messier 31",
+    "publisher": "NASA",
+    "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-31/",
+    "checked": "2026-12-26"
+  },
+  "nasa-m31-kollisjon": {
+    "title": "Apocalypse When? Hubble Casts Doubt on Certainty of Galactic Collision",
+    "publisher": "NASA",
+    "url": "https://science.nasa.gov/missions/hubble/apocalypse-when-hubble-casts-doubt-on-certainty-of-galactic-collision/",
+    "checked": "2026-12-26"
+  },
+  "nasa-m31-mosaikk": {
+    "title": "NASA's Hubble Traces Hidden History of Andromeda Galaxy",
+    "publisher": "NASA",
+    "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-traces-hidden-history-of-andromeda-galaxy/",
+    "checked": "2026-12-26"
+  },
+  "nasa-manen": {
+    "title": "Moon: Facts",
+    "publisher": "NASA",
+    "url": "https://science.nasa.gov/moon/facts/",
+    "checked": "2026-12-26"
   },
   "nasa-mars": {
     "title": "Mars: Facts",
     "publisher": "NASA",
     "url": "https://science.nasa.gov/mars/facts/",
-    "checked": "2026-12-25"
+    "checked": "2026-12-26"
+  },
+  "nasa-mars-solnedgang": {
+    "title": "Sunset at Mars' Gale Crater (Curiosity)",
+    "publisher": "NASA",
+    "url": "https://science.nasa.gov/resource/sunset-at-mars-gale-crater-curiosity/",
+    "checked": "2026-12-26"
+  },
+  "nasa-merkur": {
+    "title": "Mercury: Facts",
+    "publisher": "NASA",
+    "url": "https://science.nasa.gov/mercury/facts/",
+    "checked": "2026-12-26"
+  },
+  "nasa-merkur-krymper": {
+    "title": "The Incredible Shrinking Mercury is Active After All",
+    "publisher": "NASA",
+    "url": "https://www.nasa.gov/solar-system/the-incredible-shrinking-mercury-is-active-after-all/",
+    "checked": "2026-12-26"
+  },
+  "nasa-neptun": {
+    "title": "Neptune: Facts",
+    "publisher": "NASA",
+    "url": "https://science.nasa.gov/neptune/facts/",
+    "checked": "2026-12-26"
+  },
+  "nasa-planettabell": {
+    "title": "Planetary Fact Sheet - Metric",
+    "publisher": "NASA Goddard / NSSDCA",
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+    "checked": "2026-12-26"
+  },
+  "nasa-ringregn": {
+    "title": "NASA Research Reveals Saturn is Losing Its Rings at Worst-Case-Scenario Rate",
+    "publisher": "NASA",
+    "url": "https://science.nasa.gov/solar-system/planets/saturn/nasa-research-reveals-saturn-is-losing-its-rings-at-worst-case-scenario-rate/",
+    "checked": "2026-12-26"
+  },
+  "nasa-rode-flekk": {
+    "title": "NASA's Hubble Watches Jupiter's Great Red Spot Behave Like a Stress Ball",
+    "publisher": "NASA",
+    "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-watches-jupiters-great-red-spot-behave-like-a-stress-ball/",
+    "checked": "2026-12-26"
+  },
+  "nasa-saturn": {
+    "title": "Saturn: Facts",
+    "publisher": "NASA",
+    "url": "https://science.nasa.gov/saturn/facts/",
+    "checked": "2026-12-26"
+  },
+  "nasa-sekskant": {
+    "title": "In Full View: Saturn's Streaming Hexagon",
+    "publisher": "NASA",
+    "url": "https://science.nasa.gov/photojournal/in-full-view-saturns-streaming-hexagon/",
+    "checked": "2026-12-26"
   },
   "nasa-sola": {
     "title": "Sun: Facts",
@@ -41,11 +185,47 @@
     "url": "https://science.nasa.gov/sun/facts/",
     "checked": "2026-12-25"
   },
+  "nasa-titan": {
+    "title": "Titan",
+    "publisher": "NASA",
+    "url": "https://science.nasa.gov/saturn/moons/titan/",
+    "checked": "2026-12-26"
+  },
+  "nasa-uranus": {
+    "title": "Uranus: Facts",
+    "publisher": "NASA",
+    "url": "https://science.nasa.gov/uranus/facts/",
+    "checked": "2026-12-26"
+  },
+  "nasa-uranus-ny-mane": {
+    "title": "New Moon Discovered Orbiting Uranus Using NASA's Webb Telescope",
+    "publisher": "NASA",
+    "url": "https://science.nasa.gov/blogs/webb/2025/08/19/new-moon-discovered-orbiting-uranus-using-nasas-webb-telescope/",
+    "checked": "2026-12-26"
+  },
+  "nasa-uranus-utforsking": {
+    "title": "Uranus: Exploration",
+    "publisher": "NASA",
+    "url": "https://science.nasa.gov/uranus/exploration/",
+    "checked": "2026-12-26"
+  },
+  "nasa-venus": {
+    "title": "Venus: Facts",
+    "publisher": "NASA",
+    "url": "https://science.nasa.gov/venus/facts/",
+    "checked": "2026-12-26"
+  },
   "nasa-webb": {
     "title": "Webb's Mirrors",
     "publisher": "NASA",
     "url": "https://science.nasa.gov/mission/webb/webbs-mirrors/",
     "checked": "2026-12-25"
+  },
+  "noaa-midthavsrygg": {
+    "title": "What is the mid-ocean ridge?",
+    "publisher": "NOAA Ocean Exploration",
+    "url": "https://oceanexplorer.noaa.gov/ocean-fact/mid-ocean-ridge/",
+    "checked": "2026-12-26"
   },
   "noaa-oksygen": {
     "title": "How much oxygen comes from the ocean?",
@@ -124,6 +304,12 @@
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/aluminium",
     "checked": "2026-12-25"
+  },
+  "snl-andromeda": {
+    "title": "Andromedagalaksen",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Andromedagalaksen",
+    "checked": "2026-12-26"
   },
   "snl-argentina": {
     "title": "Argentina",
@@ -239,6 +425,12 @@
     "url": "https://snl.no/korund",
     "checked": "2026-12-25"
   },
+  "snl-manen": {
+    "title": "Månen",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/M%C3%A5nen",
+    "checked": "2026-12-26"
+  },
   "snl-messing": {
     "title": "Messing",
     "publisher": "Store norske leksikon",
@@ -250,6 +442,12 @@
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/myrmalm",
     "checked": "2026-12-25"
+  },
+  "snl-neptun": {
+    "title": "Neptun (planet)",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Neptun_-_planet",
+    "checked": "2026-12-26"
   },
   "snl-nordlys": {
     "title": "Nordlys",
@@ -311,6 +509,12 @@
     "url": "https://snl.no/st%C3%A5l",
     "checked": "2026-12-25"
   },
+  "snl-venus": {
+    "title": "Venus (planet)",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Venus_-_planet",
+    "checked": "2026-12-26"
+  },
   "snl-widmanstatten": {
     "title": "Widmanstättenstruktur",
     "publisher": "Store norske leksikon",
@@ -357,5 +561,11 @@
     "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-silver.pdf",
     "year": 2025,
     "checked": "2026-12-25"
+  },
+  "usgs-vann": {
+    "title": "How Much Water is There on Earth?",
+    "publisher": "U.S. Geological Survey",
+    "url": "https://www.usgs.gov/water-science-school/science/how-much-water-there-earth",
+    "checked": "2026-12-26"
   }
 }

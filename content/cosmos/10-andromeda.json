@@ -1,0 +1,122 @@
+{
+  "id": "andromeda",
+  "order": 10,
+  "name": "Andromeda",
+  "label": "Nærmeste store nabogalakse",
+  "place": "andromeda",
+  "status": "published",
+  "accent": "#d8bfe6",
+  "background": "#07060c",
+  "properties": [
+    {
+      "label": "Type",
+      "value": "Spiralgalakse",
+      "sources": [
+        "snl-andromeda"
+      ]
+    },
+    {
+      "label": "Avstand fra oss",
+      "value": "2,5 millioner lysår",
+      "sources": [
+        "nasa-m31-mosaikk"
+      ]
+    },
+    {
+      "label": "Bredde",
+      "value": "Minst 150 000 lysår",
+      "sources": [
+        "snl-andromeda"
+      ]
+    },
+    {
+      "label": "Antall stjerner",
+      "value": "Over 1000 milliarder",
+      "sources": [
+        "nasa-m31-mosaikk"
+      ]
+    },
+    {
+      "label": "Uten kikkert",
+      "value": "Så vidt synlig",
+      "sources": [
+        "snl-andromeda",
+        "nasa-m31-mosaikk"
+      ]
+    }
+  ],
+  "image": {
+    "file": "cosmos-andromeda.webp",
+    "caption": "Andromedagalaksen og to små følgegalakser, fotografert med teleskop fra jorda.",
+    "credit": "andromeda-evans"
+  },
+  "facts": [
+    {
+      "id": "andromeda-1",
+      "title": "Du ser rett inn i fortida",
+      "text": "Lyset fra Andromeda har vært på vei i 2,5 millioner år. Du ser altså galaksen slik den var da lyset dro. Hvordan den ser ut akkurat nå, er det ingen på jorda som vet.",
+      "sources": [
+        "nasa-m31-mosaikk"
+      ]
+    },
+    {
+      "id": "andromeda-2",
+      "title": "En galakse du kan se selv",
+      "text": "På en klar og mørk høstkveld kan du se Andromeda uten kikkert. Den ligner en liten, uklar flekk. Den flekken er en hel galakse, 2,5 millioner lysår unna.",
+      "sources": [
+        "nasa-m31-mosaikk",
+        "snl-andromeda"
+      ]
+    },
+    {
+      "id": "andromeda-3",
+      "title": "Bredere enn seks fullmåner",
+      "text": "Andromeda er egentlig seks ganger så bred på himmelen som fullmånen. Men lyset fra de ytre delene er svakt. Uten kikkert ser du bare den lyse midten.",
+      "sources": [
+        "nasa-m31",
+        "nasa-m31-mosaikk"
+      ]
+    },
+    {
+      "id": "andromeda-4",
+      "title": "Tusen milliarder stjerner",
+      "text": "Andromeda har mer enn tusen milliarder stjerner. Romteleskopet Hubble kan skille over 200 millioner av dem fra hverandre. Og det er bare de som lyser sterkere enn sola.",
+      "sources": [
+        "nasa-m31-mosaikk"
+      ]
+    },
+    {
+      "id": "andromeda-5",
+      "title": "Kommer vi til å krasje?",
+      "text": "Andromeda og Melkeveien trekker på hverandre. Lenge var forskerne sikre på at de ville kollidere. Nye beregninger sier at sjansen er omtrent som mynt og kron de neste ti milliarder årene.",
+      "sources": [
+        "nasa-m31-kollisjon"
+      ]
+    },
+    {
+      "id": "andromeda-6",
+      "title": "Da universet ble større",
+      "text": "For hundre år siden trodde mange at Melkeveien var hele universet. Så viste Edwin Hubble at Andromeda lå langt utenfor. Plutselig var universet uendelig mye større enn noen hadde trodd.",
+      "sources": [
+        "nasa-m31-mosaikk"
+      ]
+    },
+    {
+      "id": "andromeda-7",
+      "title": "Bildet som tok ti år",
+      "text": "Hubble brukte over ti år på å fotografere hele Andromeda. Over 600 bilder måtte settes sammen som et puslespill. Det er den største bildemosaikken Hubble har laget.",
+      "sources": [
+        "nasa-m31-mosaikk"
+      ]
+    },
+    {
+      "id": "andromeda-8",
+      "title": "Kjent i over tusen år",
+      "text": "Den eldste beskrivelsen vi kjenner av Andromeda, er fra år 964. Den står i en bok av den persiske astronomen al-Sufi. Han hadde ikke teleskop, bare gode øyne og mørk himmel.",
+      "sources": [
+        "nasa-m31"
+      ],
+      "note": "Teleskopet kom rundt 1608."
+    }
+  ]
+}

@@ -92,7 +92,97 @@ Samme opplysninger følger med nettstedet i `kreditering.txt`. Kilden er `conten
 - Kilde: <https://commons.wikimedia.org/wiki/File:Gold_nugget_(Australia)_4_(16848647509).jpg>
 - Endringer: Frilagt på ny bakgrunn, justert lys og farge.
 
-NASA har ikke godkjent eller støttet dette prosjektet.
+### Merkur, 14. januar 2008
+
+- Fil: `content/images/cosmos-merkur.webp`
+- Tittel: High-Resolution View from Mercury Flyby 1 (PIA13840)
+- Opphav: NASA/Johns Hopkins University Applied Physics Laboratory/Carnegie Institution of Washington
+- Lisens: [Offentlig eie (NASA)](https://www.nasa.gov/nasa-brand-center/images-and-media/)
+- Kilde: <https://images.nasa.gov/details/PIA13840>
+- Endringer: Beskåret og skalert på ny bakgrunn, justert lys.
+
+### Overflaten på Venus, radarkart
+
+- Fil: `content/images/cosmos-venus.webp`
+- Tittel: Venus - Computer Simulated Global View Centered at 180 Degrees East Longitude (PIA00104)
+- Opphav: NASA/JPL
+- Lisens: [Offentlig eie (NASA)](https://www.nasa.gov/nasa-brand-center/images-and-media/)
+- Kilde: <https://images.nasa.gov/details/PIA00104>
+- Endringer: Beskåret og skalert på ny bakgrunn, justert lys. Skygge lagt til på den ene siden.
+
+### Jorda, 7. desember 1972
+
+- Fil: `content/images/cosmos-jorda.webp`
+- Tittel: View of the Earth seen by the Apollo 17 crew traveling toward the moon (AS17-148-22727)
+- Opphav: NASA
+- Lisens: [Offentlig eie (NASA)](https://www.nasa.gov/nasa-brand-center/images-and-media/)
+- Kilde: <https://images.nasa.gov/details/as17-148-22727>
+- Endringer: Beskåret og skalert på ny bakgrunn, justert lys.
+
+### Månen, 7. desember 1992
+
+- Fil: `content/images/cosmos-manen.webp`
+- Tittel: Earth Moon (PIA00405)
+- Opphav: NASA/JPL/USGS
+- Lisens: [Offentlig eie (NASA)](https://www.nasa.gov/nasa-brand-center/images-and-media/)
+- Kilde: <https://images.nasa.gov/details/PIA00405>
+- Endringer: Beskåret og skalert på ny bakgrunn, justert lys. Skygge lagt til på den ene siden.
+
+### Mars, mosaikk av bilder fra Viking
+
+- Fil: `content/images/cosmos-mars.webp`
+- Tittel: Global Color Views of Mars (PIA00407)
+- Opphav: NASA/JPL/USGS
+- Lisens: [Offentlig eie (NASA)](https://www.nasa.gov/nasa-brand-center/images-and-media/)
+- Kilde: <https://images.nasa.gov/details/PIA00407>
+- Endringer: Beskåret og skalert på ny bakgrunn, justert lys. Skygge lagt til på den ene siden.
+
+### Jupiter, 27. juni 2019
+
+- Fil: `content/images/cosmos-jupiter.webp`
+- Tittel: Hubble's New Portrait of Jupiter (heic1914a)
+- Opphav: NASA, ESA, A. Simon (Goddard Space Flight Center), M.H. Wong (University of California, Berkeley)
+- Lisens: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- Kilde: <https://esahubble.org/images/heic1914a/>
+- Endringer: Beskåret og skalert på ny bakgrunn, justert lys.
+
+### Saturn, 2016
+
+- Fil: `content/images/cosmos-saturn.webp`
+- Tittel: Saturn, Approaching Northern Summer (PIA21046)
+- Opphav: NASA/JPL-Caltech/Space Science Institute
+- Lisens: [Offentlig eie (NASA)](https://www.nasa.gov/nasa-brand-center/images-and-media/)
+- Kilde: <https://images.nasa.gov/details/PIA21046>
+- Endringer: Beskåret og skalert på ny bakgrunn, justert lys.
+
+### Uranus med ringer, 2023
+
+- Fil: `content/images/cosmos-uranus.webp`
+- Tittel: Uranus close-up view (NIRCam) (weic2332a)
+- Opphav: NASA, ESA, CSA, STScI
+- Lisens: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- Kilde: <https://esawebb.org/images/weic2332a/>
+- Endringer: Beskåret, forstørret og tonet ut mot ny bakgrunn, justert lys.
+
+### Neptun, august 1989
+
+- Fil: `content/images/cosmos-neptun.webp`
+- Tittel: Neptune, whole planet (PIA01492)
+- Opphav: NASA/JPL
+- Lisens: [Offentlig eie (NASA)](https://www.nasa.gov/nasa-brand-center/images-and-media/)
+- Kilde: <https://images.nasa.gov/details/PIA01492>
+- Endringer: Beskåret og skalert på ny bakgrunn, justert lys.
+
+### Andromedagalaksen
+
+- Fil: `content/images/cosmos-andromeda.webp`
+- Tittel: M31, the Andromeda Galaxy (now with h-alpha)
+- Opphav: Adam Evans
+- Lisens: [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)
+- Kilde: <https://commons.wikimedia.org/wiki/File:Andromeda_Galaxy_(with_h-alpha).jpg>
+- Endringer: Beskåret, tonet ut mot mørk bakgrunn, justert lys.
+
+NASA og ESA har ikke godkjent eller støttet dette prosjektet.
 
 ## Fonter
 

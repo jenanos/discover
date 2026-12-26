@@ -1,4 +1,29 @@
-# Sluttrapport, første versjon av Elements
+# Rapport
+
+## Cosmos og timeskift, 26. desember 2026
+
+Testet i nettleser på PC. **Ingenting er testet på Chromecast ennå.**
+
+| Kontroll | Resultat |
+| --- | --- |
+| Innholdskontroll | 20 oppslag, 160 faktatekster, 94 kilder |
+| Enhetstester | 74 bestått. Reisetidene for lyset på kartet er regnet mot NASAs middelavstander |
+| Nettlesertester mot produksjonsbygget | 58 bestått. Alle 160 tekster er målt i 720p og 1080p |
+| Eldre nettleser | Cosmos og Elements vist i Chromium 61 fra 2017, uten feil |
+| Skjermbilder sett på | Alle ti oppslag i Cosmos |
+
+Første åpning av Cosmos er på 50–220 kB. Andromeda er tyngst på grunn av alle stjernene.
+
+### Verdt å vite
+
+- Avstander og størrelser på kartet er ikke i målestokk. Rekkefølgen og reisetidene stemmer.
+- Radarbildet av Venus har kunstige farger, Uranus er fotografert i infrarødt, og blåfargen på Neptun er forsterket. Bildetekstene sier det.
+- Venus, månen og Mars er kartlagt i fullt lys. Skyggen på den ene siden er lagt til.
+- NASAs faktaside oppgir Olympus Mons til 40 km. ESA oppgir rundt 22 km, og det er brukt.
+- NASAs tabell har 28 måner ved Uranus. En 29. ble meldt i 2025, så tallet står ikke på skjermen.
+- Merkur- og månetekstene omtaler ferdene BepiColombo og Artemis II i 2026. De bør leses over om et par år.
+
+# Første versjon av Elements
 
 Testet 25. desember 2026 i nettleser på PC. **Ingenting er testet på Chromecast eller TV ennå.** Bruk [prøveprosedyren](tv-test.md).
 

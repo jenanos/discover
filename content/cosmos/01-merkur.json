@@ -1,0 +1,122 @@
+{
+  "id": "merkur",
+  "order": 1,
+  "name": "Merkur",
+  "label": "Planet nummer 1 fra sola",
+  "place": "merkur",
+  "status": "published",
+  "accent": "#d8c3ae",
+  "background": "#0b0a09",
+  "properties": [
+    {
+      "label": "Diameter",
+      "value": "4879 km",
+      "sources": [
+        "nasa-planettabell"
+      ]
+    },
+    {
+      "label": "Avstand fra sola",
+      "value": "58 millioner km",
+      "sources": [
+        "nasa-planettabell"
+      ]
+    },
+    {
+      "label": "Et døgn",
+      "value": "176 jorddøgn",
+      "sources": [
+        "nasa-planettabell"
+      ]
+    },
+    {
+      "label": "Et år",
+      "value": "88 jorddøgn",
+      "sources": [
+        "nasa-planettabell",
+        "nasa-merkur"
+      ]
+    },
+    {
+      "label": "Middeltemperatur",
+      "value": "167 °C",
+      "sources": [
+        "nasa-planettabell"
+      ]
+    }
+  ],
+  "image": {
+    "file": "cosmos-merkur.webp",
+    "caption": "Merkur fotografert av romsonden Messenger i 2008. Planeten ligner på månen vår.",
+    "credit": "merkur-messenger"
+  },
+  "facts": [
+    {
+      "id": "merkur-1",
+      "title": "Bursdag to ganger på én dag",
+      "text": "På Merkur går det 176 jorddøgn fra én soloppgang til den neste. På den tida rekker planeten to hele runder rundt sola. Du kunne altså hatt bursdag to ganger på samme dag.",
+      "sources": [
+        "nasa-merkur",
+        "nasa-planettabell"
+      ]
+    },
+    {
+      "id": "merkur-2",
+      "title": "To sonder er nettopp kommet fram",
+      "text": "Romsonden BepiColombo reiste i åtte år for å nå Merkur. I desember 2026 delte den seg i to: én europeisk og én japansk sonde. De skal utforske planeten fra hver sin bane.",
+      "sources": [
+        "esa-bepicolombo"
+      ]
+    },
+    {
+      "id": "merkur-3",
+      "title": "Glohett om dagen, iskaldt om natta",
+      "text": "Merkur har nesten ingen luft som kan holde på varmen. Derfor kan det bli 430 grader om dagen og 180 minusgrader om natta. Det er en forskjell på over 600 grader.",
+      "sources": [
+        "nasa-merkur"
+      ]
+    },
+    {
+      "id": "merkur-4",
+      "title": "Is på naboen til sola",
+      "text": "Det høres umulig ut, men det kan finnes is på Merkur. Noen dype kratre ved polene ligger alltid i skygge. Der er det så kaldt at vannis kan holde seg i milliarder av år.",
+      "sources": [
+        "nasa-merkur"
+      ]
+    },
+    {
+      "id": "merkur-5",
+      "title": "Planeten som krymper",
+      "text": "Det indre av Merkur kjølner sakte, og da trekker planeten seg sammen. Skorpa slår rynker, omtrent som skallet på et gammelt eple. Noen av rynkene er så unge at krympingen trolig pågår ennå.",
+      "sources": [
+        "nasa-merkur-krymper"
+      ]
+    },
+    {
+      "id": "merkur-6",
+      "title": "Den raskeste av alle",
+      "text": "Merkur farer av sted med 47 kilometer i sekundet. I den farten ville turen fra Oslo til Bergen tatt omtrent sju sekunder. Planeten har fått navn etter romernes raskeste gud.",
+      "sources": [
+        "nasa-merkur",
+        "nasa-planettabell"
+      ],
+      "note": "Luftlinje Oslo–Bergen er rundt 305 km: 305 / 47,4 = 6,4 s."
+    },
+    {
+      "id": "merkur-7",
+      "title": "Nesten bare en metallkule",
+      "text": "Merkur har en enorm kjerne av metall. Den når omtrent 85 prosent av veien ut til overflaten. Steinskallet utenpå er bare rundt 400 kilometer tykt.",
+      "sources": [
+        "nasa-merkur"
+      ]
+    },
+    {
+      "id": "merkur-8",
+      "title": "Sola som ombestemmer seg",
+      "text": "Noen steder på Merkur kan du se sola stå opp, gå ned igjen og så stå opp på nytt. Det skjer fordi planeten snurrer sakte, men går ekstra fort i banen når den er nærmest sola.",
+      "sources": [
+        "nasa-merkur"
+      ]
+    }
+  ]
+}

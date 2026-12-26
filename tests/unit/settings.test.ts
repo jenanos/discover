@@ -26,6 +26,9 @@ describe('URL-parametere', () => {
   it.each(['999', '3', 'gull', '079', '', '%00', '<script>'])('ignorerer ukjent id «%s»', (v) => {
     expect(parse(`?id=${v}`).id).toBeNull();
   });
+  it('godtar id med store bokstaver', () => {
+    expect(parseSettings('?id=Saturn', ['saturn']).id).toBe('saturn');
+  });
   it('ignorerer ukjent rekkefølge og bevegelse', () => {
     expect(parse('?order=baklengs&motion=kanskje')).toMatchObject({ order: 'sequential', motion: true });
   });

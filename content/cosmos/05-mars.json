@@ -1,0 +1,122 @@
+{
+  "id": "mars",
+  "order": 5,
+  "name": "Mars",
+  "label": "Planet nummer 4 fra sola",
+  "place": "mars",
+  "status": "published",
+  "accent": "#ee9a6c",
+  "background": "#0e0705",
+  "properties": [
+    {
+      "label": "Diameter",
+      "value": "6792 km",
+      "sources": [
+        "nasa-planettabell"
+      ]
+    },
+    {
+      "label": "Avstand fra sola",
+      "value": "228 millioner km",
+      "sources": [
+        "nasa-planettabell"
+      ]
+    },
+    {
+      "label": "Et døgn",
+      "value": "24 timer og 40 min",
+      "sources": [
+        "nasa-planettabell"
+      ]
+    },
+    {
+      "label": "Et år",
+      "value": "687 jorddøgn",
+      "sources": [
+        "nasa-planettabell",
+        "nasa-mars"
+      ]
+    },
+    {
+      "label": "Middeltemperatur",
+      "value": "−65 °C",
+      "sources": [
+        "nasa-planettabell"
+      ]
+    }
+  ],
+  "image": {
+    "file": "cosmos-mars.webp",
+    "caption": "Mars sett av romsondene Viking 1 og 2. Øverst ligger iskalotten ved nordpolen.",
+    "credit": "mars-viking"
+  },
+  "facts": [
+    {
+      "id": "mars-1",
+      "title": "Planeten som ruster",
+      "text": "Mars er rød fordi støvet er fullt av jern som har rustet. Vinden virvler det opp, så til og med himmelen får farge. På nært hold er bakken også brun og gyllen.",
+      "sources": [
+        "nasa-mars"
+      ]
+    },
+    {
+      "id": "mars-2",
+      "title": "Kjempevulkanen",
+      "text": "Vulkanen Olympus Mons rager rundt 22 kilometer over slettene på Mars. Det er mer enn dobbelt så høyt som jordas høyeste vulkan, Mauna Kea, selv når den måles helt fra havbunnen.",
+      "sources": [
+        "esa-olympus"
+      ]
+    },
+    {
+      "id": "mars-3",
+      "title": "Blå solnedgang på den røde planeten",
+      "text": "På jorda blir himmelen rød når sola går ned. På Mars er det omvendt. Der lyser det blått rundt sola, fordi det fine støvet i lufta slipper blått lys lettere gjennom enn rødt.",
+      "sources": [
+        "nasa-mars-solnedgang",
+        "nasa-mars"
+      ]
+    },
+    {
+      "id": "mars-4",
+      "title": "Helikopteret som ikke ville gi seg",
+      "text": "I 2021 fløy det lille helikopteret Ingenuity på Mars. Det var første gang noe fløy med motor på en annen planet. Planen var fem turer, men det ble hele 72 før det var slutt i 2024.",
+      "sources": [
+        "nasa-ingenuity"
+      ]
+    },
+    {
+      "id": "mars-5",
+      "title": "Hvor gammel er du på Mars?",
+      "text": "Døgnet på Mars er bare litt lengre enn vårt, men året varer i 687 jorddøgn. Et barn som er ti år på jorda, ville bare vært litt over fem år på Mars.",
+      "sources": [
+        "nasa-mars",
+        "nasa-planettabell"
+      ],
+      "note": "10 · 365,25 / 687 = 5,3."
+    },
+    {
+      "id": "mars-6",
+      "title": "Den største kløften",
+      "text": "Valles Marineris er en kløft på nesten 3900 kilometer. Den er mer enn ti ganger så lang som Grand Canyon i USA, og på det dypeste er det over ni kilometer ned til bunnen.",
+      "sources": [
+        "nasa-mars"
+      ]
+    },
+    {
+      "id": "mars-7",
+      "title": "Her rant det en gang elver",
+      "text": "Gamle elveleier og innsjøbunner viser at det har rent vann på Mars. I dag er lufta så tynn at flytende vann fort blir borte. Men det finnes fortsatt is under bakken ved polene.",
+      "sources": [
+        "nasa-mars"
+      ]
+    },
+    {
+      "id": "mars-8",
+      "title": "To månepoteter",
+      "text": "Mars har to små måner, Fobos og Deimos. De er for små til at tyngdekraften har gjort dem runde, og ligner poteter. Om rundt 50 millioner år vil Fobos styrte ned eller gå i stykker.",
+      "sources": [
+        "nasa-mars"
+      ]
+    }
+  ]
+}

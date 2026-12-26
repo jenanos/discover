@@ -1,0 +1,121 @@
+{
+  "id": "uranus",
+  "order": 8,
+  "name": "Uranus",
+  "label": "Planet nummer 7 fra sola",
+  "place": "uranus",
+  "status": "published",
+  "accent": "#a9c6ff",
+  "background": "#07080f",
+  "properties": [
+    {
+      "label": "Diameter",
+      "value": "51 118 km",
+      "sources": [
+        "nasa-planettabell"
+      ]
+    },
+    {
+      "label": "Avstand fra sola",
+      "value": "2,9 milliarder km",
+      "sources": [
+        "nasa-planettabell"
+      ]
+    },
+    {
+      "label": "Et døgn",
+      "value": "17 timer",
+      "sources": [
+        "nasa-planettabell"
+      ]
+    },
+    {
+      "label": "Et år",
+      "value": "84 jordår",
+      "sources": [
+        "nasa-planettabell",
+        "nasa-uranus"
+      ]
+    },
+    {
+      "label": "Middeltemperatur",
+      "value": "−195 °C",
+      "sources": [
+        "nasa-planettabell"
+      ]
+    }
+  ],
+  "image": {
+    "file": "cosmos-uranus.webp",
+    "caption": "Uranus og ringene i infrarødt lys, sett av romteleskopet James Webb i 2023.",
+    "credit": "uranus-webb"
+  },
+  "facts": [
+    {
+      "id": "uranus-1",
+      "title": "Planeten som har veltet",
+      "text": "Uranus ligger på siden. Mens de andre planetene snurrer som snurrebasser, triller Uranus rundt sola som en ball. Kanskje ble den truffet av en klode på størrelse med jorda for lenge siden.",
+      "sources": [
+        "nasa-uranus"
+      ]
+    },
+    {
+      "id": "uranus-2",
+      "title": "En vinter på 21 år",
+      "text": "Fordi Uranus ligger på siden, blir årstidene ekstreme. I nesten et kvart uranusår skinner sola rett på den ene polen. Den andre halvdelen har mørk vinter i 21 år.",
+      "sources": [
+        "nasa-uranus"
+      ]
+    },
+    {
+      "id": "uranus-3",
+      "title": "Komet, stjerne eller planet?",
+      "text": "I 1781 oppdaget William Herschel en ny prikk med teleskopet sitt. Han trodde det var en komet eller en stjerne. Det viste seg å være den første planeten som ble funnet med teleskop.",
+      "sources": [
+        "nasa-uranus"
+      ]
+    },
+    {
+      "id": "uranus-4",
+      "title": "Nesten oppkalt etter en konge",
+      "text": "William Herschel ville kalle den nye planeten Georgs stjerne, etter den britiske kongen Georg 3. Det slo ikke an. I stedet fikk den navn etter Uranos, den greske himmelguden.",
+      "sources": [
+        "nasa-uranus"
+      ]
+    },
+    {
+      "id": "uranus-5",
+      "title": "Måner fra teaterscenen",
+      "text": "De fleste måner har navn fra gamle myter. Månene rundt Uranus heter i stedet Titania, Oberon og Ofelia, etter figurer hos Shakespeare. Noen er hentet fra dikteren Alexander Pope.",
+      "sources": [
+        "nasa-uranus",
+        "nasa-uranus-ny-mane"
+      ]
+    },
+    {
+      "id": "uranus-6",
+      "title": "Bare ett besøk",
+      "text": "Bare én romsonde har vært ved Uranus. Voyager 2 reiste i ni år og gjorde de viktigste målingene på seks timer i 1986. Den fant blant annet ti nye måner og to nye ringer.",
+      "sources": [
+        "nasa-uranus-utforsking",
+        "nasa-uranus"
+      ]
+    },
+    {
+      "id": "uranus-7",
+      "title": "Månen ingen hadde sett",
+      "text": "I 2025 oppdaget forskere en ny måne ved Uranus med romteleskopet James Webb. Den er bare rundt ti kilometer bred. Voyager 2 fløy forbi i 1986 uten å se den.",
+      "sources": [
+        "nasa-uranus-ny-mane"
+      ]
+    },
+    {
+      "id": "uranus-8",
+      "title": "Kaldere enn planeten lenger ute",
+      "text": "Neptun er lenger fra sola, men noen steder er det enda kaldere på Uranus. I lufta der kan det bli 224 minusgrader. Vinden kan blåse i opptil 900 kilometer i timen.",
+      "sources": [
+        "nasa-uranus"
+      ]
+    }
+  ]
+}

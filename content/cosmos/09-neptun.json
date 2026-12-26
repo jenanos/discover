@@ -1,0 +1,122 @@
+{
+  "id": "neptun",
+  "order": 9,
+  "name": "Neptun",
+  "label": "Planet nummer 8 fra sola",
+  "place": "neptun",
+  "status": "published",
+  "accent": "#9dbbff",
+  "background": "#05070f",
+  "properties": [
+    {
+      "label": "Diameter",
+      "value": "49 528 km",
+      "sources": [
+        "nasa-planettabell"
+      ]
+    },
+    {
+      "label": "Avstand fra sola",
+      "value": "4,5 milliarder km",
+      "sources": [
+        "nasa-planettabell"
+      ]
+    },
+    {
+      "label": "Et døgn",
+      "value": "16 timer",
+      "sources": [
+        "nasa-planettabell"
+      ]
+    },
+    {
+      "label": "Et år",
+      "value": "165 jordår",
+      "sources": [
+        "nasa-planettabell",
+        "nasa-neptun"
+      ]
+    },
+    {
+      "label": "Middeltemperatur",
+      "value": "−200 °C",
+      "sources": [
+        "nasa-planettabell"
+      ]
+    }
+  ],
+  "image": {
+    "file": "cosmos-neptun.webp",
+    "caption": "Neptun sett av Voyager 2 i 1989. Blåfargen er gjort sterkere for å vise skyene.",
+    "credit": "neptun-voyager"
+  },
+  "facts": [
+    {
+      "id": "neptun-1",
+      "title": "Funnet med penn og papir",
+      "text": "Uranus gikk ikke helt slik den skulle. Franskmannen Urbain Le Verrier regnet ut at en ukjent planet måtte dra i den. I 1846 ble Neptun funnet den første natta noen lette.",
+      "sources": [
+        "nasa-neptun",
+        "snl-neptun"
+      ]
+    },
+    {
+      "id": "neptun-2",
+      "title": "Egentlig ikke så blå",
+      "text": "Mange bilder viser Neptun som dypt blå. Fargen ble forsterket for å få fram skyene. I 2024 viste forskere at Neptun og Uranus egentlig er ganske like, begge lyst blågrønne.",
+      "sources": [
+        "nasa-neptun"
+      ]
+    },
+    {
+      "id": "neptun-3",
+      "title": "Solsystemets villeste vind",
+      "text": "På Neptun kan vinden blåse i mer enn 2000 kilometer i timen. De kraftigste vindene på jorda kommer opp i rundt 400. Den driver skyer av frossen metan rundt planeten.",
+      "sources": [
+        "nasa-neptun"
+      ]
+    },
+    {
+      "id": "neptun-4",
+      "title": "Første bursdag etter 165 år",
+      "text": "I 2011 hadde Neptun gått én hel runde rundt sola siden den ble oppdaget i 1846. Hver årstid varer i over 40 år. En vår på Neptun er altså et halvt menneskeliv.",
+      "sources": [
+        "nasa-neptun"
+      ]
+    },
+    {
+      "id": "neptun-5",
+      "title": "Skumring midt på dagen",
+      "text": "Neptun er 30 ganger så langt fra sola som vi er. Sollyset er rundt 900 ganger svakere enn på jorda. Klokka tolv på dagen ville det sett ut som skumring.",
+      "sources": [
+        "nasa-neptun"
+      ]
+    },
+    {
+      "id": "neptun-6",
+      "title": "Månen som går feil vei",
+      "text": "Månen Triton går motsatt vei av planetens rotasjon. Derfor tror forskerne at Neptun fanget den en gang. Det er 235 minusgrader der, men likevel finnes det geysirer.",
+      "sources": [
+        "nasa-neptun"
+      ]
+    },
+    {
+      "id": "neptun-7",
+      "title": "Galileo så den uten å vite det",
+      "text": "Galileo Galilei tegnet inn Neptun allerede i 1612, men trodde det var en stjerne. Det gikk mer enn 200 år før noen skjønte at det var en planet.",
+      "sources": [
+        "nasa-neptun",
+        "snl-neptun"
+      ]
+    },
+    {
+      "id": "neptun-8",
+      "title": "Stormen som ble borte",
+      "text": "I 1989 så Voyager 2 en mørk storm på Neptun, stor nok til å romme hele jorda. Siden er den blitt borte, og nye stormer har dukket opp andre steder på planeten.",
+      "sources": [
+        "nasa-neptun",
+        "snl-neptun"
+      ]
+    }
+  ]
+}

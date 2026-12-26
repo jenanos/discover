@@ -2,11 +2,20 @@
 import { createHash } from 'node:crypto';
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { join } from 'node:path';
-import type { ElementEntry, Manifest, TableElement } from '../src/elements/types.ts';
+import type { CollectionKey, Entry, Manifest, TableElement } from '../src/collections/types.ts';
+import { PLACES } from '../src/cosmos/map.ts';
+
+export const COLLECTIONS: readonly CollectionKey[] = ['elements', 'cosmos'];
 
 export interface SourceEntry {
   id: string;
-  number: number;
+  /** Elements: atomnummeret. Navn og symbol hentes fra periodesystemet. */
+  number?: number;
+  /** Cosmos: plassen i rekkefølgen, navnet, linja under navnet og stedet på kartet. */
+  order?: number;
+  name?: string;
+  label?: string;
+  place?: string;
   status: 'published' | 'draft';
   accent: string;
   background: string;
@@ -24,7 +33,7 @@ interface Source { title: string; publisher: string; url: string; year?: number;
 
 export interface RawContent {
   table: TableElement[];
-  entries: { file: string; entry: SourceEntry }[];
+  entries: Record<CollectionKey, { file: string; entry: SourceEntry }[]>;
   sources: Record<string, Source>;
   credits: Record<string, Credit>;
   /** Størrelse på bildefila i byte, eller null når den mangler. */
@@ -36,13 +45,14 @@ export const RULES = { facts: 8, minWords: 20, maxWords: 45, maxTextLength: 265,
 const read = (path: string): unknown => JSON.parse(readFileSync(path, 'utf8'));
 
 export function readContent(dir: string): RawContent {
-  const folder = join(dir, 'elements');
+  const entriesIn = (key: CollectionKey): { file: string; entry: SourceEntry }[] =>
+    readdirSync(join(dir, key)).filter((f) => f.endsWith('.json')).sort()
+      .map((file) => ({ file, entry: read(join(dir, key, file)) as SourceEntry }));
   return {
     table: read(join(dir, 'periodic-table.json')) as TableElement[],
     sources: read(join(dir, 'sources.json')) as Record<string, Source>,
     credits: read(join(dir, 'credits.json')) as Record<string, Credit>,
-    entries: readdirSync(folder).filter((f) => f.endsWith('.json')).sort()
-      .map((file) => ({ file, entry: read(join(folder, file)) as SourceEntry })),
+    entries: { elements: entriesIn('elements'), cosmos: entriesIn('cosmos') },
     imageSize: (file) => {
       const path = join(dir, 'images', file);
       return existsSync(path) ? statSync(path).size : null;
@@ -78,12 +88,20 @@ export function validate(c: RawContent): string[] {
     if (k.license.startsWith('CC') && !(k.licenseUrl && k.sourceUrl)) errors.push(`credits.json: ${key} mangler lenke til lisens eller kilde`);
   }
 
-  for (const { file, entry: e } of c.entries) {
-    const fail = (message: string): void => { errors.push(`${file}: ${message}`); };
+  const all = COLLECTIONS.flatMap((key) => c.entries[key].map((e) => ({ key, ...e })));
+  for (const { key, file, entry: e } of all) {
+    const fail = (message: string): void => { errors.push(`${key}/${file}: ${message}`); };
     if (e.status !== 'published' && e.status !== 'draft') fail('status må være «published» eller «draft»');
-    if (e.id !== String(e.number)) fail('id skal være atomnummeret som tekst');
-    if (!file.startsWith(`${String(e.number).padStart(3, '0')}-`)) fail('filnavnet skal begynne med atomnummeret i tre siffer');
-    if (!c.table.some((t) => t.number === e.number)) fail('finnes ikke i periodesystemet');
+    if (key === 'elements') {
+      if (e.id !== String(e.number)) fail('id skal være atomnummeret som tekst');
+      if (!file.startsWith(`${String(e.number).padStart(3, '0')}-`)) fail('filnavnet skal begynne med atomnummeret i tre siffer');
+      if (!c.table.some((t) => t.number === e.number)) fail('finnes ikke i periodesystemet');
+    } else {
+      if (!/^[a-z0-9-]+$/.test(e.id)) fail('id skal bare ha små bokstaver a–z, tall og bindestrek');
+      if (!Number.isInteger(e.order) || file !== `${String(e.order).padStart(2, '0')}-${e.id}.json`) fail('filnavnet skal være order i to siffer, bindestrek og id');
+      if (!e.name || !e.label) fail('mangler name eller label');
+      if (!PLACES.includes(e.place ?? '')) fail(`place må være ett av stedene på kartet: ${PLACES.join(', ')}`);
+    }
     if (e.status === 'draft') continue;
 
     const hex = /^#[0-9a-f]{6}$/i;
@@ -117,18 +135,19 @@ export function validate(c: RawContent): string[] {
       if (/ {2}|^\s|\s$/.test(t)) fail(`overflødig mellomrom: «${t}»`);
     }
   }
-  unique(c.entries.map((e) => e.entry.id), 'oppslag, id');
-  unique(c.entries.flatMap((e) => e.entry.facts.map((f) => f.id)), 'faktatekst, id');
-  unique(c.entries.flatMap((e) => e.entry.facts.map((f) => f.title)), 'faktatekst, tittel');
-  if (!c.entries.some((e) => e.entry.status === 'published')) errors.push('ingen publiserte oppslag');
+  unique(all.map((e) => `${e.key} ${e.entry.id}`), 'oppslag, id');
+  unique(all.map((e) => `${e.key} ${e.entry.number ?? e.entry.order}`), 'oppslag, plass i rekkefølgen');
+  unique(all.flatMap((e) => e.entry.facts.map((f) => f.id)), 'faktatekst, id');
+  unique(all.flatMap((e) => e.entry.facts.map((f) => f.title)), 'faktatekst, tittel');
+  for (const key of COLLECTIONS) if (!c.entries[key].some((e) => e.entry.status === 'published')) errors.push(`${key}: ingen publiserte oppslag`);
   return errors;
 }
 
-/** Binder de to siste ordene sammen, så et kort ord ikke blir stående alene på siste linje. */
-const tie = (text: string): string => text.replace(/ (\S{1,13})$/, '\u00a0$1');
+/** Holder tall som 12 756 samlet, og binder de to siste ordene sammen så et kort ord ikke blir stående alene på siste linje. */
+const tie = (text: string): string => text.replace(/(\d) (?=\d{3}(?!\d))/g, '$1\u00a0').replace(/ (\S{1,13})$/, '\u00a0$1');
 
 export interface BuiltContent {
-  manifest: Manifest;
+  manifests: Record<CollectionKey, Manifest>;
   table: TableElement[];
   /** Filer som skal følge med nettstedet. Nøkkelen er adressen relativt til roten. */
   files: Map<string, Buffer>;
@@ -142,25 +161,32 @@ export function buildContent(dir: string): BuiltContent {
   if (errors.length) throw new Error(`Innholdet har ${errors.length} feil:\n- ${errors.join('\n- ')}`);
 
   const files = new Map<string, Buffer>();
-  const items = content.entries.filter((e) => e.entry.status === 'published')
-    .sort((a, b) => a.entry.number - b.entry.number)
-    .map(({ file, entry: e }) => {
-      const element = content.table.find((t) => t.number === e.number)!;
-      const slim: ElementEntry = {
-        id: e.id, number: e.number, symbol: element.symbol, name: element.name, accent: e.accent, background: e.background,
-        properties: e.properties.map(({ label, value }) => ({ label, value })),
-        image: { caption: tie(e.image.caption), credit: content.credits[e.image.credit]!.display },
-        facts: e.facts.map(({ title, text }) => ({ title: tie(title), text: tie(text) })),
-      };
-      const json = Buffer.from(JSON.stringify(slim));
-      const picture = readFileSync(join(dir, 'images', e.image.file));
-      const name = file.replace(/\.json$/, '');
-      const data = `assets/${name}-${digest(json)}.json`;
-      const image = `assets/${name}-${digest(picture)}.webp`;
-      files.set(data, json);
-      files.set(image, picture);
-      return { id: e.id, data, image };
-    });
+  const manifestOf = (key: CollectionKey): Manifest => {
+    const items = content.entries[key].filter((e) => e.entry.status === 'published')
+      .sort((a, b) => (a.entry.number ?? a.entry.order ?? 0) - (b.entry.number ?? b.entry.order ?? 0))
+      .map(({ file, entry: e }) => {
+        const element = content.table.find((t) => t.number === e.number);
+        const identity = element
+          ? { id: e.id, name: element.name.charAt(0).toUpperCase() + element.name.slice(1), symbol: element.symbol, label: `Atomnummer ${element.number}`, place: e.id }
+          : { id: e.id, name: e.name!, symbol: '', label: e.label!, place: e.place! };
+        const slim: Entry = {
+          ...identity, accent: e.accent, background: e.background,
+          properties: e.properties.map(({ label, value }) => ({ label, value })),
+          image: { caption: tie(e.image.caption), credit: content.credits[e.image.credit]!.display },
+          facts: e.facts.map(({ title, text }) => ({ title: tie(title), text: tie(text) })),
+        };
+        const json = Buffer.from(JSON.stringify(slim));
+        const picture = readFileSync(join(dir, 'images', e.image.file));
+        const name = file.replace(/\.json$/, '');
+        const data = `assets/${name}-${digest(json)}.json`;
+        const image = `assets/${name}-${digest(picture)}.webp`;
+        files.set(data, json);
+        files.set(image, picture);
+        return { ...identity, data, image };
+      });
+    return { version: digest(JSON.stringify(items)), items };
+  };
+  const manifests = { elements: manifestOf('elements'), cosmos: manifestOf('cosmos') };
 
   const credits = Object.values(content.credits).map((k) =>
     [k.subject, `  Tittel: ${k.title}`, `  Opphav: ${k.creator}`, `  Lisens: ${k.license}${k.licenseUrl ? ` (${k.licenseUrl})` : ''}`,
@@ -173,5 +199,5 @@ export function buildContent(dir: string): BuiltContent {
     files.set(`lisenser/${font}.txt`, readFileSync(join(dir, '..', 'node_modules', '@fontsource', font, 'LICENSE')));
   }
 
-  return { manifest: { version: digest(JSON.stringify(items)), items }, table: content.table, files };
+  return { manifests, table: content.table, files };
 }

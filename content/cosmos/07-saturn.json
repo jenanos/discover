@@ -1,0 +1,122 @@
+{
+  "id": "saturn",
+  "order": 7,
+  "name": "Saturn",
+  "label": "Planet nummer 6 fra sola",
+  "place": "saturn",
+  "status": "published",
+  "accent": "#ebcf8e",
+  "background": "#0b0a07",
+  "properties": [
+    {
+      "label": "Diameter",
+      "value": "120 536 km",
+      "sources": [
+        "nasa-planettabell"
+      ]
+    },
+    {
+      "label": "Avstand fra sola",
+      "value": "1,4 milliarder km",
+      "sources": [
+        "nasa-planettabell"
+      ]
+    },
+    {
+      "label": "Et døgn",
+      "value": "10,7 timer",
+      "sources": [
+        "nasa-planettabell"
+      ]
+    },
+    {
+      "label": "Et år",
+      "value": "29 jordår",
+      "sources": [
+        "nasa-planettabell",
+        "nasa-saturn"
+      ]
+    },
+    {
+      "label": "Middeltemperatur",
+      "value": "−140 °C",
+      "sources": [
+        "nasa-planettabell"
+      ]
+    }
+  ],
+  "image": {
+    "file": "cosmos-saturn.webp",
+    "caption": "Saturn fotografert av romsonden Cassini i 2016. Planeten kaster skygge på ringene.",
+    "credit": "saturn-cassini"
+  },
+  "facts": [
+    {
+      "id": "saturn-1",
+      "title": "Hva er ringene laget av?",
+      "text": "Ringene rundt Saturn er milliarder av biter med is og stein. De fleste er små som støv eller iskorn, andre er store som hus. Noen få er like store som fjell.",
+      "sources": [
+        "nasa-saturn"
+      ]
+    },
+    {
+      "id": "saturn-2",
+      "title": "Tynnere enn et papirark",
+      "text": "Ringene når 282 000 kilometer ut fra Saturn, men er vanligvis bare rundt ti meter tykke. I forhold til bredden er de mye tynnere enn et papirark.",
+      "sources": [
+        "nasa-saturn"
+      ],
+      "note": "10 m / 282 000 km er omtrent 1 : 28 millioner. Et A4-ark er omtrent 1 : 3000."
+    },
+    {
+      "id": "saturn-3",
+      "title": "Planeten som kunne flyte",
+      "text": "Saturn er den eneste planeten som er lettere enn like mye vann. Hadde du hatt et stort nok badekar, kunne den flyte. Den er laget nesten bare av hydrogen og helium.",
+      "sources": [
+        "nasa-saturn",
+        "nasa-planettabell"
+      ]
+    },
+    {
+      "id": "saturn-4",
+      "title": "Vinden som blåser i sekskant",
+      "text": "Ved nordpolen til Saturn blåser vinden i en sekskant. Midt inni ligger en virvelstorm med et øye som er rundt 50 ganger større enn øyet i en vanlig orkan på jorda.",
+      "sources": [
+        "nasa-sekskant"
+      ]
+    },
+    {
+      "id": "saturn-5",
+      "title": "Flest måner av alle",
+      "text": "Saturn har flere måner enn alle de andre planetene til sammen. I 2025 var 274 av dem bekreftet, og forskerne regner med at det finnes flere.",
+      "sources": [
+        "nasa-saturn",
+        "nasa-planettabell"
+      ]
+    },
+    {
+      "id": "saturn-6",
+      "title": "Regn av metan",
+      "text": "Saturns største måne, Titan, har skyer, regn, elver og innsjøer, akkurat som jorda. Men det er ikke vann som renner der. Det er flytende metan og etan.",
+      "sources": [
+        "nasa-titan"
+      ]
+    },
+    {
+      "id": "saturn-7",
+      "title": "Månen som spruter",
+      "text": "Den lille månen Enceladus har et salt hav under isen. Vann og is spruter ut i verdensrommet gjennom sprekker. Noe av det blir til en egen ring rundt Saturn.",
+      "sources": [
+        "nasa-enceladus"
+      ]
+    },
+    {
+      "id": "saturn-8",
+      "title": "Ringene varer ikke evig",
+      "text": "Det regner fra ringene og ned på Saturn. Hver halvtime forsvinner nok vann til å fylle et olympisk svømmebasseng. Om hundre millioner år kan ringene være borte.",
+      "sources": [
+        "nasa-ringregn"
+      ]
+    }
+  ]
+}

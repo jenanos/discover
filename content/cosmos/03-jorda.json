@@ -1,0 +1,121 @@
+{
+  "id": "jorda",
+  "order": 3,
+  "name": "Jorda",
+  "label": "Planet nummer 3 fra sola",
+  "place": "jorda",
+  "status": "published",
+  "accent": "#8fc1ee",
+  "background": "#05090f",
+  "properties": [
+    {
+      "label": "Diameter",
+      "value": "12 756 km",
+      "sources": [
+        "nasa-planettabell"
+      ]
+    },
+    {
+      "label": "Avstand fra sola",
+      "value": "150 millioner km",
+      "sources": [
+        "nasa-planettabell"
+      ]
+    },
+    {
+      "label": "Et døgn",
+      "value": "24 timer",
+      "sources": [
+        "nasa-planettabell"
+      ]
+    },
+    {
+      "label": "Et år",
+      "value": "365 døgn",
+      "sources": [
+        "nasa-planettabell",
+        "nasa-jorda"
+      ]
+    },
+    {
+      "label": "Middeltemperatur",
+      "value": "15 °C",
+      "sources": [
+        "nasa-planettabell"
+      ]
+    }
+  ],
+  "image": {
+    "file": "cosmos-jorda.webp",
+    "caption": "Jorda sett fra Apollo 17 på vei til månen i 1972. Afrika synes øverst.",
+    "credit": "jorda-apollo17"
+  },
+  "facts": [
+    {
+      "id": "jorda-1",
+      "title": "Den blå planeten",
+      "text": "Omtrent 71 prosent av jordas overflate er dekket av vann. Ingen annen planet i solsystemet har flytende vann på overflaten. Derfor lyser den blått når du ser den fra verdensrommet.",
+      "sources": [
+        "usgs-vann",
+        "nasa-jorda"
+      ]
+    },
+    {
+      "id": "jorda-2",
+      "title": "Hvorfor har vi årstider?",
+      "text": "Jorda står litt på skrå, med 23,4 graders helling. Når vår halvdel heller mot sola, blir det sommer. Et halvt år senere heller den bort, og da kommer vinteren.",
+      "sources": [
+        "nasa-jorda"
+      ]
+    },
+    {
+      "id": "jorda-3",
+      "title": "Du er på vei akkurat nå",
+      "text": "Jorda suser rundt sola med nesten 30 kilometer i sekundet. Mens du leste denne teksten, flyttet du deg flere hundre kilometer gjennom rommet. Merket du det?",
+      "sources": [
+        "nasa-planettabell"
+      ],
+      "note": "Banefart 29,8 km/s. 10 sekunders lesing gir rundt 300 km."
+    },
+    {
+      "id": "jorda-4",
+      "title": "Den lengste fjellkjeden er under vann",
+      "text": "Gjennom verdenshavene går det en sammenhengende fjellkjede på nesten 65 000 kilometer. Mer enn 90 prosent av den ligger under vann. Den snor seg rundt kloden som sømmen på en ball.",
+      "sources": [
+        "noaa-midthavsrygg"
+      ]
+    },
+    {
+      "id": "jorda-5",
+      "title": "Hvorfor har vi skuddår?",
+      "text": "Jorda bruker ikke 365 døgn rundt sola, men omtrent et kvart døgn til. Etter fire år har kvartene blitt til et helt døgn. Da får februar en ekstra dag, og kalenderen holder følge.",
+      "sources": [
+        "nasa-jorda"
+      ]
+    },
+    {
+      "id": "jorda-6",
+      "title": "En lyseblå prikk",
+      "text": "I 1990 tok romsonden Voyager 1 et bilde av jorda fra rundt seks milliarder kilometers avstand. På bildet er hele kloden bare en lyseblå prikk. Der bor alle du kjenner.",
+      "sources": [
+        "nasa-lysebla-prikk"
+      ]
+    },
+    {
+      "id": "jorda-7",
+      "title": "Seksten soloppganger på ett døgn",
+      "text": "Den internasjonale romstasjonen går rundt jorda på omtrent 90 minutter. De som bor der, får med seg 16 soloppganger og 16 solnedganger hvert døgn.",
+      "sources": [
+        "nasa-iss"
+      ]
+    },
+    {
+      "id": "jorda-8",
+      "title": "Kompasset og nordlyset hører sammen",
+      "text": "Dypt nede i jorda finnes det smeltet jern og nikkel som gir kloden et magnetfelt. Det får kompasset til å peke mot nord. Det styrer også partikler fra sola mot polene, der de lager nordlys.",
+      "sources": [
+        "nasa-jorda"
+      ]
+    }
+  ]
+}

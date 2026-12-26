@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { readContent, validate, type RawContent } from '../../build/content.ts';
+import { buildContent, readContent, validate, type RawContent } from '../../build/content.ts';
+import { cosmosMapSvg, PLACES, STATIONS } from '../../src/cosmos/map.ts';
 import { periodicTableSvg, positionOf } from '../../src/elements/periodicTable.ts';
 
 const content = readContent('content');
@@ -8,13 +9,17 @@ const broken = (change: (c: RawContent) => void): string => {
   change(copy);
   return validate(copy).join('\n');
 };
-const first = (c: RawContent) => c.entries[0]!.entry;
+const first = (c: RawContent) => c.entries.elements[0]!.entry;
 
 describe('innhold', () => {
   it('er gyldig', () => expect(validate(content)).toEqual([]));
 
-  it('har de ti avtalte oppslagene', () => {
-    expect(content.entries.map((e) => e.entry.number)).toEqual([1, 2, 6, 8, 13, 14, 26, 29, 47, 79]);
+  it('viser samlingene i riktig rekkefølge', () => {
+    const { manifests } = buildContent('content');
+    expect(manifests.elements.items.slice(0, 3).map((i) => i.name)).toEqual(['Hydrogen', 'Helium', 'Karbon']);
+    expect(manifests.cosmos.items.map((i) => i.id)).toEqual(
+      ['merkur', 'venus', 'jorda', 'manen', 'mars', 'jupiter', 'saturn', 'uranus', 'neptun', 'andromeda']);
+    for (const { items } of Object.values(manifests)) expect(items.length).toBeGreaterThanOrEqual(10);
   });
 
   it('oppdager typiske feil', () => {
@@ -26,6 +31,14 @@ describe('innhold', () => {
     expect(broken((c) => { first(c).properties[0]!.value = '1.008 u'; })).toContain('desimalkomma');
     expect(broken((c) => { c.table.pop(); })).toContain('118');
     expect(broken((c) => { first(c).accent = '#332211'; })).toContain('kontrast');
+  });
+
+  it('oppdager feil i Cosmos', () => {
+    const mercury = (c: RawContent) => c.entries.cosmos[0]!.entry;
+    expect(broken((c) => { mercury(c).place = 'vulkan'; })).toContain('stedene på kartet');
+    expect(broken((c) => { mercury(c).order = 7; })).toContain('filnavnet');
+    expect(broken((c) => { delete mercury(c).label; })).toContain('mangler name eller label');
+    expect(broken((c) => { c.entries.cosmos = []; })).toContain('cosmos: ingen publiserte');
   });
 
   it('lar utkast ligge uten at de stopper bygget', () => {
@@ -51,5 +64,25 @@ describe('periodesystemet', () => {
     expect(svg.match(/cell-current/g)).toHaveLength(1);
     expect(svg.match(/cell-group/g)).toHaveLength(4);
     expect(svg.match(/<text/g)).toHaveLength(118 + 2 + 1);
+  });
+});
+
+describe('kartet i Cosmos', () => {
+  it.each([...PLACES])('markerer bare «%s»', (place) => {
+    const svg = cosmosMapSvg(place);
+    expect(svg.match(/stop-current/g)).toHaveLength(1);
+    expect(svg.match(/stop-halo/g)).toHaveLength(1);
+    expect(svg.match(/stop-name/g)).toHaveLength(PLACES.length - 1);
+  });
+  it('har reisetider for lyset som stemmer med NASAs middelavstander', () => {
+    const million = { merkur: 57.9, venus: 108.2, jorda: 149.6, mars: 228, jupiter: 778.5, saturn: 1432, uranus: 2867, neptun: 4515 };
+    const minutes = (text: string): number => {
+      const [h, m] = [/(\d+) t/.exec(text), /(\d+) min/.exec(text)];
+      return Number(h?.[1] ?? 0) * 60 + Number(m?.[1] ?? 0);
+    };
+    for (const s of STATIONS) {
+      const real = (million[s.place as keyof typeof million] * 1e6) / 299_792.458 / 60;
+      expect(Math.abs(minutes(s.light) - real) / real, s.name).toBeLessThan(0.08);
+    }
   });
 });

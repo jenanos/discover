@@ -1,6 +1,10 @@
 import { expect, type Page } from '@playwright/test';
+import { COLLECTIONS, readContent } from '../../build/content.ts';
 
-export const IDS = ['1', '2', '6', '8', '13', '14', '26', '29', '47', '79'];
+/** Alle publiserte oppslag, lest fra innholdet. Nye oppslag blir testet av seg selv. */
+export const ENTRIES = COLLECTIONS.flatMap((collection) =>
+  readContent('content').entries[collection].filter((e) => e.entry.status === 'published')
+    .map((e) => ({ collection, id: e.entry.id, facts: e.entry.facts.length })));
 
 /** Samler alt som går galt under lasting. */
 export function watch(page: Page): string[] {

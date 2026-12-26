@@ -95,5 +95,105 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gold_nugget_(Australia)_4_(16848647509).jpg",
     "changes": "Frilagt på ny bakgrunn, justert lys og farge."
+  },
+  "merkur-messenger": {
+    "subject": "Merkur, 14. januar 2008",
+    "title": "High-Resolution View from Mercury Flyby 1 (PIA13840)",
+    "creator": "NASA/Johns Hopkins University Applied Physics Laboratory/Carnegie Institution of Washington",
+    "display": "Foto: NASA/JHUAPL/Carnegie Institution",
+    "license": "Offentlig eie (NASA)",
+    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "sourceUrl": "https://images.nasa.gov/details/PIA13840",
+    "changes": "Beskåret og skalert på ny bakgrunn, justert lys."
+  },
+  "venus-magellan": {
+    "subject": "Overflaten på Venus, radarkart",
+    "title": "Venus - Computer Simulated Global View Centered at 180 Degrees East Longitude (PIA00104)",
+    "creator": "NASA/JPL",
+    "display": "Radarbilde: NASA/JPL",
+    "license": "Offentlig eie (NASA)",
+    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "sourceUrl": "https://images.nasa.gov/details/PIA00104",
+    "changes": "Beskåret og skalert på ny bakgrunn, justert lys. Skygge lagt til på den ene siden."
+  },
+  "jorda-apollo17": {
+    "subject": "Jorda, 7. desember 1972",
+    "title": "View of the Earth seen by the Apollo 17 crew traveling toward the moon (AS17-148-22727)",
+    "creator": "NASA",
+    "display": "Foto: NASA/Apollo 17",
+    "license": "Offentlig eie (NASA)",
+    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "sourceUrl": "https://images.nasa.gov/details/as17-148-22727",
+    "changes": "Beskåret og skalert på ny bakgrunn, justert lys."
+  },
+  "manen-galileo": {
+    "subject": "Månen, 7. desember 1992",
+    "title": "Earth Moon (PIA00405)",
+    "creator": "NASA/JPL/USGS",
+    "display": "Foto: NASA/JPL/USGS",
+    "license": "Offentlig eie (NASA)",
+    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "sourceUrl": "https://images.nasa.gov/details/PIA00405",
+    "changes": "Beskåret og skalert på ny bakgrunn, justert lys. Skygge lagt til på den ene siden."
+  },
+  "mars-viking": {
+    "subject": "Mars, mosaikk av bilder fra Viking",
+    "title": "Global Color Views of Mars (PIA00407)",
+    "creator": "NASA/JPL/USGS",
+    "display": "Foto: NASA/JPL/USGS",
+    "license": "Offentlig eie (NASA)",
+    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "sourceUrl": "https://images.nasa.gov/details/PIA00407",
+    "changes": "Beskåret og skalert på ny bakgrunn, justert lys. Skygge lagt til på den ene siden."
+  },
+  "jupiter-hubble": {
+    "subject": "Jupiter, 27. juni 2019",
+    "title": "Hubble's New Portrait of Jupiter (heic1914a)",
+    "creator": "NASA, ESA, A. Simon (Goddard Space Flight Center), M.H. Wong (University of California, Berkeley)",
+    "display": "Foto: NASA, ESA, A. Simon (GSFC), M.H. Wong (UC Berkeley), CC BY 4.0",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://esahubble.org/images/heic1914a/",
+    "changes": "Beskåret og skalert på ny bakgrunn, justert lys."
+  },
+  "saturn-cassini": {
+    "subject": "Saturn, 2016",
+    "title": "Saturn, Approaching Northern Summer (PIA21046)",
+    "creator": "NASA/JPL-Caltech/Space Science Institute",
+    "display": "Foto: NASA/JPL-Caltech/Space Science Institute",
+    "license": "Offentlig eie (NASA)",
+    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "sourceUrl": "https://images.nasa.gov/details/PIA21046",
+    "changes": "Beskåret og skalert på ny bakgrunn, justert lys."
+  },
+  "uranus-webb": {
+    "subject": "Uranus med ringer, 2023",
+    "title": "Uranus close-up view (NIRCam) (weic2332a)",
+    "creator": "NASA, ESA, CSA, STScI",
+    "display": "Foto: NASA, ESA, CSA, STScI, CC BY 4.0",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://esawebb.org/images/weic2332a/",
+    "changes": "Beskåret, forstørret og tonet ut mot ny bakgrunn, justert lys."
+  },
+  "neptun-voyager": {
+    "subject": "Neptun, august 1989",
+    "title": "Neptune, whole planet (PIA01492)",
+    "creator": "NASA/JPL",
+    "display": "Foto: NASA/JPL",
+    "license": "Offentlig eie (NASA)",
+    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "sourceUrl": "https://images.nasa.gov/details/PIA01492",
+    "changes": "Beskåret og skalert på ny bakgrunn, justert lys."
+  },
+  "andromeda-evans": {
+    "subject": "Andromedagalaksen",
+    "title": "M31, the Andromeda Galaxy (now with h-alpha)",
+    "creator": "Adam Evans",
+    "display": "Foto: Adam Evans, CC BY 2.0",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Andromeda_Galaxy_(with_h-alpha).jpg",
+    "changes": "Beskåret, tonet ut mot mørk bakgrunn, justert lys."
   }
 }

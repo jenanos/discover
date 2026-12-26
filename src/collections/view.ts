@@ -1,6 +1,5 @@
 import type { LoadedEntry } from './loader';
-import { periodicTableSvg } from './periodicTable';
-import type { Fact, TableElement } from './types';
+import type { Fact, Identity } from './types';
 
 const FADE = 280;
 const SCENE_FADE = 900;
@@ -11,13 +10,13 @@ function byId(id: string): HTMLElement {
   return element;
 }
 
-export interface ElementsView {
+export interface View {
   showItem(loaded: LoadedEntry): void;
   showFact(fact: Fact): void;
-  showFallback(element: TableElement): void;
+  showFallback(identity: Identity): void;
 }
 
-export function createView(table: readonly TableElement[], animate: () => boolean): ElementsView {
+export function createView(drawMap: (place: string) => string, animate: () => boolean): View {
   const root = document.documentElement;
   const scenes = byId('scenes');
   const panel = byId('panel');
@@ -44,11 +43,11 @@ export function createView(table: readonly TableElement[], animate: () => boolea
     byId('fact-text').textContent = f ? f.text : '';
   }
 
-  function setIdentity(e: { name: string; symbol: string; number: number }): void {
-    byId('name').textContent = e.name.charAt(0).toUpperCase() + e.name.slice(1);
+  function setIdentity(e: Identity): void {
+    byId('name').textContent = e.name;
     byId('symbol').textContent = e.symbol;
-    byId('number').textContent = `Atomnummer ${e.number}`;
-    byId('table').innerHTML = periodicTableSvg(table, e.number);
+    byId('label').textContent = e.label;
+    byId('map').innerHTML = drawMap(e.place);
   }
 
   function setScene(image: HTMLImageElement | null): void {
@@ -108,9 +107,9 @@ export function createView(table: readonly TableElement[], animate: () => boolea
     showFact(f) {
       swap('fact', [fact], () => setFact(f));
     },
-    showFallback(element) {
-      root.setAttribute('data-item', String(element.number));
-      setIdentity(element);
+    showFallback(identity) {
+      root.setAttribute('data-item', identity.id);
+      setIdentity(identity);
       setFact(undefined);
       ready();
     },
