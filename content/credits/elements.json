@@ -95,5 +95,265 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gold_nugget_(Australia)_4_(16848647509).jpg",
     "changes": "Frilagt på ny bakgrunn, justert lys og farge."
+  },
+  "litium": {
+    "subject": "Biter av litium",
+    "title": "Lithium under argon",
+    "creator": "Jurii, images-of-elements.com",
+    "display": "Foto: images-of-elements.com, CC BY 3.0",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://images-of-elements.com/lithium.php",
+    "changes": "Frilagt fra glassrøret på ny bakgrunn, gjort lysere, justert farge."
+  },
+  "beryllium": {
+    "subject": "Klump av beryllium",
+    "title": "Pure beryllium bead",
+    "creator": "Jurii, images-of-elements.com",
+    "display": "Foto: images-of-elements.com, CC BY 3.0",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://images-of-elements.com/beryllium.php",
+    "changes": "Frilagt på ny bakgrunn, justert lys og farge."
+  },
+  "bor": {
+    "subject": "Krystallinsk bor",
+    "title": "Pure crystalline boron",
+    "creator": "Jurii, images-of-elements.com",
+    "display": "Foto: images-of-elements.com, CC BY 3.0",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://images-of-elements.com/boron.php",
+    "changes": "Frilagt på ny bakgrunn, gjort lysere, justert farge."
+  },
+  "nitrogen": {
+    "subject": "Lysende nitrogen i glassrør",
+    "title": "Vial of glowing ultrapure nitrogen",
+    "creator": "Jurii, images-of-elements.com",
+    "display": "Foto: images-of-elements.com, CC BY 3.0",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://images-of-elements.com/nitrogen.php",
+    "changes": "Svart bakgrunn byttet ut, justert lys."
+  },
+  "fluor": {
+    "subject": "Slipt flusspat",
+    "title": "Natural fluorite",
+    "creator": "Jurii, images-of-elements.com",
+    "display": "Foto: images-of-elements.com, CC BY 3.0",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://images-of-elements.com/fluorine.php",
+    "changes": "Frilagt på ny bakgrunn, justert lys og farge."
+  },
+  "neon": {
+    "subject": "Lysende neon i glassrør",
+    "title": "Vial of glowing ultrapure neon",
+    "creator": "Jurii, images-of-elements.com",
+    "display": "Foto: images-of-elements.com, CC BY 3.0",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://images-of-elements.com/neon.php",
+    "changes": "Svart bakgrunn byttet ut, justert lys."
+  },
+  "natrium": {
+    "subject": "Natrium",
+    "title": "Na (Sodium)",
+    "creator": "Dnn87",
+    "display": "Foto: Dnn87, CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Na_%28Sodium%29.jpg",
+    "changes": "Frilagt på ny bakgrunn, justert lys og farge. Den bearbeidede versjonen deles under samme lisens."
+  },
+  "magnesium": {
+    "subject": "Krystaller av magnesium",
+    "title": "CSIRO ScienceImage 2893 Crystalised magnesium",
+    "creator": "Mark Fergus, CSIRO",
+    "display": "Foto: Mark Fergus, CSIRO, CC BY 3.0",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_2893_Crystalised_magnesium.jpg",
+    "changes": "Frilagt på ny bakgrunn, justert lys og farge."
+  },
+  "klor": {
+    "subject": "Flytende klor i glassrør",
+    "title": "Pure liquid chlorine under a pressure of 8 bars",
+    "creator": "Jurii, images-of-elements.com",
+    "display": "Foto: images-of-elements.com, CC BY 3.0",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://images-of-elements.com/chlorine.php",
+    "changes": "Frilagt på ny bakgrunn, tonet ut øverst, justert lys."
+  },
+  "titan": {
+    "subject": "Titankrystaller",
+    "title": "Titanium crystal made with the van Arkel-de Boer process",
+    "creator": "Jurii, images-of-elements.com",
+    "display": "Foto: images-of-elements.com, CC BY 3.0",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://images-of-elements.com/titanium.php",
+    "changes": "Frilagt på ny bakgrunn, justert lys og farge."
+  },
+  "fosfor": {
+    "subject": "Rødt fosfor",
+    "title": "Red phosphorus as powder",
+    "creator": "Jurii, images-of-elements.com",
+    "display": "Foto: images-of-elements.com, CC BY 3.0",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://images-of-elements.com/phosphorus.php",
+    "changes": "Frilagt på ny bakgrunn, gjort lysere, justert farge. Løse korn er fjernet."
+  },
+  "svovel": {
+    "subject": "Svovelkrystaller",
+    "title": "Natural sulfur crystal",
+    "creator": "Jurii, images-of-elements.com",
+    "display": "Foto: images-of-elements.com, CC BY 3.0",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://images-of-elements.com/sulfur.php",
+    "changes": "Frilagt på ny bakgrunn, justert lys og farge."
+  },
+  "argon": {
+    "subject": "Lysende argon i glassrør",
+    "title": "Vial of glowing ultrapure argon",
+    "creator": "Jurii, images-of-elements.com",
+    "display": "Foto: images-of-elements.com, CC BY 3.0",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://images-of-elements.com/argon.php",
+    "changes": "Svart bakgrunn byttet ut, justert lys."
+  },
+  "kalium": {
+    "subject": "Kalium",
+    "title": "Potassium",
+    "creator": "Dnn87",
+    "display": "Foto: Dnn87, CC BY 3.0",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Potassium.JPG",
+    "changes": "Frilagt på ny bakgrunn, justert lys og farge."
+  },
+  "kalsium": {
+    "subject": "Kamskjell",
+    "title": "A seashell is largely made of calcium carbonate",
+    "creator": "Jurii, images-of-elements.com",
+    "display": "Foto: images-of-elements.com, CC BY 3.0",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://images-of-elements.com/calcium.php",
+    "changes": "Frilagt på ny bakgrunn, justert lys og farge."
+  },
+  "scandium": {
+    "subject": "Krystallinsk scandium",
+    "title": "Scandium, slightly oxidized in air",
+    "creator": "Jurii, images-of-elements.com",
+    "display": "Foto: images-of-elements.com, CC BY 3.0",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://images-of-elements.com/scandium.php",
+    "changes": "Frilagt på ny bakgrunn, justert lys og farge."
+  },
+  "vanadium": {
+    "subject": "Vanadinitt",
+    "title": "Natural vanadinite",
+    "creator": "Jurii, images-of-elements.com",
+    "display": "Foto: images-of-elements.com, CC BY 3.0",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://images-of-elements.com/vanadium.php",
+    "changes": "Frilagt på ny bakgrunn, justert lys og farge."
+  },
+  "krom": {
+    "subject": "Krom",
+    "title": "Pure chromium piece",
+    "creator": "Jurii, images-of-elements.com",
+    "display": "Foto: images-of-elements.com, CC BY 3.0",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://images-of-elements.com/chromium.php",
+    "changes": "Frilagt på ny bakgrunn, justert lys og farge."
+  },
+  "mangan": {
+    "subject": "Rhodokrositt fra Colorado, USA",
+    "title": "Rhodochrosite (Oligocene, 27.6 to 30.6 Ma; Sweet Home Mine, Mosquito Range, Colorado, USA) 9",
+    "creator": "James St. John",
+    "display": "Foto: James St. John, CC BY 2.0",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rhodochrosite_%28Oligocene%2C_27.6_to_30.6_Ma%3B_Sweet_Home_Mine%2C_Mosquito_Range%2C_Colorado%2C_USA%29_9_%2849186539197%29.jpg",
+    "changes": "Frilagt på ny bakgrunn, justert lys og farge."
+  },
+  "kobolt": {
+    "subject": "Flaske av koboltglass",
+    "title": "Flask made of cobalt glass",
+    "creator": "Jurii, images-of-elements.com",
+    "display": "Foto: images-of-elements.com, CC BY 3.0",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://images-of-elements.com/cobalt.php",
+    "changes": "Frilagt på ny bakgrunn, justert lys og farge."
+  },
+  "nikkel": {
+    "subject": "Nikkel",
+    "title": "Pure nickel button, obtained by electrolysis",
+    "creator": "Jurii, images-of-elements.com",
+    "display": "Foto: images-of-elements.com, CC BY 3.0",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://images-of-elements.com/nickel.php",
+    "changes": "Frilagt på ny bakgrunn, gjort lysere, justert farge."
+  },
+  "sink": {
+    "subject": "Sink",
+    "title": "30 grams zinc",
+    "creator": "Jurii, images-of-elements.com",
+    "display": "Foto: images-of-elements.com, CC BY 3.0",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://images-of-elements.com/zinc.php",
+    "changes": "Frilagt på ny bakgrunn, justert lys og farge."
+  },
+  "gallium": {
+    "subject": "Gallium",
+    "title": "Solid gallium after some time at room temperature",
+    "creator": "Jurii, images-of-elements.com",
+    "display": "Foto: images-of-elements.com, CC BY 3.0",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://images-of-elements.com/gallium.php",
+    "changes": "Frilagt på ny bakgrunn, justert lys og farge."
+  },
+  "germanium": {
+    "subject": "Germanium",
+    "title": "Ultrapure chunk of polycrystalline germanium",
+    "creator": "Jurii, images-of-elements.com",
+    "display": "Foto: images-of-elements.com, CC BY 3.0",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://images-of-elements.com/germanium.php",
+    "changes": "Frilagt på ny bakgrunn, justert lys og farge."
+  },
+  "arsen": {
+    "subject": "Arsen i glassrør",
+    "title": "Ultrapure metallic arsenic under argon",
+    "creator": "Jurii, images-of-elements.com",
+    "display": "Foto: images-of-elements.com, CC BY 3.0",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://images-of-elements.com/arsenic.php",
+    "changes": "Frilagt på ny bakgrunn, tonet ut øverst, justert lys og farge."
+  },
+  "selen": {
+    "subject": "Svart selen",
+    "title": "Ultrapure black, amorphous selenium",
+    "creator": "Jurii, images-of-elements.com",
+    "display": "Foto: images-of-elements.com, CC BY 3.0",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://images-of-elements.com/selenium.php",
+    "changes": "Frilagt på ny bakgrunn, gjort lysere, justert farge."
   }
 }

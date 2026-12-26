@@ -2,8 +2,8 @@
   "id": "24",
   "number": 24,
   "status": "draft",
-  "accent": "#f07a55",
-  "background": "#0d0705",
+  "accent": "#8cc9d1",
+  "background": "#070b0c",
   "properties": [
     {
       "label": "Stoffgruppe",
@@ -44,7 +44,7 @@
   ],
   "image": {
     "file": "024-krom.webp",
-    "caption": "Krokoitt fra Tasmania. Krom gir krystallene den sterke fargen.",
+    "caption": "En klump rent krom på rundt 20 gram.",
     "credit": "krom"
   },
   "facts": [

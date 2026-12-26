@@ -2,7 +2,7 @@
   "id": "23",
   "number": 23,
   "status": "draft",
-  "accent": "#e8794f",
+  "accent": "#f08c62",
   "background": "#0d0806",
   "properties": [
     {
@@ -44,7 +44,7 @@
   ],
   "image": {
     "file": "023-vanadium.webp",
-    "caption": "Vanadium.",
+    "caption": "Mineralet vanadinitt. Vanadium gir det den røde fargen.",
     "credit": "vanadium"
   },
   "facts": [
