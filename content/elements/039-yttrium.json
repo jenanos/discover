@@ -1,0 +1,124 @@
+{
+  "id": "39",
+  "number": 39,
+  "status": "draft",
+  "accent": "#a5d1bb",
+  "background": "#070c0a",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Overgangsmetall",
+      "sources": [
+        "snl-innskuddsmetallene"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Fast stoff",
+      "sources": [
+        "rsc-39"
+      ]
+    },
+    {
+      "label": "Atommasse",
+      "value": "88,906 u",
+      "sources": [
+        "ciaaw"
+      ]
+    },
+    {
+      "label": "Tetthet",
+      "value": "4,47 g/cm³",
+      "sources": [
+        "rsc-39"
+      ]
+    },
+    {
+      "label": "Smeltepunkt",
+      "value": "1522 °C",
+      "sources": [
+        "rsc-39"
+      ]
+    }
+  ],
+  "image": {
+    "file": "039-yttrium.webp",
+    "caption": "Bilde kommer.",
+    "credit": "yttrium"
+  },
+  "facts": [
+    {
+      "id": "yttrium-1",
+      "title": "Fire navn fra én gruve",
+      "text": "Yttrium, ytterbium, terbium og erbium har alle navn etter Ytterby, et lite sted nær Stockholm. Grunnstoffene skjulte seg i svart stein fra den samme gruva.",
+      "sources": [
+        "snl-ytterby",
+        "rsc-39",
+        "snl-yttrium"
+      ]
+    },
+    {
+      "id": "yttrium-2",
+      "title": "Den svarte steinen",
+      "text": "I 1787 fant Karl Arrhenius en uvanlig svart stein ved Ytterby. Han sendte den til Johan Gadolin i Finland. I 1794 kunne Gadolin fortelle at 38 prosent av steinen var et helt nytt stoff.",
+      "sources": [
+        "rsc-39"
+      ],
+      "note": "Yttriumoksid."
+    },
+    {
+      "id": "yttrium-3",
+      "title": "Rødfargen i gamle TV-er",
+      "text": "Gamle, tykke TV-er hadde et belegg på skjermen som lyste når det ble truffet av stråler. Rødfargen kom fra et stoff med yttrium og litt europium.",
+      "sources": [
+        "snl-yttrium",
+        "rsc-39"
+      ]
+    },
+    {
+      "id": "yttrium-4",
+      "title": "Strøm uten motstand",
+      "text": "Et stoff av yttrium, barium og kobber kan lede strøm helt uten motstand. Da må det kjøles ned til rundt 180 minusgrader. Det høres kaldt ut, men andre slike stoffer må bli enda kaldere.",
+      "sources": [
+        "rsc-39",
+        "snl-yttrium"
+      ],
+      "note": "YBCO, 95 K = −178 °C. De tidligere trengte flytende helium."
+    },
+    {
+      "id": "yttrium-5",
+      "title": "Funnet i stein fra månen",
+      "text": "I 1969 kom Apollo 11 hjem med stein fra månen. Da forskerne undersøkte den, fant de ganske mye yttrium. Metallet er altså ikke bare noe vi har på jorda.",
+      "sources": [
+        "snl-yttrium"
+      ]
+    },
+    {
+      "id": "yttrium-6",
+      "title": "Et svart mineral fra Agder",
+      "text": "Mineralet der yttrium ble funnet, heter gadolinitt etter Johan Gadolin. Det finnes i Norge også. En svart prøve fra Iveland i Agder ble gitt til Naturhistorisk museum etter 1914.",
+      "sources": [
+        "snl-yttrium"
+      ],
+      "note": "«En gave til Naturhistorisk museum etter verdensutstillingen i 1914»."
+    },
+    {
+      "id": "yttrium-7",
+      "title": "Hvitt lys og sterk laser",
+      "text": "Krystaller av yttrium og aluminium har mange jobber. Med litt cerium hjelper de LED-lys til å bli hvitt. Med litt neodym blir de til lasere som kan skjære i metall.",
+      "sources": [
+        "rsc-39",
+        "snl-yttrium"
+      ]
+    },
+    {
+      "id": "yttrium-8",
+      "title": "400 ganger vanligere enn sølv",
+      "text": "Yttrium kalles et sjeldent jordmetall, men navnet lurer oss. Det er rundt 400 ganger så mye yttrium som sølv i jordskorpa. Problemet er at det sjelden ligger samlet på ett sted.",
+      "sources": [
+        "snl-yttrium"
+      ],
+      "note": "33 ppm. «Drivverdige forekomster er sjeldne»."
+    }
+  ]
+}

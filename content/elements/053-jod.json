@@ -1,0 +1,122 @@
+{
+  "id": "53",
+  "number": 53,
+  "status": "draft",
+  "accent": "#b99cf2",
+  "background": "#09070f",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Halogen",
+      "sources": [
+        "snl-jod"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Fast stoff",
+      "sources": [
+        "rsc-53"
+      ]
+    },
+    {
+      "label": "Atommasse",
+      "value": "126,90 u",
+      "sources": [
+        "ciaaw"
+      ]
+    },
+    {
+      "label": "Tetthet",
+      "value": "4,93 g/cm³",
+      "sources": [
+        "rsc-53"
+      ]
+    },
+    {
+      "label": "Smeltepunkt",
+      "value": "114 °C",
+      "sources": [
+        "rsc-53"
+      ]
+    }
+  ],
+  "image": {
+    "file": "053-jod.webp",
+    "caption": "Bilde kommer.",
+    "credit": "jod"
+  },
+  "facts": [
+    {
+      "id": "jod-1",
+      "title": "Den fiolette dampen",
+      "text": "Jod er svarte, blanke krystaller. Når de varmes opp, kan de gå rett over til en fiolett gass uten å bli flytende først. Navnet kommer av det greske ordet for fiolett.",
+      "sources": [
+        "rsc-53",
+        "snl-jod"
+      ]
+    },
+    {
+      "id": "jod-2",
+      "title": "Tangen som skulle bli til krutt",
+      "text": "I 1811 manglet Paris ved til å lage krutt til Napoleons kriger. Bernard Courtois brente tang i stedet. Da asken ble blandet med syre, steg det opp en fiolett damp. Det var jod.",
+      "sources": [
+        "rsc-53",
+        "snl-jod"
+      ]
+    },
+    {
+      "id": "jod-3",
+      "title": "Drivstoff til halsen",
+      "text": "Foran i halsen sitter skjoldbruskkjertelen, som styrer stoffskiftet i kroppen. Den trenger jod for å virke. Torsk, skalldyr og salt med jod er gode kilder.",
+      "sources": [
+        "snl-jod",
+        "rsc-53"
+      ]
+    },
+    {
+      "id": "jod-4",
+      "title": "Derfor er det jod i saltet",
+      "text": "I Alpene fikk mange før en stor klump på halsen, fordi maten manglet jod. På 1920-tallet begynte flere steder i Sveits å blande jod i saltet. Så gjorde andre land det samme.",
+      "sources": [
+        "rsc-53"
+      ]
+    },
+    {
+      "id": "jod-5",
+      "title": "En norsk verdenssuksess",
+      "text": "Jod stopper røntgenstråler. Derfor kan det få blodårer og organer til å synes på bildene. Det norske selskapet Nycomed lagde et slikt middel, Omnipaque, som kom i 1982 og ble brukt over hele verden.",
+      "sources": [
+        "snl-nycomed",
+        "snl-jod"
+      ],
+      "note": "Joheksol, verdens mest solgte kontrastmiddel (snl). «Verdenssuksess»."
+    },
+    {
+      "id": "jod-6",
+      "title": "Tabletten i skapet",
+      "text": "Ved en atomulykke kan det slippe ut radioaktivt jod. En jodtablett fyller kjertelen i halsen med vanlig jod, så den ikke tar opp det farlige. Den skal bare tas når myndighetene sier fra.",
+      "sources": [
+        "dsa-jodtabletter",
+        "snl-jod"
+      ]
+    },
+    {
+      "id": "jod-7",
+      "title": "Et bilde på en metallplate",
+      "text": "I 1839 viste Louis Daguerre fram en ny måte å lage bilder på. En metallplate ble gjort følsom for lys ved hjelp av jod. Det var en av de første formene for fotografi.",
+      "sources": [
+        "rsc-53",
+        "snl-daguerreotypi"
+      ]
+    },
+    {
+      "id": "jod-8",
+      "title": "Avslører poteten",
+      "text": "Drypper du jod på en potet, blir den mørkeblå. Det er stivelsen i poteten som skifter farge. Kjemikere bruker det samme trikset for å finne stivelse i andre ting.",
+      "sources": [
+        "snl-jod"
+      ]
+    }
+  ]
+}

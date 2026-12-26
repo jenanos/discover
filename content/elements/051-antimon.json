@@ -1,0 +1,119 @@
+{
+  "id": "51",
+  "number": 51,
+  "status": "draft",
+  "accent": "#b8c6cc",
+  "background": "#080a0b",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Halvmetall",
+      "sources": [
+        "snl-antimon"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Fast stoff",
+      "sources": [
+        "rsc-51"
+      ]
+    },
+    {
+      "label": "Atommasse",
+      "value": "121,76 u",
+      "sources": [
+        "ciaaw"
+      ]
+    },
+    {
+      "label": "Tetthet",
+      "value": "6,68 g/cm³",
+      "sources": [
+        "rsc-51"
+      ]
+    },
+    {
+      "label": "Smeltepunkt",
+      "value": "631 °C",
+      "sources": [
+        "rsc-51"
+      ]
+    }
+  ],
+  "image": {
+    "file": "051-antimon.webp",
+    "caption": "Bilde kommer.",
+    "credit": "antimon"
+  },
+  "facts": [
+    {
+      "id": "antimon-1",
+      "title": "Øyesminke i Egypt",
+      "text": "I det gamle Egypt brukte folk et svart pulver av antimon og svovel som sminke rundt øynene. Symbolet Sb kommer av «stibium», et latinsk ord for svart øyesminke.",
+      "sources": [
+        "snl-antimon",
+        "rsc-51"
+      ]
+    },
+    {
+      "id": "antimon-2",
+      "title": "Vasen på museet",
+      "text": "På museet Louvre i Paris finnes det en vase av nesten rent antimon. Den er rundt 5000 år gammel. Først tusenvis av år senere skjønte noen hva et grunnstoff er.",
+      "sources": [
+        "snl-antimon",
+        "rsc-51"
+      ]
+    },
+    {
+      "id": "antimon-3",
+      "title": "Hemmeligheten i bokstavene",
+      "text": "Fra Johann Gutenbergs tid ble bokstaver til trykking støpt av bly og antimon. Blandingen utvider seg når den stivner. Da fyller den hele formen, og bokstavene blir skarpe.",
+      "sources": [
+        "snl-antimon",
+        "snl-typemetall"
+      ]
+    },
+    {
+      "id": "antimon-4",
+      "title": "Pillen som ble brukt om igjen",
+      "text": "I middelalderen svelget noen en pille av antimon for å få fart på magen. Pillen løste seg ikke opp. Den kom ut igjen, og så kunne den brukes på nytt.",
+      "sources": [
+        "rsc-51"
+      ]
+    },
+    {
+      "id": "antimon-5",
+      "title": "Krigen med penn og papir",
+      "text": "På 1600-tallet kranglet leger i Frankrike og Tyskland om antimon. Noen mente det var god medisin, andre at det var gift. De skrev sinte tekster mot hverandre i flere tiår.",
+      "sources": [
+        "rsc-51"
+      ]
+    },
+    {
+      "id": "antimon-6",
+      "title": "Hva døde Mozart av?",
+      "text": "Komponisten Wolfgang Amadeus Mozart døde i 1791. Noen mener at en medisin med antimon tok livet av ham. Stoffet ble brukt for å få syke til å kaste opp. Ingen vet det sikkert.",
+      "sources": [
+        "rsc-51",
+        "snl-antimon"
+      ]
+    },
+    {
+      "id": "antimon-7",
+      "title": "Bremser brann",
+      "text": "Et stoff med antimon gjør at plast og tekstiler ikke tar fyr så lett. Det brukes blant annet i bilseter, leker og arbeidsklær.",
+      "sources": [
+        "snl-antimon"
+      ]
+    },
+    {
+      "id": "antimon-8",
+      "title": "Usynlig i mørket",
+      "text": "Grønne blader kaster tilbake infrarødt lys, som øynene våre ikke ser. Et stoff med antimon gjør det samme. I kamuflasjemaling lurer det derfor kikkerter som ser i mørket.",
+      "sources": [
+        "snl-antimon"
+      ]
+    }
+  ]
+}

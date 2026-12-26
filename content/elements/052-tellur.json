@@ -1,0 +1,125 @@
+{
+  "id": "52",
+  "number": 52,
+  "status": "draft",
+  "accent": "#cbbd9c",
+  "background": "#0b0a08",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Halvmetall",
+      "sources": [
+        "snl-tellur"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Fast stoff",
+      "sources": [
+        "rsc-52"
+      ]
+    },
+    {
+      "label": "Atommasse",
+      "value": "127,60 u",
+      "sources": [
+        "ciaaw"
+      ]
+    },
+    {
+      "label": "Tetthet",
+      "value": "6,23 g/cm³",
+      "sources": [
+        "rsc-52"
+      ]
+    },
+    {
+      "label": "Smeltepunkt",
+      "value": "450 °C",
+      "sources": [
+        "rsc-52"
+      ]
+    }
+  ],
+  "image": {
+    "file": "052-tellur.webp",
+    "caption": "Bilde kommer.",
+    "credit": "tellur"
+  },
+  "facts": [
+    {
+      "id": "tellur-1",
+      "title": "Hvitløksånde i 30 timer",
+      "text": "Et halvt milliondels gram tellur er nesten umulig å se. Likevel er det nok til å gi deg hvitløksånde i 30 timer. Lukten kommer ut gjennom både pusten og svetten.",
+      "sources": [
+        "rsc-52",
+        "snl-tellur"
+      ],
+      "note": "Et halvt mikrogram."
+    },
+    {
+      "id": "tellur-2",
+      "title": "Jorda som grunnstoff",
+      "text": "Tellur har navn etter Tellus, det latinske navnet på jorda. Martin Klaproth fant på navnet. Noen år tidligere hadde han kalt et annet grunnstoff opp etter planeten Uranus.",
+      "sources": [
+        "rsc-52",
+        "snl-tellur"
+      ],
+      "note": "RSC: 1796. Uran 1789."
+    },
+    {
+      "id": "tellur-3",
+      "title": "Gåten i Transilvania",
+      "text": "På 1780-tallet undersøkte Franz Joseph Müller en merkelig gullmalm fra Transilvania, landskapet som er kjent for vampyrer. Etter tre år var han sikker: Den inneholdt et nytt grunnstoff.",
+      "sources": [
+        "rsc-52",
+        "snl-tellur"
+      ],
+      "note": "RSC 1783, snl 1782."
+    },
+    {
+      "id": "tellur-4",
+      "title": "Gullets partner",
+      "text": "Gull binder seg sjelden til andre stoffer i naturen, men det gjør det gjerne med tellur. Steinen der tellur ble oppdaget, var nettopp en slik blanding av gull og tellur.",
+      "sources": [
+        "snl-tellur",
+        "rsc-52"
+      ],
+      "note": "AuTe₂. Snl sier at tellur er det eneste som danner egne mineraler med gull, men det er omstridt."
+    },
+    {
+      "id": "tellur-5",
+      "title": "Solceller som kan bøyes",
+      "text": "Tellur og kadmium brukes sammen i tynne solceller. De gir mye strøm for pengene, og noen kan til og med bøyes. I dag er solceller det viktigste vi bruker tellur til.",
+      "sources": [
+        "snl-tellur",
+        "snl-solcelle"
+      ]
+    },
+    {
+      "id": "tellur-6",
+      "title": "Kulde fra strøm",
+      "text": "Går det strøm gjennom et stoff med tellur, kan det bli kaldt på den ene siden og varmt på den andre. Det brukes i små kjøleskap. Det virker også omvendt: Varme kan bli til strøm.",
+      "sources": [
+        "snl-tellur"
+      ]
+    },
+    {
+      "id": "tellur-7",
+      "title": "Et av de sjeldneste stoffene",
+      "text": "Tellur er et av de sjeldneste stoffene i jordskorpa. Det finnes ikke gruver bare for tellur. Det meste hentes fra slam som blir igjen når kobber skal renses.",
+      "sources": [
+        "snl-tellur",
+        "rsc-52"
+      ]
+    },
+    {
+      "id": "tellur-8",
+      "title": "Plater som kunne viskes ut",
+      "text": "Før folk lagret alt på nett, brente de musikk og bilder på plater. Noen CD-er og DVD-er kunne brukes flere ganger. I dem var det et stoff med tellur.",
+      "sources": [
+        "rsc-52"
+      ]
+    }
+  ]
+}

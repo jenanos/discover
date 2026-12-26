@@ -1,0 +1,120 @@
+{
+  "id": "48",
+  "number": 48,
+  "status": "draft",
+  "accent": "#f2c14e",
+  "background": "#0d0b05",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Metall",
+      "sources": [
+        "snl-kadmium"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Fast stoff",
+      "sources": [
+        "rsc-48"
+      ]
+    },
+    {
+      "label": "Atommasse",
+      "value": "112,41 u",
+      "sources": [
+        "ciaaw"
+      ]
+    },
+    {
+      "label": "Tetthet",
+      "value": "8,69 g/cm³",
+      "sources": [
+        "rsc-48"
+      ]
+    },
+    {
+      "label": "Smeltepunkt",
+      "value": "321 °C",
+      "sources": [
+        "rsc-48"
+      ]
+    }
+  ],
+  "image": {
+    "file": "048-kadmium.webp",
+    "caption": "Bilde kommer.",
+    "credit": "kadmium"
+  },
+  "facts": [
+    {
+      "id": "kadmium-1",
+      "title": "Malernes sterke gulfarge",
+      "text": "Fra 1840-årene ble det laget en sterk gulfarge av kadmium og svovel. Claude Monet var en av malerne som brukte farger med kadmium. I dag unngår mange dem, fordi kadmium er giftig.",
+      "sources": [
+        "snl-kadmium"
+      ]
+    },
+    {
+      "id": "kadmium-2",
+      "title": "Feilen som ble et funn",
+      "text": "Tyske apotekere laget et hvitt pulver som av og til fikk feil farge. Friedrich Stromeyer ville finne ut hvorfor. I 1817 fant han årsaken: et ukjent grunnstoff.",
+      "sources": [
+        "rsc-48"
+      ]
+    },
+    {
+      "id": "kadmium-3",
+      "title": "Au-au-sykdommen",
+      "text": "I en japansk by ble folk syke av ris som var dyrket i jord med mye kadmium. Knoklene ble svake, og det gjorde fryktelig vondt. Sykdommen heter itai-itai, som betyr au-au.",
+      "sources": [
+        "rsc-48"
+      ]
+    },
+    {
+      "id": "kadmium-4",
+      "title": "Stopper små partikler",
+      "text": "Kadmium er svært god til å fange nøytroner, partiklene som holder en atomreaktor i gang. Derfor kan metallet brukes i stavene som styrer hvor fort reaktoren går.",
+      "sources": [
+        "snl-kadmium",
+        "rsc-48"
+      ]
+    },
+    {
+      "id": "kadmium-5",
+      "title": "Sinkens følgesvenn",
+      "text": "Kadmium finnes nesten alltid sammen med sink. Bare rundt 0,2 til 0,4 prosent av sinkmalmen er kadmium. Likevel kommer nesten alt metallet derfra, når sinken blir renset.",
+      "sources": [
+        "snl-kadmium",
+        "rsc-48"
+      ]
+    },
+    {
+      "id": "kadmium-6",
+      "title": "Farlig fordi det ligner",
+      "text": "Kadmium ligner så mye på sink at cellene i kroppen tar det opp. Men det kan ikke gjøre jobben sinken skulle ha gjort. Derfor er det giftig, og det samler seg opp i kroppen.",
+      "sources": [
+        "snl-kadmium",
+        "rsc-48"
+      ]
+    },
+    {
+      "id": "kadmium-7",
+      "title": "Når størrelsen gir fargen",
+      "text": "Noen krystaller med kadmium er så små at størrelsen bestemmer fargen. De kalles kvanteprikker og finnes i noen TV-er. I 2023 fikk tre forskere Nobelprisen i kjemi for slike prikker.",
+      "sources": [
+        "nobel-kvanteprikker",
+        "rsc-48"
+      ]
+    },
+    {
+      "id": "kadmium-8",
+      "title": "Batteriet som ble byttet ut",
+      "text": "Oppladbare batterier med nikkel og kadmium har vært brukt i kameraer og kalkulatorer. Fordi kadmium er giftig, blir de byttet ut med andre typer, for eksempel med litium.",
+      "sources": [
+        "snl-kadmium",
+        "rsc-48"
+      ]
+    }
+  ]
+}

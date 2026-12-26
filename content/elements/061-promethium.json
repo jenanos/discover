@@ -1,0 +1,122 @@
+{
+  "id": "61",
+  "number": 61,
+  "status": "draft",
+  "accent": "#8fe0b0",
+  "background": "#060c09",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Lantanoid",
+      "sources": [
+        "snl-promethium"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Fast stoff",
+      "sources": [
+        "rsc-61"
+      ]
+    },
+    {
+      "label": "Halveringstid",
+      "value": "17,7 år",
+      "sources": [
+        "snl-promethium"
+      ]
+    },
+    {
+      "label": "Tetthet",
+      "value": "7,26 g/cm³",
+      "sources": [
+        "rsc-61"
+      ]
+    },
+    {
+      "label": "Smeltepunkt",
+      "value": "1042 °C",
+      "sources": [
+        "rsc-61"
+      ]
+    }
+  ],
+  "image": {
+    "file": "061-promethium.webp",
+    "caption": "Bilde kommer.",
+    "credit": "promethium"
+  },
+  "facts": [
+    {
+      "id": "promethium-1",
+      "title": "Ilden fra gudene",
+      "text": "I de greske mytene stjal Prometevs ilden fra gudene og ga den til menneskene. Grunnstoffet har navn etter ham. Det var Grace Coryell, gift med en av oppdagerne, som foreslo det.",
+      "sources": [
+        "rsc-61",
+        "snl-promethium"
+      ]
+    },
+    {
+      "id": "promethium-2",
+      "title": "Nesten umulig å finne",
+      "text": "Promethium er radioaktivt og forsvinner raskt. Selv av den typen som varer lengst, er halvparten borte etter knapt 18 år. Derfor finnes det bare ørsmå spor av det i naturen.",
+      "sources": [
+        "rsc-61",
+        "snl-promethium"
+      ]
+    },
+    {
+      "id": "promethium-3",
+      "title": "Gjettet i 1902, funnet i 1945",
+      "text": "I 1902 mente en tsjekkisk kjemiker at det manglet et grunnstoff mellom neodym og samarium. Han hadde rett. Det ble påvist i 1945, i brukt brensel fra en atomreaktor.",
+      "sources": [
+        "rsc-61",
+        "snl-promethium"
+      ],
+      "note": "Bohuslav Brauner."
+    },
+    {
+      "id": "promethium-4",
+      "title": "To land, to feil",
+      "text": "I 1926 sa forskere i to land at de hadde funnet grunnstoff nummer 61. Italienerne kalte det florentium, og amerikanerne kalte det illinium. Begge tok feil.",
+      "sources": [
+        "rsc-61"
+      ]
+    },
+    {
+      "id": "promethium-5",
+      "title": "Et batteri som en tegnestift",
+      "text": "Strålingen fra promethium kan gi strøm til batterier på størrelse med en tegnestift. De kan virke i rundt fem år og har vært brukt i pacemakere.",
+      "sources": [
+        "rsc-61",
+        "snl-promethium"
+      ]
+    },
+    {
+      "id": "promethium-6",
+      "title": "Klokker som lyste",
+      "text": "En tid ble promethium brukt i maling som fikk klokkevisere til å lyse i mørket. Det tok over for radium, som var for farlig. Men snart ble også promethium regnet som for skadelig.",
+      "sources": [
+        "rsc-61",
+        "snl-promethium"
+      ]
+    },
+    {
+      "id": "promethium-7",
+      "title": "Lages i en fjern stjerne",
+      "text": "Forskere har funnet promethium i en stjerne i Andromedagalaksen. Stoffet forsvinner fort, så stjernen må lage nytt hele tiden. Hvordan den gjør det, er en gåte.",
+      "sources": [
+        "rsc-61"
+      ]
+    },
+    {
+      "id": "promethium-8",
+      "title": "Jakten i 6000 tonn stein",
+      "text": "I 1965 lette en finsk kjemiker etter promethium i naturen. Utgangspunktet var 6000 tonn av mineralet apatitt. Etter mye arbeid fant han bare et ørlite spor.",
+      "sources": [
+        "snl-promethium"
+      ],
+      "note": "O. Erämetsä."
+    }
+  ]
+}

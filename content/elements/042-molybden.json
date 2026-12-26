@@ -1,0 +1,119 @@
+{
+  "id": "42",
+  "number": 42,
+  "status": "draft",
+  "accent": "#a8bccb",
+  "background": "#080a0c",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Overgangsmetall",
+      "sources": [
+        "snl-innskuddsmetallene"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Fast stoff",
+      "sources": [
+        "rsc-42"
+      ]
+    },
+    {
+      "label": "Atommasse",
+      "value": "95,95 u",
+      "sources": [
+        "ciaaw"
+      ]
+    },
+    {
+      "label": "Tetthet",
+      "value": "10,2 g/cm³",
+      "sources": [
+        "rsc-42"
+      ]
+    },
+    {
+      "label": "Smeltepunkt",
+      "value": "2622 °C",
+      "sources": [
+        "rsc-42"
+      ]
+    }
+  ],
+  "image": {
+    "file": "042-molybden.webp",
+    "caption": "Bilde kommer.",
+    "credit": "molybden"
+  },
+  "facts": [
+    {
+      "id": "molybden-1",
+      "title": "Gruva som ble bombet",
+      "text": "På Knaben i Kvinesdal lå en gang Europas største molybdengruve. Metallet herder stål og var viktig for våpen. I 1943 bombet allierte fly gruva to ganger, så tyskerne ikke skulle få tak i det.",
+      "sources": [
+        "snl-knaben",
+        "snl-knaben-gruver"
+      ]
+    },
+    {
+      "id": "molybden-2",
+      "title": "Tatt for å være bly",
+      "text": "Navnet molybden kommer av det greske ordet for bly. Det viktigste mineralet er svart og mykt og ble brukt i blyanter. I 1778 viste Carl Wilhelm Scheele at det verken var bly eller grafitt.",
+      "sources": [
+        "snl-molybden",
+        "rsc-42"
+      ]
+    },
+    {
+      "id": "molybden-3",
+      "title": "Hjelper plantene å spise luft",
+      "text": "Planter trenger nitrogen, men kan ikke hente det rett fra lufta. Bakterier på røttene til noen planter gjør jobben for dem. Da bruker bakteriene et stoff med molybden.",
+      "sources": [
+        "rsc-42",
+        "snl-molybden"
+      ]
+    },
+    {
+      "id": "molybden-4",
+      "title": "Bare 0,3 milligram om dagen",
+      "text": "Kroppen trenger molybden, men bare bitte litt. Vi får i oss rundt 0,3 milligram om dagen, blant annet fra svin, lam og lever. I store mengder er stoffet svært giftig.",
+      "sources": [
+        "snl-molybden"
+      ]
+    },
+    {
+      "id": "molybden-5",
+      "title": "Glatt som grafitt",
+      "text": "Et svart stoff av molybden og svovel er bygd opp i tynne lag. Det gjør det glatt, omtrent som grafitten i en blyant. Stoffet tåler mye varme og brukes blant annet til å smøre sykkelkjeder.",
+      "sources": [
+        "snl-molybden"
+      ]
+    },
+    {
+      "id": "molybden-6",
+      "title": "Boret som tåler varmen",
+      "text": "Et bor som går fort rundt, blir svært varmt. Stål med molybden er sterkt også da. Metallet finnes i nesten alle typer stål, men som regel er det mindre enn én prosent.",
+      "sources": [
+        "snl-molybden",
+        "rsc-42"
+      ]
+    },
+    {
+      "id": "molybden-7",
+      "title": "Mindre sur nedbør",
+      "text": "Råolje inneholder svovel, som kan gi sur nedbør når den brennes. På raffineriene hjelper stoffer med molybden til med å fjerne svovelet. Det har bidratt stort til å redusere utslippene.",
+      "sources": [
+        "snl-molybden"
+      ]
+    },
+    {
+      "id": "molybden-8",
+      "title": "Metall solgt som pulver",
+      "text": "Molybden smelter først ved 2622 grader. Det er så varmt at metallet oftest selges som et grått pulver. Når pulveret presses svært hardt sammen, kan det formes til ferdige deler.",
+      "sources": [
+        "rsc-42"
+      ]
+    }
+  ]
+}

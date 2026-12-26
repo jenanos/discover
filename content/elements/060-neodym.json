@@ -1,0 +1,120 @@
+{
+  "id": "60",
+  "number": 60,
+  "status": "draft",
+  "accent": "#c9a8f0",
+  "background": "#0a0810",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Lantanoid",
+      "sources": [
+        "snl-neodym"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Fast stoff",
+      "sources": [
+        "rsc-60"
+      ]
+    },
+    {
+      "label": "Atommasse",
+      "value": "144,24 u",
+      "sources": [
+        "ciaaw"
+      ]
+    },
+    {
+      "label": "Tetthet",
+      "value": "7,01 g/cm³",
+      "sources": [
+        "rsc-60"
+      ]
+    },
+    {
+      "label": "Smeltepunkt",
+      "value": "1016 °C",
+      "sources": [
+        "rsc-60"
+      ]
+    }
+  ],
+  "image": {
+    "file": "060-neodym.webp",
+    "caption": "Bilde kommer.",
+    "credit": "neodym"
+  },
+  "facts": [
+    {
+      "id": "neodym-1",
+      "title": "Små magneter med stor kraft",
+      "text": "Noen av verdens sterkeste magneter er laget av neodym, jern og bor. De ble oppfunnet i 1983. Siden de er så sterke, kan de være bittesmå og få plass i mobiler og høyttalere.",
+      "sources": [
+        "rsc-60",
+        "snl-neodym",
+        "snl-fensfeltet"
+      ]
+    },
+    {
+      "id": "neodym-2",
+      "title": "Den nye tvillingen",
+      "text": "Neodym betyr ny tvilling. I 1885 fant Carl Auer von Welsbach ut at et stoff alle trodde var ett grunnstoff, egentlig var to. Den andre tvillingen heter praseodym.",
+      "sources": [
+        "snl-neodym",
+        "rsc-60"
+      ]
+    },
+    {
+      "id": "neodym-3",
+      "title": "Skatten under Telemark",
+      "text": "Under Fensfeltet i Telemark ligger det rundt 15 millioner tonn sjeldne jordarter. Det er den største kjente forekomsten i Europa. Neodym er en av dem, og det planlegges gruvedrift.",
+      "sources": [
+        "snl-fensfeltet"
+      ]
+    },
+    {
+      "id": "neodym-4",
+      "title": "Motoren i bilvinduet",
+      "text": "Trykk på knappen, og bilvinduet glir opp. Da jobber en liten motor, ofte med en magnet av neodym. Slike magneter finnes også i vindturbiner og vindusviskere.",
+      "sources": [
+        "snl-neodym",
+        "rsc-60"
+      ]
+    },
+    {
+      "id": "neodym-5",
+      "title": "Glass i fiolett og vinrødt",
+      "text": "Litt neodym gir glass vakre toner av fiolett, vinrødt og grått. Glasset stopper også sterkt, gult lys. Derfor brukes det i briller for sveisere og glassblåsere.",
+      "sources": [
+        "rsc-60",
+        "snl-neodym"
+      ]
+    },
+    {
+      "id": "neodym-6",
+      "title": "Laser i øyet",
+      "text": "Glass og krystaller med neodym kan lage kraftig laserlys. Slike lasere brukes til øyeoperasjoner og mot hudkreft, og i fabrikker skjærer de gjennom metall.",
+      "sources": [
+        "rsc-60"
+      ]
+    },
+    {
+      "id": "neodym-7",
+      "title": "Mer vanlig enn bly",
+      "text": "Neodym regnes som et sjeldent jordmetall, men det er mer av det i jordskorpa enn av bly, tinn og gull. I 2020 kom nær 80 prosent av produksjonen fra Kina.",
+      "sources": [
+        "snl-neodym"
+      ]
+    },
+    {
+      "id": "neodym-8",
+      "title": "Metallet som skaller av",
+      "text": "Rent neodym er blankt og sølvhvitt. Men i fuktig luft får det et belegg som flasser av litt etter litt. Derfor må metallet lagres slik at lufta ikke kommer til.",
+      "sources": [
+        "snl-neodym"
+      ]
+    }
+  ]
+}

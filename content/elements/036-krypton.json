@@ -1,0 +1,126 @@
+{
+  "id": "36",
+  "number": 36,
+  "status": "draft",
+  "accent": "#b9b4f0",
+  "background": "#08080f",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Edelgass",
+      "sources": [
+        "snl-krypton"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Gass",
+      "sources": [
+        "rsc-36"
+      ]
+    },
+    {
+      "label": "Atommasse",
+      "value": "83,798 u",
+      "sources": [
+        "ciaaw"
+      ]
+    },
+    {
+      "label": "Tetthet ved 25 °C",
+      "value": "3,43 g per liter",
+      "sources": [
+        "rsc-36"
+      ]
+    },
+    {
+      "label": "Kokepunkt",
+      "value": "−153 °C",
+      "sources": [
+        "rsc-36"
+      ]
+    }
+  ],
+  "image": {
+    "file": "036-krypton.webp",
+    "caption": "Bilde kommer.",
+    "credit": "krypton"
+  },
+  "facts": [
+    {
+      "id": "krypton-1",
+      "title": "Ikke fra Supermanns planet",
+      "text": "Supermann kommer fra planeten Krypton og blir svak av kryptonitt. Begge deler er diktet opp. Grunnstoffet krypton er derimot ekte: en usynlig gass som finnes i lufta rundt oss.",
+      "sources": [
+        "snl-supermann",
+        "snl-krypton",
+        "rsc-36"
+      ]
+    },
+    {
+      "id": "krypton-2",
+      "title": "Den skjulte gassen",
+      "text": "En ettermiddag i mai 1898 fant William Ramsay og Morris Travers en ny gass i en rest av flytende luft. Den hadde ligget skjult i lufta hele tiden. Derfor fikk den navnet krypton, etter det greske ordet for skjult.",
+      "sources": [
+        "rsc-36",
+        "snl-krypton"
+      ],
+      "note": "30. mai 1898."
+    },
+    {
+      "id": "krypton-3",
+      "title": "Da meteren ble målt med lys",
+      "text": "Fra 1960 til 1983 ble meteren bestemt av krypton. Lyset fra gassen går i bølger, og én meter var nøyaktig 1 650 763,73 slike bølger. I dag brukes lysets fart i stedet.",
+      "sources": [
+        "rsc-36",
+        "snl-meter"
+      ],
+      "note": "Snl (krypton) sier 1960–1967. 1967 var året sekundet ble definert på nytt."
+    },
+    {
+      "id": "krypton-4",
+      "title": "Gassen som røpet en hemmelighet",
+      "text": "Atomreaktorer slipper ut litt radioaktiv krypton. Under den kalde krigen ble gassen målt i lufta. Slik kunne Vesten regne seg fram til hvor mye atomstoff Sovjetunionen laget i hemmelighet.",
+      "sources": [
+        "rsc-36",
+        "snl-krypton"
+      ]
+    },
+    {
+      "id": "krypton-5",
+      "title": "500 kilo luft for ett gram",
+      "text": "I en kubikkmeter luft er det bare litt over én kubikkcentimeter krypton. Skal man lage ett eneste gram, trengs det rundt 500 kilo luft. Derfor er gassen dyr.",
+      "sources": [
+        "snl-krypton"
+      ],
+      "note": "1,14 ppm. 3 ppm av massen gir 1,5 g i 500 kg."
+    },
+    {
+      "id": "krypton-6",
+      "title": "Lyn i en lampe",
+      "text": "Noen blitslamper er fylt med krypton. De gir et sterkt, hvitt lys og brukes når fotografer vil fange noe som går svært fort. Gassen brukes også i noen lamper som skal lyse gjennom tåke.",
+      "sources": [
+        "rsc-36",
+        "snl-krypton"
+      ]
+    },
+    {
+      "id": "krypton-7",
+      "title": "Et lunt lag i vinduet",
+      "text": "Krypton leder varme dårlig. Derfor kan gassen fylles mellom glassene i et vindu, så varmen blir inne. Men krypton er rundt 200 ganger så dyrt som argon, så det er oftest argon som blir brukt.",
+      "sources": [
+        "snl-krypton"
+      ]
+    },
+    {
+      "id": "krypton-8",
+      "title": "Gassen som ga etter",
+      "text": "Lenge trodde forskerne at krypton aldri bandt seg til andre stoffer. I 1963 ble det påvist at gassen kan slå seg sammen med fluor. Nå brukes de to sammen i noen lasere.",
+      "sources": [
+        "snl-krypton",
+        "rsc-36"
+      ],
+      "note": "KrF₂ i 1963. Laserne bruker KrF."
+    }
+  ]
+}

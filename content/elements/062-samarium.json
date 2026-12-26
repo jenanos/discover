@@ -1,0 +1,121 @@
+{
+  "id": "62",
+  "number": 62,
+  "status": "draft",
+  "accent": "#d0c78e",
+  "background": "#0b0a07",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Lantanoid",
+      "sources": [
+        "snl-samarium"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Fast stoff",
+      "sources": [
+        "rsc-62"
+      ]
+    },
+    {
+      "label": "Atommasse",
+      "value": "150,36 u",
+      "sources": [
+        "ciaaw"
+      ]
+    },
+    {
+      "label": "Tetthet",
+      "value": "7,52 g/cm³",
+      "sources": [
+        "rsc-62"
+      ]
+    },
+    {
+      "label": "Smeltepunkt",
+      "value": "1072 °C",
+      "sources": [
+        "rsc-62"
+      ]
+    }
+  ],
+  "image": {
+    "file": "062-samarium.webp",
+    "caption": "Bilde kommer.",
+    "credit": "samarium"
+  },
+  "facts": [
+    {
+      "id": "samarium-1",
+      "title": "Oppkalt etter en gruvesjef",
+      "text": "Samarium har navn etter mineralet samarskitt, og det er oppkalt etter Vasilij Samarskij, en russisk gruvesjef. Slik fikk et ekte menneske for første gang navnet sitt på et grunnstoff.",
+      "sources": [
+        "rsc-62",
+        "snl-samarium"
+      ],
+      "note": "RSC: første naturlige grunnstoff oppkalt etter en (den gang) levende person."
+    },
+    {
+      "id": "samarium-2",
+      "title": "Musikk på øret",
+      "text": "Sterke magneter av samarium og kobolt gjorde det mulig å lage små hodetelefoner. Da kunne folk gå rundt med musikk på øret. Nå brukes oftest magneter med neodym.",
+      "sources": [
+        "rsc-62",
+        "snl-samarium"
+      ]
+    },
+    {
+      "id": "samarium-3",
+      "title": "En klokke for svært gammel stein",
+      "text": "En type samarium blir til neodym, men ufattelig sakte. Etter 106 milliarder år er halvparten igjen. Ved å måle hvor langt det har kommet, finner forskere alderen på gamle steiner.",
+      "sources": [
+        "rsc-62"
+      ]
+    },
+    {
+      "id": "samarium-4",
+      "title": "Tar fyr ved 150 grader",
+      "text": "Samarium er et sølvgrått metall som holder seg ganske godt i tørr luft. Men varmes det opp til rundt 150 grader, tar det fyr. Så varm er en stekeovn på svak varme.",
+      "sources": [
+        "rsc-62",
+        "snl-samarium"
+      ]
+    },
+    {
+      "id": "samarium-5",
+      "title": "Magneten som tåler varme",
+      "text": "Magneter kan miste kraften når de blir varme. Magneter av samarium og kobolt holder seg sterke selv ved høy temperatur. Derfor brukes de i utstyr som lager mikrobølger.",
+      "sources": [
+        "rsc-62"
+      ]
+    },
+    {
+      "id": "samarium-6",
+      "title": "Fanger partikler i reaktoren",
+      "text": "Samarium er svært god til å fange nøytroner, partiklene som holder en atomreaktor i gang. Derfor brukes det i stavene som styrer hvor fort reaktoren går.",
+      "sources": [
+        "snl-samarium",
+        "rsc-62"
+      ]
+    },
+    {
+      "id": "samarium-7",
+      "title": "Lyden av elgitar",
+      "text": "Under strengene på en elgitar sitter det magneter som fanger opp lyden. Noen er laget med samarium. Slike magneter finnes også i kvartsklokker og kameraer.",
+      "sources": [
+        "rsc-62",
+        "snl-samarium"
+      ]
+    },
+    {
+      "id": "samarium-8",
+      "title": "Uskadeliggjør miljøgift",
+      "text": "PCB er en farlig miljøgift som inneholder klor. Et stoff av samarium og jod kan fjerne kloret, slik at bare ufarlige stoffer blir igjen.",
+      "sources": [
+        "snl-samarium"
+      ]
+    }
+  ]
+}

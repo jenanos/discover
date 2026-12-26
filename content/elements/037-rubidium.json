@@ -1,0 +1,124 @@
+{
+  "id": "37",
+  "number": 37,
+  "status": "draft",
+  "accent": "#ee93a4",
+  "background": "#0e0709",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Alkalimetall",
+      "sources": [
+        "snl-rubidium"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Fast stoff",
+      "sources": [
+        "rsc-37"
+      ]
+    },
+    {
+      "label": "Atommasse",
+      "value": "85,468 u",
+      "sources": [
+        "ciaaw"
+      ]
+    },
+    {
+      "label": "Tetthet",
+      "value": "1,53 g/cm³",
+      "sources": [
+        "rsc-37"
+      ]
+    },
+    {
+      "label": "Smeltepunkt",
+      "value": "39 °C",
+      "sources": [
+        "rsc-37"
+      ]
+    }
+  ],
+  "image": {
+    "file": "037-rubidium.webp",
+    "caption": "Bilde kommer.",
+    "credit": "rubidium"
+  },
+  "facts": [
+    {
+      "id": "rubidium-1",
+      "title": "Navnet betyr mørkerød",
+      "text": "I 1861 undersøkte Robert Bunsen og Gustav Kirchhoff lyset fra et mineral. De så to sterkt røde linjer som ingen hadde sett før. Det var et nytt grunnstoff, og det fikk navn etter rødfargen.",
+      "sources": [
+        "rsc-37",
+        "snl-rubidium"
+      ]
+    },
+    {
+      "id": "rubidium-2",
+      "title": "Tar fyr av seg selv",
+      "text": "Rubidium er et mykt, sølvhvitt metall som er lett å skjære med kniv. Men det kan ta fyr av seg selv i luft, og det reagerer voldsomt med vann. Derfor må det pakkes trygt inn.",
+      "sources": [
+        "snl-rubidium",
+        "rsc-37"
+      ]
+    },
+    {
+      "id": "rubidium-3",
+      "title": "Vanligere enn kobber",
+      "text": "Det er mer rubidium enn kobber i jordskorpa. Likevel har få hørt om det, for metallet ligger spredt i små mengder i andre mineraler. Det blir hentet ut når folk lager litium og cesium.",
+      "sources": [
+        "snl-rubidium",
+        "rsc-37"
+      ]
+    },
+    {
+      "id": "rubidium-4",
+      "title": "En klokke for eldgammel stein",
+      "text": "Litt over en fjerdedel av alt rubidium er radioaktivt og blir ufattelig sakte til strontium. Etter 49 milliarder år er halvparten igjen. Derfor kan forskere bruke det til å finne alderen på stein.",
+      "sources": [
+        "snl-rubidium",
+        "rsc-37"
+      ],
+      "note": "27,85 prosent er rubidium-87. RSC: 50 milliarder år."
+    },
+    {
+      "id": "rubidium-5",
+      "title": "Atomer som holder takten",
+      "text": "Atomer av rubidium svinger i en helt fast takt. Den kan brukes til å styre en atomklokke. Klokker med cesium regnes som enda mer nøyaktige.",
+      "sources": [
+        "rsc-37",
+        "snl-rubidium"
+      ]
+    },
+    {
+      "id": "rubidium-6",
+      "title": "Lilla på himmelen",
+      "text": "Rubidium gir en rødlilla farge når det brenner. Derfor blir det av og til brukt i fyrverkeri. Andre metaller gir andre farger: Strontium gir rødt, og barium gir grønt.",
+      "sources": [
+        "snl-rubidium",
+        "rsc-37",
+        "snl-fyrverkeri"
+      ]
+    },
+    {
+      "id": "rubidium-7",
+      "title": "Et halvt gram i kroppen",
+      "text": "Kroppen trenger ikke rubidium, men tar det opp fra maten likevel. Stoffet ligner nemlig på kalium, som vi trenger. Et vanlig menneske har rundt et halvt gram i seg, og det er ikke giftig.",
+      "sources": [
+        "rsc-37"
+      ]
+    },
+    {
+      "id": "rubidium-8",
+      "title": "Smelter i et varmt bad",
+      "text": "Rubidium smelter ved 39 grader, omtrent som et varmt badevann. Men i badekaret ville metallet reagert så heftig med vannet at gassen som dannes, kunne tatt fyr.",
+      "sources": [
+        "rsc-37",
+        "snl-rubidium"
+      ]
+    }
+  ]
+}

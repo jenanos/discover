@@ -1,0 +1,122 @@
+{
+  "id": "46",
+  "number": 46,
+  "status": "draft",
+  "accent": "#c9cfe0",
+  "background": "#090a0e",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Overgangsmetall",
+      "sources": [
+        "snl-innskuddsmetallene"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Fast stoff",
+      "sources": [
+        "rsc-46"
+      ]
+    },
+    {
+      "label": "Atommasse",
+      "value": "106,42 u",
+      "sources": [
+        "ciaaw"
+      ]
+    },
+    {
+      "label": "Tetthet",
+      "value": "12,0 g/cm³",
+      "sources": [
+        "rsc-46"
+      ]
+    },
+    {
+      "label": "Smeltepunkt",
+      "value": "1555 °C",
+      "sources": [
+        "rsc-46"
+      ]
+    }
+  ],
+  "image": {
+    "file": "046-palladium.webp",
+    "caption": "Bilde kommer.",
+    "credit": "palladium"
+  },
+  "facts": [
+    {
+      "id": "palladium-1",
+      "title": "Først i et butikkvindu",
+      "text": "I 1803 ble et «nytt sølv» lagt ut for salg i en butikk i London. Ingen visste hvem som hadde funnet det. To år senere fortalte William Hyde Wollaston at det var han som hadde oppdaget metallet.",
+      "sources": [
+        "rsc-46"
+      ]
+    },
+    {
+      "id": "palladium-2",
+      "title": "Oppkalt etter en asteroide",
+      "text": "Palladium har navn etter asteroiden Pallas. Den ble oppdaget i 1802, bare ett år før metallet. Asteroiden har igjen navn etter gudinnen Pallas Athene i de greske mytene.",
+      "sources": [
+        "snl-palladium",
+        "rsc-46"
+      ]
+    },
+    {
+      "id": "palladium-3",
+      "title": "Svampen for gass",
+      "text": "Palladium kan suge til seg hydrogen som en svamp, opptil 900 ganger sitt eget volum. Når metallet varmes opp, slipper gassen ut igjen. Andre gasser slipper ikke inn.",
+      "sources": [
+        "rsc-46",
+        "snl-palladium"
+      ]
+    },
+    {
+      "id": "palladium-4",
+      "title": "Det verdiløse gullet",
+      "text": "Rundt år 1700 fant gruvearbeidere i Brasil et metall de kalte «ouro podre», verdiløst gull. Det var gull blandet med palladium. I dag er begge regnet som edle metaller.",
+      "sources": [
+        "rsc-46",
+        "snl-palladium"
+      ]
+    },
+    {
+      "id": "palladium-5",
+      "title": "Gull som ikke er gult",
+      "text": "Når gull blandes med litt palladium, forsvinner gulfargen. Slik lages hvitt gull. Palladium kan også brukes nesten rent i ringer og andre smykker.",
+      "sources": [
+        "snl-palladium",
+        "rsc-46"
+      ]
+    },
+    {
+      "id": "palladium-6",
+      "title": "Bittesmå deler i mobilen",
+      "text": "I mobiler og datamaskiner sitter det bittesmå deler som kalles kondensatorer. Mange er bygd av palladium og keramikk, lag på lag. Det brukes over 500 milliarder slike i året.",
+      "sources": [
+        "snl-palladium",
+        "rsc-46"
+      ]
+    },
+    {
+      "id": "palladium-7",
+      "title": "Sola i et glass?",
+      "text": "I 1989 sa to forskere at de hadde fått til det samme som skjer i sola, ved vanlig romtemperatur. De brukte palladium i vann. Men ingen klarte å gjøre det etter dem.",
+      "sources": [
+        "rsc-46"
+      ],
+      "note": "Kald fusjon, Fleischmann og Pons. Tungtvann."
+    },
+    {
+      "id": "palladium-8",
+      "title": "Mest fra Russland",
+      "text": "Rundt 40 prosent av verdens palladium kommer fra Russland. I 2024 ble det laget 190 tonn i hele verden. Mye av det brukes i biler, der metallet er med på å rense eksosen.",
+      "sources": [
+        "snl-palladium",
+        "rsc-46"
+      ]
+    }
+  ]
+}

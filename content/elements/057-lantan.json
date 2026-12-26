@@ -1,0 +1,123 @@
+{
+  "id": "57",
+  "number": 57,
+  "status": "draft",
+  "accent": "#dcc6a2",
+  "background": "#0c0a07",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Lantanoid",
+      "sources": [
+        "snl-lantan"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Fast stoff",
+      "sources": [
+        "rsc-57"
+      ]
+    },
+    {
+      "label": "Atommasse",
+      "value": "138,91 u",
+      "sources": [
+        "ciaaw"
+      ]
+    },
+    {
+      "label": "Tetthet",
+      "value": "6,15 g/cm³",
+      "sources": [
+        "rsc-57"
+      ]
+    },
+    {
+      "label": "Smeltepunkt",
+      "value": "920 °C",
+      "sources": [
+        "rsc-57"
+      ]
+    }
+  ],
+  "image": {
+    "file": "057-lantan.webp",
+    "caption": "Bilde kommer.",
+    "credit": "lantan"
+  },
+  "facts": [
+    {
+      "id": "lantan-1",
+      "title": "Stoffet som gjemte seg",
+      "text": "I 1839 undersøkte Carl Gustaf Mosander et stoff som alle trodde var rent. Men inni skjulte det seg et ukjent metall. Han kalte det lantan, etter det greske ordet for å være skjult.",
+      "sources": [
+        "snl-lantan",
+        "rsc-57"
+      ]
+    },
+    {
+      "id": "lantan-2",
+      "title": "Funnet i en norsk fjord",
+      "text": "I 1839 ble lantan også funnet i et nytt mineral fra øya Låven i Langesundsfjorden. Mineralet heter mosandritt, etter Carl Gustaf Mosander som oppdaget grunnstoffet.",
+      "sources": [
+        "rsc-57",
+        "snl-lantan",
+        "snl-mosandritt"
+      ]
+    },
+    {
+      "id": "lantan-3",
+      "title": "Først i en hel rad",
+      "text": "Nederst i det periodiske systemet står det en egen rad med grunnstoffer som ligner på hverandre. De kalles lantanoider, etter lantan som står først. Det er 15 av dem.",
+      "sources": [
+        "snl-lantan",
+        "snl-lantanoider"
+      ]
+    },
+    {
+      "id": "lantan-4",
+      "title": "Klarere bilder",
+      "text": "Når glass inneholder litt lantan, bryter det lyset kraftig uten å spre fargene for mye. Det gir klare bilder. Derfor brukes det i linser til kameraer og teleskoper.",
+      "sources": [
+        "rsc-57",
+        "snl-lantan"
+      ]
+    },
+    {
+      "id": "lantan-5",
+      "title": "Mot grønt badevann",
+      "text": "Alger i et svømmebasseng trenger fosfat for å vokse. Et salt med lantan kan binde fosfatet, så algene ikke får tak i det. Da blir ikke vannet grønt.",
+      "sources": [
+        "rsc-57"
+      ]
+    },
+    {
+      "id": "lantan-6",
+      "title": "Batteriet i hybridbilen",
+      "text": "Mange hybridbiler har batterier med en blanding av nikkel og lantan. Blandingen kan ta opp store mengder hydrogen og gi det fra seg igjen når bilen trenger strøm.",
+      "sources": [
+        "rsc-57",
+        "snl-lantan"
+      ]
+    },
+    {
+      "id": "lantan-7",
+      "title": "Mer bensin av oljen",
+      "text": "På et oljeraffineri blir store molekyler delt opp til mindre, blant annet til bensin. Stoffer med lantan kan få det til å gå lettere. Et slikt anlegg finnes på Mongstad.",
+      "sources": [
+        "snl-lantan"
+      ],
+      "note": "Cracking. Snl sier at lantan kan brukes, ikke at Mongstad gjør det."
+    },
+    {
+      "id": "lantan-8",
+      "title": "Ikke så sjelden likevel",
+      "text": "Lantan er et av de sjeldne jordmetallene. Likevel er det mer av det i jordskorpa enn av både bly, tinn og sølv. Rundt 60 prosent av alt som lages, kommer fra Kina.",
+      "sources": [
+        "snl-lantan"
+      ],
+      "note": "39 ppm. «Andel på over 60 prosent»."
+    }
+  ]
+}

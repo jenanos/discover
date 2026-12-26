@@ -1,0 +1,123 @@
+{
+  "id": "56",
+  "number": 56,
+  "status": "draft",
+  "accent": "#a3d98d",
+  "background": "#080c07",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Jordalkalimetall",
+      "sources": [
+        "snl-barium"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Fast stoff",
+      "sources": [
+        "rsc-56"
+      ]
+    },
+    {
+      "label": "Atommasse",
+      "value": "137,33 u",
+      "sources": [
+        "ciaaw"
+      ]
+    },
+    {
+      "label": "Tetthet",
+      "value": "3,62 g/cm³",
+      "sources": [
+        "rsc-56"
+      ]
+    },
+    {
+      "label": "Smeltepunkt",
+      "value": "727 °C",
+      "sources": [
+        "rsc-56"
+      ]
+    }
+  ],
+  "image": {
+    "file": "056-barium.webp",
+    "caption": "Bilde kommer.",
+    "credit": "barium"
+  },
+  "facts": [
+    {
+      "id": "barium-1",
+      "title": "Grøten som synes på røntgen",
+      "text": "Før et røntgenbilde av magen kan pasienten få en hvit grøt med barium. Barium stopper strålene. Derfor kommer magen og tarmene tydelig fram på bildet.",
+      "sources": [
+        "rsc-56",
+        "snl-barium"
+      ]
+    },
+    {
+      "id": "barium-2",
+      "title": "Gift for rotter",
+      "text": "De fleste stoffer med barium er giftige, og ett har vært brukt som rottegift. Men stoffet i røntgengrøten løser seg ikke opp i magen. Derfor er det trygt å svelge.",
+      "sources": [
+        "rsc-56",
+        "snl-barium"
+      ]
+    },
+    {
+      "id": "barium-3",
+      "title": "Grønt over byen",
+      "text": "Når fyrverkeriet lyser grønt, er det som regel barium som gir fargen. Andre metaller gir andre farger: Natrium gir gult, og strontium gir rødt.",
+      "sources": [
+        "snl-barium",
+        "snl-fyrverkeri",
+        "rsc-56"
+      ]
+    },
+    {
+      "id": "barium-4",
+      "title": "Steinene som lyste om natta",
+      "text": "På 1600-tallet fant Vincenzo Casciarolo noen merkelige steiner ved Bologna i Italia. Når de ble glødet om dagen, lyste de i mørket om natta. Steinene inneholdt barium.",
+      "sources": [
+        "rsc-56"
+      ]
+    },
+    {
+      "id": "barium-5",
+      "title": "Navnet betyr tung",
+      "text": "Barium har navn etter det greske ordet for tung. Det er ikke metallet som er så tungt, men steinen det finnes i. Den veier rundt 4,5 gram per kubikkcentimeter, metallet bare 3,6.",
+      "sources": [
+        "snl-barium",
+        "rsc-56"
+      ]
+    },
+    {
+      "id": "barium-6",
+      "title": "Tungt slam mot trykket",
+      "text": "Når noen borer etter olje og gass, fylles hullet med tungt slam. Det er ofte knust stein med barium som gjør det tungt. Vekten holder igjen trykket fra dypet.",
+      "sources": [
+        "snl-boreslam",
+        "rsc-56",
+        "snl-barium"
+      ]
+    },
+    {
+      "id": "barium-7",
+      "title": "Mer barium enn karbon",
+      "text": "Det er mer barium enn karbon i jordskorpa. Likevel finner du aldri rent barium i naturen. Metallet reagerer så lett med luft og vann at det alltid er bundet til noe annet.",
+      "sources": [
+        "snl-barium",
+        "rsc-56"
+      ]
+    },
+    {
+      "id": "barium-8",
+      "title": "Barium til middag",
+      "text": "Vi får i oss rundt ett milligram barium om dagen, blant annet fra gulrøtter, løk og salat. Så vidt vi vet, bruker ikke kroppen det til noe.",
+      "sources": [
+        "snl-barium"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "id": "54",
+  "number": 54,
+  "status": "draft",
+  "accent": "#9cc4f5",
+  "background": "#070a10",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Edelgass",
+      "sources": [
+        "snl-xenon"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Gass",
+      "sources": [
+        "rsc-54"
+      ]
+    },
+    {
+      "label": "Atommasse",
+      "value": "131,29 u",
+      "sources": [
+        "ciaaw"
+      ]
+    },
+    {
+      "label": "Tetthet ved 25 °C",
+      "value": "5,37 g per liter",
+      "sources": [
+        "rsc-54"
+      ]
+    },
+    {
+      "label": "Kokepunkt",
+      "value": "−108 °C",
+      "sources": [
+        "rsc-54"
+      ]
+    }
+  ],
+  "image": {
+    "file": "054-xenon.webp",
+    "caption": "Bilde kommer.",
+    "credit": "xenon"
+  },
+  "facts": [
+    {
+      "id": "xenon-1",
+      "title": "Den fremmede gassen",
+      "text": "Sent en kveld i juli 1898 så Morris Travers en liten gassboble som var blitt igjen. Han undersøkte den i stedet for å gå hjem. Den lyste vakkert blått og fikk navnet xenon, gresk for fremmed.",
+      "sources": [
+        "rsc-54"
+      ]
+    },
+    {
+      "id": "xenon-2",
+      "title": "Drivstoff i verdensrommet",
+      "text": "Romsonden Dawn hadde med 425 kilo xenon da den dro til dvergplaneten Ceres. Motoren skjøt ut xenon i enorm fart. Det ga bare et lite dytt, men det varte i mange hundre dager.",
+      "sources": [
+        "nasa-dawn-motor",
+        "nasa-ceres"
+      ],
+      "note": "Skyvekraft 91 millinewton."
+    },
+    {
+      "id": "xenon-3",
+      "title": "Gassen som ble doping",
+      "text": "I 2014 innrømmet russiske idrettsutøvere at de hadde pustet inn xenon. Gassen får kroppen til å lage flere røde blodceller. Samme år ble det forbudt som doping.",
+      "sources": [
+        "snl-xenon"
+      ]
+    },
+    {
+      "id": "xenon-4",
+      "title": "Donald-stemme på hodet",
+      "text": "Helium gir lys Donald-stemme. Xenon er en tung gass og gjør det motsatte: Stemmen blir mørk som en bass. Ikke prøv selv, for gassen tar plassen til oksygenet du trenger.",
+      "sources": [
+        "snl-xenon",
+        "snl-heliumstemme"
+      ]
+    },
+    {
+      "id": "xenon-5",
+      "title": "En halv teskje i hele rommet",
+      "text": "Xenon er den sjeldneste av edelgassene i lufta. I et vanlig rom finnes det bare et par milliliter, omtrent en halv teskje. Derfor er gassen svært dyr.",
+      "sources": [
+        "rsc-54"
+      ],
+      "note": "0,09 ppm. Radon er ikke stabilt og regnes ikke med."
+    },
+    {
+      "id": "xenon-6",
+      "title": "Gassen som brøt regelen",
+      "text": "Lenge trodde alle at edelgasser aldri kunne lage kjemiske forbindelser. I 1962 beviste Neil Bartlett det motsatte med xenon. Nå kjenner vi mer enn hundre slike stoffer.",
+      "sources": [
+        "snl-xenon"
+      ]
+    },
+    {
+      "id": "xenon-7",
+      "title": "Lys fra fyr og flyplasser",
+      "text": "Lamper med xenon gir et svært sterkt, hvitt lys. De har vært brukt i fyrtårn, på landingsbaner, i billykter og i blitsen på kameraer.",
+      "sources": [
+        "snl-xenon",
+        "rsc-54"
+      ]
+    },
+    {
+      "id": "xenon-8",
+      "title": "Sovegass som er for dyr",
+      "text": "Xenon kan få pasienter til å sove under operasjoner. På mange måter virker det bedre enn gassene sykehusene vanligvis bruker. Men det er så dyrt at det ikke har blitt tatt i bruk.",
+      "sources": [
+        "snl-xenon"
+      ]
+    }
+  ]
+}

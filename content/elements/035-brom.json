@@ -1,0 +1,124 @@
+{
+  "id": "35",
+  "number": 35,
+  "status": "draft",
+  "accent": "#f08f62",
+  "background": "#0e0806",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Halogen",
+      "sources": [
+        "snl-brom"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Væske",
+      "sources": [
+        "rsc-35"
+      ]
+    },
+    {
+      "label": "Atommasse",
+      "value": "79,904 u",
+      "sources": [
+        "ciaaw"
+      ]
+    },
+    {
+      "label": "Tetthet",
+      "value": "3,10 g/cm³",
+      "sources": [
+        "rsc-35"
+      ]
+    },
+    {
+      "label": "Kokepunkt",
+      "value": "59 °C",
+      "sources": [
+        "rsc-35"
+      ]
+    }
+  ],
+  "image": {
+    "file": "035-brom.webp",
+    "caption": "Bilde kommer.",
+    "credit": "brom"
+  },
+  "facts": [
+    {
+      "id": "brom-1",
+      "title": "Stanken som ble et navn",
+      "text": "Brom er en rødbrun væske som lukter vondt og gir giftig damp. Antoine-Jérôme Balard fant stoffet i saltvann fra Sør-Frankrike i 1826. Navnet kommer av det greske ordet «bromos», som betyr stank.",
+      "sources": [
+        "rsc-35",
+        "snl-brom"
+      ],
+      "note": "Montpellier. Artikkelen kom i 1826."
+    },
+    {
+      "id": "brom-2",
+      "title": "Bare to er flytende",
+      "text": "Bare to grunnstoffer er flytende ved vanlig romtemperatur: brom og kvikksølv. Blir det kaldere enn 7 minusgrader, fryser brom til brune krystaller med svak metallglans.",
+      "sources": [
+        "snl-brom",
+        "rsc-35"
+      ]
+    },
+    {
+      "id": "brom-3",
+      "title": "Dødehavet er fullt av det",
+      "text": "Dødehavet inneholder rundt hundre ganger så mye brom som vanlig sjøvann. Brommet er løst i vannet som et slags salt. Det er så mye salt der at folk flyter uten å svømme.",
+      "sources": [
+        "snl-brom",
+        "snl-dodehavet"
+      ]
+    },
+    {
+      "id": "brom-4",
+      "title": "Keiserens kostbare farge",
+      "text": "I det gamle Roma var purpur så dyrt at det var forbeholdt keiseren og noen få andre. Fargen ble laget av sjøsnegler. En viktig del av fargestoffet er en forbindelse med brom.",
+      "sources": [
+        "snl-purpur",
+        "snl-brom",
+        "rsc-35"
+      ]
+    },
+    {
+      "id": "brom-5",
+      "title": "Bilder på film",
+      "text": "Før mobilen ble bilder tatt på film. Filmen hadde et belegg av sølv og brom, som ble forandret av lys. Der det var lyst, ble filmen mørk. Slik oppsto et negativ, som ble brukt til å lage bildet.",
+      "sources": [
+        "snl-brom",
+        "rsc-35"
+      ]
+    },
+    {
+      "id": "brom-6",
+      "title": "Stoffet som bremser flammer",
+      "text": "Stoffer med brom blir blandet i plast og tekstiler for at de ikke skal ta fyr så lett. Det redder liv. Men flere av stoffene er svært giftige for dyr som lever i vann, så bruken er omstridt.",
+      "sources": [
+        "snl-brom"
+      ]
+    },
+    {
+      "id": "brom-7",
+      "title": "Gåten i hvalspekket",
+      "text": "I 2005 ble det funnet et stoff med brom i hvalspekk. Det lignet noe vi bruker mot brann, så forskerne trodde det var forurensning. Målinger viste at det var laget av noe i havet.",
+      "sources": [
+        "rsc-35"
+      ],
+      "note": "Pentabromdifenyleter med karbon-14, altså ikke laget av olje."
+    },
+    {
+      "id": "brom-8",
+      "title": "Hvor er alt brommet?",
+      "text": "Nesten alt brom på jorda er løst i havet, rundt 99 prosent. Likevel er det bare 65 milligram i hver liter sjøvann. I hele havet blir det rundt 100 billioner tonn.",
+      "sources": [
+        "snl-brom",
+        "rsc-35"
+      ]
+    }
+  ]
+}

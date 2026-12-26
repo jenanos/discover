@@ -1,0 +1,124 @@
+{
+  "id": "38",
+  "number": 38,
+  "status": "draft",
+  "accent": "#f5866e",
+  "background": "#0f0706",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Jordalkalimetall",
+      "sources": [
+        "snl-strontium"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Fast stoff",
+      "sources": [
+        "rsc-38"
+      ]
+    },
+    {
+      "label": "Atommasse",
+      "value": "87,62 u",
+      "sources": [
+        "ciaaw"
+      ]
+    },
+    {
+      "label": "Tetthet",
+      "value": "2,64 g/cm³",
+      "sources": [
+        "rsc-38"
+      ]
+    },
+    {
+      "label": "Smeltepunkt",
+      "value": "777 °C",
+      "sources": [
+        "rsc-38"
+      ]
+    }
+  ],
+  "image": {
+    "file": "038-strontium.webp",
+    "caption": "Bilde kommer.",
+    "credit": "strontium"
+  },
+  "facts": [
+    {
+      "id": "strontium-1",
+      "title": "En landsby i Skottland",
+      "text": "I en blygruve ved landsbyen Strontian i Skottland ble det funnet en uvanlig stein rundt 1790. Den inneholdt et ukjent grunnstoff, og det fikk navn etter landsbyen.",
+      "sources": [
+        "rsc-38",
+        "snl-strontium"
+      ],
+      "note": "RSC 1787, snl 1790."
+    },
+    {
+      "id": "strontium-2",
+      "title": "Rødfargen på nyttårsaften",
+      "text": "Når fyrverkeriet lyser rødt på nyttårsaften, er det ofte strontium som gir fargen. Stoffet lager en sterk, rød flamme når det brenner. Det brukes også i røde nødbluss.",
+      "sources": [
+        "snl-strontium",
+        "snl-fyrverkeri",
+        "rsc-38"
+      ]
+    },
+    {
+      "id": "strontium-3",
+      "title": "Lyset som varer om natta",
+      "text": "Ting som lyser i mørket, kan inneholde strontium. Stoffet samler opp lys om dagen og slipper det ut igjen litt etter litt, i flere timer. Det kan blandes i både maling og plast.",
+      "sources": [
+        "rsc-38"
+      ]
+    },
+    {
+      "id": "strontium-4",
+      "title": "Gladiatorenes middag",
+      "text": "Planter inneholder mer strontium enn kjøtt, og stoffet setter seg i knoklene. I 2007 målte forskere det i skjelettene til romerske gladiatorer. Resultatet tydet på at de levde mest av bygg, bønner og tørket frukt.",
+      "sources": [
+        "rsc-38"
+      ]
+    },
+    {
+      "id": "strontium-5",
+      "title": "Lurer seg inn i skjelettet",
+      "text": "Strontium ligner så mye på kalsium at kroppen bygger det inn i knoklene. Vanlig strontium er ufarlig, så det gjør ingenting. Også koraller og skjell tar det opp i kalken sin.",
+      "sources": [
+        "snl-strontium",
+        "rsc-38"
+      ]
+    },
+    {
+      "id": "strontium-6",
+      "title": "Nedfallet over Norge",
+      "text": "På 1950- og 1960-tallet ble atombomber sprengt på prøve. Radioaktivt strontium fulgte med regnet til Norge. Slikt nedfall havner i gresset, så i kumelka og til slutt i skjelettet til folk.",
+      "sources": [
+        "snl-strontium",
+        "snl-radioaktivt-nedfall",
+        "rsc-38"
+      ]
+    },
+    {
+      "id": "strontium-7",
+      "title": "Når det iser i tennene",
+      "text": "Iser det i tennene når du spiser is? Noen tannkremer for følsomme tenner inneholder et salt med strontium. Det er en helt annen type enn det radioaktive stoffet fra atombomber.",
+      "sources": [
+        "rsc-38"
+      ]
+    },
+    {
+      "id": "strontium-8",
+      "title": "Den himmelske steinen",
+      "text": "Mineralet cølestin er hvitt eller lyseblått og inneholder mye strontium. Navnet kommer av det latinske ordet for himmelsk. Steinen er et av de viktigste råstoffene når strontium skal lages.",
+      "sources": [
+        "snl-coelestin",
+        "snl-strontium",
+        "rsc-38"
+      ]
+    }
+  ]
+}

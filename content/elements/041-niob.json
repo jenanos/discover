@@ -1,0 +1,125 @@
+{
+  "id": "41",
+  "number": 41,
+  "status": "draft",
+  "accent": "#9fb8e6",
+  "background": "#07090e",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Overgangsmetall",
+      "sources": [
+        "snl-innskuddsmetallene"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Fast stoff",
+      "sources": [
+        "rsc-41"
+      ]
+    },
+    {
+      "label": "Atommasse",
+      "value": "92,906 u",
+      "sources": [
+        "ciaaw"
+      ]
+    },
+    {
+      "label": "Tetthet",
+      "value": "8,57 g/cm³",
+      "sources": [
+        "rsc-41"
+      ]
+    },
+    {
+      "label": "Smeltepunkt",
+      "value": "2477 °C",
+      "sources": [
+        "rsc-41"
+      ]
+    }
+  ],
+  "image": {
+    "file": "041-niob.webp",
+    "caption": "Bilde kommer.",
+    "credit": "niob"
+  },
+  "facts": [
+    {
+      "id": "niob-1",
+      "title": "Datter av Tantalos",
+      "text": "Niob har navn etter Niobe i de greske mytene. Hun var datter av kong Tantalos, som har gitt navn til grunnstoffet tantal. De to metallene ligner på hverandre og finnes i de samme steinene.",
+      "sources": [
+        "rsc-41",
+        "snl-niob"
+      ]
+    },
+    {
+      "id": "niob-2",
+      "title": "Metallet med to navn",
+      "text": "I 1801 fant Charles Hatchett et ukjent metall i en stein fra Amerika og kalte det columbium. Senere fikk det også navnet niob. I 1949 ble det bestemt at niob skulle gjelde.",
+      "sources": [
+        "snl-niob",
+        "rsc-41"
+      ]
+    },
+    {
+      "id": "niob-3",
+      "title": "Gruva i Telemark",
+      "text": "Ved Ulefoss i Telemark ble det hentet ut niob fra 1953 til 1965. Metallet var ettertraktet til jetmotorer. På det meste kom rundt åtte prosent av Vestens niob herfra.",
+      "sources": [
+        "snl-sove",
+        "snl-niob"
+      ]
+    },
+    {
+      "id": "niob-4",
+      "title": "Magneter for bittesmå partikler",
+      "text": "Hos CERN suser bittesmå partikler rundt i en ring på 27 kilometer. Kraftige magneter styrer dem. I magnetene er det tråder av niob og titan, kjølt ned til rundt 271 minusgrader.",
+      "sources": [
+        "snl-lhc",
+        "rsc-41"
+      ],
+      "note": "1,8–1,9 kelvin = −271 °C."
+    },
+    {
+      "id": "niob-5",
+      "title": "Den sterke magneten på sykehuset",
+      "text": "En MR-maskin tar bilder av innsiden av kroppen ved hjelp av en kraftig magnet. I den er det ofte niob. Når metallet er kaldt nok, leder det strøm helt uten motstand.",
+      "sources": [
+        "snl-niob",
+        "rsc-41"
+      ]
+    },
+    {
+      "id": "niob-6",
+      "title": "Mynter i mange farger",
+      "text": "Østerrike lager mynter med en kjerne av niob. Den kan være blå, grønn, lilla eller gul, men den er ikke malt. Et svært tynt lag på metallet påvirker lyset, slik at vi ser farger.",
+      "sources": [
+        "rsc-41",
+        "snl-niob"
+      ],
+      "note": "Siden 2003."
+    },
+    {
+      "id": "niob-7",
+      "title": "En klype gjør stålet sterkt",
+      "text": "Bare 0,1 prosent niob kan gjøre stål mye sterkere. Slikt stål brukes i gassrør, store bygninger og oljeplattformer. Niob gjør også at stålet tåler kulde bedre.",
+      "sources": [
+        "rsc-41"
+      ]
+    },
+    {
+      "id": "niob-8",
+      "title": "Nesten alt fra Brasil",
+      "text": "Rundt 93 prosent av alt niob kom fra Brasil i 2025. Canada var nummer to, med fem prosent. Det meste av metallet blir blandet i stål.",
+      "sources": [
+        "usgs-niobium",
+        "snl-niob"
+      ],
+      "note": "USGS 2026."
+    }
+  ]
+}

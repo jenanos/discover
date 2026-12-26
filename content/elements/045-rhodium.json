@@ -1,0 +1,123 @@
+{
+  "id": "45",
+  "number": 45,
+  "status": "draft",
+  "accent": "#e7a9b8",
+  "background": "#0d090a",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Overgangsmetall",
+      "sources": [
+        "snl-innskuddsmetallene"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Fast stoff",
+      "sources": [
+        "rsc-45"
+      ]
+    },
+    {
+      "label": "Atommasse",
+      "value": "102,91 u",
+      "sources": [
+        "ciaaw"
+      ]
+    },
+    {
+      "label": "Tetthet",
+      "value": "12,4 g/cm³",
+      "sources": [
+        "rsc-45"
+      ]
+    },
+    {
+      "label": "Smeltepunkt",
+      "value": "1963 °C",
+      "sources": [
+        "rsc-45"
+      ]
+    }
+  ],
+  "image": {
+    "file": "045-rhodium.webp",
+    "caption": "Bilde kommer.",
+    "credit": "rhodium"
+  },
+  "facts": [
+    {
+      "id": "rhodium-1",
+      "title": "Metallet med navn etter rosen",
+      "text": "Selve metallet er sølvhvitt, men mange stoffer med rhodium er rosenrøde. Derfor kalte William Hyde Wollaston det opp etter det greske ordet for rose da han oppdaget det i 1803.",
+      "sources": [
+        "snl-rhodium",
+        "rsc-45"
+      ]
+    },
+    {
+      "id": "rhodium-2",
+      "title": "Renser eksosen",
+      "text": "Rundt 80 prosent av verdens rhodium brukes i katalysatorer på biler. Der gjør metallet giftige nitrogenoksider i eksosen om til nitrogen, som det er mest av i lufta fra før.",
+      "sources": [
+        "rsc-45",
+        "snl-rhodium"
+      ]
+    },
+    {
+      "id": "rhodium-3",
+      "title": "Derfor stjeles bildeler",
+      "text": "Katalysatoren på en bil inneholder små mengder rhodium, platina og palladium. Metallene er så verdifulle at tyver av og til stjeler hele delen. De kan smeltes om og brukes på nytt.",
+      "sources": [
+        "rsc-45",
+        "snl-bilkatalysator"
+      ]
+    },
+    {
+      "id": "rhodium-4",
+      "title": "Blankt utenpå",
+      "text": "Mange smykker av hvitt gull har et tynt lag rhodium ytterst. Det gjør dem hardere og blankere. Et slikt lag kan også legges på sølv, så det ikke mørkner.",
+      "sources": [
+        "snl-rhodium"
+      ]
+    },
+    {
+      "id": "rhodium-5",
+      "title": "30 tonn i året",
+      "text": "Rhodium er et av jordas aller sjeldneste metaller. Hele verden lager bare rundt 30 tonn i året. Rundt 90 prosent av reservene vi kjenner til, ligger i Sør-Afrika.",
+      "sources": [
+        "rsc-45",
+        "snl-rhodium"
+      ],
+      "note": "RSC: det sjeldneste av alle ikke-radioaktive metaller. Ruthenium og iridium kan være sjeldnere etter snl."
+    },
+    {
+      "id": "rhodium-6",
+      "title": "Speilet i billykta",
+      "text": "Et tynt lag rhodium kaster lyset godt tilbake og holder seg blankt i lang tid. Derfor brukes det i billykter og i instrumenter som astronomer ser ut i verdensrommet med.",
+      "sources": [
+        "snl-rhodium",
+        "rsc-45"
+      ]
+    },
+    {
+      "id": "rhodium-7",
+      "title": "Funnet i smuglergods",
+      "text": "Wollaston fant rhodium i platinamalm som var smuglet til Storbritannia fra dagens Colombia. I den samme malmen lå det tre andre ukjente metaller: palladium, osmium og iridium.",
+      "sources": [
+        "rsc-45"
+      ],
+      "note": "Tennant fant osmium og iridium."
+    },
+    {
+      "id": "rhodium-8",
+      "title": "Et kostbart lilla pulver",
+      "text": "En student i Stockholm hentet en gang en liten flaske på postkontoret. I den var det 50 gram lilla pulver med rhodium. Det kostet mer enn studenten tjente på et halvt år.",
+      "sources": [
+        "rsc-45"
+      ],
+      "note": "Lars Öhrström ved KTH, rhodiumklorid."
+    }
+  ]
+}

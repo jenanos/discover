@@ -1,0 +1,122 @@
+{
+  "id": "40",
+  "number": 40,
+  "status": "draft",
+  "accent": "#dcc27c",
+  "background": "#0c0a06",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Overgangsmetall",
+      "sources": [
+        "snl-innskuddsmetallene"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Fast stoff",
+      "sources": [
+        "rsc-40"
+      ]
+    },
+    {
+      "label": "Atommasse",
+      "value": "91,222 u",
+      "sources": [
+        "ciaaw"
+      ]
+    },
+    {
+      "label": "Tetthet",
+      "value": "6,52 g/cm³",
+      "sources": [
+        "rsc-40"
+      ]
+    },
+    {
+      "label": "Smeltepunkt",
+      "value": "1854 °C",
+      "sources": [
+        "rsc-40"
+      ]
+    }
+  ],
+  "image": {
+    "file": "040-zirkonium.webp",
+    "caption": "Bilde kommer.",
+    "credit": "zirkonium"
+  },
+  "facts": [
+    {
+      "id": "zirkonium-1",
+      "title": "Gnistrer mer enn diamant",
+      "text": "Kunstige edelsteiner av zirkonium og oksygen kan gnistre mer enn ekte diamanter. De er ikke like harde, og de er mye tyngre. Det gjør det mulig å avsløre dem.",
+      "sources": [
+        "rsc-40",
+        "snl-zirkonium"
+      ],
+      "note": "Tetthet 6,0 mot 3,52."
+    },
+    {
+      "id": "zirkonium-2",
+      "title": "Eldre enn nesten alt",
+      "text": "I Australia er det funnet krystaller av mineralet zirkon som er 4,4 milliarder år gamle. De tyder på at jorda hadde flytende vann mye tidligere enn forskerne trodde.",
+      "sources": [
+        "rsc-40"
+      ]
+    },
+    {
+      "id": "zirkonium-3",
+      "title": "Kniver uten stål",
+      "text": "Et stoff av zirkonium og oksygen er så sterkt at det kan bli til kniver og sakser. De er laget av keramikk, akkurat som en tallerken, men kan være skarpere enn stål.",
+      "sources": [
+        "rsc-40"
+      ]
+    },
+    {
+      "id": "zirkonium-4",
+      "title": "Ti mil med rør",
+      "text": "I en atomreaktor kan det være over 100 kilometer med rør av zirkonium. Inni ligger brennstoffet. Metallet ruster ikke og slipper gjennom nøytronene, partiklene som holder reaktoren i gang.",
+      "sources": [
+        "rsc-40",
+        "snl-zirkonium"
+      ],
+      "note": "Podkasten: «more than 100 kilometres of zirconium tubing»."
+    },
+    {
+      "id": "zirkonium-5",
+      "title": "Fra glødende til iskaldt",
+      "text": "En digel er en slags gryte til å smelte metall i. Er den laget av zirkoniumoksid, kan den tas rødglødende ut av ovnen og dyppes i kaldt vann uten å sprekke.",
+      "sources": [
+        "rsc-40"
+      ]
+    },
+    {
+      "id": "zirkonium-6",
+      "title": "Under armen og i hofta",
+      "text": "Noen deodoranter inneholder stoffer med zirkonium, som gjør at vi svetter mindre. Kroppen tåler også metallet godt. Derfor kan det brukes i kunstige hofter.",
+      "sources": [
+        "snl-zirkonium",
+        "rsc-40"
+      ]
+    },
+    {
+      "id": "zirkonium-7",
+      "title": "Den gylne steinen",
+      "text": "Gule steiner av zirkon har vært brukt som smykker siden oldtiden. Navnet kommer trolig av et persisk ord for gullfarget. I 1789 fant Martin Klaproth ut at de skjulte et ukjent metall.",
+      "sources": [
+        "snl-zirkonium",
+        "rsc-40"
+      ]
+    },
+    {
+      "id": "zirkonium-8",
+      "title": "Blå og gule fliser",
+      "text": "Mineralet zirkon kan gi farge til glasuren på keramikk. Blandes det med vanadium, blir den blå. Med praseodym blir den gul. Slik farges blant annet fliser.",
+      "sources": [
+        "snl-zirkonium",
+        "rsc-40"
+      ]
+    }
+  ]
+}

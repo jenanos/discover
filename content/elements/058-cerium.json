@@ -1,0 +1,124 @@
+{
+  "id": "58",
+  "number": 58,
+  "status": "draft",
+  "accent": "#e5ad72",
+  "background": "#0d0906",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Lantanoid",
+      "sources": [
+        "snl-cerium"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Fast stoff",
+      "sources": [
+        "rsc-58"
+      ]
+    },
+    {
+      "label": "Atommasse",
+      "value": "140,12 u",
+      "sources": [
+        "ciaaw"
+      ]
+    },
+    {
+      "label": "Tetthet",
+      "value": "6,77 g/cm³",
+      "sources": [
+        "rsc-58"
+      ]
+    },
+    {
+      "label": "Smeltepunkt",
+      "value": "799 °C",
+      "sources": [
+        "rsc-58"
+      ]
+    }
+  ],
+  "image": {
+    "file": "058-cerium.webp",
+    "caption": "Bilde kommer.",
+    "credit": "cerium"
+  },
+  "facts": [
+    {
+      "id": "cerium-1",
+      "title": "Oppkalt etter en dvergplanet",
+      "text": "Dvergplaneten Ceres ble oppdaget i 1801. Bare to år senere ble det funnet et nytt grunnstoff, og det fikk navnet cerium. Ceres var romernes gudinne for korn.",
+      "sources": [
+        "snl-cerium",
+        "rsc-58"
+      ]
+    },
+    {
+      "id": "cerium-2",
+      "title": "Gnisten i lighteren",
+      "text": "«Flintsteinen» i en lighter er ikke stein. Den er en blanding av jern, cerium og andre metaller. Når noe skraper mot den, spruter det gnister.",
+      "sources": [
+        "snl-cerium",
+        "rsc-58"
+      ]
+    },
+    {
+      "id": "cerium-3",
+      "title": "Ovnen som vasker seg selv",
+      "text": "Noen stekeovner er selvrensende. De kan ha cerium i veggene på innsiden. Det hjelper matrestene til å brenne helt opp, så de ikke setter seg fast.",
+      "sources": [
+        "rsc-58",
+        "snl-cerium"
+      ]
+    },
+    {
+      "id": "cerium-4",
+      "title": "Rødt uten gift",
+      "text": "Røde leker ble før farget med et stoff med kadmium, som er svært giftig. Nå kan de i stedet farges med en rød forbindelse av cerium og svovel.",
+      "sources": [
+        "snl-cerium",
+        "rsc-58"
+      ]
+    },
+    {
+      "id": "cerium-5",
+      "title": "Hjelper til med eksosen",
+      "text": "I katalysatoren på en bil gjør cerium at mer av den giftige gassen karbonmonoksid blir til karbondioksid. Rester av drivstoff brennes også opp, og katalysatoren varer lenger.",
+      "sources": [
+        "snl-cerium",
+        "rsc-58"
+      ]
+    },
+    {
+      "id": "cerium-6",
+      "title": "Lyset før lyspæra",
+      "text": "På slutten av 1800-tallet fikk gasslamper en hette med thorium og litt cerium rundt flammen. Da ble det svake gasslyset nesten som dagslys. Carl Auer von Welsbach fant på det.",
+      "sources": [
+        "snl-auerbrenner",
+        "snl-cerium"
+      ],
+      "note": "1890 ifølge snl."
+    },
+    {
+      "id": "cerium-7",
+      "title": "Salve fra favorittstoffet",
+      "text": "En kjemiker brente seg i ansiktet på laboratoriet. Sykepleieren kom med en salve mot brannsår som inneholdt cerium. Kjemikeren ble glad, for cerium var yndlingsgrunnstoffet.",
+      "sources": [
+        "rsc-58"
+      ],
+      "note": "Andrea Sella, UCL."
+    },
+    {
+      "id": "cerium-8",
+      "title": "Den tunge steinen fra Sverige",
+      "text": "I 1751 ble det funnet et uvanlig mineral i en svensk gruve. Den kjente kjemikeren Carl Wilhelm Scheele så ikke noe nytt i det. Først i 1803 ble det klart at det inneholdt cerium.",
+      "sources": [
+        "rsc-58",
+        "snl-cerium"
+      ]
+    }
+  ]
+}

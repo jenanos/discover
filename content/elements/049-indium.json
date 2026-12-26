@@ -1,0 +1,121 @@
+{
+  "id": "49",
+  "number": 49,
+  "status": "draft",
+  "accent": "#aeabf2",
+  "background": "#08080f",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Metall",
+      "sources": [
+        "snl-indium"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Fast stoff",
+      "sources": [
+        "rsc-49"
+      ]
+    },
+    {
+      "label": "Atommasse",
+      "value": "114,82 u",
+      "sources": [
+        "ciaaw"
+      ]
+    },
+    {
+      "label": "Tetthet",
+      "value": "7,31 g/cm³",
+      "sources": [
+        "rsc-49"
+      ]
+    },
+    {
+      "label": "Smeltepunkt",
+      "value": "157 °C",
+      "sources": [
+        "rsc-49"
+      ]
+    }
+  ],
+  "image": {
+    "file": "049-indium.webp",
+    "caption": "Bilde kommer.",
+    "credit": "indium"
+  },
+  "facts": [
+    {
+      "id": "indium-1",
+      "title": "Skjermen du tar på",
+      "text": "På mange mobilskjermer ligger det et tynt lag av indium, tinn og oksygen. Laget er gjennomsiktig, men leder strøm. Det trengs for at skjermen skal merke fingeren din.",
+      "sources": [
+        "rsc-49",
+        "snl-indium"
+      ]
+    },
+    {
+      "id": "indium-2",
+      "title": "Fargen han ikke kunne se",
+      "text": "I 1863 undersøkte Ferdinand Reich lyset fra et mineral. Men Reich var fargeblind og måtte få hjelp av Hieronymus Richter. Han så en sterk, blåfiolett linje: et nytt grunnstoff.",
+      "sources": [
+        "rsc-49",
+        "snl-indium"
+      ]
+    },
+    {
+      "id": "indium-3",
+      "title": "Metallet som skriker",
+      "text": "Når en stang av helt rent indium bøyes, gir den fra seg en lys lyd. Den blir kalt et skrik. Også tinn lager lyd når det bøyes, men den er mer som knitring.",
+      "sources": [
+        "rsc-49",
+        "snl-indium",
+        "snl-tinn"
+      ]
+    },
+    {
+      "id": "indium-4",
+      "title": "Mykere enn bly",
+      "text": "Indium er så mykt at du kan forme det med hendene og skjære det med kniv. Drar du en bit over et papir, setter den merke etter seg, nesten som en blyant.",
+      "sources": [
+        "snl-indium"
+      ]
+    },
+    {
+      "id": "indium-5",
+      "title": "Med i krigens fly",
+      "text": "Under andre verdenskrig hadde mange britiske fly motorer av typen Rolls-Royce Merlin. I dem ble indium brukt som et tynt lag mot rust og slitasje. Aldri før var metallet brukt i så stor skala.",
+      "sources": [
+        "snl-indium"
+      ]
+    },
+    {
+      "id": "indium-6",
+      "title": "Fra ett gram til tusen tonn",
+      "text": "Før 1924 fantes det bare rundt ett gram rent indium i hele verden. I 2024 ble det laget 1080 tonn. Rundt 70 prosent kom fra Kina.",
+      "sources": [
+        "rsc-49",
+        "snl-indium"
+      ]
+    },
+    {
+      "id": "indium-7",
+      "title": "Vinduer som holder på varmen",
+      "text": "Indium fester seg godt til glass. Et tynt lag slipper lyset gjennom, men kaster varmen tilbake. Derfor har det vært brukt på vinduer i både fly og tog.",
+      "sources": [
+        "snl-indium"
+      ]
+    },
+    {
+      "id": "indium-8",
+      "title": "Smelter for å slukke",
+      "text": "Metallblandinger med indium kan smelte ved ganske lav temperatur. De har vært brukt i sprinkleranlegg i butikker og lagre. Når det brenner, smelter metallet, og vannet slipper ut.",
+      "sources": [
+        "rsc-49"
+      ],
+      "note": "«Because of its low melting point»."
+    }
+  ]
+}

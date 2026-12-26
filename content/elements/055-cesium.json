@@ -1,0 +1,124 @@
+{
+  "id": "55",
+  "number": 55,
+  "status": "draft",
+  "accent": "#f0c869",
+  "background": "#0d0a05",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Alkalimetall",
+      "sources": [
+        "snl-cesium"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Fast stoff",
+      "sources": [
+        "rsc-55"
+      ]
+    },
+    {
+      "label": "Atommasse",
+      "value": "132,91 u",
+      "sources": [
+        "ciaaw"
+      ]
+    },
+    {
+      "label": "Tetthet",
+      "value": "1,87 g/cm³",
+      "sources": [
+        "rsc-55"
+      ]
+    },
+    {
+      "label": "Smeltepunkt",
+      "value": "29 °C",
+      "sources": [
+        "rsc-55"
+      ]
+    }
+  ],
+  "image": {
+    "file": "055-cesium.webp",
+    "caption": "Bilde kommer.",
+    "credit": "cesium"
+  },
+  "facts": [
+    {
+      "id": "cesium-1",
+      "title": "Atomet som lager sekunder",
+      "text": "Et sekund er tiden det tar for et cesiumatom å svinge 9 192 631 770 ganger. Klokker som teller slike svingninger, er med på å styre mobilnettet og GPS.",
+      "sources": [
+        "snl-cesium",
+        "rsc-55",
+        "snl-atomur"
+      ]
+    },
+    {
+      "id": "cesium-2",
+      "title": "Skinner som gull",
+      "text": "Nesten alle metaller er sølvfarget. Gull, kobber og cesium er unntakene. Cesium smelter ved 29 grader, så på en varm sommerdag kan det se ut som flytende gull.",
+      "sources": [
+        "rsc-55",
+        "snl-cesium"
+      ],
+      "note": "28,5 °C (RSC), 28,4 °C (snl)."
+    },
+    {
+      "id": "cesium-3",
+      "title": "Det villeste metallet",
+      "text": "Cesium regnes som metallet som reagerer lettest av alle. Det tar fyr i luft og eksploderer i vann. Derfor holdes det innelukket i glass, trygt pakket inn i gassen argon.",
+      "sources": [
+        "rsc-55",
+        "snl-cesium"
+      ]
+    },
+    {
+      "id": "cesium-4",
+      "title": "Sauene etter Tsjernobyl",
+      "text": "Etter atomulykken i Tsjernobyl i 1986 falt det radioaktivt cesium over Norge. Gress og planter tok det opp. Fortsatt må noen sauer på beite få rent fôr en stund før de slaktes.",
+      "sources": [
+        "snl-cesium",
+        "snl-tsjernobyl"
+      ]
+    },
+    {
+      "id": "cesium-5",
+      "title": "Den blå signaturen",
+      "text": "I 1860 undersøkte Robert Bunsen og Gustav Kirchhoff salt fra mineralvann. I lyset fra saltet så de blå linjer som ingen kjente. Grunnstoffet fikk navnet cesium, latin for himmelblå.",
+      "sources": [
+        "snl-cesium",
+        "rsc-55"
+      ]
+    },
+    {
+      "id": "cesium-6",
+      "title": "Han hadde det foran seg",
+      "text": "I 1846 undersøkte Carl Plattner et mineral, men regnestykket gikk ikke opp. Sju prosent manglet. Han forvekslet cesium med to andre metaller og gikk glipp av et nytt grunnstoff.",
+      "sources": [
+        "rsc-55"
+      ],
+      "note": "«Mistook the caesium for sodium and potassium». 93 prosent gjort rede for."
+    },
+    {
+      "id": "cesium-7",
+      "title": "Steinen i Manitoba",
+      "text": "Cesium hentes fra mineralet pollucitt. Nesten 80 prosent av det vi kjenner til, ligger i Manitoba i Canada. Hele verden lager trolig bare rundt ni tonn av det rene metallet i året.",
+      "sources": [
+        "snl-cesium",
+        "rsc-55"
+      ]
+    },
+    {
+      "id": "cesium-8",
+      "title": "Farlig og nyttig",
+      "text": "En radioaktiv type cesium er noe av det farligste som slipper ut når atombomber sprenges. Etter rundt 30 år er halvparten igjen. På sykehus kan den samme strålingen brukes mot kreft.",
+      "sources": [
+        "snl-cesium"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "id": "43",
+  "number": 43,
+  "status": "draft",
+  "accent": "#7fd0c4",
+  "background": "#060c0b",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Overgangsmetall",
+      "sources": [
+        "snl-innskuddsmetallene"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Fast stoff",
+      "sources": [
+        "rsc-43"
+      ]
+    },
+    {
+      "label": "Halveringstid",
+      "value": "4,2 mill. år",
+      "sources": [
+        "snl-technetium"
+      ]
+    },
+    {
+      "label": "Smeltepunkt",
+      "value": "2157 °C",
+      "sources": [
+        "rsc-43"
+      ]
+    }
+  ],
+  "image": {
+    "file": "043-technetium.webp",
+    "caption": "Bilde kommer.",
+    "credit": "technetium"
+  },
+  "facts": [
+    {
+      "id": "technetium-1",
+      "title": "Det første vi laget selv",
+      "text": "Technetium var det første grunnstoffet som ble laget av mennesker. I 1937 fant Emilio Segrè og Carlo Perrier det i metall fra en maskin som skjøt partikler. Navnet betyr kunstig på gresk.",
+      "sources": [
+        "rsc-43",
+        "snl-technetium"
+      ]
+    },
+    {
+      "id": "technetium-2",
+      "title": "Det tomme feltet",
+      "text": "I 1869 skjønte Dmitrij Mendelejev at det manglet et grunnstoff rett under mangan. Han lot feltet stå tomt i tabellen sin. Først 68 år senere ble det fylt.",
+      "sources": [
+        "rsc-43",
+        "snl-technetium"
+      ],
+      "note": "1937 − 1869 = 68."
+    },
+    {
+      "id": "technetium-3",
+      "title": "Hvorfor er alt borte?",
+      "text": "Alt technetium er radioaktivt og forsvinner litt etter litt. Selv den typen som varer lengst, er halvert etter 4,2 millioner år. Det som fantes da jorda ble til, er borte for lengst.",
+      "sources": [
+        "snl-technetium",
+        "rsc-43"
+      ]
+    },
+    {
+      "id": "technetium-4",
+      "title": "Et signal fra kroppen",
+      "text": "På sykehus kan pasienter få sprøytet inn litt technetium. Det sender ut stråling som et spesielt kamera ser. Da kan legen se hvordan organene virker. Etter seks timer er halvparten av stoffet borte.",
+      "sources": [
+        "rsc-43",
+        "snl-technetium"
+      ]
+    },
+    {
+      "id": "technetium-5",
+      "title": "Beviset i de røde stjernene",
+      "text": "I 1952 ble det funnet technetium i store, røde stjerner. Stoffet varer mye kortere enn stjernene. Derfor måtte det være ganske nytt, og forskerne skjønte at stjernene lager tunge grunnstoffer selv.",
+      "sources": [
+        "snl-technetium"
+      ]
+    },
+    {
+      "id": "technetium-6",
+      "title": "Flere tonn i året",
+      "text": "Når uran spaltes i atomkraftverk, dannes det flere tonn technetium hvert år. Det er en stor del av det radioaktive avfallet. Litt av stoffet har også sluppet ut i naturen.",
+      "sources": [
+        "snl-technetium",
+        "rsc-43"
+      ]
+    },
+    {
+      "id": "technetium-7",
+      "title": "Funnene som ikke stemte",
+      "text": "Mange trodde de hadde funnet grunnstoff nummer 43. I 1908 fikk det navnet nipponium i Japan, og i 1925 ble det kalt masurium i Tyskland. Ingen av funnene ble bekreftet.",
+      "sources": [
+        "snl-technetium"
+      ]
+    },
+    {
+      "id": "technetium-8",
+      "title": "Rustvern bak lukkede dører",
+      "text": "Bitte litt technetium i vannet kan hindre at stål ruster, selv ved 250 grader. Men stoffet er radioaktivt. Derfor kan det bare brukes i anlegg som er helt lukket.",
+      "sources": [
+        "snl-technetium",
+        "rsc-43"
+      ]
+    }
+  ]
+}

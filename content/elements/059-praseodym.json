@@ -1,0 +1,122 @@
+{
+  "id": "59",
+  "number": 59,
+  "status": "draft",
+  "accent": "#b9dc72",
+  "background": "#090c06",
+  "properties": [
+    {
+      "label": "Stoffgruppe",
+      "value": "Lantanoid",
+      "sources": [
+        "snl-praseodym"
+      ]
+    },
+    {
+      "label": "Ved 20 °C",
+      "value": "Fast stoff",
+      "sources": [
+        "rsc-59"
+      ]
+    },
+    {
+      "label": "Atommasse",
+      "value": "140,91 u",
+      "sources": [
+        "ciaaw"
+      ]
+    },
+    {
+      "label": "Tetthet",
+      "value": "6,77 g/cm³",
+      "sources": [
+        "rsc-59"
+      ]
+    },
+    {
+      "label": "Smeltepunkt",
+      "value": "931 °C",
+      "sources": [
+        "rsc-59"
+      ]
+    }
+  ],
+  "image": {
+    "file": "059-praseodym.webp",
+    "caption": "Bilde kommer.",
+    "credit": "praseodym"
+  },
+  "facts": [
+    {
+      "id": "praseodym-1",
+      "title": "Den grønne tvillingen",
+      "text": "Praseodym betyr grønn tvilling. I over 40 år trodde kjemikere at stoffet didym var ett grunnstoff. I 1885 viste Carl Auer von Welsbach at det var to: praseodym og neodym.",
+      "sources": [
+        "rsc-59",
+        "snl-praseodym"
+      ]
+    },
+    {
+      "id": "praseodym-2",
+      "title": "Brillene som fjerner flammen",
+      "text": "Når glassblåsere varmer opp glass, skinner flammen sterkt gult. Briller med praseodym og neodym stopper det gule lyset. Da ser de det glødende glasset, nesten uten flammen.",
+      "sources": [
+        "rsc-59",
+        "snl-praseodym"
+      ]
+    },
+    {
+      "id": "praseodym-3",
+      "title": "En uvanlig ren gulfarge",
+      "text": "Praseodym kan gi glass, emalje og keramikk en sterk og uvanlig ren gulfarge. I noen andre stoffer gir det samme metallet grønn farge.",
+      "sources": [
+        "rsc-59",
+        "snl-praseodym"
+      ]
+    },
+    {
+      "id": "praseodym-4",
+      "title": "Fire ganger mer enn tinn",
+      "text": "Praseodym kalles et sjeldent jordmetall. Likevel er det rundt fire ganger så mye av det som av tinn i jordskorpa. Det lages rundt 2500 tonn i året, og det meste i Kina.",
+      "sources": [
+        "snl-praseodym"
+      ]
+    },
+    {
+      "id": "praseodym-5",
+      "title": "Lett og sterkt til fly",
+      "text": "Magnesium er et svært lett metall. Når det blandes med praseodym, blir det også sterkt. Slike blandinger brukes i flymotorer, som må tåle mye uten å veie for mye.",
+      "sources": [
+        "rsc-59"
+      ]
+    },
+    {
+      "id": "praseodym-6",
+      "title": "Lys til filmstjernene",
+      "text": "Praseodym har vært brukt i svært sterke lamper i filmstudioer og i kinomaskiner. Sammen med andre sjeldne jordmetaller gjør det lyset kraftigere og mer likt sollys.",
+      "sources": [
+        "rsc-59",
+        "rsc-57",
+        "snl-praseodym"
+      ]
+    },
+    {
+      "id": "praseodym-7",
+      "title": "46 år til det var rent",
+      "text": "Praseodym ble oppdaget i 1885, men først i 1931 klarte noen å lage metallet rent. De sjeldne jordmetallene ligner så mye på hverandre at de er vanskelige å skille.",
+      "sources": [
+        "rsc-59",
+        "snl-praseodym"
+      ],
+      "note": "1931 − 1885 = 46."
+    },
+    {
+      "id": "praseodym-8",
+      "title": "I solbriller og kameraer",
+      "text": "Noen typer glass med praseodym stopper ultrafiolett lys, som kan skade øynene. Derfor brukes de i solbriller. De finnes også i filtre til kameraer.",
+      "sources": [
+        "snl-praseodym"
+      ]
+    }
+  ]
+}
