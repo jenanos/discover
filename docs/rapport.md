@@ -12,7 +12,7 @@ Testet i nettleser på PC. **Ingenting er testet på Chromecast ennå.**
 | Eldre nettleser | Cosmos og Elements vist i Chromium 61 fra 2017, uten feil |
 | Skjermbilder sett på | Alle ti oppslag i Cosmos |
 
-Første åpning av Cosmos er på 50–220 kB. Andromeda er tyngst på grunn av alle stjernene.
+Første åpning av Cosmos er på omtrent 75–220 kB. Andromeda er tyngst på grunn av alle stjernene.
 
 ### Verdt å vite
 
