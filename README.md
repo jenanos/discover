@@ -20,15 +20,16 @@ Den har tre samlinger, med minst åtte faktatekster per oppslag. De tyngste grun
 
 ## Lenker til Homey
 
-La Homey åpne én av disse på Chromecasten. Alt går av seg selv, så ingen side har noe å klikke på. Hver del har sin egen lenke.
+Det er fire moduser, og hver har sin egen lenke. La Homey åpne den du vil ha på Chromecasten. Alt går av seg selv.
 
-| Lenke | Hva den viser |
-| --- | --- |
-| `https://jenanos.github.io/discover/` | **Forsiden.** Veksler mellom Elements, Cosmos og Atlas hvert tiende minutt |
-| `https://jenanos.github.io/discover/elements/` | Bare grunnstoffer, et nytt hvert tiende minutt |
-| `https://jenanos.github.io/discover/cosmos/` | Bare verdensrommet, et nytt sted hvert tiende minutt |
-| `https://jenanos.github.io/discover/atlas/` | Bare land, et nytt hvert tiende minutt |
-| `https://jenanos.github.io/discover/?id=saturn` | Ett bestemt oppslag, her Saturn. `?id=79` gir gull |
+| Modus | Lenke | Hva den viser |
+| --- | --- | --- |
+| **Alle** | `https://jenanos.github.io/discover/` | Veksler mellom Elements, Cosmos og Atlas |
+| **Elements** | `https://jenanos.github.io/discover/elements/` | Bare grunnstoffer |
+| **Cosmos** | `https://jenanos.github.io/discover/cosmos/` | Bare verdensrommet |
+| **Atlas** | `https://jenanos.github.io/discover/atlas/` | Bare land |
+
+Alle fire bytter til et nytt oppslag hvert tiende minutt. Vil du ha ett bestemt oppslag, bruk `https://jenanos.github.io/discover/?id=saturn`. `?id=79` gir gull.
 
 Legg til valg etter `?`, og skill dem med `&`. De virker på alle sidene:
 
@@ -40,16 +41,7 @@ Legg til valg etter `?`, og skill dem med `&`. De virker på alle sidene:
 | `…/elements/?order=random` | Tilfeldig valg hver gang |
 | `…/?id=29&facts=20&motion=off` | Kobber, ny tekst hvert 20. sekund, ingen bevegelse |
 
-### Slik lages flyten i Homey
-
-1. Installer appen [Google Chromecast](https://homey.app/no-no/app/com.google.chromecast/) fra Athom, og legg til Chromecasten som enhet.
-2. Lag en ny Flow. Under **Når** velger du det som skal starte siden, for eksempel et klokkeslett.
-3. Under **Så** velger du Chromecasten og kortet **Cast website**. Lim inn en av lenkene over i feltet **Website URL**, med `https://` foran.
-4. Lag en Flow til med kortet **Stop casting**, for når siden skal av igjen.
-
-Trykk på testknappen i flyten for å se siden med en gang. Kortene har engelske navn også når Homey står på norsk.
-
-**Forsvinner siden etter 5–10 minutter?** Det har [andre opplevd](https://community.homey.app/t/cast-website-auf-google-chrome-cast/103681), særlig på Nest Hub. Løsningen deres er en Flow som kjører hvert niende minutt: først **Stop casting**, så **Cast website** med ett sekunds forsinkelse. Da begynner siden på dagens oppslag hver gang, så det samme oppslaget står hele dagen. Vil du ha variasjon, bruk en lenke til hver samling og bytt mellom dem i flyten. Kommer det ikke noe problem, trengs ikke dette.
+Åpnes lenken på nytt, begynner siden på dagens oppslag igjen. En flyt som caster på nytt hvert niende minutt, viser derfor det samme oppslaget hele dagen.
 
 ### Parametere
 
