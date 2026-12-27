@@ -72,7 +72,7 @@ Trykk på testknappen i flyten for å se siden med en gang. Kortene har engelske
 
 - Bildet og teksten bytter plass ved hvert nytt oppslag. Står det samme oppslaget lenger enn en time, bytter de plass hver time.
 - Samtidig flytter alt seg én piksel, høyst en halv rem (8 piksler i 720p) fra midten. Når bare faktateksten byttes, ligger alt i ro. Sammen med sidebyttet skal det minske faren for innbrenning. Reglene står i `src/core/placement.ts`.
-- Siden starter på dagens oppslag og går til det neste etter ti minutter, regnet fra den ble åpnet. Hver ny dag starter minst 37 oppslag lenger ut, så den som ser på noen timer hver morgen, får noe nytt. Regelen står i `strideOf` i `src/core/selection.ts`. Åpnes den på nytt, begynner den på dagens oppslag igjen.
+- Siden starter på dagens oppslag og går til det neste etter ti minutter, regnet fra den ble åpnet. Hver ny dag starter så langt ute i rekka at hver samling flytter seg minst 30 % av en runde, så den som ser på noen timer hver morgen, får noe nytt. Regelen står i `strideOf` i `src/core/selection.ts`. Åpnes den på nytt, begynner den på dagens oppslag igjen.
 - Ved midnatt begynner den på det nye døgnets oppslag. Datoen er alltid kalenderdatoen i Oslo, også når enheten bruker en annen tidssone.
 - Sekvensene starter 1. januar 2027 med hydrogen, sola og Chile. Datoen settes i [`src/config.ts`](src/config.ts). Tidligere datoer teller bakover.
 - Forsiden tar ett oppslag fra hver samling etter tur: hydrogen, sola, Chile, helium, Merkur, Japan og så videre.

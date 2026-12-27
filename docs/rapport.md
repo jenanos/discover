@@ -5,9 +5,9 @@
 - Et nytt oppslag kommer hvert tiende minutt, mot før hver time. `?interval=3600` gir det gamle.
 - Forskyvningen på én piksel skjer bare ved nytt oppslag eller sidebytte, ikke når faktateksten byttes.
 - Faktateksten tones ut på 0,5 sekunder og inn på 0,8. Før tok hver av dem 0,28.
-- Hver dag starter minst 37 oppslag lenger ut, mot før fem. Ellers ville den som ser på noen timer hver morgen, fått mye av det samme igjen.
+- Hver dag starter nå så langt ute i rekka at hver samling flytter seg minst 30 % av en runde, mot før fem oppslag. Ellers ville den som ser på noen timer hver morgen, fått mye av det samme igjen.
 
-Testet i nettleser på PC: 163 enhetstester og 704 nettlesertester bestått, og tekstbyttet er målt ramme for ramme. **Ikke testet på Chromecast.**
+Testet i nettleser på PC: 166 enhetstester og 704 nettlesertester bestått, og tekstbyttet er målt ramme for ramme. **Ikke testet på Chromecast.**
 
 ## Elements 92–118, 26. desember 2026
 

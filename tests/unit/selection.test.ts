@@ -94,6 +94,11 @@ describe('hvor dagen starter', () => {
       expect(shown(1).filter((id) => shown(0).includes(id))).toEqual([]);
     }
   });
+  it.each([[[40]], [[118]], [[118, 40, 10]]])('gjentar lite dagen etter for den som ser på i tre timer (%j)', (sizes) => {
+    const groups = sizes.map((n, i) => group('abc'[i]!, n));
+    const shown = (day: number) => days(0, 18).map((step) => pickFrom(groups, 'sequential', day * strideOf(groups), step));
+    for (const day of [0, 1, 5]) expect(shown(day + 1).filter((id) => shown(day).includes(id)).length).toBeLessThanOrEqual(6);
+  });
 });
 
 it('tåler ett oppslag og avviser null', () => {

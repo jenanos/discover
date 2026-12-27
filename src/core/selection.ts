@@ -18,16 +18,29 @@ export function hash(text: string): number {
 const divisor = (a: number, b: number): number => (b === 0 ? a : divisor(b, a % b));
 
 /**
- * Hvor mange oppslag lenger ut hver ny dag starter. Med ti minutter per oppslag er 37 hakk drøyt seks
- * timer, så den som ser på noen timer hver morgen, ikke får det samme dagen etter. Tallet må være uten
- * felles faktor med antallet i hver samling og med antall samlinger, ellers ville noen oppslag aldri
- * blitt det første om morgenen.
+ * Hvor mange oppslag lenger ut hver ny dag starter, så den som ser på noen timer hver morgen, får noe
+ * nytt. Hver samling skal flytte seg minst 30 % av en runde, regnet begge veier: 37 hakk i en samling på
+ * 40 er det samme som tre tilbake. Tallet må være uten felles faktor med antallet i hver samling og med
+ * antall samlinger, ellers ville noen oppslag aldri blitt det første om morgenen. Små samlinger når ikke
+ * alltid 30 %, og da brukes det beste som finnes.
  */
 export function strideOf(groups: readonly Group[]): number {
-  const counts = groups.map((g) => g.ids.length).concat(groups.length);
-  let stride = 37;
-  while (counts.some((n) => divisor(stride, n) !== 1)) stride++;
-  return stride;
+  const sizes = groups.map((g) => g.ids.length);
+  const counts = sizes.concat(groups.length);
+  let best = 1;
+  let longest = -1;
+  for (let stride = 37; stride < 1000 && longest < 0.3; stride++) {
+    if (counts.some((n) => divisor(stride, n) !== 1)) continue;
+    const moved = Math.min(...sizes.map((n) => {
+      const ahead = modulo(stride / groups.length, n);
+      return Math.min(ahead, n - ahead) / n;
+    }));
+    if (moved > longest) {
+      best = stride;
+      longest = moved;
+    }
+  }
+  return best;
 }
 
 /** Oppslagene i én samling. Nøkkelen gir samlingen sin egen blanding. */
