@@ -65,7 +65,7 @@ for (const size of sizes) for (const side of ['left', 'right'] as const) {
         await page.clock.runFor(10_000);
       }
       expect(titles.size).toBe(facts);
-      expect(nudges.size, 'alt skal flytte seg litt ved hvert tekstbytte').toBe(facts);
+      expect(nudges.size, 'ingenting skal flytte seg når bare teksten byttes').toBe(1);
       const scroll = await page.evaluate(() => [document.documentElement.scrollWidth, document.documentElement.scrollHeight]);
       expect(scroll).toEqual([size.width, size.height]);
       expect(problems).toEqual([]);

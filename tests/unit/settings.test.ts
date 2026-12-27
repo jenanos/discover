@@ -6,7 +6,7 @@ const parse = (q: string) => parseSettings(q, ids);
 
 describe('URL-parametere', () => {
   it('har trygge standardverdier', () => {
-    expect(parse('')).toEqual({ order: 'sequential', id: null, factsMs: 30_000, intervalMs: 3_600_000, motion: true, side: null });
+    expect(parse('')).toEqual({ order: 'sequential', id: null, factsMs: 30_000, intervalMs: 600_000, motion: true, side: null });
   });
   it('leser gyldige verdier', () => {
     expect(parse('?id=29&facts=20&motion=off&order=shuffle&interval=300')).toEqual({ order: 'shuffle', id: '29', factsMs: 20_000, intervalMs: 300_000, motion: false, side: null });
@@ -14,7 +14,7 @@ describe('URL-parametere', () => {
   it.each(['0', '-5', 'abc', '', 'NaN', 'Infinity', '1e9', '30s'])('ignorerer ugyldig tid «%s»', (v) => {
     const s = parse(`?facts=${v}&interval=${v}`);
     expect(s.factsMs).toBe(30_000);
-    expect(s.intervalMs).toBe(3_600_000);
+    expect(s.intervalMs).toBe(600_000);
   });
   it('holder tidene innenfor grensene', () => {
     expect(parse('?facts=0.1&interval=1')).toMatchObject({ factsMs: 10_000, intervalMs: 60_000 });

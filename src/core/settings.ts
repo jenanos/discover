@@ -5,7 +5,7 @@ export const LIMITS = {
   /** Sekunder mellom faktatekster. */
   facts: { fallback: 30, min: 10, max: 3600 },
   /** Sekunder mellom oppslag. Største verdi, ett døgn, betyr ett oppslag per kalenderdag. */
-  interval: { fallback: 3600, min: 60, max: 86_400 },
+  interval: { fallback: 600, min: 60, max: 86_400 },
 } as const;
 
 export interface Settings {

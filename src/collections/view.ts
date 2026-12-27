@@ -3,6 +3,8 @@ import type { LoadedEntry } from './loader';
 import type { Fact, Identity, Outlined } from './types';
 
 const FADE = 280;
+/** Faktateksten tones roligere enn resten. Må være lik varigheten til .fact.is-out i styles.css. */
+const FACT_FADE = 500;
 const SCENE_FADE = 900;
 
 function byId(id: string): HTMLElement {
@@ -28,7 +30,7 @@ export function createView(drawMap: (entry: Identity & Outlined, side: Side) => 
 
   let changes = 0;
 
-  /** Flytter alt én piksel, så ingen kanter står på nøyaktig samme sted lenge. */
+  /** Flytter alt én piksel ved nytt oppslag eller sidebytte, mens teksten er borte. Aldri ved faktabytte, for da synes hoppet. */
   function nudge(): void {
     const { x, y } = nudgeAt(changes++, parseFloat(getComputedStyle(root).fontSize));
     root.style.setProperty('--nudge-x', `${x}px`);
@@ -36,7 +38,7 @@ export function createView(drawMap: (entry: Identity & Outlined, side: Side) => 
   }
 
   /** Toner ut, bytter innhold og toner inn. Et nytt bytte avløser et som er i gang. */
-  function swap(key: string, targets: HTMLElement[], change: () => void): void {
+  function swap(key: string, targets: HTMLElement[], change: () => void, fade = FADE): void {
     window.clearTimeout(timers[key]);
     if (!animate()) {
       change();
@@ -47,7 +49,7 @@ export function createView(drawMap: (entry: Identity & Outlined, side: Side) => 
     timers[key] = window.setTimeout(() => {
       change();
       targets.forEach((t) => t.classList.remove('is-out'));
-    }, FADE);
+    }, fade);
   }
 
   function setFact(f: Fact | undefined): void {
@@ -127,13 +129,13 @@ export function createView(drawMap: (entry: Identity & Outlined, side: Side) => 
     },
     showSide({ entry, image }, side) {
       setScene(image ? (image.cloneNode() as HTMLImageElement) : null, entry.background, side);
-      swap('item', [panel, byId('foot')], () => setIdentity(entry, side));
+      swap('item', [panel, byId('foot')], () => {
+        nudge();
+        setIdentity(entry, side);
+      });
     },
     showFact(f) {
-      swap('fact', [fact], () => {
-        nudge();
-        setFact(f);
-      });
+      swap('fact', [fact], () => setFact(f), FACT_FADE);
     },
     showFallback(identity, side) {
       root.setAttribute('data-item', identity.id);

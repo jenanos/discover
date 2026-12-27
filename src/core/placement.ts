@@ -1,6 +1,6 @@
 /**
  * Skjermer kan få merker av bilder som står stille lenge. Derfor bytter bildet og teksten side
- * mellom hvert oppslag, og alt flytter seg litt hver gang teksten byttes.
+ * mellom hvert oppslag, og alt flytter seg litt samtidig, mens skjermen likevel tones om.
  */
 export type Side = 'left' | 'right';
 
@@ -15,7 +15,7 @@ function swing(step: number, reach: number): number {
 }
 
 /**
- * Hvor mange piksler alt skal være flyttet etter et antall tekstbytter. `rem` er 1/80 av bredden.
+ * Hvor mange piksler alt skal være flyttet etter et antall bytter av oppslag eller side. `rem` er 1/80 av bredden.
  * Utslaget er høyst en halv rem, og ett bytte flytter bare én piksel, så det ikke synes.
  */
 export function nudgeAt(step: number, rem: number): { x: number; y: number } {
