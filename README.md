@@ -1,6 +1,6 @@
 # Discover
 
-En illustrert faktabok for TV. Den viser ett tema i en time, med et stort motiv, noen nøkkeltall og korte faktatekster som byttes av seg selv. Så kommer det neste. Siden er laget for å åpnes på en Chromecast fra Homey og trenger verken klikk, lyd eller innlogging.
+En illustrert faktabok for TV. Den viser ett tema i ti minutter, med et stort motiv, noen nøkkeltall og korte faktatekster som byttes av seg selv. Så kommer det neste. Siden er laget for å åpnes på en Chromecast fra Homey og trenger verken klikk, lyd eller innlogging.
 
 Den har tre samlinger, med minst åtte faktatekster per oppslag. De tyngste grunnstoffene har minst fem:
 
@@ -24,10 +24,10 @@ La Homey åpne én av disse på Chromecasten. Alt går av seg selv, så ingen si
 
 | Lenke | Hva den viser |
 | --- | --- |
-| `https://jenanos.github.io/discover/` | **Forsiden.** Veksler mellom Elements, Cosmos og Atlas hver time |
-| `https://jenanos.github.io/discover/elements/` | Bare grunnstoffer, et nytt hver time |
-| `https://jenanos.github.io/discover/cosmos/` | Bare verdensrommet, et nytt sted hver time |
-| `https://jenanos.github.io/discover/atlas/` | Bare land, et nytt hver time |
+| `https://jenanos.github.io/discover/` | **Forsiden.** Veksler mellom Elements, Cosmos og Atlas hvert tiende minutt |
+| `https://jenanos.github.io/discover/elements/` | Bare grunnstoffer, et nytt hvert tiende minutt |
+| `https://jenanos.github.io/discover/cosmos/` | Bare verdensrommet, et nytt sted hvert tiende minutt |
+| `https://jenanos.github.io/discover/atlas/` | Bare land, et nytt hvert tiende minutt |
 | `https://jenanos.github.io/discover/?id=saturn` | Ett bestemt oppslag, her Saturn. `?id=79` gir gull |
 
 Legg til valg etter `?`, og skill dem med `&`. De virker på alle sidene:
@@ -58,7 +58,7 @@ Trykk på testknappen i flyten for å se siden med en gang. Kortene har engelske
 | `order` | `sequential`, `shuffle`, `random` | `sequential` | |
 | `id` | atomnummeret for grunnstoffer. For Cosmos: det som står etter tallet i filnavnene i [`content/cosmos/`](content/cosmos/), for eksempel `saturn`, `67p`, `sirius` eller `krabbetaka`. For Atlas: `chile`, `japan`, `kenya`, `island`, `mexico`, `india`, `nederland`, `new-zealand`, `egypt` eller `brasil` | dagens | |
 | `facts` | sekunder per faktatekst | 30 | 10–3600 |
-| `interval` | sekunder per oppslag | 3600 (en time) | 60–86 400. Største verdi gir ett per kalenderdag |
+| `interval` | sekunder per oppslag | 600 (ti minutter) | 60–86 400. Største verdi gir ett per kalenderdag |
 | `motion` | `off` slår av all animasjon | på | |
 | `side` | `left` eller `right` holder bildet fast på én side | bytter side | |
 
@@ -71,8 +71,8 @@ Trykk på testknappen i flyten for å se siden med en gang. Kortene har engelske
 ### Slik velges oppslaget
 
 - Bildet og teksten bytter plass ved hvert nytt oppslag. Står det samme oppslaget lenger enn en time, bytter de plass hver time.
-- Hver gang teksten byttes, flytter alt seg én piksel, høyst en halv rem (8 piksler i 720p) fra midten. Sammen med sidebyttet skal det minske faren for innbrenning. Reglene står i `src/core/placement.ts`.
-- Siden starter på dagens oppslag og går til det neste etter en time, regnet fra den ble åpnet. Hver ny dag starter minst fem oppslag lenger ut, så den som ser på noen timer hver morgen, får noe nytt. Regelen står i `strideOf` i `src/core/selection.ts`. Åpnes den på nytt, begynner den på dagens oppslag igjen.
+- Samtidig flytter alt seg én piksel, høyst en halv rem (8 piksler i 720p) fra midten. Når bare faktateksten byttes, ligger alt i ro. Sammen med sidebyttet skal det minske faren for innbrenning. Reglene står i `src/core/placement.ts`.
+- Siden starter på dagens oppslag og går til det neste etter ti minutter, regnet fra den ble åpnet. Hver ny dag starter minst 37 oppslag lenger ut, så den som ser på noen timer hver morgen, får noe nytt. Regelen står i `strideOf` i `src/core/selection.ts`. Åpnes den på nytt, begynner den på dagens oppslag igjen.
 - Ved midnatt begynner den på det nye døgnets oppslag. Datoen er alltid kalenderdatoen i Oslo, også når enheten bruker en annen tidssone.
 - Sekvensene starter 1. januar 2027 med hydrogen, sola og Chile. Datoen settes i [`src/config.ts`](src/config.ts). Tidligere datoer teller bakover.
 - Forsiden tar ett oppslag fra hver samling etter tur: hydrogen, sola, Chile, helium, Merkur, Japan og så videre.

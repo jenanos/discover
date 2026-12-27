@@ -1,5 +1,14 @@
 # Rapport
 
+## Hyppigere oppslag og mykere tekstbytte, 27. desember 2026
+
+- Et nytt oppslag kommer hvert tiende minutt, mot før hver time. `?interval=3600` gir det gamle.
+- Forskyvningen på én piksel skjer bare ved nytt oppslag eller sidebytte, ikke når faktateksten byttes.
+- Faktateksten tones ut på 0,5 sekunder og inn på 0,8. Før tok hver av dem 0,28.
+- Hver dag starter minst 37 oppslag lenger ut, mot før fem. Ellers ville den som ser på noen timer hver morgen, fått mye av det samme igjen.
+
+Testet i nettleser på PC: 163 enhetstester og 704 nettlesertester bestått, og tekstbyttet er målt ramme for ramme. **Ikke testet på Chromecast.**
+
 ## Elements 92–118, 26. desember 2026
 
 Elements har fått de 27 siste oppslagene, fra uran til oganesson, og er nå komplett med alle 118 grunnstoffene.

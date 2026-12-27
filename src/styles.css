@@ -92,8 +92,10 @@ h1.is-longer { font-size: 3.4rem; line-height: 5.4rem; }
   left: 0;
   width: 100%;
   height: 19.05rem;
-  transition: opacity .28s ease;
+  transition: opacity .8s ease-out;
 }
+/* Varigheten må være lik FACT_FADE i view.ts, som bytter teksten når den gamle er borte. */
+.fact.is-out { transition: opacity .5s ease-in; }
 .fact h2 { font-size: 2.15rem; line-height: 1.16; color: var(--accent); }
 .fact p { margin-top: .65rem; font-size: 1.62rem; line-height: 1.38; }
 

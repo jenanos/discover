@@ -8,10 +8,10 @@ Dette er ikke gjort ennå. Alt som er testet så langt, er testet i nettleser p�
    Gjør det samme med `https://jenanos.github.io/discover/cosmos/`. Se særlig om navnene og tallene på kartet er store nok.
    Til slutt `https://jenanos.github.io/discover/`, som veksler mellom alle tre.
    Prøv også `https://jenanos.github.io/discover/atlas/`. Se om navnene på nabolandene kan leses fra spiseplassen.
-4. Vent i fire minutter. Faktateksten skal byttes hvert 30. sekund, mens navn, bilde og tall ligger i ro.
+4. Vent i fire minutter. Faktateksten skal tones rolig ut og inn hvert 30. sekund, mens navn, bilde og tall ligger helt i ro.
 5. Se om bildet glir jevnt. Hakker det, bruk `?motion=off`.
 6. Cast `…/elements/?interval=60` i ti minutter. Hvert bytte skal være rolig, uten svart skjerm.
-7. La siden stå i litt over en time med vanlig lenke. Etter en time skal neste oppslag komme av seg selv, med bildet på motsatt side. Vil du se byttet med en gang, bruk `?interval=60`. Kommer Chromecastens egen skjermsparer, eller faller castingen ut? Da ligger årsaken i Homey-appen eller Chromecasten, ikke på siden.
+7. La siden stå i litt over en time med vanlig lenke. Hvert tiende minutt skal neste oppslag komme av seg selv, med bildet på motsatt side. Vil du se byttet med en gang, bruk `?interval=60`. Kommer Chromecastens egen skjermsparer, eller faller castingen ut? Da ligger årsaken i Homey-appen eller Chromecasten, ikke på siden.
 8. Cast til slutt samme lenke to dager på rad. Grunnstoffet skal være et nytt.
 
 ## Noter dette

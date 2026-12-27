@@ -55,14 +55,14 @@ describe('tidsplan', () => {
     slotAt(at(now), at(opened), { groups, settings: parseSettings(query, ids), startDay: parseDay('2027-01-01') });
 
   it('viser hydrogen på startdatoen, og starter sju hakk lenger bak dagen før', () => {
-    expect(plan('2027-01-01T07:00:00+01:00', '2027-01-01T07:00:00+01:00')).toEqual({ id: '1', turn: 0, until: at('2027-01-01T08:00:00+01:00') });
+    expect(plan('2027-01-01T07:00:00+01:00', '2027-01-01T07:00:00+01:00')).toEqual({ id: '1', turn: 0, until: at('2027-01-01T07:10:00+01:00') });
     expect(plan('2026-12-31T07:00:00+01:00', '2026-12-31T07:00:00+01:00').id).toBe('8');
   });
-  it('gir hvert oppslag en hel time fra siden åpnes', () => {
+  it('gir hvert oppslag ti hele minutter fra siden åpnes', () => {
     const o = '2027-01-01T07:20:00+01:00';
-    expect(plan('2027-01-01T08:19:59+01:00', o)).toEqual({ id: '1', turn: 0, until: at('2027-01-01T08:20:00+01:00') });
-    expect(plan('2027-01-01T08:20:00+01:00', o)).toEqual({ id: '2', turn: 1, until: at('2027-01-01T09:20:00+01:00') });
-    expect(plan('2027-01-01T17:20:00+01:00', o).id).toBe('1');
+    expect(plan('2027-01-01T07:29:59+01:00', o)).toEqual({ id: '1', turn: 0, until: at('2027-01-01T07:30:00+01:00') });
+    expect(plan('2027-01-01T07:30:00+01:00', o)).toEqual({ id: '2', turn: 1, until: at('2027-01-01T07:40:00+01:00') });
+    expect(plan('2027-01-01T09:00:00+01:00', o).id).toBe('1');
   });
   it('starter sju hakk lenger ut hver dag, uansett når siden åpnes', () => {
     expect(ids.map((_, i) => { const t = `2027-01-${String(i + 1).padStart(2, '0')}T0${i % 5 + 5}:13:00+01:00`; return plan(t, t).id; })).toEqual([0, 7, 4, 1, 8, 5, 2, 9, 6, 3].map((i) => ids[i]));
@@ -100,7 +100,7 @@ describe('sidebytte', () => {
     return minutes.map((m) => slotAt(opened + m * 60_000, opened, { groups, settings: parseSettings(query, ids), startDay: parseDay('2027-01-01') }).turn);
   };
   it('skjer ved hvert nytt oppslag', () => {
-    expect(turns('', [0, 59, 60, 120])).toEqual([0, 0, 1, 2]);
+    expect(turns('', [0, 9, 10, 20])).toEqual([0, 0, 1, 2]);
     expect(turns('?interval=300', [0, 4, 5, 10])).toEqual([0, 0, 1, 2]);
   });
   it.each(['?id=79', '?interval=86400', '?interval=21600'])('skjer hver time når oppslaget står lenge (%s)', (query) => {
@@ -127,10 +127,10 @@ describe('avspilling', () => {
     await r.run(4 * 30_000);
     expect(r.log).toEqual(['1', '1/1', '1/2', '1/0', '1/1']);
   });
-  it('bytter etter en time og starter på første faktum', async () => {
-    const r = rig('2027-01-01T07:20:00+01:00', '?facts=1200', 8);
+  it('bytter etter ti minutter og starter på første faktum', async () => {
+    const r = rig('2027-01-01T07:20:00+01:00', '?facts=200', 8);
     await r.open();
-    await r.run(3_600_000 + 1_200_000);
+    await r.run(600_000 + 200_000);
     expect(r.log).toEqual(['1', '1/1', '1/2', '2', '2/1']);
   });
   it('bytter ved midnatt og starter på første faktum', async () => {

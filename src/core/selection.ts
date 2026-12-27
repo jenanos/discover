@@ -18,13 +18,14 @@ export function hash(text: string): number {
 const divisor = (a: number, b: number): number => (b === 0 ? a : divisor(b, a % b));
 
 /**
- * Hvor mange oppslag lenger ut hver ny dag starter. Med ett hakk ville den som ser på noen timer hver
- * morgen, fått nesten det samme dagen etter. Tallet må være uten felles faktor med antallet i hver
- * samling og med antall samlinger, ellers ville noen oppslag aldri blitt det første om morgenen.
+ * Hvor mange oppslag lenger ut hver ny dag starter. Med ti minutter per oppslag er 37 hakk drøyt seks
+ * timer, så den som ser på noen timer hver morgen, ikke får det samme dagen etter. Tallet må være uten
+ * felles faktor med antallet i hver samling og med antall samlinger, ellers ville noen oppslag aldri
+ * blitt det første om morgenen.
  */
 export function strideOf(groups: readonly Group[]): number {
   const counts = groups.map((g) => g.ids.length).concat(groups.length);
-  let stride = 5;
+  let stride = 37;
   while (counts.some((n) => divisor(stride, n) !== 1)) stride++;
   return stride;
 }
