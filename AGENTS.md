@@ -20,7 +20,7 @@ Discover er en illustrert faktabok for TV. Homey caster nettsiden til en Chromec
 - Bruk desimalkomma. En rekordtid som 2.01.09 stoppes av kontrollen, så skriv «2 timer, 1 minutt og 9 sekunder».
 - Skriv for barn og voksne sammen: konkret, og gjerne sammenlignet med noe norsk. Unngå fyll.
 - To land kan ikke begge være «rikest i verden». Søk gjennom de andre oppslagene når du skriver en rekord.
-- Folketall og økonomi skal ha årstall. Sammenligninger med Norges areal bruker Fastlands-Norge, 323 807 km².
+- Folketall og økonomi skal ha årstall. Det gjelder også tall for byer og folkegrupper i faktateksten. `note` vises ikke, så et årstall der er ikke nok. Sammenligninger med Norges areal bruker Fastlands-Norge, 323 807 km².
 - Skill mellom hvor et selskap ble startet, og hvor det holder til nå.
 - Legg regnestykker i `note`. De vises ikke, men gjør kontrollen lett.
 
