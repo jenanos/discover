@@ -1,0 +1,227 @@
+{
+  "id": "ungarn",
+  "order": 40,
+  "name": "Ungarn",
+  "label": "Land i Mellom-Europa",
+  "place": "ungarn",
+  "status": "published",
+  "accent": "#c9e69a",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Budapest",
+      "sources": [
+        "snl-budapest"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "9,51 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "93 000 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Kékes, 1014 m",
+      "sources": [
+        "snl-ungarn"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Batterier og biler",
+      "sources": [
+        "wits-hun"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-ungarn.webp",
+    "caption": "Elva Donau deler hovedstaden i to: Buda i vest og Pest i øst.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "ungarn-1",
+      "title": "Språket er i slekt med samisk",
+      "text": "Ungarsk ligner ikke på språkene i landene rundt. Det er i slekt med finsk og samisk. Rundt 13 millioner snakker det, og mange av dem bor i nabolandene.",
+      "sources": [
+        "snl-ungarsk",
+        "snl-finsk-ugriske-sprak"
+      ]
+    },
+    {
+      "id": "ungarn-2",
+      "title": "To byer ble til én",
+      "text": "Buda og Pest var to byer på hver sin side av elva Donau. I 1873 ble de slått sammen til Budapest. Nå bor nesten tre millioner mennesker i og rundt byen.",
+      "sources": [
+        "snl-budapest"
+      ]
+    },
+    {
+      "id": "ungarn-3",
+      "title": "Nest eldst under jorda",
+      "text": "Budapest fikk tunnelbane allerede i 1896. Bare London var tidligere ute i Europa. Stockholm fikk ikke tunnelbane før i 1950, over femti år senere.",
+      "sources": [
+        "snl-budapest",
+        "snl-undergrunnsbane"
+      ]
+    },
+    {
+      "id": "ungarn-4",
+      "title": "Gulasj er en suppe",
+      "text": "I Norge er gulasj en gryterett. I Ungarn er det navnet på en suppe. Gryteretten heter noe annet. Maten kommer trolig fra gjetere som levde på den store sletta.",
+      "sources": [
+        "snl-gulasj"
+      ]
+    },
+    {
+      "id": "ungarn-5",
+      "title": "Batterier til elbiler",
+      "text": "Batterier var det Ungarn solgte mest av i 2023, for 10 milliarder dollar. Det var mer enn biler. Over en firedel av alt landet selger, går til Tyskland.",
+      "sources": [
+        "wits-hun"
+      ],
+      "note": "10,3 mot 6; 26,3 prosent"
+    },
+    {
+      "id": "ungarn-6",
+      "title": "Stor, men grunn",
+      "text": "Balaton er den største innsjøen i Mellom-Europa. Den er 596 kvadratkilometer, mye større enn Mjøsa. Likevel er den i snitt bare tre meter dyp.",
+      "sources": [
+        "snl-balaton",
+        "snl-mjosa"
+      ],
+      "note": "Mjøsa 369 km²."
+    },
+    {
+      "id": "ungarn-7",
+      "title": "Legen som sa: Vask hendene!",
+      "text": "Ignaz Semmelweis la merke til at mange mødre døde etter fødselen på sykehuset. Han fikk studentene til å vaske hendene. Da døde langt færre.",
+      "sources": [
+        "snl-ignaz-semmelweis"
+      ]
+    },
+    {
+      "id": "ungarn-8",
+      "title": "Slo verdensmestere i sjakk",
+      "text": "Judit Polgár ble stormester i sjakk da hun var 15 år. Da var hun den yngste som hadde klart det. Hun har slått elleve som har vært verdensmestere.",
+      "sources": [
+        "snl-judit-polgar"
+      ]
+    },
+    {
+      "id": "ungarn-9",
+      "title": "Fire mål i finalen",
+      "text": "Fotballspilleren Ferenc Puskás skåret fire mål for Real Madrid i en europeisk finale i 1960. Nå gir det internasjonale fotballforbundet en pris med hans navn til årets mål.",
+      "sources": [
+        "snl-ferenc-puskas"
+      ]
+    },
+    {
+      "id": "ungarn-10",
+      "title": "Et hus på 265 meter",
+      "text": "Parlamentet i Budapest ligger rett ved elva Donau. Veggen mot vannet er 265 meter lang. Går du langs hele i vanlig fart, tar det rundt tre minutter.",
+      "sources": [
+        "snl-budapest"
+      ],
+      "note": "265 m med 5 km/t = 3,2 min"
+    },
+    {
+      "id": "ungarn-11",
+      "title": "Europas største synagoge",
+      "text": "I Budapest står den største synagogen i Europa. Den ble bygd på 1850-tallet. Før andre verdenskrig var mange av innbyggerne i Buda jøder.",
+      "sources": [
+        "snl-budapest"
+      ]
+    },
+    {
+      "id": "ungarn-12",
+      "title": "Passene som reddet liv",
+      "text": "Under andre verdenskrig ga svensken Raoul Wallenberg svenske pass til jøder i Budapest. Slik reddet han titusener av mennesker. I 1945 ble han tatt av Sovjetunionen, og han kom aldri hjem.",
+      "sources": [
+        "snl-raoul-wallenberg"
+      ]
+    },
+    {
+      "id": "ungarn-13",
+      "title": "Nesten helt flatt",
+      "text": "Det høyeste punktet i Ungarn er bare 1014 meter. Galdhøpiggen er mer enn dobbelt så høy. Mye av landet er lavt og flatt, og jorda brukes til mais, hvete og solsikker.",
+      "sources": [
+        "snl-ungarn",
+        "snl-galdhopiggen",
+        "snl-okonomi-og-naringsliv-i-ungarn"
+      ],
+      "note": "2469 / 1014 = 2,4"
+    },
+    {
+      "id": "ungarn-14",
+      "title": "Krydderet i alt",
+      "text": "Paprika kom til Europa fra Amerika. I Ungarn tørker de den og maler den til et rødt pulver som brukes i mange retter. Ungarerne er blant dem som spiser mest paprika i verden.",
+      "sources": [
+        "snl-paprika"
+      ]
+    },
+    {
+      "id": "ungarn-15",
+      "title": "En hund med snorer",
+      "text": "Hunderasen puli kommer fra Ungarn og er en gjeterhund. Pelsen filtrer seg til lange snorer. På noen hunder når snorene helt ned til bakken.",
+      "sources": [
+        "snl-puli"
+      ]
+    },
+    {
+      "id": "ungarn-16",
+      "title": "Klaverets superstjerne",
+      "text": "Franz Liszt var den flinkeste til å spille klaver i sin tid. Han forandret måten folk spilte på. Flyplassen i Budapest er oppkalt etter ham.",
+      "sources": [
+        "snl-franz-liszt",
+        "snl-budapest"
+      ]
+    },
+    {
+      "id": "ungarn-17",
+      "title": "Samlet på sanger",
+      "text": "Fra 1905 reiste Béla Bartók rundt og tok opp folkemusikk sammen med en venn. De reddet tusenvis av melodier. Mye av det kan høres i musikken han selv skrev.",
+      "sources": [
+        "snl-bila-bartok"
+      ]
+    },
+    {
+      "id": "ungarn-18",
+      "title": "Reiste seg mot en stormakt",
+      "text": "I 1956 krevde folk i Ungarn frihet. Sovjetunionen sendte soldater og slo ned opprøret. Mer enn 200 000 mennesker flyktet fra landet.",
+      "sources": [
+        "snl-oppstanden-i-ungarn-i-1956"
+      ]
+    },
+    {
+      "id": "ungarn-19",
+      "title": "Krone fra paven",
+      "text": "Juledag i år 1000 ble István konge med en krone han hadde fått fra paven. En del av den sitter i den ungarske kongekronen. Kronen er også med i riksvåpenet.",
+      "sources": [
+        "snl-istvan-1-den-hellige",
+        "snl-ungarns-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "ungarn-20",
+      "title": "Kom over fjellene i 896",
+      "text": "Ungarerne kom over Karpatene i 896 og slo seg ned her. Selv kaller de seg madjarer. Navnet Ungarn kan komme av ord som betyr «ti piler».",
+      "sources": [
+        "snl-ungarns-historie",
+        "snl-ungarn",
+        "snl-madjarer"
+      ]
+    }
+  ]
+}

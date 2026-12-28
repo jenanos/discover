@@ -2,6 +2,7 @@
 
 Uten id hentes bare Natural Earth. Med id hentes også høydene rundt landet fra ETOPO 2022 (NOAA).
 Land merket lite=True får omriss fra OpenStreetMap og høyder fra Copernicus DEM (30 m) i stedet.
+Noen steder er kysten i OpenStreetMap-kartet for grov. Med kyst=True tegnes den der høydene fra Copernicus møter havet.
 Utsnittet er det samme som atlas.py tegner. Det som finnes fra før, hentes ikke på nytt.
 """
 import io, json, math, os, sys, tarfile, urllib.request, zipfile
@@ -13,6 +14,7 @@ NE = ['ne_10m_admin_0_countries', 'ne_10m_lakes', 'ne_10m_admin_0_boundary_lines
 ETOPO = 'https://coastwatch.pfeg.noaa.gov/erddap/griddap/ETOPO_2022_v1_15s.nc?z%5B({}):{}:({})%5D%5B({}):{}:({})%5D'
 
 OSM = 'https://registry.npmjs.org/@geo-maps/countries-land-10m/-/countries-land-10m-0.6.0.tgz'
+SEA = 'https://registry.npmjs.org/@geo-maps/countries-maritime-10m/-/countries-maritime-10m-0.6.0.tgz'
 COPERNICUS = '/vsicurl/https://copernicus-dem-30m.s3.amazonaws.com/{0}/{0}.tif'
 
 
@@ -29,13 +31,16 @@ def area(c, land):
     return max(lat.min() - pad, -89.9), min(lat.max() + pad, 89.9), x.min() - pad, x.max() + pad, max(1, int(m // 463))
 
 
+def features(url):
+    with tarfile.open(fileobj=io.BytesIO(get(url))) as t: return json.load(t.extractfile('package/map.geo.json'))['features']
+
+
 def clip(data, keys):
     """Klipper ut de små landene og naboene deres fra kartet over alle land (OpenStreetMap, lisens ODbL)."""
     from shapely import clip_by_rect
     from shapely.geometry import box, mapping, shape
     os.makedirs(f'{data}/osm', exist_ok=True)
-    with tarfile.open(fileobj=io.BytesIO(get(OSM))) as t: world = json.load(t.extractfile('package/map.geo.json'))['features']
-    shapes = [(f['properties']['A3'], shape(f['geometry'])) for f in world]
+    shapes = [(f['properties']['A3'], shape(f['geometry'])) for f in features(OSM)]
     for key in keys:
         a, b, d, e = LAND[key]['box']; w = max(d - a, e - b) * 2
         around = box(a - w, b - w, d + w, e + w)
@@ -65,6 +70,36 @@ def fine(path, s, n, w, e):
         d.createVariable('z', 'f4', ('latitude', 'longitude'))[:] = z
 
 
+def coast(data, keys):
+    """Bytter ut kysten i osm/<id>.json med linja mellom land og hav i høydene. Grensene mot naboene er fra kartet med havgrenser."""
+    from rasterio.features import shapes
+    from rasterio.transform import Affine
+    from scipy.ndimage import gaussian_filter, zoom
+    from shapely.geometry import box, mapping, shape
+    from shapely.ops import unary_union
+    waters = {f['properties']['A3']: shape(f['geometry']) for f in features(SEA) if f['properties']['A3'] in [LAND[k]['iso'] for k in keys]}
+    for key in keys:
+        c = LAND[key]; a, b, d, e = c['box']; pad = max(d - a, e - b) * 1.5
+        lat, lon, z = read_dem(f'{data}/dem/{key}.nc')
+        j, i = (lat > b - pad) & (lat < e + pad), (lon > a - pad) & (lon < d + pad)
+        lat, lon, z = lat[j], lon[i], z[np.ix_(j, i)]
+        up = max(2, min(6, 6000 // max(z.shape)))    # glatter ut trinnene mellom punktene
+        dx, dy = lon[1] - lon[0], lat[1] - lat[0]
+        dry = gaussian_filter(zoom((z > .3).astype('f4'), up, order=1, grid_mode=True, mode='nearest'), up / 2) > .5
+        place = Affine(dx / up, 0, lon[0] - dx / 2, 0, dy / up, lat[0] - dy / 2)
+        parts = [shape(g) for g, v in shapes(dry.astype('u1'), mask=dry, transform=place) if v]
+        land = unary_union([p for p in parts if p.area > 2e-6]).simplify(dx / 5)      # hopper over skjær under 0,02 km²
+        own = land.intersection(waters[c['iso']])
+        own = unary_union([p for p in getattr(own, 'geoms', [own]) if p.area > 2e-6])
+        near = {k: shape(g) for k, g in json.load(open(f'{data}/osm/{key}.json')).items() if k != c['iso']}
+        rest = land.difference(waters[c['iso']])
+        window = box(*land.bounds)
+        # Naboen med mest land i utsnittet får resten av den nye kysten. Med flere naboer langs kysten må dette deles opp.
+        side = max(near, key=lambda k: near[k].intersection(window).area)
+        if near[side].intersects(window): near[side] = unary_union([near[side].difference(window), rest])
+        json.dump({c['iso']: mapping(own), **{k: mapping(g) for k, g in near.items()}}, open(f'{data}/osm/{key}.json', 'w')); print('ny kyst', key)
+
+
 if __name__ == '__main__':
     data, *ids = sys.argv[1:]
     missing = [k for k in ids if LAND[k].get('lite') and not os.path.exists(f'{data}/osm/{k}.json')]
@@ -88,3 +123,5 @@ if __name__ == '__main__':
             if LAND[key].get('lite'): fine(path, s, n, w, e)
             print('hentet', path, len(raw) // 1000, 'kB')
         if len(parts) > 1: print(f"  skriv dem=['{key}', '{key}-v'] på {key} i atlas_land.py")
+    sharp = [k for k in missing if LAND[k].get('kyst')]
+    if sharp: coast(data, sharp)

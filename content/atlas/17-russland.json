@@ -4,7 +4,7 @@
   "name": "Russland",
   "label": "Verdens største land",
   "place": "russland",
-  "status": "draft",
+  "status": "published",
   "accent": "#b9d3f2",
   "background": "#07121c",
   "properties": [
@@ -46,7 +46,7 @@
   ],
   "image": {
     "file": "atlas-russland.webp",
-    "caption": "Kartet viser hvem som styrer. Krim er okkupert, og Norge regner halvøya som ukrainsk.",
+    "caption": "Kartet viser hvem som styrer. Norge regner Krim som en del av Ukraina.",
     "credit": "atlas-kart"
   },
   "facts": [

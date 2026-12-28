@@ -19,6 +19,7 @@ Discover er en illustrert faktabok for TV. Homey caster nettsiden til en Chromec
 - Et navn på over 17 tegn får ikke plass. Bruk et kortere, og skriv det fulle navnet i `label`. Navnet på en egenskap bør ha høyst 19 tegn, ellers går det inn i tallet.
 - Bruk desimalkomma. En rekordtid som 2.01.09 stoppes av kontrollen, så skriv «2 timer, 1 minutt og 9 sekunder».
 - Skriv for barn og voksne sammen: konkret, og gjerne sammenlignet med noe norsk. Unngå fyll.
+- To land kan ikke begge være «rikest i verden». Søk gjennom de andre oppslagene når du skriver en rekord.
 - Folketall og økonomi skal ha årstall. Sammenligninger med Norges areal bruker Fastlands-Norge, 323 807 km².
 - Skill mellom hvor et selskap ble startet, og hvor det holder til nå.
 - Legg regnestykker i `note`. De vises ikke, men gjør kontrollen lett.
@@ -48,11 +49,14 @@ Discover er en illustrert faktabok for TV. Homey caster nettsiden til en Chromec
 - Finnes det ikke foto av stoffet, vis personen, laboratoriet eller stedet. Portretter med lys bakgrunn blir finest tonet ut i en oval (`PHOTOS`), for frilegging tar ofte med seg skuldrene.
 - Navn på kartet kan kollidere med bildeteksten nederst. Legg dem høyere, eller kort ned bildeteksten.
 - Polygoner fra andre siden av kloden kan brette seg over og farge havet som land. `atlas.py` klipper dem, men se etter det i store land.
+- Natural Earth er for grovt til svært små land. Bruk `lite=True`, og `kyst=True` når kysten blir kantete.
+- En bildetekst i Atlas på over 80 tegn går over to linjer og treffer navn på kartet. Hold den under 75.
 - Grenser følger Natural Earth, som viser hvem som kontrollerer området i praksis. Si det i bildeteksten når grensen er omstridt.
 
 ## Testing
 
 - `npm run check` og `npm run test:e2e` må være grønne før publisering. `OPPSLAG=10,japan` begrenser nettlesertestene mens du jobber.
+- I et skymiljø med ferdig installert Chromium: `export CHROMIUM=/opt/pw-browsers/chromium` før testene og `tools/sjekk/`.
 - Se alltid på skjermbildene også. Testene har oversett ting som var lett å se, for eksempel at gammelt bilde lå bak ny tekst midt i et bytte. Bruk `tools/sjekk/overgang.mjs` når visningen endres.
 - Hver sjekk i `tools/sjekk/` tar under et minutt. Kjør dem gjerne samtidig.
 - En avbrutt testkjøring kan etterlate serveren på port 4173. Stopp den bare hvis du startet den selv.

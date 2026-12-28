@@ -4,7 +4,7 @@
   "name": "Kosovo",
   "label": "Land på Balkan",
   "place": "kosovo",
-  "status": "draft",
+  "status": "published",
   "accent": "#a9c7ee",
   "background": "#07121c",
   "properties": [
@@ -101,7 +101,7 @@
     {
       "id": "kosovo-7",
       "title": "Bruker euro uten å være med i EU",
-      "text": "Kosovo er ikke medlem av EU, men har betalt med euro siden 2002. Det samme gjør nabolandet Montenegro. Før det brukte folk dinarer fra Jugoslavia.",
+      "text": "Kosovo er ikke medlem av EU, men har betalt med euro siden 2002. Det samme gjør nabolandet Montenegro. De fleste andre land som bruker euro, er med i EU.",
       "sources": [
         "snl-euro",
         "snl-kosovo"

@@ -1,0 +1,227 @@
+{
+  "id": "slovenia",
+  "order": 41,
+  "name": "Slovenia",
+  "label": "Land i Mellom-Europa",
+  "place": "slovenia",
+  "status": "published",
+  "accent": "#f2b8e0",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Ljubljana",
+      "sources": [
+        "snl-ljubljana"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "2,13 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "20 500 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Triglav, 2864 m",
+      "sources": [
+        "snl-triglav"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Medisiner",
+      "sources": [
+        "wits-svn"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-slovenia.webp",
+    "caption": "Landet har Alpene i nord og en liten bit av kysten mot Adriaterhavet.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "slovenia-1",
+      "title": "Fløy 254,5 meter",
+      "text": "I skiflygingsbakken i Planica hoppet Domen Prevc 254,5 meter i 2025. Ingen hadde hoppet lenger stående. Rekorden før var på 253,5 meter og ble satt i Vikersund.",
+      "sources": [
+        "snl-planica",
+        "snl-skiflyging"
+      ]
+    },
+    {
+      "id": "slovenia-2",
+      "title": "Birger Ruud var først",
+      "text": "Da den store hoppbakken i Planica åpnet i 1934, hoppet nordmannen Birger Ruud 92 meter. Det var ny rekord i bakken. Siden har flere nordmenn hatt rekorden.",
+      "sources": [
+        "snl-planica"
+      ]
+    },
+    {
+      "id": "slovenia-3",
+      "title": "Søsken som flyr",
+      "text": "Domen, Peter og Nika Prevc er søsken og har alle hatt verdensrekorden i skiflyging. Nika hoppet 242,5 meter i 2026. Det var ny rekord for kvinner.",
+      "sources": [
+        "snl-planica",
+        "snl-peter-prevc",
+        "snl-skiflyging"
+      ]
+    },
+    {
+      "id": "slovenia-4",
+      "title": "Dyret uten øyne",
+      "text": "I huler i Slovenia lever olmen. Den er blekrosa, kan bli 30 centimeter lang og har ikke øyne. Olmen bor i vann hele livet og puster med gjeller utenpå kroppen.",
+      "sources": [
+        "snl-olmer"
+      ]
+    },
+    {
+      "id": "slovenia-5",
+      "title": "Milevis under jorda",
+      "text": "Hulene ved Postojna er 19 kilometer lange og fulle av dryppstein. De ligger i et område med kalkstein. Vann har brukt lang tid på å løse opp fjellet.",
+      "sources": [
+        "snl-postojnahulene",
+        "snl-karst"
+      ]
+    },
+    {
+      "id": "slovenia-6",
+      "title": "Et stedsnavn alle bruker",
+      "text": "Landskap der vann har laget huler i kalkstein, heter karst over hele verden. Navnet kommer fra Karst, et område i Slovenia.",
+      "sources": [
+        "snl-slovenias-geografi",
+        "snl-karst"
+      ]
+    },
+    {
+      "id": "slovenia-7",
+      "title": "Medisiner for milliarder",
+      "text": "Slovenia solgte medisiner til utlandet for over 17 milliarder dollar i 2023. Det blir rundt 8000 dollar for hver innbygger i det lille landet.",
+      "sources": [
+        "wits-svn",
+        "vb-folketall"
+      ],
+      "note": "17,4 mrd / 2,13 mill = 8169"
+    },
+    {
+      "id": "slovenia-8",
+      "title": "Mer skog enn Norge",
+      "text": "Over 60 prosent av Slovenia er dekket av skog. I skogene lever bjørn, ulv, gaupe, hjort og villsvin. Høyt til fjells finnes også gemse og murmeldyr.",
+      "sources": [
+        "snl-slovenias-geografi",
+        "snl-slovenia"
+      ]
+    },
+    {
+      "id": "slovenia-9",
+      "title": "Fjellet med tre hoder",
+      "text": "Triglav betyr «tre hoder» og er landets høyeste fjell. Det er også navnet på en gammel gud. Ett hode styrte himmelen, ett jorda og ett underverdenen. Fjellet er med i riksvåpenet.",
+      "sources": [
+        "snl-slovenias-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "slovenia-10",
+      "title": "Et eget ord for to",
+      "text": "På norsk har vi én søster eller flere søstre. På slovensk finnes det også en egen form når det er akkurat to. Slik er det med både navneord og verb.",
+      "sources": [
+        "snl-slovensk"
+      ]
+    },
+    {
+      "id": "slovenia-11",
+      "title": "En av verdens beste syklister",
+      "text": "Tadej Pogačar har vunnet Frankrike rundt fem ganger. Første gang var i 2020, og det var første gang han var med. Han har også blitt verdensmester.",
+      "sources": [
+        "snl-tadej-poga-ar"
+      ]
+    },
+    {
+      "id": "slovenia-12",
+      "title": "Fra hoppbakke til sykkel",
+      "text": "Primož Roglič var skihopper til han ble skadet i 2007. Da begynte han å sykle. I 2021 vant han OL-gull på tempo, og han har vunnet Spania rundt fire ganger.",
+      "sources": [
+        "snl-primo-rogli"
+      ]
+    },
+    {
+      "id": "slovenia-13",
+      "title": "Vant i alle øvelser",
+      "text": "Tina Maze vant to OL-gull og fire VM-gull på ski. Hun vant renn i alle øvelsene i verdenscupen, både de raske og de med mange svinger.",
+      "sources": [
+        "snl-tina-maze"
+      ]
+    },
+    {
+      "id": "slovenia-14",
+      "title": "Fire mil med kyst",
+      "text": "Slovenia har bare 47 kilometer kyst. Der ligger blant annet den gamle byen Piran. Om sommeren går det ferge derfra til Venezia i Italia.",
+      "sources": [
+        "snl-slovenias-geografi",
+        "snl-piran"
+      ],
+      "note": "46,6 km"
+    },
+    {
+      "id": "slovenia-15",
+      "title": "Kirken på øya",
+      "text": "Midt i Bledsjøen ligger en liten øy med en kirke fra 1500-tallet. Du må ta trebåt for å komme dit, og båtene har ikke motor. På en klippe over sjøen står et gammelt slott.",
+      "sources": [
+        "snl-bled"
+      ]
+    },
+    {
+      "id": "slovenia-16",
+      "title": "Bier som livsstil",
+      "text": "Slovenia lager mye honning, og mange har egne bier. Birøkten er en så viktig del av livet at den står på Unescos liste over kultur som skal tas vare på.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-slovenia"
+      ]
+    },
+    {
+      "id": "slovenia-17",
+      "title": "En skål for fred",
+      "text": "Nasjonalsangen i Slovenia heter «En skål». Den kommer fra et dikt som France Prešeren skrev i 1844. Diktet var forbudt i flere år.",
+      "sources": [
+        "snl-slovenia",
+        "snl-slovenias-historie",
+        "snl-franc-pre-eren"
+      ]
+    },
+    {
+      "id": "slovenia-18",
+      "title": "Fra Slovenia til Det hvite hus",
+      "text": "Melania Trump kommer fra Slovenia og var fotomodell. I 2005 giftet hun seg med Donald Trump, som senere ble president i USA. De har en sønn sammen.",
+      "sources": [
+        "snl-donald-trump"
+      ]
+    },
+    {
+      "id": "slovenia-19",
+      "title": "Rikest i det gamle landet",
+      "text": "Fram til 1991 var Slovenia en del av Jugoslavia. Det var den delen som var rikest og hadde mest industri. I 2004 ble landet med i EU.",
+      "sources": [
+        "snl-slovenia"
+      ]
+    },
+    {
+      "id": "slovenia-20",
+      "title": "Deler et kraftverk",
+      "text": "Slovenia har ett kjernekraftverk. Det ble bygd for å gi strøm til både Slovenia og Kroatia. I 2024 kom en tredel av strømmen som ble laget i Slovenia, derfra.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-slovenia"
+      ],
+      "note": "34 prosent"
+    }
+  ]
+}

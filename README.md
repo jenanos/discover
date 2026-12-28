@@ -6,7 +6,7 @@ Den har tre samlinger, med minst åtte faktatekster per oppslag og minst 20 per 
 
 - **Elements**: alle de 118 grunnstoffene, med hele periodesystemet.
 - **Cosmos**: en reise fra sola til det eldste lyset i universet, med et kart som viser hvor vi er.
-- **Atlas**: Chile, Japan, Kenya, Island, Mexico, India, Nederland, New Zealand, Egypt og Brasil, med relieffkart og en sammenligning med Norge i samme målestokk.
+- **Atlas**: 41 land: Chile, Japan, Kenya, Island, Mexico, India, Nederland, New Zealand, Egypt, Brasil, Vatikanet, Kosovo, Sverige, Norge, Danmark, Finland, Russland, Estland, Latvia, Litauen, Polen, Tyskland, Belgia, Luxembourg, Frankrike, Monaco, Storbritannia, Irland, Spania, Portugal, Andorra, Italia, San Marino, Malta, Sveits, Liechtenstein, Østerrike, Tsjekkia, Slovakia, Ungarn og Slovenia, med relieffkart og en sammenligning med Norge i samme målestokk. De minste landene sammenlignes med noe mindre, for eksempel Karmøy.
 
 **Nettsted:** <https://jenanos.github.io/discover/>
 
@@ -48,7 +48,7 @@ Legg til valg etter `?`, og skill dem med `&`. De virker på alle sidene:
 | Navn | Verdier | Standard | Grenser |
 | --- | --- | --- | --- |
 | `order` | `sequential`, `shuffle`, `random` | `sequential` | |
-| `id` | atomnummeret for grunnstoffer. For Cosmos: det som står etter tallet i filnavnene i [`content/cosmos/`](content/cosmos/), for eksempel `saturn`, `67p`, `sirius` eller `krabbetaka`. For Atlas: `chile`, `japan`, `kenya`, `island`, `mexico`, `india`, `nederland`, `new-zealand`, `egypt` eller `brasil` | dagens | |
+| `id` | atomnummeret for grunnstoffer. For Cosmos: det som står etter tallet i filnavnene i [`content/cosmos/`](content/cosmos/), for eksempel `saturn`, `67p`, `sirius` eller `krabbetaka`. For Atlas: `chile`, `japan`, `kenya`, `island`, `mexico`, `india`, `nederland`, `new-zealand`, `egypt`, `brasil`, `vatikanet`, `kosovo`, `sverige`, `norge`, `danmark`, `finland`, `russland`, `estland`, `latvia`, `litauen`, `polen`, `tyskland`, `belgia`, `luxembourg`, `frankrike`, `monaco`, `storbritannia`, `irland`, `spania`, `portugal`, `andorra`, `italia`, `san-marino`, `malta`, `sveits`, `liechtenstein`, `osterrike`, `tsjekkia`, `slovakia`, `ungarn` eller `slovenia` | dagens | |
 | `facts` | sekunder per faktatekst | 30 | 10–3600 |
 | `interval` | sekunder per oppslag | 600 (ti minutter) | 60–86 400. Største verdi gir ett per kalenderdag |
 | `motion` | `off` slår av all animasjon | på | |
@@ -117,7 +117,7 @@ Kartet har tre nivåer: solsystemet, stjernene og tåkene i Melkeveien, og galak
 ## Legge til et land i Atlas
 
 1. Legg landet inn i `tools/images/atlas_land.py`, hent høydene med `hent.py`, og lag kartet og omrisset som beskrevet i [`tools/images/README.md`](tools/images/README.md).
-2. Lag `content/atlas/11-<id>.json` med de samme feltene som i Cosmos. `place` er filnavnet i `content/land/`.
+2. Lag `content/atlas/11-<id>.json` med de samme feltene som i Cosmos. `place` er filnavnet i `content/land/`. Svært små land har også `compare`, som sier hva de skal sammenlignes med i stedet for Norge: `{ "place": "karmoy", "name": "Karmøy" }`. Det raskeste er å skrive landet som en tekstfil og bruke `tools/innhold/skriv.py`.
 
 Tall om økonomi og folketall skal ha årstall. Eksport og innbyggere må oppdateres når nye tall kommer.
 

@@ -4,7 +4,7 @@
   "name": "Luxembourg",
   "label": "Land i Vest-Europa",
   "place": "luxembourg",
-  "status": "draft",
+  "status": "published",
   "accent": "#a9d8ee",
   "background": "#07121c",
   "properties": [
@@ -61,8 +61,8 @@
     },
     {
       "id": "luxembourg-2",
-      "title": "Rikest i verden per innbygger",
-      "text": "I 2023 hadde Luxembourg verdens høyeste bruttonasjonalprodukt per innbygger. Det er alt et land skaper av verdier på et år, delt på alle som bor der. Hovedstaden er et stort senter for banker.",
+      "title": "Et av verdens rikeste land",
+      "text": "I 2023 hadde Luxembourg et av verdens høyeste bruttonasjonalprodukt per innbygger. Det er alt et land skaper av verdier på et år, delt på alle som bor der. Hovedstaden er et stort senter for banker.",
       "sources": [
         "snl-okonomi-og-naringsliv-i-luxembourg",
         "snl-luxembourg-by"

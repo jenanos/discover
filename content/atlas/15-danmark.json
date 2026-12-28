@@ -4,7 +4,7 @@
   "name": "Danmark",
   "label": "Land i Norden",
   "place": "danmark",
-  "status": "draft",
+  "status": "published",
   "accent": "#f3b1a6",
   "background": "#07121c",
   "properties": [
@@ -46,7 +46,7 @@
   ],
   "image": {
     "file": "atlas-danmark.webp",
-    "caption": "Danmark er halvøya Jylland og over 400 øyer. Bornholm ligger for seg selv i øst.",
+    "caption": "Danmark er Jylland og over 400 øyer. Bornholm ligger for seg selv i øst.",
     "credit": "atlas-kart"
   },
   "facts": [

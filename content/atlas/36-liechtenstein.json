@@ -8,7 +8,7 @@
     "place": "karmoy",
     "name": "Karmøy"
   },
-  "status": "draft",
+  "status": "published",
   "accent": "#aebcf2",
   "background": "#07121c",
   "properties": [
@@ -123,8 +123,8 @@
     },
     {
       "id": "liechtenstein-9",
-      "title": "Høyest inntekt i verden",
-      "text": "Ifølge Verdensbanken var Liechtenstein det landet i verden med høyest inntekt per innbygger i 2023. Mange utenlandske firmaer er registrert der av skattegrunner.",
+      "title": "Svært høy inntekt",
+      "text": "Ifølge Verdensbanken var Liechtenstein blant landene i verden med høyest inntekt per innbygger i 2023. Mange utenlandske firmaer er registrert der av skattegrunner.",
       "sources": [
         "snl-okonomi-og-naringsliv-i-liechtenstein"
       ]

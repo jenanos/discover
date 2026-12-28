@@ -155,11 +155,17 @@ describe('kartet i Atlas', () => {
     const entryFile = JSON.parse(String(files.get(manifests.atlas.items.find((i) => i.id === entry.id)!.data))) as Entry;
     const svg = atlasMapSvg(world, entryFile.name, entryFile);
     expect(svg.match(/country-current/g)).toHaveLength(1);
-    expect(svg.match(/country-ring/g)).toHaveLength(1);
+    expect(svg.match(/country-ring/g) ?? [], 'bare et land som er lett å se, står uten ring').toHaveLength(entry.place === 'russland' ? 0 : 1);
     expect(svg.match(/stop-name/g)).toHaveLength(2);
-    expect(svg).toContain(entry.place === 'norge' ? '>Sverige<' : '>Norge<');
+    expect(svg).toContain(`>${entryFile.compare?.name ?? 'Norge'}<`);
     expect(scales(svg)).toHaveLength(2);
     expect(scales(svg)[0]).toBe(scales(svg)[1]);
+  });
+  it('setter ringen rundt hovedlandet, ikke midt i havet', () => {
+    const ring = (place: string) => Number(/country-ring"[^>]* r="(\d+)"/.exec(atlasMapSvg(world, place, { country: countries[place]! }))![1]);
+    expect(ring('frankrike')).toBeLessThan(40); // Fransk Guyana er med på kartet, men ikke i ringen.
+    expect(ring('norge')).toBeLessThan(60);
+    expect(ring('new-zealand')).toBeLessThan(60);
   });
   it('kan sammenligne Norge med et annet land', () => {
     const svg = atlasMapSvg(world, 'Norge', { country: countries['norge']!, compare: { name: 'Sverige', country: countries['kenya']! } });
@@ -173,6 +179,7 @@ describe('kartet i Atlas', () => {
   /** Land der det offisielle arealet måler noe annet enn omrisset, med riktig tall i km² og grunnen. */
   const measured: Record<string, number> = {
     sverige: 447_000, // Verdensbanken regner med havområder. Tallet er fra Natural Earth.
+    vatikanet: 0.49, // Traktaten sier 0,44. Omrisset fra OpenStreetMap er litt større.
     nederland: 37_400, // Verdensbanken regner med store havområder. Tallet er fra Natural Earth.
   };
   const areaOf = (value: string): number => Number(/[\d ]+(,\d+)?/.exec(value)![0].replace(/ /g, '').replace(',', '.')) * (value.includes('million') ? 1e6 : 1);
@@ -180,7 +187,7 @@ describe('kartet i Atlas', () => {
     const p = ring.replace('Z', '').split('L').map((q) => q.split(' ').map(Number) as [number, number]);
     return sum + Math.abs(p.reduce((a, [x, y], i) => { const [u, v] = p[(i + 1) % p.length]!; return a + x * v - u * y; }, 0)) / 2;
   }, 0);
-  it.each([...published.map((e) => [e.place!, measured[e.place!] ?? areaOf(e.properties.find((p) => p.label === 'Areal')!.value)] as const), ['norge', 323_807] as const])(
+  it.each([...published.map((e) => [e.place!, measured[e.place!] ?? areaOf(e.properties.find((p) => p.label.startsWith('Areal'))!.value)] as const), ['norge', 323_807] as const])(
     'har omriss av %s med riktig areal', (place, real) => {
       // Små øyer mangler i omrissene, derfor litt slingringsmonn.
       expect(Math.abs(outline(countries[place]!.shape) - real) / real).toBeLessThan(0.08);

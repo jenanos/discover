@@ -1,5 +1,46 @@
 # Rapport
 
+## Atlas: 20 fakta per land og 31 nye land, 28. desember 2026
+
+Du ønsket flere faktatekster på TV-en, om mer enn økonomi, og flere land.
+
+- **Alle land har nå 20 faktatekster**, mot 8 før. Et land står i ti minutter og en tekst i 30 sekunder, så ingenting gjentas.
+- **Høyst sju tekster per land handler om økonomi.** Resten er natur, historie, folk, mat, kunst, sport og oppfinnelser. Kontrollen krever 20 tekster.
+- **31 nye land:** Norden, Baltikum og resten av Vest- og Mellom-Europa, sammen med Vatikanet, Kosovo og Russland. Atlas har nå 41 land og 820 faktatekster.
+- **De minste landene** har kart med mer detaljert omriss, og sammenlignes med noe mindre enn Norge.
+
+### Feil som ble funnet og rettet
+
+- Ringen på verdenskartet tok med Fransk Guyana og havnet midt i Atlanterhavet. Nå ligger den rundt hovedlandet. Russland er lett å se og har ingen ring.
+- Verdensbankens areal for Frankrike tar med havområder. Oppslaget bruker 551 700 km² fra Store norske leksikon.
+- Kysten av Monaco og Malta var grov i kartkilden. Den er tegnet på nytt fra høydedata.
+
+### Der kildene er uenige eller tar feil
+
+| Tema | Det vi valgte |
+| --- | --- |
+| Chiles lengde | 4270 og 4630 km. Vi bruker 4270 |
+| Ojos del Salado | 6863 og 6887 m. Vi bruker 6863 |
+| Grensen mellom Norge og Russland | 196 eller 198 km. Vi skriver «nesten 200» |
+| Litauen kristnet | 1386 eller 1396. Vi bruker 1386, da landet gikk sammen med Polen |
+| Mont Blanc | 4808,72 og 4810 m. Høyden endrer seg med snøen, og vi skriver 4809 |
+| Etna | 3323 og 3329 m. Vi bruker 3329 |
+| Slovakias høyeste fjell | 2655 og 2663 m i to artikler samme sted. Vi bruker 2655 |
+| Rikest per innbygger | Både Luxembourg og Liechtenstein er oppgitt som nummer én i 2023, med ulike mål. Vi skriver «blant» |
+| Belgia uten regjering | Vi skriver 541 dager uten årstall, for årstallet i kilden stemte ikke |
+| Liechtensteins hær | Nedlagt i 1868 eller 1878. Vi skriver «på 1800-tallet» |
+| Kasinoet i Monte Carlo | 1858 eller 1863. Vi bruker 1863 |
+| Vatikanets størrelse | 0,44 km². Omrisset fra OpenStreetMap er litt større |
+| Katolikker på Malta | 90,4 og 94,4 prosent. Tallet er ikke brukt |
+| Krim og Kosovo | Kartene viser hvem som styrer. Bildetekstene sier hva som er omstridt |
+
+### Verdt å vite
+
+- Faktaene er sjekket mot kildene av den som skrev dem. Ingen uavhengig agent har gått gjennom dem, slik planen legger opp til.
+- De nye oppslagene er testet på PC, men ikke prøvd på TV.
+- De nye kartene er ikke sett på i Chromium 61. CSS-en er ikke endret.
+- Eksporttallene er for 2023, unntatt Russland (2021) og Liechtenstein (2015).
+
 ## Hyppigere oppslag og mykere tekstbytte, 27. desember 2026
 
 - Et nytt oppslag kommer hvert tiende minutt, mot før hver time. `?interval=3600` gir det gamle.

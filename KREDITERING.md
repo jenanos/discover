@@ -6,11 +6,20 @@ Samme opplysninger følger med nettstedet i `kreditering.txt`. Kilden er `conten
 
 ### Kartene i Atlas
 
-- Fil: 10 filer, `content/images/atlas-*.webp`
+- Fil: 35 filer, `content/images/atlas-*.webp`
 - Tittel: ETOPO 2022 (høyder og havdyp) og Natural Earth 1:10m (grenser, kyst og innsjøer)
 - Opphav: NOAA National Centers for Environmental Information og Natural Earth
 - Lisens: Fri bruk (public domain)
 - Kilde: <https://www.ncei.noaa.gov/products/etopo-global-relief-model>, <https://www.naturalearthdata.com/>
+- Endringer: Egen karttegning med skyggelagt relieff. Fjellhøydene er overdrevet for at de skal synes.
+
+### Kartene over de minste landene i Atlas
+
+- Fil: 6 filer, `content/images/atlas-*.webp`
+- Tittel: Copernicus DEM GLO-30 (høyder), OpenStreetMap (grenser og kyst) og ETOPO 2022 (havdyp)
+- Opphav: © DLR e.V. 2010–2014 og © Airbus Defence and Space GmbH 2014–2018, levert under Copernicus av EU og ESA, alle rettigheter reservert. © OpenStreetMaps bidragsytere. NOAA National Centers for Environmental Information
+- Lisens: [Copernicus DEM: fri bruk med kreditering. OpenStreetMap: ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/)
+- Kilde: <https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM>, <https://www.openstreetmap.org/copyright>
 - Endringer: Egen karttegning med skyggelagt relieff. Fjellhøydene er overdrevet for at de skal synes.
 
 ### Merkur, 14. januar 2008

@@ -4,7 +4,7 @@
   "name": "Frankrike",
   "label": "Land i Vest-Europa",
   "place": "frankrike",
-  "status": "draft",
+  "status": "published",
   "accent": "#a8c4f0",
   "background": "#07121c",
   "properties": [
@@ -24,9 +24,9 @@
     },
     {
       "label": "Areal i Europa",
-      "value": "606 400 km²",
+      "value": "551 700 km²",
       "sources": [
-        "vb-areal"
+        "snl-frankrike"
       ]
     },
     {

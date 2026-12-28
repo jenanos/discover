@@ -4,7 +4,7 @@
   "name": "Finland",
   "label": "Land i Norden",
   "place": "finland",
-  "status": "draft",
+  "status": "published",
   "accent": "#b5d7f2",
   "background": "#07121c",
   "properties": [
@@ -46,7 +46,7 @@
   ],
   "image": {
     "file": "atlas-finland.webp",
-    "caption": "Finland kalles de tusen sjøers land. De mørkeblå flekkene er de største av dem.",
+    "caption": "Finland er de tusen sjøers land. De mørkeblå flekkene er innsjøer.",
     "credit": "atlas-kart"
   },
   "facts": [

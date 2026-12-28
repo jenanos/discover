@@ -191,10 +191,22 @@
     "url": "https://snl.no/Albert_2._-_fyrste_av_Monaco",
     "checked": "2026-12-28"
   },
+  "snl-albert-einstein": {
+    "title": "Albert Einstein",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Albert_Einstein",
+    "checked": "2026-12-28"
+  },
   "snl-alessandro-volta": {
     "title": "Alessandro Volta",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Alessandro_Volta",
+    "checked": "2026-12-28"
+  },
+  "snl-alexander-dub-ek": {
+    "title": "Alexander Dubček",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Alexander_Dub%C4%8Dek",
     "checked": "2026-12-28"
   },
   "snl-alhambra": {
@@ -208,6 +220,12 @@
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Alltinget",
     "checked": "2026-12-26"
+  },
+  "snl-alpehorn": {
+    "title": "alpehorn",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/alpehorn",
+    "checked": "2026-12-28"
   },
   "snl-alpint-vinnere-av-verdenscupen-sammenlagt": {
     "title": "alpint - vinnere av verdenscupen sammenlagt",
@@ -281,6 +299,12 @@
     "url": "https://snl.no/Andorras_historie",
     "checked": "2026-12-28"
   },
+  "snl-andy-warhol": {
+    "title": "Andy Warhol",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Andy_Warhol",
+    "checked": "2026-12-28"
+  },
   "snl-angela-merkel": {
     "title": "Angela Merkel",
     "publisher": "Store norske leksikon",
@@ -303,6 +327,12 @@
     "title": "Ardennene",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Ardennene",
+    "checked": "2026-12-28"
+  },
+  "snl-arnold-schwarzenegger": {
+    "title": "Arnold Schwarzenegger",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Arnold_Schwarzenegger",
     "checked": "2026-12-28"
   },
   "snl-arvo-part": {
@@ -401,10 +431,22 @@
     "url": "https://snl.no/bajkalsel",
     "checked": "2026-12-28"
   },
+  "snl-balaton": {
+    "title": "Balaton",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Balaton",
+    "checked": "2026-12-28"
+  },
   "snl-baltiske-sprak": {
     "title": "baltiske språk",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/baltiske_spr%C3%A5k",
+    "checked": "2026-12-28"
+  },
+  "snl-banska-tiavnica": {
+    "title": "Banská Štiavnica",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Bansk%C3%A1_%C5%A0tiavnica",
     "checked": "2026-12-28"
   },
   "snl-barack-obama": {
@@ -417,6 +459,12 @@
     "title": "baskisk",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/baskisk",
+    "checked": "2026-12-28"
+  },
+  "snl-bed-ich-smetana": {
+    "title": "Bedřich Smetana",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Bed%C5%99ich_Smetana",
     "checked": "2026-12-28"
   },
   "snl-belgia": {
@@ -461,6 +509,18 @@
     "url": "https://snl.no/Berlinmuren",
     "checked": "2026-12-28"
   },
+  "snl-bern": {
+    "title": "Bern",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Bern",
+    "checked": "2026-12-28"
+  },
+  "snl-bertha-von-suttner": {
+    "title": "Bertha von Suttner",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Bertha_von_Suttner",
+    "checked": "2026-12-28"
+  },
   "snl-bia-owieska-skogen": {
     "title": "Białowieska-skogen",
     "publisher": "Store norske leksikon",
@@ -471,6 +531,12 @@
     "title": "Big Ben",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Big_Ben",
+    "checked": "2026-12-28"
+  },
+  "snl-bila-bartok": {
+    "title": "Béla Bartók",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/B%C3%A9la_Bart%C3%B3k",
     "checked": "2026-12-28"
   },
   "snl-bjork": {
@@ -485,10 +551,22 @@
     "url": "https://snl.no/Bj%C3%B6rn_Borg",
     "checked": "2026-12-28"
   },
+  "snl-bjornstjerne-bjornson": {
+    "title": "Bjørnstjerne Bjørnson",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Bj%C3%B8rnstjerne_Bj%C3%B8rnson",
+    "checked": "2026-12-28"
+  },
   "snl-blarney": {
     "title": "Blarney",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Blarney",
+    "checked": "2026-12-28"
+  },
+  "snl-bled": {
+    "title": "Bled",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Bled",
     "checked": "2026-12-28"
   },
   "snl-bluetooth": {
@@ -545,6 +623,12 @@
     "url": "https://snl.no/Brasils_flagg_og_v%C3%A5pen",
     "checked": "2026-12-28"
   },
+  "snl-bratislava": {
+    "title": "Bratislava",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Bratislava",
+    "checked": "2026-12-28"
+  },
   "snl-brodrene-grimm": {
     "title": "Brødrene Grimm",
     "publisher": "Store norske leksikon",
@@ -573,6 +657,12 @@
     "title": "Brussel",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Brussel",
+    "checked": "2026-12-28"
+  },
+  "snl-budapest": {
+    "title": "Budapest",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Budapest",
     "checked": "2026-12-28"
   },
   "snl-cabo-da-roca": {
@@ -609,6 +699,12 @@
     "title": "cepelinai",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/cepelinai",
+    "checked": "2026-12-28"
+  },
+  "snl-cern": {
+    "title": "CERN",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/CERN",
     "checked": "2026-12-28"
   },
   "snl-ceuta": {
@@ -791,6 +887,18 @@
     "url": "https://snl.no/Den_spanske_borgerkrig",
     "checked": "2026-12-28"
   },
+  "snl-den-spanske-rideskole": {
+    "title": "Den spanske rideskole",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Den_spanske_rideskole",
+    "checked": "2026-12-28"
+  },
+  "snl-det-politiske-system-i-sveits": {
+    "title": "Det politiske system i Sveits",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Det_politiske_system_i_Sveits",
+    "checked": "2026-12-28"
+  },
   "snl-det-sixtinske-kapell": {
     "title": "Det sixtinske kapell",
     "publisher": "Store norske leksikon",
@@ -815,10 +923,22 @@
     "url": "https://snl.no/Dinornithiformes",
     "checked": "2026-12-28"
   },
+  "snl-donald-trump": {
+    "title": "Donald Trump",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Donald_Trump",
+    "checked": "2026-12-28"
+  },
   "snl-dublin": {
     "title": "Dublin",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Dublin",
+    "checked": "2026-12-28"
+  },
+  "snl-dufourspitze": {
+    "title": "Dufourspitze",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Dufourspitze",
     "checked": "2026-12-28"
   },
   "snl-dvergpingvin": {
@@ -899,10 +1019,22 @@
     "url": "https://snl.no/Dyreliv_i_Russland",
     "checked": "2026-12-28"
   },
+  "snl-dyreliv-i-slovakia": {
+    "title": "Dyreliv i Slovakia",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Dyreliv_i_Slovakia",
+    "checked": "2026-12-28"
+  },
   "snl-dyreliv-i-spania": {
     "title": "Dyreliv i Spania",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Dyreliv_i_Spania",
+    "checked": "2026-12-28"
+  },
+  "snl-dyreliv-i-sveits": {
+    "title": "Dyreliv i Sveits",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Dyreliv_i_Sveits",
     "checked": "2026-12-28"
   },
   "snl-dyreliv-i-sverige": {
@@ -994,6 +1126,18 @@
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Embraer",
     "checked": "2026-12-26"
+  },
+  "snl-emil-zatopek": {
+    "title": "Emil Zátopek",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Emil_Z%C3%A1topek",
+    "checked": "2026-12-28"
+  },
+  "snl-emmentaler": {
+    "title": "emmentaler",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/emmentaler",
+    "checked": "2026-12-28"
   },
   "snl-emoji": {
     "title": "emoji",
@@ -1127,6 +1271,12 @@
     "url": "https://snl.no/Ferdinand_Magellan",
     "checked": "2026-12-28"
   },
+  "snl-ferenc-puskas": {
+    "title": "Ferenc Puskás",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Ferenc_Pusk%C3%A1s",
+    "checked": "2026-12-28"
+  },
   "snl-fernando-pessoa": {
     "title": "Fernando Pessoa",
     "publisher": "Store norske leksikon",
@@ -1163,6 +1313,12 @@
     "url": "https://snl.no/finsk",
     "checked": "2026-12-28"
   },
+  "snl-finsk-ugriske-sprak": {
+    "title": "finsk-ugriske språk",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/finsk-ugriske_spr%C3%A5k",
+    "checked": "2026-12-28"
+  },
   "snl-fjellrev": {
     "title": "fjellrev",
     "publisher": "Store norske leksikon",
@@ -1187,6 +1343,12 @@
     "url": "https://snl.no/Flevoland",
     "checked": "2026-12-26"
   },
+  "snl-floyelsrevolusjonen": {
+    "title": "Fløyelsrevolusjonen",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/fl%C3%B8yelsrevolusjonen",
+    "checked": "2026-12-28"
+  },
   "snl-formel-1": {
     "title": "Formel 1",
     "publisher": "Store norske leksikon",
@@ -1199,16 +1361,40 @@
     "url": "https://snl.no/fotball",
     "checked": "2026-12-28"
   },
+  "snl-franc-pre-eren": {
+    "title": "Francè Prešeren",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Franc%C3%A8_Pre%C5%A1eren",
+    "checked": "2026-12-28"
+  },
   "snl-francisco-franco": {
     "title": "Francisco Franco",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Francisco_Franco",
     "checked": "2026-12-28"
   },
+  "snl-frankrike": {
+    "title": "Frankrike",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Frankrike",
+    "checked": "2026-12-28"
+  },
   "snl-fransk-guyana": {
     "title": "Fransk Guyana",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Fransk_Guyana",
+    "checked": "2026-12-28"
+  },
+  "snl-franz-kafka": {
+    "title": "Franz Kafka",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Franz_Kafka",
+    "checked": "2026-12-28"
+  },
+  "snl-franz-liszt": {
+    "title": "Franz Liszt",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Franz_Liszt",
     "checked": "2026-12-28"
   },
   "snl-frederik-10": {
@@ -1277,6 +1463,18 @@
     "url": "https://snl.no/Georges_Lema%C3%AEtre",
     "checked": "2026-12-28"
   },
+  "snl-glade-jul": {
+    "title": "Glade jul",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Glade_jul",
+    "checked": "2026-12-28"
+  },
+  "snl-golem": {
+    "title": "golem",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/golem",
+    "checked": "2026-12-28"
+  },
   "snl-gozo": {
     "title": "Gozo",
     "publisher": "Store norske leksikon",
@@ -1293,6 +1491,12 @@
     "title": "graving",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/graving",
+    "checked": "2026-12-28"
+  },
+  "snl-gregor-mendel": {
+    "title": "Gregor Mendel",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Gregor_Mendel",
     "checked": "2026-12-28"
   },
   "snl-gregoriansk-kalender": {
@@ -1313,6 +1517,12 @@
     "url": "https://snl.no/Gr%C3%B8nland",
     "checked": "2026-12-28"
   },
+  "snl-grossglockner": {
+    "title": "Grossglockner",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Grossglockner",
+    "checked": "2026-12-28"
+  },
   "snl-grunnloven": {
     "title": "Grunnlova",
     "publisher": "Store norske leksikon",
@@ -1329,6 +1539,12 @@
     "title": "Guinness (drikkevarekonsern)",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Guinness",
+    "checked": "2026-12-28"
+  },
+  "snl-gulasj": {
+    "title": "gulasj",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/gulasj",
     "checked": "2026-12-28"
   },
   "snl-h-c-andersen": {
@@ -1359,6 +1575,12 @@
     "title": "halloween",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/halloween",
+    "checked": "2026-12-28"
+  },
+  "snl-hallstatt": {
+    "title": "Hallstatt",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Hallstatt",
     "checked": "2026-12-28"
   },
   "snl-halti": {
@@ -1407,6 +1629,18 @@
     "title": "Hayao Miyazaki",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Hayao_Miyazaki",
+    "checked": "2026-12-28"
+  },
+  "snl-hedy-lamarr": {
+    "title": "Hedy Lamarr",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Hedy_Lamarr",
+    "checked": "2026-12-28"
+  },
+  "snl-henri-dunant": {
+    "title": "Henri Dunant",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Henri_Dunant",
     "checked": "2026-12-28"
   },
   "snl-hergi": {
@@ -1487,6 +1721,12 @@
     "url": "https://snl.no/Ieper",
     "checked": "2026-12-28"
   },
+  "snl-ignaz-semmelweis": {
+    "title": "Ignaz Semmelweis",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Ignaz_Semmelweis",
+    "checked": "2026-12-28"
+  },
   "snl-iguazufallene": {
     "title": "Iguassúfallene",
     "publisher": "Store norske leksikon",
@@ -1504,6 +1744,12 @@
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/India",
     "checked": "2026-12-26"
+  },
+  "snl-innsbruck": {
+    "title": "Innsbruck",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Innsbruck",
+    "checked": "2026-12-28"
   },
   "snl-innvandring-til-norge": {
     "title": "Norsk innvandringshistorie",
@@ -1551,6 +1797,12 @@
     "title": "Ismannen Ötzi",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Ismannen_%C3%96tzi",
+    "checked": "2026-12-28"
+  },
+  "snl-istvan-1-den-hellige": {
+    "title": "István 1. den hellige",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Istv%C3%A1n_1._den_hellige",
     "checked": "2026-12-28"
   },
   "snl-itaipu": {
@@ -1631,10 +1883,22 @@
     "url": "https://snl.no/Johann_Gutenberg",
     "checked": "2026-12-28"
   },
+  "snl-johanna-spyri": {
+    "title": "Johanna Spyri",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Johanna_Spyri",
+    "checked": "2026-12-28"
+  },
   "snl-johannes-hosflot-klabo": {
     "title": "Johannes Høsflot Klæbo",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Johannes_H%C3%B8sflot_Kl%C3%A6bo",
+    "checked": "2026-12-28"
+  },
+  "snl-johannes-kepler": {
+    "title": "Johannes Kepler",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Johannes_Kepler",
     "checked": "2026-12-28"
   },
   "snl-johannes-paul-2": {
@@ -1679,6 +1943,12 @@
     "url": "https://snl.no/jubel%C3%A5r",
     "checked": "2026-12-28"
   },
+  "snl-judit-polgar": {
+    "title": "Judit Polgár",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Judit_Polg%C3%A1r",
+    "checked": "2026-12-28"
+  },
   "snl-jugendstil": {
     "title": "jugendstil",
     "publisher": "Store norske leksikon",
@@ -1701,6 +1971,12 @@
     "title": "juletre",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/juletre",
+    "checked": "2026-12-28"
+  },
+  "snl-jungfrau": {
+    "title": "Jungfrau",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Jungfrau",
     "checked": "2026-12-28"
   },
   "snl-jurij-gagarin": {
@@ -1763,6 +2039,12 @@
     "url": "https://snl.no/karaoke",
     "checked": "2026-12-28"
   },
+  "snl-karel-apek": {
+    "title": "Karel Čapek",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Karel_%C4%8Capek",
+    "checked": "2026-12-28"
+  },
   "snl-karen-blixen": {
     "title": "Karen Blixen",
     "publisher": "Store norske leksikon",
@@ -1781,6 +2063,18 @@
     "url": "https://snl.no/Karl_Friedrich_Benz",
     "checked": "2026-12-28"
   },
+  "snl-karl-landsteiner": {
+    "title": "Karl Landsteiner",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Karl_Landsteiner",
+    "checked": "2026-12-28"
+  },
+  "snl-karlsbroen": {
+    "title": "Karlsbroen",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Karlsbroen",
+    "checked": "2026-12-28"
+  },
   "snl-karmoy": {
     "title": "Karmøy",
     "publisher": "Store norske leksikon",
@@ -1791,6 +2085,18 @@
     "title": "karneval",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/karneval",
+    "checked": "2026-12-28"
+  },
+  "snl-karpatene": {
+    "title": "Karpatene",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Karpatene",
+    "checked": "2026-12-28"
+  },
+  "snl-karst": {
+    "title": "karst",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/karst",
     "checked": "2026-12-28"
   },
   "snl-katalansk": {
@@ -1883,6 +2189,12 @@
     "url": "https://snl.no/Kiruna",
     "checked": "2026-12-28"
   },
+  "snl-kitzbuhel": {
+    "title": "Kitzbühel",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Kitzb%C3%BChel",
+    "checked": "2026-12-28"
+  },
   "snl-kivier": {
     "title": "kivier",
     "publisher": "Store norske leksikon",
@@ -1905,6 +2217,12 @@
     "title": "klippfisk",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/klippfisk",
+    "checked": "2026-12-28"
+  },
+  "snl-koda": {
+    "title": "Škoda",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/%C5%A0koda",
     "checked": "2026-12-28"
   },
   "snl-kon-tiki-ekspedisjonen": {
@@ -2093,6 +2411,12 @@
     "url": "https://snl.no/Leopold_2._-_konge_av_Belgia",
     "checked": "2026-12-28"
   },
+  "snl-levo-a": {
+    "title": "Levoča",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Levo%C4%8Da",
+    "checked": "2026-12-28"
+  },
   "snl-liechtenstein": {
     "title": "Liechtenstein",
     "publisher": "Store norske leksikon",
@@ -2183,6 +2507,12 @@
     "url": "https://snl.no/litauisk",
     "checked": "2026-12-28"
   },
+  "snl-ljubljana": {
+    "title": "Ljubljana",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Ljubljana",
+    "checked": "2026-12-28"
+  },
   "snl-loch-ness": {
     "title": "Loch Ness",
     "publisher": "Store norske leksikon",
@@ -2265,6 +2595,12 @@
     "title": "Madeira",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Madeira",
+    "checked": "2026-12-28"
+  },
+  "snl-madjarer": {
+    "title": "madjarer",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/madjarer",
     "checked": "2026-12-28"
   },
   "snl-madrid": {
@@ -2415,6 +2751,12 @@
     "title": "masai",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/masai",
+    "checked": "2026-12-28"
+  },
+  "snl-matterhorn": {
+    "title": "Matterhorn",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Matterhorn",
     "checked": "2026-12-28"
   },
   "snl-mau-mau": {
@@ -2613,6 +2955,12 @@
     "title": "Musikk i Luxembourg",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Musikk_i_Luxembourg",
+    "checked": "2026-12-28"
+  },
+  "snl-musikk-i-slovakia": {
+    "title": "Musikk i Slovakia",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Musikk_i_Slovakia",
     "checked": "2026-12-28"
   },
   "snl-nairobi": {
@@ -2825,6 +3173,12 @@
     "url": "https://snl.no/%C3%98konomi_og_n%C3%A6ringsliv_i_Monaco",
     "checked": "2026-12-28"
   },
+  "snl-okonomi-og-naringsliv-i-osterrike": {
+    "title": "Økonomi og næringsliv i Østerrike",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/%C3%98konomi_og_n%C3%A6ringsliv_i_%C3%98sterrike",
+    "checked": "2026-12-28"
+  },
   "snl-okonomi-og-naringsliv-i-polen": {
     "title": "Økonomi og næringsliv i Polen",
     "publisher": "Store norske leksikon",
@@ -2841,6 +3195,18 @@
     "title": "Økonomi og næringsliv i Russland",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/%C3%98konomi_og_n%C3%A6ringsliv_i_Russland",
+    "checked": "2026-12-28"
+  },
+  "snl-okonomi-og-naringsliv-i-slovakia": {
+    "title": "Økonomi og næringsliv i Slovakia",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/%C3%98konomi_og_n%C3%A6ringsliv_i_Slovakia",
+    "checked": "2026-12-28"
+  },
+  "snl-okonomi-og-naringsliv-i-slovenia": {
+    "title": "Økonomi og næringsliv i Slovenia",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/%C3%98konomi_og_n%C3%A6ringsliv_i_Slovenia",
     "checked": "2026-12-28"
   },
   "snl-okonomi-og-naringsliv-i-spania": {
@@ -2861,6 +3227,12 @@
     "url": "https://snl.no/%C3%98konomi_og_n%C3%A6ringsliv_i_Tyskland",
     "checked": "2026-12-28"
   },
+  "snl-okonomi-og-naringsliv-i-ungarn": {
+    "title": "Økonomi og næringsliv i Ungarn",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/%C3%98konomi_og_n%C3%A6ringsliv_i_Ungarn",
+    "checked": "2026-12-28"
+  },
   "snl-okonomi-og-naringsliv-pa-malta": {
     "title": "Økonomi og næringsliv på Malta",
     "publisher": "Store norske leksikon",
@@ -2871,6 +3243,12 @@
     "title": "oktoberfesten",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/oktoberfesten",
+    "checked": "2026-12-28"
+  },
+  "snl-ol": {
+    "title": "Øl er en alkohol - og kullsyreholdig drikk fremstilt av hovedsakelig maltet korn , humle , gjær og vann .",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/%C3%B8l",
     "checked": "2026-12-28"
   },
   "snl-ol-pa-lillehammer-1994": {
@@ -2891,6 +3269,12 @@
     "url": "https://snl.no/oljeskifer",
     "checked": "2026-12-28"
   },
+  "snl-olmer": {
+    "title": "olmer",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/olmer",
+    "checked": "2026-12-28"
+  },
   "snl-olsenbanden": {
     "title": "Olsenbanden",
     "publisher": "Store norske leksikon",
@@ -2901,6 +3285,12 @@
     "title": "Onkalo",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Onkalo",
+    "checked": "2026-12-28"
+  },
+  "snl-oppstanden-i-ungarn-i-1956": {
+    "title": "oppstanden i Ungarn i 1956",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/oppstanden_i_Ungarn_i_1956",
     "checked": "2026-12-28"
   },
   "snl-oresundsbroen": {
@@ -2939,6 +3329,18 @@
     "url": "https://snl.no/osteh%C3%B8vel",
     "checked": "2026-12-28"
   },
+  "snl-osterrike": {
+    "title": "Østerrike",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/%C3%98sterrike",
+    "checked": "2026-12-28"
+  },
+  "snl-osterrikes-historie": {
+    "title": "Østerrikes historie",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/%C3%98sterrikes_historie",
+    "checked": "2026-12-28"
+  },
   "snl-paavo-nurmi": {
     "title": "Paavo Nurmi",
     "publisher": "Store norske leksikon",
@@ -2973,6 +3375,12 @@
     "title": "pantergaupe",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/pantergaupe",
+    "checked": "2026-12-28"
+  },
+  "snl-paprika": {
+    "title": "paprika",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/paprika",
     "checked": "2026-12-28"
   },
   "snl-papyrus": {
@@ -3053,6 +3461,18 @@
     "url": "https://snl.no/Peter_Jackson",
     "checked": "2026-12-28"
   },
+  "snl-peter-prevc": {
+    "title": "Peter Prevc",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Peter_Prevc",
+    "checked": "2026-12-28"
+  },
+  "snl-peter-sagan": {
+    "title": "Peter Sagan",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Peter_Sagan",
+    "checked": "2026-12-28"
+  },
   "snl-peterskirken": {
     "title": "Peterskirken",
     "publisher": "Store norske leksikon",
@@ -3063,6 +3483,12 @@
     "title": "Petersplassen",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Petersplassen",
+    "checked": "2026-12-28"
+  },
+  "snl-petra-vlhova": {
+    "title": "Petra Vlhová",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Petra_Vlhov%C3%A1",
     "checked": "2026-12-28"
   },
   "snl-philips": {
@@ -3077,10 +3503,22 @@
     "url": "https://snl.no/Pilegrimsleden",
     "checked": "2026-12-28"
   },
+  "snl-pils": {
+    "title": "pils",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/pils",
+    "checked": "2026-12-28"
+  },
   "snl-pippi-langstrompe": {
     "title": "Pippi Langstrømpe",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Pippi_Langstr%C3%B8mpe",
+    "checked": "2026-12-28"
+  },
+  "snl-piran": {
+    "title": "Piran",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Piran",
     "checked": "2026-12-28"
   },
   "snl-pizza": {
@@ -3093,6 +3531,18 @@
     "title": "Pjotr Tsjajkovskij",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Pjotr_Tsjajkovskij",
+    "checked": "2026-12-28"
+  },
+  "snl-planica": {
+    "title": "Planica",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Planica",
+    "checked": "2026-12-28"
+  },
+  "snl-plze": {
+    "title": "Plzeň",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Plze%C5%88",
     "checked": "2026-12-28"
   },
   "snl-pokimon": {
@@ -3123,6 +3573,12 @@
     "title": "Polens historie",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Polens_historie",
+    "checked": "2026-12-28"
+  },
+  "snl-polka": {
+    "title": "polka",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/polka",
     "checked": "2026-12-28"
   },
   "snl-pompeii": {
@@ -3167,6 +3623,36 @@
     "url": "https://snl.no/portvin",
     "checked": "2026-12-28"
   },
+  "snl-postkort": {
+    "title": "postkort",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/postkort",
+    "checked": "2026-12-28"
+  },
+  "snl-postojnahulene": {
+    "title": "Postojnahulene",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Postojnahulene",
+    "checked": "2026-12-28"
+  },
+  "snl-praha": {
+    "title": "Praha",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Praha",
+    "checked": "2026-12-28"
+  },
+  "snl-prahavaren": {
+    "title": "Prahavåren",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Prahav%C3%A5ren",
+    "checked": "2026-12-28"
+  },
+  "snl-primo-rogli": {
+    "title": "Primož Roglič",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Primo%C5%BE_Rogli%C4%8D",
+    "checked": "2026-12-28"
+  },
   "snl-pristina": {
     "title": "Pristina",
     "publisher": "Store norske leksikon",
@@ -3183,6 +3669,12 @@
     "title": "puduer",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/puduer",
+    "checked": "2026-12-28"
+  },
+  "snl-puli": {
+    "title": "puli",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/puli",
     "checked": "2026-12-28"
   },
   "snl-punta-arenas": {
@@ -3209,10 +3701,22 @@
     "url": "https://snl.no/Rainier_3.",
     "checked": "2026-12-28"
   },
+  "snl-raoul-wallenberg": {
+    "title": "Raoul Wallenberg",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Raoul_Wallenberg",
+    "checked": "2026-12-28"
+  },
   "snl-rav": {
     "title": "rav",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/rav",
+    "checked": "2026-12-28"
+  },
+  "snl-red-bull": {
+    "title": "Red Bull",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Red_Bull",
     "checked": "2026-12-28"
   },
   "snl-religion-i-estland": {
@@ -3257,10 +3761,28 @@
     "url": "https://snl.no/Robert_Lewandowski",
     "checked": "2026-12-28"
   },
+  "snl-robot": {
+    "title": "robot",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/robot",
+    "checked": "2026-12-28"
+  },
+  "snl-rode-kors": {
+    "title": "Røde Kors",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/R%C3%B8de_Kors",
+    "checked": "2026-12-28"
+  },
   "snl-rodhette": {
     "title": "Rødhette",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/R%C3%B8dhette",
+    "checked": "2026-12-28"
+  },
+  "snl-roger-federer": {
+    "title": "Roger Federer",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Roger_Federer",
     "checked": "2026-12-28"
   },
   "snl-rollo": {
@@ -3449,6 +3971,12 @@
     "url": "https://snl.no/Shinkansen",
     "checked": "2026-12-26"
   },
+  "snl-sigmund-freud": {
+    "title": "Sigmund Freud",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Sigmund_Freud",
+    "checked": "2026-12-28"
+  },
   "snl-sinai": {
     "title": "Sinai",
     "publisher": "Store norske leksikon",
@@ -3473,10 +4001,22 @@
     "url": "https://snl.no/skarab%C3%A9",
     "checked": "2026-12-28"
   },
+  "snl-skiflyging": {
+    "title": "skiflyging",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/skiflyging",
+    "checked": "2026-12-28"
+  },
   "snl-skrik": {
     "title": "Skrik (maleri)",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Skrik",
+    "checked": "2026-12-28"
+  },
+  "snl-skuddene-i-sarajevo": {
+    "title": "Skuddene i Sarajevo",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Skuddene_i_Sarajevo",
     "checked": "2026-12-28"
   },
   "snl-slaget-om-narvik": {
@@ -3495,6 +4035,72 @@
     "title": "slaget ved Waterloo",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/slaget_ved_Waterloo",
+    "checked": "2026-12-28"
+  },
+  "snl-slovakia": {
+    "title": "Slovakia",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Slovakia",
+    "checked": "2026-12-28"
+  },
+  "snl-slovakias-befolkning": {
+    "title": "Slovakias befolkning",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Slovakias_befolkning",
+    "checked": "2026-12-28"
+  },
+  "snl-slovakias-flagg-og-vapen": {
+    "title": "Slovakias flagg og våpen",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Slovakias_flagg_og_v%C3%A5pen",
+    "checked": "2026-12-28"
+  },
+  "snl-slovakias-geografi": {
+    "title": "Slovakias geografi",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Slovakias_geografi",
+    "checked": "2026-12-28"
+  },
+  "snl-slovakias-historie": {
+    "title": "Slovakias historie",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Slovakias_historie",
+    "checked": "2026-12-28"
+  },
+  "snl-slovakisk": {
+    "title": "slovakisk",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/slovakisk",
+    "checked": "2026-12-28"
+  },
+  "snl-slovenia": {
+    "title": "Slovenia",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Slovenia",
+    "checked": "2026-12-28"
+  },
+  "snl-slovenias-flagg-og-vapen": {
+    "title": "Slovenias flagg og våpen",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Slovenias_flagg_og_v%C3%A5pen",
+    "checked": "2026-12-28"
+  },
+  "snl-slovenias-geografi": {
+    "title": "Slovenias geografi",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Slovenias_geografi",
+    "checked": "2026-12-28"
+  },
+  "snl-slovenias-historie": {
+    "title": "Slovenias historie",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Slovenias_historie",
+    "checked": "2026-12-28"
+  },
+  "snl-slovensk": {
+    "title": "slovensk",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/slovensk",
     "checked": "2026-12-28"
   },
   "snl-snorre-sturlason": {
@@ -3683,6 +4289,18 @@
     "url": "https://snl.no/Sveaborg",
     "checked": "2026-12-28"
   },
+  "snl-sveits": {
+    "title": "Sveits",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Sveits",
+    "checked": "2026-12-28"
+  },
+  "snl-sveits-flagg-og-vapen": {
+    "title": "Sveits’ flagg og våpen",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Sveits%E2%80%99_flagg_og_v%C3%A5pen",
+    "checked": "2026-12-28"
+  },
   "snl-sveitsergarde": {
     "title": "sveitsergarde",
     "publisher": "Store norske leksikon",
@@ -3711,6 +4329,12 @@
     "title": "Sydney Opera House",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Sydney_Opera_House",
+    "checked": "2026-12-28"
+  },
+  "snl-tadej-poga-ar": {
+    "title": "Tadej Pogačar",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Tadej_Poga%C4%8Dar",
     "checked": "2026-12-28"
   },
   "snl-taj-mahal": {
@@ -3791,6 +4415,12 @@
     "url": "https://snl.no/Tim_Berners-Lee",
     "checked": "2026-12-28"
   },
+  "snl-tina-maze": {
+    "title": "Tina Maze",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Tina_Maze",
+    "checked": "2026-12-28"
+  },
   "snl-tintin": {
     "title": "Tintin",
     "publisher": "Store norske leksikon",
@@ -3849,6 +4479,36 @@
     "title": "trappistøl",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/trappist%C3%B8l",
+    "checked": "2026-12-28"
+  },
+  "snl-tre-notter-til-askepott": {
+    "title": "Tre nøtter til Askepott",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Tre_n%C3%B8tter_til_Askepott",
+    "checked": "2026-12-28"
+  },
+  "snl-triglav": {
+    "title": "Triglav",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Triglav",
+    "checked": "2026-12-28"
+  },
+  "snl-tsjekkia": {
+    "title": "Tsjekkia",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Tsjekkia",
+    "checked": "2026-12-28"
+  },
+  "snl-tsjekkias-flagg-og-vapen": {
+    "title": "Tsjekkias flagg og våpen",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Tsjekkias_flagg_og_v%C3%A5pen",
+    "checked": "2026-12-28"
+  },
+  "snl-tsjekkoslovakia": {
+    "title": "Tsjekkoslovakia",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Tsjekkoslovakia",
     "checked": "2026-12-28"
   },
   "snl-tuatara": {
@@ -3917,6 +4577,30 @@
     "url": "https://snl.no/undergrunnsbane",
     "checked": "2026-12-28"
   },
+  "snl-ungarn": {
+    "title": "Ungarn",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Ungarn",
+    "checked": "2026-12-28"
+  },
+  "snl-ungarns-flagg-og-vapen": {
+    "title": "Ungarns flagg og våpen",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Ungarns_flagg_og_v%C3%A5pen",
+    "checked": "2026-12-28"
+  },
+  "snl-ungarns-historie": {
+    "title": "Ungarns historie før 1990",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Ungarns_historie",
+    "checked": "2026-12-28"
+  },
+  "snl-ungarsk": {
+    "title": "ungarsk",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/ungarsk",
+    "checked": "2026-12-28"
+  },
   "snl-universitetet-i-oslo": {
     "title": "Universitetet i Oslo",
     "publisher": "Store norske leksikon",
@@ -3927,6 +4611,12 @@
     "title": "Urnes stavkirke",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Urnes_stavkirke",
+    "checked": "2026-12-28"
+  },
+  "snl-vaclav-havel": {
+    "title": "Václav Havel",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/V%C3%A1clav_Havel",
     "checked": "2026-12-28"
   },
   "snl-vaduz": {
@@ -4091,6 +4781,12 @@
     "url": "https://snl.no/Wider%C3%B8e",
     "checked": "2026-12-26"
   },
+  "snl-wien": {
+    "title": "Wien",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Wien",
+    "checked": "2026-12-28"
+  },
   "snl-wienerbrod": {
     "title": "wienerbrød",
     "publisher": "Store norske leksikon",
@@ -4103,6 +4799,12 @@
     "url": "https://snl.no/Wilhelm_R%C3%B6ntgen",
     "checked": "2026-12-28"
   },
+  "snl-wilhelm-tell": {
+    "title": "Wilhelm Tell",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Wilhelm_Tell",
+    "checked": "2026-12-28"
+  },
   "snl-willem-barentsz": {
     "title": "Willem Barentsz",
     "publisher": "Store norske leksikon",
@@ -4113,6 +4815,12 @@
     "title": "William Shakespeare",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/William_Shakespeare",
+    "checked": "2026-12-28"
+  },
+  "snl-wolfgang-amadeus-mozart": {
+    "title": "Wolfgang Amadeus Mozart",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Wolfgang_Amadeus_Mozart",
     "checked": "2026-12-28"
   },
   "snl-zugspitze": {

@@ -8,9 +8,9 @@ Les [`AGENTS.md`](../AGENTS.md) først. Den har reglene og erfaringene. Denne fi
 | --- | --- | --- | --- |
 | Elements | 118 | 118 | 0 |
 | Cosmos | 40 | 40 | 0 |
-| Atlas | 10 | 196 | 186 |
+| Atlas | 41 | 196 | 155 |
 
-Planen begynte med 324 nye oppslag og rundt 2600 faktatekster, fordelt på elleve puljer med omtrent 30 oppslag i hver. Etter pulje 1–5 gjenstår 186. Etter TV-prøven er kravet til Atlas økt fra 8 til 20 fakta per land, se under. Da er det rundt 3700 nye faktatekster igjen.
+Planen begynte med 324 nye oppslag og rundt 2600 faktatekster, fordelt på elleve puljer med omtrent 30 oppslag i hver. Etter pulje 1–6 gjenstår 155. Etter TV-prøven er kravet til Atlas økt fra 8 til 20 fakta per land, se under. Da er det rundt 3100 nye faktatekster igjen.
 
 ## Valg som ligger til grunn
 
@@ -52,7 +52,9 @@ Hver pulje begynner med de vanskeligste oppslagene. Da kommer problemene fram f�
   - Mange av disse finnes det ikke foto av. Vis noe ekte som hører til, for eksempel laboratoriet, en partikkelakselerator eller personen stoffet er oppkalt etter.
 
 - [x] **5b. Atlas: minst 20 fakta til hvert av de ti første landene** (ferdig 28. desember 2026). Kravet står i `build/content.ts`.
-- [ ] **6. Atlas: Norden og resten av Europa, del 1** (31). Vatikanet, Kosovo, Russland, Sverige, Norge, Danmark, Finland, Estland, Latvia, Litauen, Polen, Tyskland, Belgia, Luxembourg, Frankrike, Monaco, Storbritannia, Irland, Spania, Portugal, Andorra, Italia, San Marino, Malta, Sveits, Liechtenstein, Østerrike, Tsjekkia, Slovakia, Ungarn og Slovenia.
+- [x] **6. Atlas: Norden og resten av Europa, del 1** (31, ferdig 28. desember 2026). Vatikanet, Kosovo, Russland, Sverige, Norge, Danmark, Finland, Estland, Latvia, Litauen, Polen, Tyskland, Belgia, Luxembourg, Frankrike, Monaco, Storbritannia, Irland, Spania, Portugal, Andorra, Italia, San Marino, Malta, Sveits, Liechtenstein, Østerrike, Tsjekkia, Slovakia, Ungarn og Slovenia.
+  - Vatikanet sammenlignes med en fotballbane, Monaco med Vatikanet, Andorra med Hitra, og San Marino, Malta og Liechtenstein med Karmøy.
+  - Faktaene er sjekket mot kildene av den som skrev dem, ikke av en ny agent. Se [rapporten](rapport.md).
 - [ ] **7. Atlas: Europa del 2 og Vest-Asia** (31). Kroatia, Bosnia-Hercegovina, Serbia, Montenegro, Nord-Makedonia, Albania, Hellas, Bulgaria, Romania, Moldova, Ukraina, Belarus, Tyrkia, Kypros, Georgia, Armenia, Aserbajdsjan, Syria, Libanon, Israel, Palestina, Jordan, Irak, Iran, Kuwait, Saudi-Arabia, Bahrain, Qatar, De forente arabiske emirater, Oman og Jemen.
 - [ ] **8. Atlas: resten av Asia** (27). Nord-Korea, Maldivene, Kasakhstan, Usbekistan, Turkmenistan, Kirgisistan, Tadsjikistan, Afghanistan, Pakistan, Nepal, Bhutan, Bangladesh, Sri Lanka, Kina, Mongolia, Sør-Korea, Myanmar, Thailand, Laos, Kambodsja, Vietnam, Malaysia, Singapore, Brunei, Indonesia, Filippinene og Øst-Timor.
 - [ ] **9. Atlas: Afrika, del 1** (26). Lesotho, Seychellene, Sør-Afrika, Eswatini, Namibia, Botswana, Zimbabwe, Mosambik, Madagaskar, Mauritius, Komorene, Malawi, Zambia, Angola, Tanzania, Uganda, Rwanda, Burundi, Etiopia, Eritrea, Djibouti, Somalia, Sudan, Sør-Sudan, Kongo (Kinshasa) og Kongo (Brazzaville).
@@ -75,7 +77,7 @@ De 20 tekstene om et land skal gi et bilde av hele landet. Dette er en rettesnor
 
 ### Slik gjøres en pulje
 
-1. Finn og les kilder. Skriv oppslagene i en arbeidsfil, og lag filene med `tools/innhold/lag.ts`. Ta rundt fem land om gangen, og commit dem med `"status": "draft"`, så ikke noe går tapt om økten stopper.
+1. Finn og les kilder. Skriv oppslagene i en arbeidsfil, og lag filene med `tools/innhold/lag.ts`, eller `skriv.py` for land. Ta rundt fem land om gangen, og commit dem med `"status": "draft"`, så ikke noe går tapt om økten stopper.
 2. Lag bilder og kart. Se på alle med `tools/sjekk/bilder.mjs`.
 3. La en agent uten forhistorie sjekke hvert faktum mot kilden. Rett det som ikke stemmer.
 4. Sett `"status": "published"`. Kjør `npm run kreditering`, `npm run check` og alle nettlesertestene.
@@ -87,7 +89,8 @@ De 20 tekstene om et land skal gi et bilde av hele landet. Dette er en rettesnor
 
 - Folketall og areal for alle land ligger i `.data/verdensbanken/` (hentet fra Verdensbanken i desember 2026). Eksport hentes fra WITS, ett land om gangen.
 - Mangler et tall, brukes en annen egenskap. Tall skal aldri anslås.
-- Svært små land blir nesten usynlige ved siden av Norge i samme målestokk. Avgjør i pulje 6, med Vatikanet, hvordan det skal vises. Høydedataene har omtrent 450 meter mellom punktene og gir ikke noe relieff for de minste.
+- Svært små land blir nesten usynlige ved siden av Norge. Gi dem `compare` med noe mindre og kjent. I `atlas_land.py` merkes de `lite=True`, så omriss og høyder blir fine nok. Se etter kantete kyst, og legg til `kyst=True` hvis den er det.
+- Verdensbankens areal kan ta med havområder. Det gjaldt Sverige, Nederland og Frankrike. Omrisstesten fanger det.
 - Omrisset kontrolleres mot arealet i oppslaget. Avvik på over 8 prosent stopper testene. Unntak skrives i `tests/unit/content.test.ts` med en grunn.
 
 ## Fase 2: avslutning

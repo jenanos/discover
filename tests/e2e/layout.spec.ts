@@ -29,7 +29,7 @@ for (const size of sizes) for (const side of ['left', 'right'] as const) {
             title: document.getElementById('fact-title')!.textContent!, fixed: JSON.stringify(fixed), props,
             textBottom: text.bottom, textRight: text.right, nameRight: box('#name').left + document.getElementById('name')!.scrollWidth,
             factBottom: box('#fact').bottom, propsBottom: box('#properties').bottom, factTop: box('#fact').top, table: box('#map svg'), cells: Array.from(document.querySelectorAll('#map rect, #map .stop-name, #map .stop-light, #map .country, #map .country-norway')).map((r) => still(r.getBoundingClientRect())).reduce((a, r) => ({ left: Math.min(a.left, r.left), right: Math.max(a.right, r.right), bottom: Math.max(a.bottom, r.bottom) }), { left: 9999, right: 0, bottom: 0 }),
-            caption: box('.caption'), panelLeft: box('#panel').left, nudge, current: box('.cell-current, .stop-current, .country-ring'), fontSize: parseFloat(getComputedStyle(document.getElementById('fact-text')!).fontSize),
+            caption: box('.caption'), panelLeft: box('#panel').left, nudge, current: box(['.cell-current', '.stop-current', '.country-ring', '.country-current'].find((s) => document.querySelector(s))!), fontSize: parseFloat(getComputedStyle(document.getElementById('fact-text')!).fontSize),
             bodyFont: document.fonts.check('24px "Source Sans 3"') && document.fonts.check('24px Marcellus'),
           };
         });

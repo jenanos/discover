@@ -4,7 +4,7 @@
   "name": "Estland",
   "label": "Land i Baltikum",
   "place": "estland",
-  "status": "draft",
+  "status": "published",
   "accent": "#a6cdf0",
   "background": "#07121c",
   "properties": [
@@ -105,7 +105,7 @@
     {
       "id": "estland-7",
       "title": "Over 2200 øyer",
-      "text": "Estland har 2222 øyer og holmer i Østersjøen, men de fleste er bitte små. Bare 318 er større enn et mål ganger ti. De tre største heter Saaremaa, Hiiumaa og Vormsi.",
+      "text": "Estland har 2222 øyer og holmer i Østersjøen, men de fleste er bitte små. Bare 318 er større enn ti mål. De tre største heter Saaremaa, Hiiumaa og Vormsi.",
       "sources": [
         "snl-estlands-geografi"
       ],

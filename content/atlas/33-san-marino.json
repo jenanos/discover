@@ -8,7 +8,7 @@
     "place": "karmoy",
     "name": "Karmøy"
   },
-  "status": "draft",
+  "status": "published",
   "accent": "#a5d4f7",
   "background": "#07121c",
   "properties": [
@@ -173,7 +173,7 @@
     {
       "id": "san-marino-14",
       "title": "Dommere fra Italia",
-      "text": "Av dommerne i San Marino er det bare fredsdommeren som er fra landet. I et så lite land kjenner mange hverandre. Resten av rettsvesenet er i praksis italiensk.",
+      "text": "Av dommerne i San Marino er det bare fredsdommeren som er fra landet selv. Resten av rettsvesenet er i praksis italiensk, enda San Marino er et eget land.",
       "sources": [
         "snl-san-marinos-politiske-system"
       ]
