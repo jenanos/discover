@@ -1,0 +1,236 @@
+{
+  "id": "sverige",
+  "order": 13,
+  "name": "Sverige",
+  "label": "Land i Norden",
+  "place": "sverige",
+  "status": "published",
+  "accent": "#f2d16b",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Stockholm",
+      "sources": [
+        "snl-sverige"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "10,6 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "528 900 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Kebnekaise, 2097 m",
+      "sources": [
+        "snl-kebnekaise"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Oljeprodukter og biler",
+      "sources": [
+        "wits-swe"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-sverige.webp",
+    "caption": "Kebnekaise ligger helt nord, bare noen mil fra grensen til Norge.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "sverige-1",
+      "title": "Fjellet som krympet",
+      "text": "Sveriges høyeste fjell, Kebnekaise, har to topper. Den ene er dekket av is og var lenge høyest. Så smeltet isen, og nå er det den andre toppen som er høyest, på 2097 meter.",
+      "sources": [
+        "snl-kebnekaise"
+      ],
+      "note": "2096,8 m"
+    },
+    {
+      "id": "sverige-2",
+      "title": "Pippis fulle navn",
+      "text": "Pippi Langstrømpe heter egentlig Pippilotta Viktualia Rullgardina Krusmynte Efraimsdatter Langstrømpe. Astrid Lindgren ga ut den første boka i 1945 og ble Sveriges mest oversatte forfatter.",
+      "sources": [
+        "snl-pippi-langstrompe",
+        "snl-astrid-lindgren"
+      ],
+      "note": ""
+    },
+    {
+      "id": "sverige-3",
+      "title": "Hva betyr IKEA?",
+      "text": "Ingvar Kamprad startet IKEA i 1943, og solgte først penner og klokker. Bokstavene står for navnet hans, gården Elmtaryd og stedet Agunnaryd, der han vokste opp. Møblene kom i 1948.",
+      "sources": [
+        "snl-ikea"
+      ],
+      "note": ""
+    },
+    {
+      "id": "sverige-4",
+      "title": "En hel by på flyttefot",
+      "text": "Kiruna ligger over en av verdens største gruver for jernmalm. Når gruva vokser, sprekker bakken. Derfor flyttes sentrum noen kilometer unna, og den gamle trekirken fulgte med i 2025.",
+      "sources": [
+        "snl-kiruna"
+      ],
+      "note": ""
+    },
+    {
+      "id": "sverige-5",
+      "title": "Dagen alle skiftet side",
+      "text": "Fram til 1967 kjørte svenskene på venstre side av veien, mens nordmenn kjørte på høyre. Så byttet hele Sverige side samme dag. Island gjorde det samme året etter.",
+      "sources": [
+        "snl-hoyrekjoring"
+      ],
+      "note": ""
+    },
+    {
+      "id": "sverige-6",
+      "title": "Fisken som lukter verst",
+      "text": "Surstrømming er sild fra Østersjøen som har gjæret med lite salt. Den lukter så sterkt at mange spiser den ute. Før var den hverdagsmat for svenske bønder, men nå er den en delikatesse.",
+      "sources": [
+        "snl-surstromming"
+      ],
+      "note": ""
+    },
+    {
+      "id": "sverige-7",
+      "title": "Skirennet etter en konge på flukt",
+      "text": "Vasaloppet går 90 kilometer fra Sälen til Mora og har over 15 000 deltakere. Det er til minne om Gustav Vasa, som flyktet mot Norge i 1521. Han gikk den motsatte veien.",
+      "sources": [
+        "snl-vasaloppet"
+      ]
+    },
+    {
+      "id": "sverige-8",
+      "title": "Dynamitt ble til priser",
+      "text": "Alfred Nobel fant opp dynamitten og ble svært rik. I testamentet ga han nesten alt til priser for dem som gjør mest nytte. Fredsprisen deles ut i Oslo, de andre i Stockholm.",
+      "sources": [
+        "snl-nobel",
+        "snl-nobels-fredspris"
+      ],
+      "note": ""
+    },
+    {
+      "id": "sverige-9",
+      "title": "Fire svensker som vant med Waterloo",
+      "text": "ABBA vant Eurovision i 1974 med «Waterloo» og ble en av verdens mest kjente popgrupper. Over 40 år senere kom de tilbake med et helt nytt album, «Voyage», i 2021.",
+      "sources": [
+        "snl-abba"
+      ],
+      "note": "2021 − 1974 = 47"
+    },
+    {
+      "id": "sverige-10",
+      "title": "Ulv og bjørn i skogen",
+      "text": "De fleste ulvene i Skandinavia holder til i Sverige, rundt 395 av 480. Landet har også rundt 2900 bjørner og 650 jerver. Mange av dyrene går fram og tilbake over grensen til Norge.",
+      "sources": [
+        "snl-dyreliv-i-sverige"
+      ],
+      "note": "395 / 480 = 82 prosent"
+    },
+    {
+      "id": "sverige-11",
+      "title": "Spillet laget av klosser",
+      "text": "Minecraft kom fra det svenske selskapet Mojang i 2011. Alt i spillet er bygget av kuber, og verden blir ny hver gang du starter. Det er blitt et av verdens mest solgte dataspill.",
+      "sources": [
+        "snl-minecraft"
+      ],
+      "note": ""
+    },
+    {
+      "id": "sverige-12",
+      "title": "Mannen som ga navn til naturen",
+      "text": "Carl von Linné ga alle planter og dyr et latinsk navn i to deler, som «Homo sapiens». Systemet brukes over hele verden. Selv lette han etter planter i Lappland i 1732.",
+      "sources": [
+        "snl-carl-von-linni"
+      ],
+      "note": ""
+    },
+    {
+      "id": "sverige-13",
+      "title": "Celsius snudde på hodet",
+      "text": "Svensken Anders Celsius laget en temperaturskala i 1741. Men han satte 0 der vannet koker og 100 der det fryser. Først etter at han døde, ble skalaen snudd slik vi kjenner den.",
+      "sources": [
+        "snl-anders-celsius"
+      ],
+      "note": ""
+    },
+    {
+      "id": "sverige-14",
+      "title": "Musikk uten plater",
+      "text": "Spotify ble startet i Stockholm i 2006 og åpnet i 2008. Nå er det verdens mest brukte strømmetjeneste for musikk. I 2024 betalte 246 millioner mennesker for å bruke den.",
+      "sources": [
+        "snl-spotify"
+      ],
+      "note": ""
+    },
+    {
+      "id": "sverige-15",
+      "title": "Kongen som falt i Halden",
+      "text": "Krigerkongen Karl 12. prøvde å ta Norge, men ble skutt ved festningen i Halden i 1718. Fortsatt krangler folk om kula kom fra norske soldater eller fra en av hans egne.",
+      "sources": [
+        "snl-karl-12"
+      ],
+      "note": ""
+    },
+    {
+      "id": "sverige-16",
+      "title": "Jenta med plakaten",
+      "text": "I august 2018 satte Greta Thunberg seg utenfor riksdagen i Stockholm med en plakat om skolestreik for klimaet. Våren etter streiket rundt 1,6 millioner ungdommer i over 120 land.",
+      "sources": [
+        "snl-greta-thunberg"
+      ],
+      "note": ""
+    },
+    {
+      "id": "sverige-17",
+      "title": "Volvo betyr «jeg ruller»",
+      "text": "Bilmerket Volvo ble startet i Göteborg i 1927. Navnet er latin og betyr «jeg ruller». Personbilene er siden 2010 eid av kinesiske Geely, mens lastebilene lages av et annet selskap.",
+      "sources": [
+        "snl-volvo"
+      ],
+      "note": ""
+    },
+    {
+      "id": "sverige-18",
+      "title": "Bro med tog i kjelleren",
+      "text": "Øresundsbroen har motorvei på toppen og jernbane under. Den går fra Malmö til en kunstig øy på veien mot København. I 2017 kjørte over 20 000 biler over hver dag.",
+      "sources": [
+        "snl-oresundsbroen"
+      ],
+      "note": "20 631"
+    },
+    {
+      "id": "sverige-19",
+      "title": "Tennisstjernen med garasjeveggen",
+      "text": "Björn Borg fikk en racket som faren hadde vunnet i bordtennis. Han trente alene mot en garasjevegg i mange timer. Så vant han elleve Grand Slam-turneringer og ble en av tidenes beste.",
+      "sources": [
+        "snl-bjorn-borg"
+      ],
+      "note": ""
+    },
+    {
+      "id": "sverige-20",
+      "title": "Naboen som var i samme rike",
+      "text": "Sverige og Norge hadde samme konge fra 1814 til 1905. Så skilte landene lag uten krig. I dag er de gode handelspartnere: I 2023 var det bare Tyskland som kjøpte mer fra Sverige.",
+      "sources": [
+        "snl-sveriges-historie",
+        "wits-swe"
+      ],
+      "note": "Tyskland 10,2 prosent, Norge 9,2"
+    }
+  ]
+}

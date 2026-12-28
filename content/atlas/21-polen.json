@@ -1,0 +1,231 @@
+{
+  "id": "polen",
+  "order": 21,
+  "name": "Polen",
+  "label": "Land i Mellom-Europa",
+  "place": "polen",
+  "status": "published",
+  "accent": "#f0aeb4",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Warszawa",
+      "sources": [
+        "snl-warszawa"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "36,4 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "313 900 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Rysy, 2499 m",
+      "sources": [
+        "snl-polens-geografi"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Batterier og lastebiler",
+      "sources": [
+        "wits-pol"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-polen.webp",
+    "caption": "Polen er flatt nesten overalt. Bare helt i sør reiser fjellene seg, mot Slovakia.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "polen-1",
+      "title": "Saltgruva under byen",
+      "text": "Under Wieliczka ligger en saltgruve med over 20 mil ganger i ni etasjer. Folk hentet opp salt her i mer enn 750 år. Dypest nede er den 327 meter under jorda.",
+      "sources": [
+        "snl-wieliczka"
+      ],
+      "note": ""
+    },
+    {
+      "id": "polen-2",
+      "title": "To nobelpriser til samme kvinne",
+      "text": "Marie Curie ble født i Warszawa og fant to nye grunnstoffer. Det ene kalte hun polonium, etter Polen. Hun var den første som fikk Nobelprisen to ganger.",
+      "sources": [
+        "snl-marie-curie",
+        "snl-polonium"
+      ],
+      "note": ""
+    },
+    {
+      "id": "polen-3",
+      "title": "Mannen som flyttet sola",
+      "text": "Nikolaus Kopernikus mente at jorda går rundt sola, og ikke omvendt. Boka hans ble trykt i 1543. Det sies at han fikk se det første eksemplaret på dødsleiet.",
+      "sources": [
+        "snl-nicolaus-copernicus"
+      ]
+    },
+    {
+      "id": "polen-4",
+      "title": "Europas største landdyr",
+      "text": "I skogen Białowieża lever rundt 900 visenter, den europeiske bisonen. En gang var skogen jaktmark for konger og tsarer. Nå er den et naturreservat, delt mellom Polen og Belarus.",
+      "sources": [
+        "snl-bia-owieska-skogen"
+      ]
+    },
+    {
+      "id": "polen-5",
+      "title": "Elektrikeren som ble president",
+      "text": "Lech Wałęsa var elektriker på et skipsverft i Gdańsk. I 1980 ledet han en streik som ble til Solidaritet, med ti millioner medlemmer. Han fikk fredsprisen i 1983 og ble president i 1990.",
+      "sources": [
+        "snl-lech-wa-sa",
+        "snl-solidaritet"
+      ],
+      "note": ""
+    },
+    {
+      "id": "polen-6",
+      "title": "Byen som ble bygget opp igjen",
+      "text": "I 1944 gjorde folk i Warszawa opprør mot tyskerne, som svarte med å rasere byen. Rundt 85 prosent ble ødelagt. Gamlebyen ble bygget opp igjen, og i 1980 kom den på verdensarvlista.",
+      "sources": [
+        "snl-warszawaoppstanden",
+        "snl-warszawa"
+      ]
+    },
+    {
+      "id": "polen-7",
+      "title": "En pave fra Polen",
+      "text": "Karol Wojtyła fra Wadowice ble pave i 1978 og tok navnet Johannes Paul 2. Han var den første paven på over 450 år som ikke var italiensk. Han var pave helt til 2005.",
+      "sources": [
+        "snl-johannes-paul-2"
+      ],
+      "note": "1522–1978"
+    },
+    {
+      "id": "polen-8",
+      "title": "Musikk for ti fingre",
+      "text": "Frédéric Chopin ble født nær Warszawa og var en av de beste pianistene i sin tid. Nesten alt han skrev, er for klaver. Mye av det bygger på folkedanser fra Polen.",
+      "sources": [
+        "snl-fridiric-chopin"
+      ],
+      "note": ""
+    },
+    {
+      "id": "polen-9",
+      "title": "Den største gruppa i Norge",
+      "text": "Polakker er den største gruppa av innvandrere i Norge. I 2021 var de over 117 000. Etter at Polen ble med i EU i 2004, ble det enklere å komme hit for å jobbe.",
+      "sources": [
+        "snl-norges-befolkning",
+        "snl-innvandring-til-norge",
+        "snl-polen"
+      ]
+    },
+    {
+      "id": "polen-10",
+      "title": "Leiren verden ikke må glemme",
+      "text": "Under andre verdenskrig bygde nazistene dødsleiren Auschwitz i Polen. Minst 1,1 millioner mennesker ble drept der. De fleste var jøder, men også mange polakker og romer mistet livet.",
+      "sources": [
+        "snl-auschwitz"
+      ]
+    },
+    {
+      "id": "polen-11",
+      "title": "Landet som forsvant",
+      "text": "I 1795 delte Russland, Preussen og Østerrike hele Polen mellom seg. I 123 år fantes ikke landet på kartet. Først i 1918, etter første verdenskrig, ble det en egen stat igjen.",
+      "sources": [
+        "snl-polens-historie",
+        "snl-polen"
+      ],
+      "note": "1918 − 1795 = 123"
+    },
+    {
+      "id": "polen-12",
+      "title": "Hovedstaden som flyttet",
+      "text": "Kraków var hovedstad i Polen fra 1038 til 1596. Så ble det Warszawa. Gamlebyen i Kraków var blant de tolv første stedene i verden som kom på verdensarvlista, i 1978.",
+      "sources": [
+        "snl-krakow"
+      ]
+    },
+    {
+      "id": "polen-13",
+      "title": "Borgen til de tyske ridderne",
+      "text": "Borgen i Malbork ble påbegynt i 1274 av tyske korsriddere. Den ble bygget av murstein og er en av de største borgene i Europa. Nå er den museum og på verdensarvlista.",
+      "sources": [
+        "snl-malbork"
+      ],
+      "note": ""
+    },
+    {
+      "id": "polen-14",
+      "title": "En batterifabrikk for Europa",
+      "text": "I 2023 solgte Polen batterier for over elleve milliarder dollar, mer enn noe annet. Diesellastebiler kom på andreplass. Tyskland er den viktigste kunden og kjøper over en firedel av alt.",
+      "sources": [
+        "wits-pol"
+      ],
+      "note": "11,4 mrd.; 27,9 prosent"
+    },
+    {
+      "id": "polen-15",
+      "title": "Økonomien som vokser fort",
+      "text": "Fra 2013 til 2023 vokste økonomien i Polen med 56 prosent. Landet har nå den sjette største økonomien i EU. Men målt per innbygger er den bare halvparten av snittet der.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-polen"
+      ]
+    },
+    {
+      "id": "polen-16",
+      "title": "Høyt opp bare i sør",
+      "text": "Tre firedeler av Polen er lavland. Helt i sør, på grensen til Slovakia, ligger fjellet Rysy i Karpatene. Det er 2499 meter, og altså 30 meter høyere enn Galdhøpiggen.",
+      "sources": [
+        "snl-polens-geografi",
+        "snl-galdhopiggen"
+      ],
+      "note": "2499 − 2469"
+    },
+    {
+      "id": "polen-17",
+      "title": "Lange sandstrender",
+      "text": "Polen har over 50 mil med kyst mot Østersjøen, og mye av den er brede sandstrender med dyner bak. Landet har også rundt 2000 innsjøer. De fleste ligger i nord.",
+      "sources": [
+        "snl-polens-geografi"
+      ]
+    },
+    {
+      "id": "polen-18",
+      "title": "Fem mål på ni minutter",
+      "text": "Robert Lewandowski er en av de beste spissene i Europa. En gang scoret han fem mål på ni minutter for Bayern München mot Wolfsburg. Det kom i Guinness rekordbok.",
+      "sources": [
+        "snl-robert-lewandowski"
+      ]
+    },
+    {
+      "id": "polen-19",
+      "title": "Polske soldater ved Narvik",
+      "text": "I 1940 kjempet polske soldater sammen med nordmenn, franskmenn og briter ved Narvik. 28. mai tok de byen tilbake fra tyskerne. Men allerede i juni måtte de gi seg.",
+      "sources": [
+        "snl-slaget-om-narvik"
+      ]
+    },
+    {
+      "id": "polen-20",
+      "title": "Ørnen fikk kronen tilbake",
+      "text": "Riksvåpenet til Polen er en hvit ørn med gullkrone. Kommuniststyret tok bort kronen i 1944. I 1989 var det slutt på styret, og da fikk ørnen kronen tilbake.",
+      "sources": [
+        "snl-polens-flagg-og-vapen",
+        "snl-solidaritet"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,241 @@
+{
+  "id": "danmark",
+  "order": 15,
+  "name": "Danmark",
+  "label": "Land i Norden",
+  "place": "danmark",
+  "status": "published",
+  "accent": "#f3b1a6",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "København",
+      "sources": [
+        "snl-danmark"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "6 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "42 900 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Møllehøj, 171 m",
+      "sources": [
+        "snl-mollehoj"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Medisiner",
+      "sources": [
+        "wits-dnk"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-danmark.webp",
+    "caption": "Danmark er Jylland og over 400 øyer. Bornholm ligger for seg selv i øst.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "danmark-1",
+      "title": "Høyeste punkt er 171 meter",
+      "text": "Møllehøj er Danmarks høyeste punkt, men rager bare 171 meter over havet. Holmenkollen i Oslo er dobbelt så høy. Galdhøpiggen er 14 ganger så høy.",
+      "sources": [
+        "snl-mollehoj",
+        "snl-holmenkollen",
+        "snl-galdhopiggen"
+      ],
+      "note": "371 / 171 = 2,2. 2469 / 171 = 14,4"
+    },
+    {
+      "id": "danmark-2",
+      "title": "Lego betyr «lek godt»",
+      "text": "Lego kommer av de danske ordene «leg godt». Snekkeren Ole Kirk Christiansen startet med treleker i Billund. Klossene av plast kom i 1949, og de gamle klossene passer med dem du kjøper i dag.",
+      "sources": [
+        "snl-lego"
+      ],
+      "note": ""
+    },
+    {
+      "id": "danmark-3",
+      "title": "Skomakersønnen som skrev eventyr",
+      "text": "H.C. Andersen vokste opp i fattigdom i Odense. Han skrev «Den stygge andungen» og «Den lille havfruen». Eventyrene hans er oversatt til nesten 150 språk.",
+      "sources": [
+        "snl-h-c-andersen"
+      ],
+      "note": ""
+    },
+    {
+      "id": "danmark-4",
+      "title": "Havfruen som mistet hodet",
+      "text": "Den lille havfrue har sittet på en stein i København siden 1913. Hun er mindre enn mange tror. I 1964 saget noen av hodet hennes, og statuen måtte få et nytt.",
+      "sources": [
+        "snl-den-lille-havfrue"
+      ],
+      "note": ""
+    },
+    {
+      "id": "danmark-5",
+      "title": "Flagget som falt fra himmelen",
+      "text": "Danskene forteller at Dannebrog falt ned fra himmelen under et slag i Estland i 1219. Det er en sagn, men flagget er svært gammelt. Det var også Norges flagg i over 200 år.",
+      "sources": [
+        "snl-dannebrog"
+      ],
+      "note": "1600–1814"
+    },
+    {
+      "id": "danmark-6",
+      "title": "Blåtann er i telefonen din",
+      "text": "Harald Blåtann var konge i Danmark for over tusen år siden og styrte også deler av Norge. Teknologien Bluetooth har navn etter ham. Merket er satt sammen av runene for H og B.",
+      "sources": [
+        "snl-harald-blatann",
+        "snl-bluetooth"
+      ],
+      "note": ""
+    },
+    {
+      "id": "danmark-7",
+      "title": "Steinen som gjorde Danmark kristent",
+      "text": "I Jelling reiste Harald Blåtann en stor runestein rundt år 965. Der skrev han at han vant hele Danmark og Norge og gjorde danene kristne. På den ene siden er Kristus hugget inn.",
+      "sources": [
+        "snl-jellingsteinene"
+      ],
+      "note": ""
+    },
+    {
+      "id": "danmark-8",
+      "title": "Mannen i myra",
+      "text": "Tollundmannen ble funnet i ei myr på Jylland i 1950. Han døde for over 2200 år siden, men er så godt bevart at vi kan se ansiktet hans tydelig. Myra hindret kroppen i å råtne.",
+      "sources": [
+        "snl-tollundmannen",
+        "snl-moselik"
+      ],
+      "note": "400–200 fvt."
+    },
+    {
+      "id": "danmark-9",
+      "title": "Verdens største øy hører til",
+      "text": "Grønland er en del av kongeriket, men styrer det meste selv. Øya er over 40 ganger så stor som resten av Danmark. Rundt fire femdeler er dekket av is hele året.",
+      "sources": [
+        "snl-gronland",
+        "vb-areal"
+      ],
+      "note": "5,7 × 323 807 = 1,85 mill. / 42 920 = 43"
+    },
+    {
+      "id": "danmark-10",
+      "title": "Insulin ble storindustri",
+      "text": "Ekteparet Marie og August Krogh tok med seg oppskriften på insulin fra Canada i 1923. Det ble starten på Novo Nordisk, som solgte medisiner for 290 milliarder danske kroner i 2024.",
+      "sources": [
+        "snl-novo-nordisk"
+      ],
+      "note": ""
+    },
+    {
+      "id": "danmark-11",
+      "title": "Containere over alle hav",
+      "text": "Mærsk startet som et lite dampskipsselskap i 1904. Nå har rederiet rundt 250 skip, og er et av verdens største på frakt av containere. Det holder til i 130 land.",
+      "sources": [
+        "snl-a-p-moller-marsk"
+      ],
+      "note": ""
+    },
+    {
+      "id": "danmark-12",
+      "title": "Halve strømmen fra vind",
+      "text": "Danmark er flatt og ligger åpent mot havet. Over halvparten av strømmen kommer fra vindmøller, og ikke noe annet land er i nærheten av det. I Norge er det under en tidel.",
+      "sources": [
+        "snl-vindkraft"
+      ],
+      "note": "58 prosent mot 8,8 i 2025"
+    },
+    {
+      "id": "danmark-13",
+      "title": "Lyset har en fart",
+      "text": "Dansken Ole Rømer fulgte en av månene til Jupiter i 1670-årene og så at den kom «for sent». Da skjønte han at lyset bruker tid på reisen. Ingen hadde påvist det før.",
+      "sources": [
+        "snl-ole-romer"
+      ],
+      "note": ""
+    },
+    {
+      "id": "danmark-14",
+      "title": "Astronomen uten hel nese",
+      "text": "Tycho Brahe mistet en bit av nesen i en duell og gikk med protese resten av livet. Uten kikkert målte han stjernene nøyaktigere enn noen før ham. Kongen ga ham en øy og inntekter fra Nordfjord.",
+      "sources": [
+        "snl-tycho-brahe"
+      ]
+    },
+    {
+      "id": "danmark-15",
+      "title": "Dronningen som sa takk for seg",
+      "text": "Margrethe 2. var dronning i 52 år. Nyttårsaften 2023 overrasket hun alle på TV med å si at hun ville gi seg. To uker senere ble sønnen Frederik konge.",
+      "sources": [
+        "snl-margrethe-2",
+        "snl-frederik-10"
+      ],
+      "note": "1972–2024"
+    },
+    {
+      "id": "danmark-16",
+      "title": "Wienerbrød er dansk i utlandet",
+      "text": "I Norge og Danmark heter det wienerbrød, etter Wien. Men i mange andre land kalles det «dansk». Deigen brettes så den får 27 tynne lag med smør, og derfor blir den så sprø.",
+      "sources": [
+        "snl-wienerbrod"
+      ],
+      "note": ""
+    },
+    {
+      "id": "danmark-17",
+      "title": "Bydelen som laget sine egne regler",
+      "text": "Christiania i København var et tomt militærområde til unge folk flyttet inn i 1971. Lenge hadde bydelen en særstilling, men siden 2013 gjelder samme lov som i resten av landet.",
+      "sources": [
+        "snl-christiania-byomrade-i-kobenhavn"
+      ],
+      "note": ""
+    },
+    {
+      "id": "danmark-18",
+      "title": "Berømt opera, dansk tegning",
+      "text": "Operahuset i Sydney ble tegnet av dansken Jørn Utzon, som vant konkurransen i 1957. Han ble uenig med myndighetene og dro hjem. Selv fikk han aldri se bygningen ferdig.",
+      "sources": [
+        "snl-sydney-opera-house",
+        "snl-jorn-utzon"
+      ],
+      "note": ""
+    },
+    {
+      "id": "danmark-19",
+      "title": "Atomenes mann",
+      "text": "Niels Bohr fant ut hvordan elektronene ligger rundt kjernen i et atom, og fikk Nobelprisen i 1922. Femti år senere fikk sønnen Aage den samme prisen.",
+      "sources": [
+        "snl-niels-bohr",
+        "snl-aage-bohr"
+      ],
+      "note": "Aage Bohr 1975"
+    },
+    {
+      "id": "danmark-20",
+      "title": "Olsenbanden begynte her",
+      "text": "Egon Olsen med hatt, sigar og en genial plan er dansk. Den første filmen kom i 1968. Så laget nordmenn sine egne filmer etter de danske, og de ble elsket her også.",
+      "sources": [
+        "snl-olsenbanden"
+      ],
+      "note": ""
+    }
+  ]
+}

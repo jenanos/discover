@@ -1,0 +1,233 @@
+{
+  "id": "andorra",
+  "order": 31,
+  "name": "Andorra",
+  "label": "Land i Pyreneene",
+  "place": "andorra",
+  "compare": {
+    "place": "hitra",
+    "name": "Hitra"
+  },
+  "status": "published",
+  "accent": "#f3cf8c",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Andorra la Vella",
+      "sources": [
+        "snl-andorra-la-vella"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "82 900",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "468 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Coma Pedrosa, 2943 m",
+      "sources": [
+        "snl-andorras-geografi"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Malerier",
+      "sources": [
+        "wits-and"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-andorra.webp",
+    "caption": "Hele landet ligger oppe i fjellene mellom Frankrike og Spania.",
+    "credit": "atlas-kart-smaa"
+  },
+  "facts": [
+    {
+      "id": "andorra-1",
+      "title": "To fyrster som ikke bor der",
+      "text": "Andorra har to statsoverhoder på én gang. Den ene er presidenten i Frankrike, og den andre er en biskop i Spania. Ordningen kommer fra en avtale i 1278.",
+      "sources": [
+        "snl-andorra",
+        "snl-diarki"
+      ]
+    },
+    {
+      "id": "andorra-2",
+      "title": "Høyest hovedstad i Europa",
+      "text": "Andorra la Vella ligger 1023 meter over havet. Ingen annen hovedstad i Europa ligger så høyt. Navnet betyr «Det gamle Andorra», for landet og byen heter nesten det samme.",
+      "sources": [
+        "snl-andorra-la-vella"
+      ]
+    },
+    {
+      "id": "andorra-3",
+      "title": "Uten tog og flyplass",
+      "text": "Andorra har verken jernbane eller flyplass. De som skal dit, må kjøre på veiene gjennom fjellene. Fra flyplassene i Toulouse og Barcelona tar det tre timer med bil.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-andorra"
+      ]
+    },
+    {
+      "id": "andorra-4",
+      "title": "Hundre ganger så mange gjester",
+      "text": "I 2024 kom det 9,65 millioner besøkende til Andorra. Det er over hundre for hver innbygger. Litt over halvparten var der bare på dagstur.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-andorra",
+        "vb-folketall"
+      ],
+      "note": "4,17 + 5,48 = 9,65; / 82 904 = 116"
+    },
+    {
+      "id": "andorra-5",
+      "title": "Landet uten hær",
+      "text": "Andorra har ikke eget militært forsvar. Skulle det skje noe, er det nabolandene Frankrike og Spania som har ansvaret. De tar seg også av det meste av kontakten med andre land.",
+      "sources": [
+        "snl-andorra"
+      ]
+    },
+    {
+      "id": "andorra-6",
+      "title": "Karl den store ga dem friheten",
+      "text": "I år 819 fikk Andorra friheten sin tilbake etter krig mot maurerne. Det skal keiser Karl den store ha æren for. Derfor heter nasjonalsangen «Den store Karl den store».",
+      "sources": [
+        "snl-andorra",
+        "snl-andorras-historie"
+      ]
+    },
+    {
+      "id": "andorra-7",
+      "title": "Fluktruten over fjellet",
+      "text": "Under andre verdenskrig flyktet jøder og soldater fra de allierte gjennom Andorra. De gikk over fjellene fra det okkuperte Frankrike og kom seg unna politiet til nazistene.",
+      "sources": [
+        "snl-andorra"
+      ]
+    },
+    {
+      "id": "andorra-8",
+      "title": "Malerier for millioner",
+      "text": "Det Andorra solgte mest av til utlandet i 2023, var malerier og tegninger, for 51 millioner dollar. Deler til elektronikk og biler kom etterpå. Spania er den viktigste kunden.",
+      "sources": [
+        "wits-and"
+      ],
+      "note": "50,8 mill."
+    },
+    {
+      "id": "andorra-9",
+      "title": "Omtrent som Oslo",
+      "text": "Hele Andorra er på størrelse med Oslo kommune. Men i Oslo bor det over åtte ganger så mange. I Andorra er det nemlig mest bratte fjell, og en tredel er skog.",
+      "sources": [
+        "snl-andorra",
+        "vb-folketall",
+        "snl-oslo"
+      ],
+      "note": "Oslo rundt 730 000 / 82 904 = 8,8"
+    },
+    {
+      "id": "andorra-10",
+      "title": "Topp ved topp",
+      "text": "Landet er lite, men har 65 fjelltopper på over 2000 meter. Det høyeste er 2943 meter, nesten 500 meter høyere enn Galdhøpiggen. Nesten ingen steder er lavere enn 900 meter.",
+      "sources": [
+        "snl-andorras-geografi",
+        "snl-galdhopiggen"
+      ],
+      "note": "2943 − 2469 = 474"
+    },
+    {
+      "id": "andorra-11",
+      "title": "Språket heter katalansk",
+      "text": "I Andorra er katalansk det offisielle språket. Rundt sju millioner mennesker har det som førstespråk, de fleste i Spania. Andorra er det eneste landet der det er statens eget språk.",
+      "sources": [
+        "snl-katalansk",
+        "snl-andorra"
+      ]
+    },
+    {
+      "id": "andorra-12",
+      "title": "Kvinnene måtte vente til 1970",
+      "text": "Først i 1970 fikk kvinner stemme ved valg i Andorra. I Norge fikk alle kvinner stemmerett i 1913. Det første politiske partiet i Andorra kom i 1979.",
+      "sources": [
+        "snl-andorras-historie",
+        "snl-stemmerettens-historie-i-norge"
+      ]
+    },
+    {
+      "id": "andorra-13",
+      "title": "Skiland for sørboere",
+      "text": "Andorra er det største stedet for vintersport i hele Pyreneene. Mange kommer for å stå på ski og for å handle varer uten toll. To tredeler av økonomien kommer fra turister.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-andorra"
+      ]
+    },
+    {
+      "id": "andorra-14",
+      "title": "En avtale som varte i 715 år",
+      "text": "I 1278 ble Andorra delt mellom to herrer. Slik ble landet styrt helt til folket stemte fram en grunnlov i 1993. Samme år ble Andorra med i FN.",
+      "sources": [
+        "snl-andorras-historie"
+      ],
+      "note": "1993 − 1278 = 715"
+    },
+    {
+      "id": "andorra-15",
+      "title": "Dalen som forteller historien",
+      "text": "Dalen Madriu-Perafita-Claror står på verdensarvlista. Den viser hvordan folk i Pyreneene har levd av fjellet i tusenvis av år. Dalen dekker nesten en tidel av hele landet.",
+      "sources": [
+        "snl-andorras-geografi",
+        "snl-andorra"
+      ],
+      "note": "42,47 / 468 = 9 prosent"
+    },
+    {
+      "id": "andorra-16",
+      "title": "Strøm fra naboene",
+      "text": "Selv om Andorra har fjell og elver, lager landet bare rundt en femdel av strømmen sin selv. Resten kjøper det fra Spania og Frankrike. Det meste av egen strøm er vannkraft.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-andorra"
+      ]
+    },
+    {
+      "id": "andorra-17",
+      "title": "Under halvparten er andorranere",
+      "text": "I 2024 var litt under halvparten av dem som bodde i Andorra, statsborgere der. En firedel var fra Spania, og mange var fra Portugal og Frankrike. Folketallet har vokst med 11 prosent på ti år.",
+      "sources": [
+        "snl-andorra"
+      ]
+    },
+    {
+      "id": "andorra-18",
+      "title": "Lange liv og få barn",
+      "text": "Folk i Andorra blir i snitt 84 år gamle. Men de får få barn. Hver kvinne får i snitt 1,11 barn, og ikke noe annet land i Europa ligger så lavt.",
+      "sources": [
+        "snl-andorras-befolkning"
+      ]
+    },
+    {
+      "id": "andorra-19",
+      "title": "Høyst ti prosent skatt",
+      "text": "Lenge var Andorra et skatteparadis, der folk ikke betalte skatt av lønna. Etter press fra Frankrike ble det slutt i 2018. Men ingen betaler mer enn ti prosent.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-andorra"
+      ]
+    },
+    {
+      "id": "andorra-20",
+      "title": "Sterkere sammen",
+      "text": "På våpenskjoldet til Andorra står det på latin: «Forent dyd er sterkere». Skjoldet har fire felt. Ett av dem er for biskopen i Urgell, som fortsatt er fyrste. Flagget er blått, gult og rødt.",
+      "sources": [
+        "snl-andorras-flagg-og-vapen"
+      ]
+    }
+  ]
+}

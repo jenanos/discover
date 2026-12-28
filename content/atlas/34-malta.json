@@ -1,0 +1,235 @@
+{
+  "id": "malta",
+  "order": 34,
+  "name": "Malta",
+  "label": "Øystat i Middelhavet",
+  "place": "malta",
+  "compare": {
+    "place": "karmoy",
+    "name": "Karmøy"
+  },
+  "status": "published",
+  "accent": "#f4e08a",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Valletta",
+      "sources": [
+        "snl-valletta"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "581 000",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "315 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Ta' Dmejrek, 253 m",
+      "sources": [
+        "snl-malta"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Databrikker",
+      "sources": [
+        "wits-mlt"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-malta.webp",
+    "caption": "Folk bor på tre av øyene: Malta, Gozo og lille Comino.",
+    "credit": "atlas-kart-smaa"
+  },
+  "facts": [
+    {
+      "id": "malta-1",
+      "title": "Aldri minusgrader",
+      "text": "Malta er det eneste landet i Europa der det aldri er målt minusgrader. Somrene er varme og tørre, og regnet kommer mest om høsten og vinteren.",
+      "sources": [
+        "snl-malta"
+      ]
+    },
+    {
+      "id": "malta-2",
+      "title": "Tempel eldre enn det meste",
+      "text": "På Malta og Gozo står det templer av enorme steiner. De er rundt 5000 år gamle og blant de eldste som kjennes. Ett sted sto det en figur som trolig var tre meter høy.",
+      "sources": [
+        "snl-maltas-historie",
+        "snl-kunst-pa-malta"
+      ]
+    },
+    {
+      "id": "malta-3",
+      "title": "Arabisk med våre bokstaver",
+      "text": "Maltesisk kommer fra arabisk, som kom hit med erobrere rundt år 870. Det er den eneste formen for arabisk som skrives med samme alfabet som vi bruker.",
+      "sources": [
+        "snl-maltesisk"
+      ]
+    },
+    {
+      "id": "malta-4",
+      "title": "Medaljen i flagget",
+      "text": "I 1942 fikk hele Malta en medalje for mot av den britiske kongen. Øya var blitt bombet om og om igjen i krigen. Medaljen er tegnet inn i hjørnet av flagget.",
+      "sources": [
+        "snl-maltas-flagg-og-vapen",
+        "snl-maltas-historie"
+      ]
+    },
+    {
+      "id": "malta-5",
+      "title": "Ridderne på øya",
+      "text": "I 1530 fikk en orden av riddere Malta av keiseren. De styrte øya i over 250 år. Merket deres, et hvitt kors med åtte spisser, kalles fortsatt malteserkors.",
+      "sources": [
+        "snl-maltas-historie",
+        "snl-johannitterordenen",
+        "snl-malteserkors"
+      ]
+    },
+    {
+      "id": "malta-6",
+      "title": "Holdt ut i 1565",
+      "text": "I 1565 ble Malta beleiret av en stor tyrkisk styrke. Ridderne og folket holdt ut. Lederen het de la Valette, og hovedstaden Valletta har navn etter ham.",
+      "sources": [
+        "snl-maltas-historie"
+      ]
+    },
+    {
+      "id": "malta-7",
+      "title": "Hovedstad med 5000",
+      "text": "I selve Valletta bor det bare litt over 5000 mennesker. I området rundt bor det nesten en halv million. Hele den gamle byen står på verdensarvlista.",
+      "sources": [
+        "snl-maltas-befolkning",
+        "snl-valletta"
+      ]
+    },
+    {
+      "id": "malta-8",
+      "title": "Trangest i EU",
+      "text": "Malta er det tettest befolkede landet i EU. Det bor over 1800 mennesker på hver kvadratkilometer. På fastlandet i Norge er det rundt 17.",
+      "sources": [
+        "vb-folketall",
+        "vb-areal"
+      ],
+      "note": "581 252 / 315 = 1845; 5,61 mill / 323 807 = 17"
+    },
+    {
+      "id": "malta-9",
+      "title": "Nesten to Karmøy",
+      "text": "Hele Malta er 315 kvadratkilometer. Det er litt mindre enn to ganger Karmøy, og mindre enn Oslo. Den største øya er 246 kvadratkilometer, og Gozo er 67.",
+      "sources": [
+        "vb-areal",
+        "snl-malta",
+        "snl-maltas-geografi",
+        "snl-karmoy"
+      ],
+      "note": "315 / 177 = 1,8"
+    },
+    {
+      "id": "malta-10",
+      "title": "Vokste med en tredel",
+      "text": "På ti år, fra 2013 til 2023, ble det 29 prosent flere innbyggere på Malta. De fleste nye hadde flyttet hit fra andre land.",
+      "sources": [
+        "snl-maltas-befolkning"
+      ]
+    },
+    {
+      "id": "malta-11",
+      "title": "Databrikker er størst",
+      "text": "I 2023 solgte Malta databrikker til utlandet for rundt én milliard dollar. Det var mer enn noe annet. Tyskland er den største kunden.",
+      "sources": [
+        "wits-mlt"
+      ]
+    },
+    {
+      "id": "malta-12",
+      "title": "Nesten ikke ferskvann",
+      "text": "Malta har ingen innsjøer som varer hele året og nesten ingen elver. Derfor kan det bli for lite drikkevann, særlig om sommeren når det nesten ikke regner.",
+      "sources": [
+        "snl-malta"
+      ]
+    },
+    {
+      "id": "malta-13",
+      "title": "Jord i bagasjen",
+      "text": "Noe av jorda på Malta er hentet fra andre steder. Murer holder den på plass i trapper oppover åsene. Folk dyrker blant annet poteter, druer og blomkål.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-pa-malta"
+      ]
+    },
+    {
+      "id": "malta-14",
+      "title": "Minst grønn energi i EU",
+      "text": "Bare seks prosent av energien på Malta var fornybar i 2022. Det var minst i hele EU. I Norge kommer nesten all strømmen fra vann og vind.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-pa-malta",
+        "snl-energi-i-norge"
+      ]
+    },
+    {
+      "id": "malta-15",
+      "title": "Maleren som rømte",
+      "text": "Den italienske maleren Caravaggio flyktet til Malta etter å ha drept en mann i Roma. Han ble ridder, havnet i en ny slåsskamp og rømte. Bildet han malte, henger i Valletta.",
+      "sources": [
+        "snl-caravaggio",
+        "snl-valletta"
+      ]
+    },
+    {
+      "id": "malta-16",
+      "title": "Øya til Odyssevs",
+      "text": "I et gammelt gresk sagn ble helten Odyssevs holdt igjen av nymfen Kalypso på en øy. Mange har ment at det var Gozo, som er den nest største øya på Malta.",
+      "sources": [
+        "snl-gozo",
+        "snl-kalypso"
+      ]
+    },
+    {
+      "id": "malta-17",
+      "title": "Sand fra Sahara",
+      "text": "Noen ganger blåser det en varm vind fra Afrika over Malta. Den heter sjirokko og har med seg fint sandstøv fra ørkenen Sahara.",
+      "sources": [
+        "snl-malta",
+        "snl-sjirokko"
+      ]
+    },
+    {
+      "id": "malta-18",
+      "title": "Hunden som ligner på Egypt",
+      "text": "Faraohund har navn fordi den ligner på hunder i bilder fra det gamle Egypt. Malta mener at rasen kommer herfra, for her blir slike hunder brukt til jakt.",
+      "sources": [
+        "snl-faraohund"
+      ]
+    },
+    {
+      "id": "malta-19",
+      "title": "Britisk til 1964",
+      "text": "Malta var britisk koloni i 150 år og ble selvstendig i 1964. Engelsk er fortsatt et offisielt språk, ved siden av maltesisk.",
+      "sources": [
+        "snl-maltas-historie",
+        "snl-maltesisk"
+      ],
+      "note": "1814–1964"
+    },
+    {
+      "id": "malta-20",
+      "title": "Hvileplass for fugler",
+      "text": "Nesten 400 fuglearter er sett på Malta. Mange av dem stopper her når de flyr mellom Europa og Afrika. Av pattedyr er det bare 22 arter, og én av dem er kanin.",
+      "sources": [
+        "snl-malta"
+      ]
+    }
+  ]
+}

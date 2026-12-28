@@ -1,0 +1,218 @@
+{
+  "id": "storbritannia",
+  "order": 27,
+  "name": "Storbritannia",
+  "label": "Øyrike i Vest-Europa",
+  "place": "storbritannia",
+  "status": "published",
+  "accent": "#b3b8f2",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "London",
+      "sources": [
+        "snl-london"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "69,5 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "243 600 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Ben Nevis, 1343 m",
+      "sources": [
+        "snl-ben-nevis"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Gull og råolje",
+      "sources": [
+        "wits-gbr"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-storbritannia.webp",
+    "caption": "England, Skottland, Wales og Nord-Irland er ett land til sammen.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "storbritannia-1",
+      "title": "Verdens første T-bane",
+      "text": "London åpnet den første undergrunnsbanen i verden i 1863. Togene ble dratt av damplokomotiver, så det må ha vært mye røyk der nede. Først i 1905 fikk banen strøm.",
+      "sources": [
+        "snl-london",
+        "snl-undergrunnsbane"
+      ]
+    },
+    {
+      "id": "storbritannia-2",
+      "title": "Der vikingtiden sluttet",
+      "text": "I 1066 seilte kong Harald Hardråde til England med 300 skip for å bli konge der også. Han falt i slaget ved Stamford Bridge. Mange regner det som slutten på vikingtiden.",
+      "sources": [
+        "snl-slaget-ved-stamford-bridge"
+      ]
+    },
+    {
+      "id": "storbritannia-3",
+      "title": "Steinene fra Wales",
+      "text": "De eldste steinene i Stonehenge er fraktet nesten 400 kilometer, helt fra Wales. De største veier rundt 50 tonn. Anlegget er rettet mot der sola står opp ved midtsommer.",
+      "sources": [
+        "snl-stonehenge"
+      ]
+    },
+    {
+      "id": "storbritannia-4",
+      "title": "Øyene Norge pantsatte",
+      "text": "Shetland hørte til Norge i middelalderen. I 1469 ga kongen øyene som pant til Skottland, fordi datteren hans skulle gifte seg. Han fikk dem aldri igjen.",
+      "sources": [
+        "snl-shetland"
+      ]
+    },
+    {
+      "id": "storbritannia-5",
+      "title": "Uhyret ingen har funnet",
+      "text": "Innsjøen Loch Ness i Skottland er 230 meter dyp. Mange tror at sjøormen Nessie bor der. Folk har lett med avansert utstyr, men bare funnet vanlig fisk.",
+      "sources": [
+        "snl-loch-ness"
+      ]
+    },
+    {
+      "id": "storbritannia-6",
+      "title": "Norges beste kunde",
+      "text": "I 2023 kjøpte Storbritannia mer fra Norge enn noe annet land gjorde, for nesten 34 milliarder dollar. Både nordmenn og briter henter olje og gass opp av Nordsjøen.",
+      "sources": [
+        "wits-nor",
+        "snl-nordsjoen"
+      ],
+      "note": "33,7 mrd."
+    },
+    {
+      "id": "storbritannia-7",
+      "title": "Ravner som passer på",
+      "text": "I borgen Tower i London bor det tamme ravner med klipte vinger. Etter gammel skikk skal det alltid være minst seks av dem. De har holdt til der siden 1500-tallet.",
+      "sources": [
+        "snl-tower"
+      ]
+    },
+    {
+      "id": "storbritannia-8",
+      "title": "Klokka som sprakk",
+      "text": "Big Ben er egentlig navnet på klokka i tårnet, ikke på tårnet selv. Den sprakk i 1859, rett etter at den ble hengt opp. Så var den stille i fire år.",
+      "sources": [
+        "snl-big-ben"
+      ]
+    },
+    {
+      "id": "storbritannia-9",
+      "title": "Forfatteren alle spiller",
+      "text": "William Shakespeare skrev nesten førti skuespill for over 400 år siden. De blir fortsatt spilt over hele verden. Et av dem, «Hamlet», handler om en prins i Danmark.",
+      "sources": [
+        "snl-william-shakespeare"
+      ]
+    },
+    {
+      "id": "storbritannia-10",
+      "title": "Ulovlig å spille fotball",
+      "text": "I 1314 forbød kongen i England fotball, fordi folk ødela så mye når de spilte. På 1800-tallet laget engelskmennene reglene som ble til den fotballen vi har i dag.",
+      "sources": [
+        "snl-fotball"
+      ]
+    },
+    {
+      "id": "storbritannia-11",
+      "title": "Sytti år som dronning",
+      "text": "Elizabeth 2. var dronning i 70 år og sju måneder, fra 1952 til 2022. Så lenge har ingen andre konger eller dronninger i Europa styrt, så langt vi vet sikkert.",
+      "sources": [
+        "snl-elizabeth-2"
+      ]
+    },
+    {
+      "id": "storbritannia-12",
+      "title": "Verdens første frimerke",
+      "text": "De første frimerkene kom i Storbritannia i 1840. Femten år senere fikk Norge sitt første. Merket viste at portoen var betalt, akkurat som i dag.",
+      "sources": [
+        "snl-frimerker"
+      ]
+    },
+    {
+      "id": "storbritannia-13",
+      "title": "Fire gutter fra Liverpool",
+      "text": "The Beatles kom fra Liverpool og holdt sammen fra 1960 til 1970. Da de var på TV i USA for første gang i 1964, så 73 millioner mennesker på.",
+      "sources": [
+        "snl-the-beatles"
+      ]
+    },
+    {
+      "id": "storbritannia-14",
+      "title": "Turen som endret alt",
+      "text": "Charles Darwin seilte jorda rundt i fem år på skipet Beagle. Dyrene han så, fikk ham til å tenke på hvordan arter utvikler seg. Boka om det heter «Artenes opprinnelse».",
+      "sources": [
+        "snl-charles-darwin"
+      ]
+    },
+    {
+      "id": "storbritannia-15",
+      "title": "Vaksinen fra kua",
+      "text": "Legen Edward Jenner så at folk som hadde hatt kukopper, ikke fikk den farlige sykdommen kopper. I 1798 viste han at smitte fra kyr kunne beskytte folk. Slik kom den første vaksinen.",
+      "sources": [
+        "snl-edward-jenner"
+      ]
+    },
+    {
+      "id": "storbritannia-16",
+      "title": "Nettet er gratis",
+      "text": "Tim Berners-Lee fant opp World Wide Web, som ble åpnet for alle i 1991. Han ville at det skulle være gratis, så han tok ikke patent på det.",
+      "sources": [
+        "snl-tim-berners-lee"
+      ]
+    },
+    {
+      "id": "storbritannia-17",
+      "title": "Tre kors i ett flagg",
+      "text": "Det britiske flagget er satt sammen av tre kors. Ett er for England, ett er for Skottland og ett er for Irland. Drageflagget til Wales er ikke med.",
+      "sources": [
+        "snl-storbritannia-og-nord-irlands-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "storbritannia-18",
+      "title": "Best på banker",
+      "text": "Fire av fem i Storbritannia jobber med tjenester, som butikk, helse og bank. London er et av de største stedene i verden for penger. Landet har den sjette største økonomien på jorda.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-storbritannia"
+      ]
+    },
+    {
+      "id": "storbritannia-19",
+      "title": "Gull på reise",
+      "text": "Gull var det Storbritannia solgte mest av til utlandet i 2023, for 65 milliarder dollar. Det var tre ganger så mye som landet fikk for råolje, som kom på andreplass.",
+      "sources": [
+        "wits-gbr"
+      ],
+      "note": "65,2 mrd. mot 21,1 mrd. = 3,1"
+    },
+    {
+      "id": "storbritannia-20",
+      "title": "Plattform 9 3/4",
+      "text": "Harry Potter tar toget fra stasjonen King's Cross i London. Den finnes på ordentlig. Da den siste boka kom i 2007, ble det solgt 11 millioner på én dag i Storbritannia og USA.",
+      "sources": [
+        "snl-harry-potter"
+      ]
+    }
+  ]
+}

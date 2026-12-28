@@ -1,0 +1,239 @@
+{
+  "id": "litauen",
+  "order": 20,
+  "name": "Litauen",
+  "label": "Land i Baltikum",
+  "place": "litauen",
+  "status": "published",
+  "accent": "#f3d98a",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Vilnius",
+      "sources": [
+        "snl-vilnius"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "2,9 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "65 300 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Aukštojas, 294 m",
+      "sources": [
+        "snl-litauens-geografi"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Oljeprodukter",
+      "sources": [
+        "wits-ltu"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-litauen.webp",
+    "caption": "Den smale stripen ved kysten i vest er en sandtange på 98 kilometer.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "litauen-1",
+      "title": "Høyden med 200 000 kors",
+      "text": "Ved byen Šiauliai står det rundt 200 000 kors på en høyde. Folk har satt dem der for å minnes noen de savner. Flere prøvde å jevne høyden med jorda, men de klarte det aldri.",
+      "sources": [
+        "snl-korshoyden"
+      ]
+    },
+    {
+      "id": "litauen-2",
+      "title": "En gang en stormakt",
+      "text": "Rundt år 1400 strakte Litauen seg helt fra Østersjøen til Svartehavet. Riket omfattet hele Belarus og det meste av Ukraina. Nå er landet mindre enn Finnmark og Troms til sammen.",
+      "sources": [
+        "snl-litauens-historie",
+        "vb-areal",
+        "snl-finnmark"
+      ],
+      "note": "Finnmark 48 600 + Troms 26 000 = 74 600"
+    },
+    {
+      "id": "litauen-3",
+      "title": "Blant de siste kristne i Europa",
+      "text": "Litauerne trodde på gamle guder lenger enn nesten alle andre i Europa. De ble kristne først da landet gikk sammen med Polen i 1386. Da hadde Norge hatt kirker i over 350 år.",
+      "sources": [
+        "snl-litauens-historie"
+      ]
+    },
+    {
+      "id": "litauen-4",
+      "title": "Et språk fullt av gamle ord",
+      "text": "Av alle språk i slekt med norsk regnes litauisk som det mest gammeldagse. Det har beholdt mye som andre mistet for lenge siden, blant annet sju kasus.",
+      "sources": [
+        "snl-litauisk"
+      ],
+      "note": ""
+    },
+    {
+      "id": "litauen-5",
+      "title": "Femti tusen i Norge",
+      "text": "I 2022 bodde det rundt 50 000 personer med bakgrunn fra Litauen i Norge. De fleste av dem snakker litauisk hjemme. Litauen ble med i EU i 2004, og da ble det lettere å flytte hit.",
+      "sources": [
+        "snl-litauisk",
+        "snl-litauen"
+      ]
+    },
+    {
+      "id": "litauen-6",
+      "title": "Sandtangen på 98 kilometer",
+      "text": "En smal stripe av sand skiller en stor strandsjø fra havet. Den er 98 kilometer lang, og Litauen eier den nordlige halvdelen. Resten hører til Russland.",
+      "sources": [
+        "snl-litauens-geografi",
+        "snl-kurisches-haff"
+      ],
+      "note": ""
+    },
+    {
+      "id": "litauen-7",
+      "title": "Tidlig ute av Sovjetunionen",
+      "text": "Litauen var en av republikkene der flest ville ut av Sovjetunionen. I 1990 gikk folkebevegelsen for frihet til valg og vant. Året etter var landet selvstendig på ordentlig.",
+      "sources": [
+        "snl-litauen",
+        "snl-litauens-historie",
+        "snl-litauens-samtidshistorie"
+      ],
+      "note": ""
+    },
+    {
+      "id": "litauen-8",
+      "title": "Byen med 28 kirker",
+      "text": "Bare i gamlebyen i Vilnius ligger det 28 kirker. Universitetet er fra 1579 og er det eldste i Baltikum. Sentrum har vært på verdensarvlista siden 1994.",
+      "sources": [
+        "snl-vilnius"
+      ],
+      "note": ""
+    },
+    {
+      "id": "litauen-9",
+      "title": "Den midlertidige hovedstaden",
+      "text": "Mellom de to verdenskrigene holdt Polen byen Vilnius. Da måtte Kaunas være hovedstad i Litauen. Det var mer enn 90 kilometer unna, og de to landene var uvenner hele tida.",
+      "sources": [
+        "snl-litauens-historie",
+        "snl-kaunas"
+      ],
+      "note": ""
+    },
+    {
+      "id": "litauen-10",
+      "title": "Den hvite ridderen",
+      "text": "Riksvåpenet til Litauen viser en hvit ridder på rød bunn. Han heter Vytis og har vært et symbol for landet i lange tider. I sovjettiden var både våpenet og det gule, grønne og røde flagget forbudt.",
+      "sources": [
+        "snl-litauens-flagg-og-vapen"
+      ],
+      "note": ""
+    },
+    {
+      "id": "litauen-11",
+      "title": "Storkens rike",
+      "text": "Flere tusen par storker hekker i Litauen hvert år. Den svarte storken, som er mye sjeldnere, har over 300 par. I Norge har storken aldri hekket, men den kommer på besøk av og til.",
+      "sources": [
+        "snl-dyreliv-i-litauen",
+        "snl-stork"
+      ],
+      "note": ""
+    },
+    {
+      "id": "litauen-12",
+      "title": "De som ble borte",
+      "text": "Før andre verdenskrig var rundt åtte prosent av folk i Litauen jøder, og enda flere i Vilnius. Rundt ni av ti av dem ble drept under krigen. Etterpå ble de fleste synagogene i byen revet.",
+      "sources": [
+        "snl-litauens-historie",
+        "snl-vilnius"
+      ]
+    },
+    {
+      "id": "litauen-13",
+      "title": "Økonomien som vokste",
+      "text": "Fra 2013 til 2023 vokste økonomien i Litauen med 72 prosent. Hver innbygger tjener likevel fortsatt mye mindre enn snittet i EU. Landet har brukt euro siden 2015.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-litauen"
+      ],
+      "note": ""
+    },
+    {
+      "id": "litauen-14",
+      "title": "Olje uten store oljefelt",
+      "text": "Litauen har bare litt egen olje, men et stort raffineri. Det lager bensin og diesel av olje fra andre land. I 2023 var slike produkter det landet solgte mest av.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-litauen",
+        "wits-ltu"
+      ]
+    },
+    {
+      "id": "litauen-15",
+      "title": "Atomkraftverket som ble stengt",
+      "text": "Litauen fikk en gang over 70 prosent av strømmen fra ett eneste atomkraftverk. EU mente det ikke var trygt nok, og i 2009 ble det stengt. Nå må landet kjøpe mye strøm utenfra.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-litauen"
+      ],
+      "note": ""
+    },
+    {
+      "id": "litauen-16",
+      "title": "Kommer gassen på skip?",
+      "text": "Ja, siden 2014. Da åpnet Litauen en havn i Klaipėda for gass som er kjølt ned til væske. Slik slipper landet å være avhengig av gassrør fra Russland.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-litauen"
+      ],
+      "note": ""
+    },
+    {
+      "id": "litauen-17",
+      "title": "Presidenten fra Vilnius",
+      "text": "Dalia Grybauskaitė var president i Litauen fra 2009 til 2019. Hun vant i første runde med 68 prosent av stemmene. Før det hadde hun ansvaret for pengene til hele EU.",
+      "sources": [
+        "snl-dalia-grybauskait"
+      ],
+      "note": ""
+    },
+    {
+      "id": "litauen-18",
+      "title": "Stor forskjell på menn og kvinner",
+      "text": "I Litauen kan kvinner vente å bli nesten 82 år, men menn bare 71. I tillegg flyttet mange unge ut. Derfor ble det nesten tre prosent færre innbyggere fra 2013 til 2023.",
+      "sources": [
+        "snl-litauens-befolkning"
+      ],
+      "note": "81,7 − 70,8 = 10,9"
+    },
+    {
+      "id": "litauen-19",
+      "title": "Raspeball med navn etter luftskip",
+      "text": "Nasjonalretten i Litauen heter cepelinai. Den ligner på norsk raspeball, men er avlang. Navnet kommer fra de tyske zeppelinerne, luftskip som fløy over landet i første verdenskrig.",
+      "sources": [
+        "snl-cepelinai"
+      ],
+      "note": ""
+    },
+    {
+      "id": "litauen-20",
+      "title": "Maleren som så musikk",
+      "text": "Mikalojus Čiurlionis var både maler og komponist, og han opplevde lyd og farge sammen. Museet i Kaunas med bildene hans er fra 1921 og er landets eldste kunstmuseum.",
+      "sources": [
+        "snl-mikalojus-iurlionis",
+        "snl-kaunas"
+      ]
+    }
+  ]
+}

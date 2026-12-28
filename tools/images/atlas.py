@@ -3,7 +3,7 @@
 <data> har dem/<id>.nc (ETOPO 2022, NOAA) og ne/ (Natural Earth 1:10m).
 Hele bildet er 1920 x 1080. Landet plasseres i ruten BOX til venstre, og kartet tones ut under teksten.
 """
-import os, sys
+import json, os, sys
 import numpy as np, shapefile
 from netCDF4 import Dataset
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
@@ -31,12 +31,19 @@ def sample(dem, lon, lat):
     r = (lat - la[0]) / (la[-1] - la[0]) * (len(la) - 1)
     c = (lon - lo[0]) / (lo[-1] - lo[0]) * (len(lo) - 1)
     inside = (r >= 0) & (r <= len(la) - 1) & (c >= 0) & (c <= len(lo) - 1)
-    return np.where(inside, map_coordinates(z, [r, c], order=1, mode='nearest'), np.nan)
+    return np.where(inside, map_coordinates(z, [r, c], order=3 if len(la) < 900 else 1, mode='nearest'), np.nan)
 
 
 def countries(data):
     r = shapefile.Reader(f'{data}/ne/ne_10m_admin_0_countries/ne_10m_admin_0_countries.shp', encoding='utf-8')
     return [(s.record['ADM0_A3'], shape(s.shape.__geo_interface__)) for s in r.iterShapeRecords()]
+
+
+def small(data, key, iso):
+    """Et svært lite land og naboene fra OpenStreetMap, klippet av hent.py. Gir land og grenser i samme form som Natural Earth."""
+    land = [(k, shape(g)) for k, g in json.load(open(f'{data}/osm/{key}.json')).items()]
+    rest = [g for k, g in land if k != iso]
+    return land, [a.boundary.intersection(b.buffer(2e-4)) for i, a in enumerate(rest) for b in rest[i + 1:]]
 
 
 def lakes(data):
@@ -88,6 +95,9 @@ def frame(c, land):
 
 def render(key, data, out, geo):
     c = LAND[key]
+    if c.get('lite'):
+        land, border = small(data, key, c['iso'])
+        geo = {**geo, 'land': land, 'borders': [q for g in border for q in getattr(g, 'geoms', [g]) if q.geom_type == 'LineString'], 'doubt': [], 'lakes': []}
     fwd, main, P, m, px, lon, lat = frame(c, geo['land'])
     x0, y0, x1, y1 = P.bounds; lon0 = c['mid'][0]
     z = np.full(lon.shape, np.nan)
@@ -177,7 +187,7 @@ def render(key, data, out, geo):
         u, v = px(*fwd.transform(lo, la))
         if kind == 'hav': write(u, v, text, fonts['hav'], (150, 190, 214, 225))
         else: write(u, v, text, fonts['nabo'], (214, 219, 222, 235))
-        if u < 96 or u > 1010 or v < 54 or v > 690: print(f'  {key}: {text} ligger på {u:.0f},{v:.0f}')
+        if u - fonts['nabo'].getlength(text) / 2 < 20 or u < 96 or u > 1010 or v < 54 or v > 690: print(f'  {key}: {text} ligger på {u:.0f},{v:.0f}')
     lo, la, text, side = c['by']
     u, v = px(*fwd.transform(lo, la))
     dr.ellipse((u - 9, v - 9, u + 9, v + 9), fill=(255, 255, 255, 255), outline=(10, 16, 22, 255), width=3)
@@ -199,4 +209,4 @@ if __name__ == '__main__':
     geo = {'land': countries(data), 'lakes': lakes(data), 'dem': dem,
            'borders': lines(data, 'ne_10m_admin_0_boundary_lines_land'), 'doubt': lines(data, 'ne_10m_admin_0_boundary_lines_disputed_areas'),
            'fonts': {'hav': f(27), 'nabo': f(30), 'by': f(33, True)}}
-    for key in only or LAND: render(key, data, out, geo)
+    for key in only or [k for k, c in LAND.items() if 'navn' in c]: render(key, data, out, geo)

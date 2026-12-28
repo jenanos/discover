@@ -4,8 +4,10 @@
 | --- | --- |
 | `lag.ts` | Lager oppslagsfiler og fyller på `content/sources/` og `content/credits/` fra en kort arbeidsfil: `node tools/innhold/lag.ts <arbeidsfil.json>` |
 | `kilde.py` | Finner setninger i en nedlastet side eller PDF: `.data/venv/bin/python -I tools/innhold/kilde.py side.html 'tonn\|prosent'` |
+| `snl.py` | Henter artikler fra Store norske leksikon til `.data/kilder/`: `python3 tools/innhold/snl.py -n 1500 Sverige "elg"`. Finnes ikke artikkelen, tas første søketreff, så sjekk tittelen |
+| `skriv.py` | Lager land i Atlas, eller fletter inn flere fakta, fra en kort tekstfil: `python3 tools/innhold/skriv.py .data/tekst/norden.txt --sjekk`. Formatet står øverst i skriptet |
 
-Arbeidsfila legges utenfor repoet eller i `.data/`. Slik ser den ut:
+Arbeidsfila til `lag.ts` legges utenfor repoet eller i `.data/`. Slik ser den ut:
 
 ```json
 {

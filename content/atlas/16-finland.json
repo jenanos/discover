@@ -1,0 +1,232 @@
+{
+  "id": "finland",
+  "order": 16,
+  "name": "Finland",
+  "label": "Land i Norden",
+  "place": "finland",
+  "status": "published",
+  "accent": "#b5d7f2",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Helsingfors",
+      "sources": [
+        "snl-finland"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "5,6 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "338 000 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Háldi, 1324 m",
+      "sources": [
+        "snl-halti"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Oljeprodukter og tremasse",
+      "sources": [
+        "wits-fin"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-finland.webp",
+    "caption": "Finland er de tusen sjøers land. De mørkeblå flekkene er innsjøer.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "finland-1",
+      "title": "Fjellet Norge nesten ga bort",
+      "text": "Finlands høyeste punkt ligger rett ved grensen, og fjellet er enda høyere i Norge. Da Finland fylte 100 år i 2017, ville mange gi dem en topp i gave. Regjeringen sa nei på grunn av jussen.",
+      "sources": [
+        "snl-halti"
+      ]
+    },
+    {
+      "id": "finland-2",
+      "title": "Finnene tok badstua med til Norge",
+      "text": "Sauna er et finsk ord. På 1600-tallet hadde badstua nesten forsvunnet på Østlandet, men kom tilbake da finner flyttet hit. I nord tok kvenene den med seg rundt år 1700.",
+      "sources": [
+        "snl-badstue"
+      ],
+      "note": ""
+    },
+    {
+      "id": "finland-3",
+      "title": "Mummitrollet er finsk",
+      "text": "Tove Jansson var finlandssvensk og skrev bøkene om Mummidalen på svensk. Den første kom i 1945, da krigen nettopp var over. Hun laget både tekst og tegninger selv.",
+      "sources": [
+        "snl-mummitrollet",
+        "snl-tove-jansson"
+      ],
+      "note": ""
+    },
+    {
+      "id": "finland-4",
+      "title": "Fra gummistøvler til mobiler",
+      "text": "Nokia begynte med papir, gummi og kabler. Så ble selskapet verdens største på mobiltelefoner. Da smarttelefonene kom, tapte Nokia. Nå lager de utstyr til mobilnett.",
+      "sources": [
+        "snl-nokia"
+      ],
+      "note": ""
+    },
+    {
+      "id": "finland-5",
+      "title": "Studenten som ga bort Linux",
+      "text": "Linus Torvalds var student i Helsingfors da han laget Linux i 1991 og lot alle bruke det gratis. I dag kjører nesten alle superdatamaskiner på Linux, og Android bygger på det.",
+      "sources": [
+        "snl-linus-torvalds",
+        "snl-linux"
+      ],
+      "note": ""
+    },
+    {
+      "id": "finland-6",
+      "title": "Et lager for tusener av år",
+      "text": "På halvøya Olkiluoto har finnene laget et lager 400 meter nede i fjellet. Der skal brukt atombrensel ligge trygt i mange tusen år. Det blir det første i verden av sitt slag.",
+      "sources": [
+        "snl-onkalo"
+      ],
+      "note": ""
+    },
+    {
+      "id": "finland-7",
+      "title": "Den flyvende finnen",
+      "text": "Paavo Nurmi løp fra alle på 1920-tallet. Han vant ni OL-gull og tre sølv, og ingen mannlig friidrettsutøver har flere medaljer. Han var verdens beste på alt fra 1500 meter og oppover.",
+      "sources": [
+        "snl-paavo-nurmi"
+      ]
+    },
+    {
+      "id": "finland-8",
+      "title": "Sangene som ble en nasjonalbok",
+      "text": "Legen Elias Lönnrot reiste rundt og samlet gamle sanger. Av dem laget han Kalevala i 1849. Boka har inspirert rundt 2500 kunstverk og mye av musikken til Jean Sibelius.",
+      "sources": [
+        "snl-kalevala"
+      ],
+      "note": ""
+    },
+    {
+      "id": "finland-9",
+      "title": "Innsjøen med sin egen sel",
+      "text": "Saimen er landets største innsjø og full av øyer. Strandlinja er 13 700 kilometer lang. Her lever en egen slags ringsel, en av få seler i verden som holder til i ferskvann.",
+      "sources": [
+        "snl-saimaa"
+      ]
+    },
+    {
+      "id": "finland-10",
+      "title": "Julenissen har adresse",
+      "text": "Tusenvis av turister reiser til Rovaniemi ved polarsirkelen for å besøke julenissen. Men han har flere hjem, også i Drøbak. På finsk heter han joulupukki.",
+      "sources": [
+        "snl-rovaniemi",
+        "snl-julenissen"
+      ],
+      "note": ""
+    },
+    {
+      "id": "finland-11",
+      "title": "Øyene som bestemmer selv",
+      "text": "Åland har over 6700 øyer, holmer og skjær, og språket der er svensk. Øyene har sitt eget parlament, flagg, politi og frimerker. Det er ikke lov å ha soldater der.",
+      "sources": [
+        "snl-aland"
+      ]
+    },
+    {
+      "id": "finland-12",
+      "title": "Et språk med 15 kasus",
+      "text": "Finsk ligner på estisk, men er ikke i slekt med svensk og norsk. I stedet for små ord som «i» og «på» får ordene nye endelser. Derfor har hvert ord 15 former i entall.",
+      "sources": [
+        "snl-finsk"
+      ],
+      "note": ""
+    },
+    {
+      "id": "finland-13",
+      "title": "Lite land mot kjempe",
+      "text": "I november 1939 angrep Sovjetunionen. Finnene kledde seg i hvitt og gikk på ski i kulda. De holdt ut i over hundre dager, men måtte til slutt gi fra seg en del av landet.",
+      "sources": [
+        "snl-vinterkrigen"
+      ],
+      "note": "30. nov–13. mars = 105 dager"
+    },
+    {
+      "id": "finland-14",
+      "title": "Skog på det meste av landet",
+      "text": "Rundt 72 prosent av landjorda i Finland er dekket av skog. Derfor er tremasse, planker og papp blant det landet selger mest av. I 2023 solgte det også cruiseskip for to milliarder dollar.",
+      "sources": [
+        "snl-finland",
+        "wits-fin"
+      ],
+      "note": "Tremasse 2,5, skip 2,2, trelast 2,0, papp 1,8 mrd. USD"
+    },
+    {
+      "id": "finland-15",
+      "title": "Tre verdensmestere i Formel 1",
+      "text": "Finland har bare 5,6 millioner folk, men har hatt tre verdensmestere i Formel 1: Keke Rosberg, Mika Häkkinen og Kimi Räikkönen. Norge har aldri hatt noen.",
+      "sources": [
+        "snl-kimi-raikkonen",
+        "snl-formel-1"
+      ]
+    },
+    {
+      "id": "finland-16",
+      "title": "Kjoler til hele verden",
+      "text": "Marimekko startet i 1951 med store, fargerike mønstre på stoff. Navnet betyr «Maris kjole». Valmuemønsteret fra 1964 er så kjent at det fortsatt trykkes på alt fra kopper til gardiner.",
+      "sources": [
+        "snl-marimekko"
+      ],
+      "note": ""
+    },
+    {
+      "id": "finland-17",
+      "title": "Møbler av bøyd tre",
+      "text": "Arkitekten Alvar Aalto bøyde tre til stoler og krakker som fortsatt lages. Han tegnet også hus og biblioteker, og en glassvase med bølgete kant som er blitt et ikon.",
+      "sources": [
+        "snl-alvar-aalto"
+      ]
+    },
+    {
+      "id": "finland-18",
+      "title": "Festningen på øyene",
+      "text": "Utenfor Helsingfors ligger Sveaborg, en festning spredt på flere øyer. Svenskene begynte å bygge den i 1748. I 1808 ga de den likevel opp til russerne, og nå er den verdensarv.",
+      "sources": [
+        "snl-sveaborg"
+      ],
+      "note": ""
+    },
+    {
+      "id": "finland-19",
+      "title": "Svensk, så russisk, så fritt",
+      "text": "Finland var en del av Sverige i over 600 år. I 1809 tok tsaren i Russland over. Først i desember 1917, under den russiske revolusjonen, ble landet sitt eget.",
+      "sources": [
+        "snl-finlands-historie"
+      ],
+      "note": "1150–1809"
+    },
+    {
+      "id": "finland-20",
+      "title": "Tidlig stemmerett for kvinner",
+      "text": "Kvinner i Finland fikk stemmerett ved valg i 1906, før alle andre land i Europa. I Norge fikk alle kvinner det samme i 1913. Frankrike ventet helt til 1944.",
+      "sources": [
+        "snl-stemmerett"
+      ]
+    }
+  ]
+}

@@ -63,11 +63,35 @@
       "note": "1 001 450 / 323 807 = 3,1. 118,4 / 5,61 = 21,1."
     },
     {
+      "id": "egypt-9",
+      "title": "Steinen som løste gåten",
+      "text": "Ingen kunne lese hieroglyfer da Rosettasteinen ble funnet i 1799. På den sto den samme teksten tre ganger, blant annet på gresk. Dermed kunne forskerne finne ut hva tegnene betydde.",
+      "sources": [
+        "snl-rosettasteinen"
+      ]
+    },
+    {
       "id": "egypt-2",
       "title": "Snarveien mellom Europa og Asia",
       "text": "Suezkanalen er 193 kilometer lang og åpnet i 1869. Da ble reisen mellom Europa og Asia rundt 30 dager kortere. Skipene slipper å seile rundt hele Afrika.",
       "sources": [
         "snl-suezkanalen"
+      ]
+    },
+    {
+      "id": "egypt-10",
+      "title": "Konge da han var ni år",
+      "text": "Tutankhamon ble farao da han var ni, og døde ti år senere. Han rakk ikke å bestemme så mye. Likevel er han den mest kjente av alle faraoene, fordi graven hans var full av skatter.",
+      "sources": [
+        "snl-tutankhamon"
+      ]
+    },
+    {
+      "id": "egypt-11",
+      "title": "Hellige katter",
+      "text": "I det gamle Egypt var katten hellig. Når en katt døde, kunne den bli balsamert og gravlagt på en egen gravplass. Mumier av katter ligger nå på museer over hele verden.",
+      "sources": [
+        "snl-katt"
       ]
     },
     {
@@ -79,11 +103,35 @@
       ]
     },
     {
+      "id": "egypt-12",
+      "title": "Hun ble farao",
+      "text": "Hatshepsut skulle bare styre til stesønnen ble stor nok. Etter en tid lot hun seg krone til konge selv, noe som var svært uvanlig. Hun styrte i fred og sendte folk på handelsferd langt sør i Afrika.",
+      "sources": [
+        "snl-hatshepsut"
+      ]
+    },
+    {
       "id": "egypt-4",
       "title": "Verdens lengste elv",
       "text": "Nilen er 6671 kilometer lang og blir regnet som verdens lengste elv. Der den møter Middelhavet, brer den seg ut i et delta som er 240 kilometer bredt.",
       "sources": [
         "snl-nilen"
+      ]
+    },
+    {
+      "id": "egypt-13",
+      "title": "Templet som ble flyttet",
+      "text": "Da den nye demningen ble bygget, ville Abu Simbel havnet under vann. På 1960-tallet ble templene tatt fra hverandre og bygget opp igjen 64 meter høyere. Statuene foran er 22 meter høye.",
+      "sources": [
+        "snl-abu-simbel"
+      ]
+    },
+    {
+      "id": "egypt-14",
+      "title": "Slik ble en mumie laget",
+      "text": "Først tok de ut organene. Så ble kroppen tørket med naturlig salt fra ørkenen. Til slutt ble den pakket inn i flere lag med lin. Hvor fint det ble gjort, kom an på hvor rik du var.",
+      "sources": [
+        "snl-mumie"
       ]
     },
     {
@@ -95,12 +143,37 @@
       ]
     },
     {
+      "id": "egypt-15",
+      "title": "Han målte jorda med en skygge",
+      "text": "For over 2000 år siden regnet Eratosthenes ut hvor stor jorda er. Han målte skygger i Alexandria og brukte avstanden til en by lenger sør. Svaret bommet med bare rundt ti prosent.",
+      "sources": [
+        "snl-eratosthenes"
+      ]
+    },
+    {
       "id": "egypt-6",
       "title": "Alle skattene i samme museum",
       "text": "I november 2025 åpnet et stort nytt museum ved pyramidene. For første gang siden graven ble funnet i 1922, skal alle de 5000 tingene fra kong Tutankhamon vises sammen.",
       "sources": [
         "aljazeera-gem"
       ]
+    },
+    {
+      "id": "egypt-16",
+      "title": "Billa som trillet sola",
+      "text": "Skarabeen er en bille som triller møkk til runde kuler. De gamle egypterne tenkte på solguden når de så den. De laget tusenvis av små amuletter formet som billa.",
+      "sources": [
+        "snl-skarabi"
+      ]
+    },
+    {
+      "id": "egypt-17",
+      "title": "Kongen av mål",
+      "text": "Mohamed Salah fra Egypt ble toppskårer i engelsk Premier League fire ganger på åtte sesonger. Med Liverpool vant han Mesterligaen i 2019 og ligaen i 2020 og 2025.",
+      "sources": [
+        "snl-mohamed-salah"
+      ],
+      "note": "Sesongene 2017/18, 2018/19, 2021/22 og 2024/25"
     },
     {
       "id": "egypt-7",
@@ -111,11 +184,35 @@
       ]
     },
     {
+      "id": "egypt-18",
+      "title": "Dronningen som tapte mot Roma",
+      "text": "Kleopatra styrte Egypt fra år 51 til 31 før vår tidsregning. Hun slo seg sammen med romerne Cæsar og Antonius, men tapte mot han som ble keiser Augustus. Hun var den siste i sin slekt på tronen.",
+      "sources": [
+        "snl-kleopatra"
+      ]
+    },
+    {
       "id": "egypt-8",
       "title": "Papir av en sumpplante",
       "text": "I oldtiden dyrket egypterne papyrus. De skar stengelen i tynne strimler, la dem på kryss og presset dem til ark. Av planten laget de også tau, kurver og båter.",
       "sources": [
         "snl-papyrus"
+      ]
+    },
+    {
+      "id": "egypt-19",
+      "title": "Stemmen som samlet araberne",
+      "text": "Sangeren Umm Kulthum holdt konserter som ble sendt direkte på radio fra 1937 og til kort før hun døde i 1975. Flere millioner satt og hørte på, i Egypt og resten av den arabiske verden.",
+      "sources": [
+        "snl-umm-kulthum"
+      ]
+    },
+    {
+      "id": "egypt-20",
+      "title": "Bilder som ble til skrift",
+      "text": "Egypterne skrev med hieroglyfer i over 3000 år. Noen tegn betyr det de ligner, andre står for lyder. Egypterne kalte skriften «gudenes ord» og trodde gudene hadde laget den.",
+      "sources": [
+        "snl-hieroglyfer"
       ]
     }
   ]

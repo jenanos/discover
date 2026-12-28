@@ -1,0 +1,221 @@
+{
+  "id": "tsjekkia",
+  "order": 38,
+  "name": "Tsjekkia",
+  "label": "Land i Mellom-Europa",
+  "place": "tsjekkia",
+  "status": "published",
+  "accent": "#a8c5f5",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Praha",
+      "sources": [
+        "snl-praha"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "10,9 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "78 900 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Sněžka, 1602 m",
+      "sources": [
+        "snl-tsjekkia"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Telefoner og biler",
+      "sources": [
+        "wits-cze"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-tsjekkia.webp",
+    "caption": "Fram til 1993 var Tsjekkia og Slovakia ett land, Tsjekkoslovakia.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "tsjekkia-1",
+      "title": "Askepott på julaften",
+      "text": "«Tre nøtter til Askepott» ble laget i Tsjekkoslovakia og Øst-Tyskland i 1973. Én norsk mann snakker for alle rollene. I 2021 så 932 000 nordmenn på.",
+      "sources": [
+        "snl-tre-notter-til-askepott"
+      ]
+    },
+    {
+      "id": "tsjekkia-2",
+      "title": "Ordet robot er tsjekkisk",
+      "text": "Ordet robot ble brukt første gang i et teaterstykke fra Tsjekkia i 1920. Det kommer av et ord for tvunget arbeid. Forfatteren het Karel Čapek, og broren hans fant på ordet.",
+      "sources": [
+        "snl-robot",
+        "snl-karel-apek"
+      ]
+    },
+    {
+      "id": "tsjekkia-3",
+      "title": "Mest øl i verden",
+      "text": "Tsjekkerne drikker mest øl i verden. I 2020 gikk det med 182 liter per person. Det er nesten dobbelt så mye som i Østerrike, som kom på andreplass.",
+      "sources": [
+        "snl-ol"
+      ],
+      "note": "182 / 97 = 1,9"
+    },
+    {
+      "id": "tsjekkia-4",
+      "title": "Byen bak pilsen",
+      "text": "Pils har navn etter byen Plzeň, som heter Pilsen på tysk. Der ble den første lyse pilsen brygget i 1842. Mannen som gjorde det, kom fra Bayern i Tyskland.",
+      "sources": [
+        "snl-pils",
+        "snl-plze"
+      ]
+    },
+    {
+      "id": "tsjekkia-5",
+      "title": "Den stille skilsmissen",
+      "text": "1. januar 1993 ble Tsjekkoslovakia delt i to land på fredelig vis. Tsjekkia fikk beholde flagget. Slovakia laget seg et nytt.",
+      "sources": [
+        "snl-tsjekkoslovakia",
+        "snl-tsjekkias-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "tsjekkia-6",
+      "title": "Revolusjon på noen uker",
+      "text": "I 1989 gikk store mengder folk ut i gatene i Praha. Etter få uker ga kommunistene fra seg makten, helt uten vold. Det kalles fløyelsrevolusjonen.",
+      "sources": [
+        "snl-floyelsrevolusjonen"
+      ]
+    },
+    {
+      "id": "tsjekkia-7",
+      "title": "Forfatter ble president",
+      "text": "Václav Havel skrev skuespill og satt flere år i fengsel for det han mente. Etter revolusjonen ble han president, først i Tsjekkoslovakia og så i Tsjekkia.",
+      "sources": [
+        "snl-vaclav-havel"
+      ]
+    },
+    {
+      "id": "tsjekkia-8",
+      "title": "Bro fra middelalderen",
+      "text": "Karlsbroen i Praha ble påbegynt i 1357 og er nesten 500 meter lang. Den er laget av stein og har tolv statuer av helgener. En eldre bro på samme sted ble ødelagt i 1342.",
+      "sources": [
+        "snl-karlsbroen"
+      ]
+    },
+    {
+      "id": "tsjekkia-9",
+      "title": "Våknet som en bille",
+      "text": "I en fortelling av Franz Kafka fra Praha våkner en mann og er blitt til en stor bille. Kafka ba en venn brenne alt han hadde skrevet. Vennen ga det ut i stedet.",
+      "sources": [
+        "snl-franz-kafka"
+      ]
+    },
+    {
+      "id": "tsjekkia-10",
+      "title": "Tre gull i samme OL",
+      "text": "Løperen Emil Zátopek vant både 5000 meter, 10 000 meter og maraton i OL i 1952. Kona Dana vant gull i spyd samme dag som han vant 5000 meter.",
+      "sources": [
+        "snl-emil-zatopek"
+      ]
+    },
+    {
+      "id": "tsjekkia-11",
+      "title": "Erter løste en gåte",
+      "text": "Munken Gregor Mendel krysset erteplanter i klosterhagen i Brno. Slik fant han ut hvordan egenskaper går i arv. Først i 1900, 16 år etter at han døde, ble arbeidet hans oppdaget på nytt.",
+      "sources": [
+        "snl-gregor-mendel"
+      ]
+    },
+    {
+      "id": "tsjekkia-12",
+      "title": "Leirmannen på loftet",
+      "text": "Et sagn forteller at en rabbiner i Praha laget en mann av leire, en golem. Den skulle beskytte jødene, men ble farlig. Restene skal ligge på loftet i en gammel synagoge.",
+      "sources": [
+        "snl-golem"
+      ]
+    },
+    {
+      "id": "tsjekkia-13",
+      "title": "Laget musikk uten å høre",
+      "text": "Komponisten Bedřich Smetana ble helt døv i 1874. Likevel skrev han «Moldau», som har navn etter elva gjennom Praha. Det er hans mest kjente stykke.",
+      "sources": [
+        "snl-bed-ich-smetana"
+      ]
+    },
+    {
+      "id": "tsjekkia-14",
+      "title": "Dansen polka er herfra",
+      "text": "Polka oppsto trolig i Praha rundt 1830. Dansen ble svært populær i hele Europa. I Norge danser folk den fortsatt som gammeldans.",
+      "sources": [
+        "snl-polka"
+      ]
+    },
+    {
+      "id": "tsjekkia-15",
+      "title": "Biler til Norge",
+      "text": "Škoda kommer fra Tsjekkia og solgte 863 000 biler i 2022. Året etter var det det femte mest solgte bilmerket i Norge. Elbilen Enyaq solgte best.",
+      "sources": [
+        "snl-koda"
+      ]
+    },
+    {
+      "id": "tsjekkia-16",
+      "title": "Telefoner foran biler",
+      "text": "I 2023 solgte Tsjekkia telefoner og sendeutstyr til utlandet for 16 milliarder dollar. Det var mer enn biler. En tredel av alt landet selger, går til Tyskland.",
+      "sources": [
+        "wits-cze"
+      ],
+      "note": "16,2; 32,8 prosent"
+    },
+    {
+      "id": "tsjekkia-17",
+      "title": "To stjernekikkere i Praha",
+      "text": "Dansken Tycho Brahe flyttet til Praha i 1599, og Johannes Kepler ble hjelperen hans. Kepler fant ut at planetene ikke går i sirkler, men i avlange baner rundt sola.",
+      "sources": [
+        "snl-tycho-brahe",
+        "snl-johannes-kepler"
+      ]
+    },
+    {
+      "id": "tsjekkia-18",
+      "title": "Løve med to haler",
+      "text": "I riksvåpenet er det en løve av sølv med krone av gull og dobbel hale. Den var merket til Böhmen, som var et eget kongerike i middelalderen.",
+      "sources": [
+        "snl-tsjekkias-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "tsjekkia-19",
+      "title": "Eldst i Mellom-Europa",
+      "text": "Karlsuniversitetet i Praha er fra 1348 og var det første i Sentral-Europa. I Norge måtte vi vente til 1811 før Kongen sa ja til et universitet.",
+      "sources": [
+        "snl-praha",
+        "snl-universitetet-i-oslo"
+      ]
+    },
+    {
+      "id": "tsjekkia-20",
+      "title": "Stridsvogner mot våren",
+      "text": "I 1968 fikk folk i Tsjekkoslovakia mer frihet. Det ble kalt Prahavåren. I august rykket soldater fra Sovjetunionen og andre land inn og stoppet det.",
+      "sources": [
+        "snl-prahavaren"
+      ]
+    }
+  ]
+}

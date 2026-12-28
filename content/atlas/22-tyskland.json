@@ -1,0 +1,229 @@
+{
+  "id": "tyskland",
+  "order": 22,
+  "name": "Tyskland",
+  "label": "Land i Mellom-Europa",
+  "place": "tyskland",
+  "status": "published",
+  "accent": "#f1d27c",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Berlin",
+      "sources": [
+        "snl-berlin"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "83,5 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "357 700 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Zugspitze, 2962 m",
+      "sources": [
+        "snl-zugspitze"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Biler og medisiner",
+      "sources": [
+        "wits-deu"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-tyskland.webp",
+    "caption": "Tyskland har ni naboland. Alpene i sør er de eneste virkelig høye fjellene.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "tyskland-1",
+      "title": "Muren gjennom byen",
+      "text": "I 1961 bygde Øst-Tyskland en mur rundt Vest-Berlin, så folk ikke skulle flykte. Venner og familier ble skilt i 28 år. 9. november 1989 ble den åpnet, og folk klatret opp på den og jublet.",
+      "sources": [
+        "snl-berlinmuren"
+      ],
+      "note": "1961–1989"
+    },
+    {
+      "id": "tyskland-2",
+      "title": "Verdens første bil",
+      "text": "Karl Benz viste fram en bil med bensinmotor i 1886. Den hadde tre hjul. Kona Bertha var den første som kjørte en slik bil et langt stykke. Hun var med på både pengene og ideene.",
+      "sources": [
+        "snl-karl-friedrich-benz"
+      ]
+    },
+    {
+      "id": "tyskland-3",
+      "title": "To brødre, to skomerker",
+      "text": "Brødrene Dassler lagde sko sammen i en liten by i Bayern. Så ble de uvenner. Adolf startet Adidas, og Rudolf startet Puma. Begge merkene holder fortsatt til i samme by.",
+      "sources": [
+        "snl-adidas"
+      ],
+      "note": ""
+    },
+    {
+      "id": "tyskland-4",
+      "title": "Veier uten fartsgrense",
+      "text": "På mange strekninger av motorveien Autobahn er det ingen fartsgrense. Men det er anbefalt å holde seg under 130 kilometer i timen. I Norge er 110 det høyeste som er lov.",
+      "sources": [
+        "snl-autobahn",
+        "snl-fartsgrense"
+      ],
+      "note": ""
+    },
+    {
+      "id": "tyskland-5",
+      "title": "Boka som startet alt",
+      "text": "Johann Gutenberg fant ut hvordan bøker kunne trykkes med løse bokstaver. Bibelen hans fra 1455 er i to bind og har 1282 sider. I år 2000 ble han kåret til årtusenets mann.",
+      "sources": [
+        "snl-johann-gutenberg"
+      ]
+    },
+    {
+      "id": "tyskland-6",
+      "title": "Slottet som inspirerte Disney",
+      "text": "Neuschwanstein ser ut som et slott fra middelalderen, men ble bygget fra 1869. Kong Ludvig 2. ville ha sitt eget eventyr. Walt Disney fikk ideer til sine slott derfra.",
+      "sources": [
+        "snl-neuschwanstein"
+      ],
+      "note": ""
+    },
+    {
+      "id": "tyskland-7",
+      "title": "To brødre samlet eventyr",
+      "text": "Brødrene Grimm samlet gamle eventyr og ga dem ut fra 1812. «Rødhette» er et av dem. Bøkene ble en modell for andre land som ville ta vare på eventyrene sine.",
+      "sources": [
+        "snl-brodrene-grimm",
+        "snl-rodhette"
+      ]
+    },
+    {
+      "id": "tyskland-8",
+      "title": "Han hørte ikke sin egen musikk",
+      "text": "Ludwig van Beethoven begynte å miste hørselen før han var 30. Likevel fortsatte han å skrive musikk. Da den niende symfonien hans ble spilt i 1824, var han helt døv.",
+      "sources": [
+        "snl-ludwig-van-beethoven"
+      ]
+    },
+    {
+      "id": "tyskland-9",
+      "title": "Ølfesten som begynte med et bryllup",
+      "text": "Oktoberfesten i München startet i 1810, da kronprinsen giftet seg og ba hele byen på hesteløp. Den varer i to uker og har over seks millioner gjester. Det meste av den er i september.",
+      "sources": [
+        "snl-oktoberfesten"
+      ],
+      "note": ""
+    },
+    {
+      "id": "tyskland-10",
+      "title": "Ulven kom tilbake",
+      "text": "Ulven var utryddet i Tyskland i over hundre år. På slutten av 1990-tallet vandret noen inn fra Polen. I 2020 var det blitt mellom 500 og 1000 ulver i landet.",
+      "sources": [
+        "snl-dyreliv-i-tyskland"
+      ],
+      "note": ""
+    },
+    {
+      "id": "tyskland-11",
+      "title": "Strålene som så gjennom hånda",
+      "text": "I 1895 oppdaget Wilhelm Röntgen en usynlig stråling som gikk rett gjennom kroppen. Et av de første bildene viste hånda til kona hans. Han fikk den aller første Nobelprisen i fysikk.",
+      "sources": [
+        "snl-wilhelm-rontgen"
+      ]
+    },
+    {
+      "id": "tyskland-12",
+      "title": "Ni naboer",
+      "text": "Få land i Europa har så mange naboland som Tyskland. De er Danmark, Nederland, Belgia, Luxembourg, Frankrike, Sveits, Østerrike, Tsjekkia og Polen. Norge har tre.",
+      "sources": [
+        "snl-tyskland"
+      ]
+    },
+    {
+      "id": "tyskland-13",
+      "title": "Størst økonomi i Europa",
+      "text": "I 2022 hadde Tyskland verdens fjerde største økonomi, etter USA, Kina og Japan. Biler er viktigst. I 2023 solgte landet biler til utlandet for over 125 milliarder dollar.",
+      "sources": [
+        "wits-deu",
+        "snl-okonomi-og-naringsliv-i-tyskland"
+      ],
+      "note": "76,4 + 48,8 = 125,2"
+    },
+    {
+      "id": "tyskland-14",
+      "title": "Folkevogna",
+      "text": "Volkswagen betyr «folkevogn». Fabrikken begynte å lage den runde bobla i 1938. Den ble laget helt til 2003, og da var det blitt over 21 millioner av den.",
+      "sources": [
+        "snl-volkswagen"
+      ]
+    },
+    {
+      "id": "tyskland-15",
+      "title": "Kvinnen som styrte i 16 år",
+      "text": "Angela Merkel vokste opp i Øst-Tyskland og ble forsker i fysikk. I 2005 ble hun den første kvinnen som styrte Tyskland. Hun ble sittende i 16 år, til 2021.",
+      "sources": [
+        "snl-angela-merkel"
+      ],
+      "note": ""
+    },
+    {
+      "id": "tyskland-16",
+      "title": "Norsk er fullt av tysk",
+      "text": "Rundt 30 prosent av ordene vi bruker til daglig på norsk, kommer fra nedertysk. Det var språket i Nord-Tyskland, og mange lærte det av kjøpmennene i Hansaforbundet.",
+      "sources": [
+        "snl-nedertysk",
+        "snl-middelnedertysk"
+      ]
+    },
+    {
+      "id": "tyskland-17",
+      "title": "Munken som protesterte",
+      "text": "I 1517 la Martin Luther fram 95 setninger om hva som var galt med kirken. Det ble starten på reformasjonen, da kirken delte seg i to. Den norske kirke er også luthersk.",
+      "sources": [
+        "snl-martin-luther",
+        "snl-den-norske-kirke"
+      ]
+    },
+    {
+      "id": "tyskland-18",
+      "title": "Sju ganger verdensmester",
+      "text": "Michael Schumacher vant VM i Formel 1 sju ganger, fem av dem på rad for Ferrari. Bare Lewis Hamilton har like mange. I 2004 vant han 13 av 18 løp.",
+      "sources": [
+        "snl-michael-schumacher"
+      ],
+      "note": ""
+    },
+    {
+      "id": "tyskland-19",
+      "title": "Juletreet kom herfra",
+      "text": "Skikken med å pynte et juletre er kjent fra Tyskland siden slutten av 1500-tallet. I Oslo er det første treet omtalt på 1820-tallet. Også julekalenderen med luker er en tysk idé, fra 1903.",
+      "sources": [
+        "snl-juletre",
+        "snl-adventskalender"
+      ]
+    },
+    {
+      "id": "tyskland-20",
+      "title": "Gassen fra Norge",
+      "text": "Da Russland leverte mindre gass, ble Norge den største leverandøren til Tyskland i 2022. Det meste kommer gjennom rør på havbunnen. Bare fem prosent av gassen de bruker, henter tyskerne opp selv.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-tyskland"
+      ]
+    }
+  ]
+}

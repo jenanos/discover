@@ -63,6 +63,15 @@
       "note": "1463,9 / 5,61 = 261. 3 287 263 / 323 807 = 10,2."
     },
     {
+      "id": "india-9",
+      "title": "Her bor de fleste tigrene",
+      "text": "I 2006 var det bare rundt 1400 ville tigre igjen i India. Siden er jakten på dem bekjempet, og i 2022 var de blitt nesten 3000. Det er godt over halvparten av alle ville tigre i verden.",
+      "sources": [
+        "snl-dyreliv-i-india"
+      ],
+      "note": "3000 av 4500"
+    },
+    {
       "id": "india-2",
       "title": "Halvparten av verdens mobilbetalinger",
       "text": "India har verdens største system for å betale rett fra konto til konto med mobilen. Det heter UPI. Rundt halvparten av alle slike straksbetalinger i verden går gjennom det.",
@@ -70,6 +79,23 @@
         "pib-upi"
       ],
       "note": "49 prosent ifølge ACI Worldwide 2024."
+    },
+    {
+      "id": "india-10",
+      "title": "Fem ganger så vått som Bergen",
+      "text": "Landsbyen Cherrapunji er et av de våteste stedene på jorda. Der faller det over elleve meter nedbør i et vanlig år. I Bergen, som er kjent for regn, faller det litt over to meter.",
+      "sources": [
+        "snl-cherrapunji"
+      ],
+      "note": "11 430 / 2250 = 5,1"
+    },
+    {
+      "id": "india-11",
+      "title": "Festen der alle blir fargerike",
+      "text": "Om våren feirer hinduer holi. Da kaster folk fargepulver og spruter farget vann på hverandre, både hjemme og ute på gata. Festen feirer at fargene vinner over mørket.",
+      "sources": [
+        "snl-holi"
+      ]
     },
     {
       "id": "india-3",
@@ -81,11 +107,36 @@
       ]
     },
     {
+      "id": "india-12",
+      "title": "Tallet null",
+      "text": "Tegnet 0 kommer fra India. Uten det ville det vært vanskelig å skrive store tall slik vi gjør. Legger du null til et tall, forblir tallet det samme.",
+      "sources": [
+        "snl-null",
+        "snl-tallsystem"
+      ]
+    },
+    {
       "id": "india-4",
       "title": "Fra tekstiler til Jaguar",
       "text": "Tata startet med tekstiler i 1868. Nå lager gruppen alt fra stål og strøm til biler og dataprogrammer. I 2008 kjøpte Tata de britiske bilmerkene Jaguar og Land Rover.",
       "sources": [
         "snl-tata"
+      ]
+    },
+    {
+      "id": "india-13",
+      "title": "Flere filmer enn Hollywood",
+      "text": "Filmbyen i Mumbai kalles Bollywood. Navnet kom på 1970-tallet, da India begynte å lage flere filmer enn USA. De er særlig kjent for mye sang og dans.",
+      "sources": [
+        "snl-bollywood"
+      ]
+    },
+    {
+      "id": "india-14",
+      "title": "Løver finnes ikke bare i Afrika",
+      "text": "I nasjonalparken Gir vest i India lever rundt 670 ville løver. De er de siste løvene i Asia og bor langt fra alle andre. Hannene har litt mindre manke enn løvene i Afrika.",
+      "sources": [
+        "snl-dyreliv-i-india"
       ]
     },
     {
@@ -97,11 +148,37 @@
       ]
     },
     {
+      "id": "india-15",
+      "title": "Verdens største folkemøte",
+      "text": "Hvert tolvte år samles hinduer i byen Prayagraj for å bade i den hellige elva Ganges. Festivalen heter Kumbh Mela. I 2025 kom det flere hundre millioner mennesker i løpet av noen uker.",
+      "sources": [
+        "snl-kumbh-mela",
+        "snl-ganges"
+      ]
+    },
+    {
       "id": "india-6",
       "title": "Et gravsted bygget av kjærlighet",
       "text": "Taj Mahal ble bygget mellom 1631 og 1648. Keiser Shah Jahan ville hedre minnet om kona si, Mumtaz. Bygningen er dekket med marmor og har fire tårn rundt seg.",
       "sources": [
         "snl-taj-mahal"
+      ]
+    },
+    {
+      "id": "india-16",
+      "title": "Frihet uten vold",
+      "text": "Mahatma Gandhi ledet kampen mot det britiske styret og brukte ikkevold som våpen. I 1947 ble India fritt. Navnet Mahatma er en ærestittel som betyr «stor sjel».",
+      "sources": [
+        "snl-mahatma-gandhi",
+        "snl-india"
+      ]
+    },
+    {
+      "id": "india-17",
+      "title": "22 språk i grunnloven",
+      "text": "Hindi og engelsk er offisielle språk i India, men grunnloven nevner hele 22 språk. I tillegg har 99 andre språk minst 10 000 brukere hver.",
+      "sources": [
+        "snl-sprak-i-india"
       ]
     },
     {
@@ -113,12 +190,36 @@
       ]
     },
     {
+      "id": "india-18",
+      "title": "Han lærte seg matematikk selv",
+      "text": "Srinivasa Ramanujan var selvlært og fant ut ting om tall som ingen hadde sett før. I 1914 ble han invitert til Cambridge. Noen av ideene hans ble bevist av andre først lenge etterpå.",
+      "sources": [
+        "snl-srinivasa-aiyangar-ramanujan"
+      ]
+    },
+    {
       "id": "india-8",
       "title": "Diamanter for milliarder",
       "text": "I 2023 eksporterte India diamanter for 17 milliarder dollar. Bare oljeprodukter ga mer. Folk har funnet diamanter i India siden rundt 600 år før vår tidsregning.",
       "sources": [
         "wits-ind",
         "snl-diamant"
+      ]
+    },
+    {
+      "id": "india-19",
+      "title": "Seks meter stoff",
+      "text": "En sari er ett langt stykke stoff, omtrent seks meter, som brettes rundt kroppen. Måten den legges på, varierer fra sted til sted. Derfor kan den vise hvor i landet noen kommer fra.",
+      "sources": [
+        "snl-sari"
+      ]
+    },
+    {
+      "id": "india-20",
+      "title": "Neshornene som kom tilbake",
+      "text": "Da skogen Kaziranga ble vernet i 1905, var det bare 10–20 neshorn igjen der. I dag er parken det viktigste hjemmet til indianeshornet, som er jordas fjerde største pattedyr på land.",
+      "sources": [
+        "snl-dyreliv-i-india"
       ]
     }
   ]

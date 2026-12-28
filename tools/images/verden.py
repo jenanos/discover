@@ -7,11 +7,10 @@ Omrissene er i samme målestokk (kilometer) og flatetro projeksjon, så landene 
 import json, os, sys
 import shapefile
 from pyproj import CRS, Transformer
-from shapely.geometry import box, shape
+from shapely.geometry import Point, box, shape
 from shapely.ops import transform, unary_union
 data, out, *only = sys.argv[1:]
 exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'atlas_land.py')).read())
-LAND.setdefault('norge', dict(iso='NOR', mid=(15, 65), box=(4, 57.5, 31.5, 71.5)))
 
 def read(name):
     r = shapefile.Reader(f'{data}/ne/{name}/{name}.shp', encoding='utf-8')
@@ -47,12 +46,14 @@ if not only: save('world', {'width': 1000, 'height': round((y1 - y0) * k), 'land
 os.makedirs(f'{out}/land', exist_ok=True)
 for key, c in LAND.items():
     if only and key not in only: continue
-    g = flat(mid.get(c['iso'], fine[c['iso']])); seen = g.intersection(box(x0, y0, x1, y1))
+    exact = shape(json.load(open(f'{data}/osm/{key}.json'))[c['iso']]) if c.get('lite') else fine[c['iso']]
+    if 'del' in c: exact = next(p for p in polys(exact) if p.contains(Point(c['del'])))
+    g = flat(exact if 'del' in c or c.get('lite') else mid.get(c['iso'], exact)); seen = g.intersection(box(x0, y0, x1, y1))
     if c['box'][2] < c['box'][0]: c['box'] = (*c['box'][:2], c['box'][2] + 360, c['box'][3])
     crs = CRS.from_proj4(f"+proj=laea +lat_0={c['mid'][1]} +lon_0={c['mid'][0]} +units=km")
     a, b, d, e = c['box']
-    own = fine[c['iso']].intersection(box(a, b, min(d, 180), e))
-    if d > 180: own = unary_union([own, fine[c['iso']].intersection(box(-180, b, d - 360, e))])  # over datolinja
+    own = exact.intersection(box(a, b, min(d, 180), e))
+    if d > 180: own = unary_union([own, exact.intersection(box(-180, b, d - 360, e))])  # over datolinja
     part = transform(Transformer.from_crs('EPSG:4326', crs, always_xy=True).transform, own)
     l, bt, r, t = part.bounds; w, h = r - l, t - bt; tol = max(w, h) / 420
     # Små land trenger flere desimaler, og de får være med på verdenskartet selv om de er mindre enn grensen.

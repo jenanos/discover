@@ -182,7 +182,7 @@ test('forsiden veksler mellom samlingene hvert tiende minutt, uten klikk', async
     await expect(page.locator('html')).toHaveAttribute('data-collection', collection);
     await expect(page.locator('.cell-current')).toHaveCount(collection === 'elements' ? 1 : 0);
     await expect(page.locator('.stop-current')).toHaveCount(collection === 'cosmos' ? 1 : 0);
-    await expect(page.locator('.country-ring')).toHaveCount(collection === 'atlas' ? 1 : 0);
+    await expect(page.locator('.country-current')).toHaveCount(collection === 'atlas' ? 1 : 0);
     await expect(page.locator('.scene')).toHaveCount(1);
     if (i === expected.length - 1) break;
     const before = await item(page);

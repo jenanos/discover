@@ -1,0 +1,224 @@
+{
+  "id": "sveits",
+  "order": 35,
+  "name": "Sveits",
+  "label": "Land i Alpene",
+  "place": "sveits",
+  "status": "published",
+  "accent": "#f5b0a8",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Bern",
+      "sources": [
+        "snl-bern"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "9,09 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "41 300 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Dufourspitze, 4634 m",
+      "sources": [
+        "snl-dufourspitze"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Gull og medisiner",
+      "sources": [
+        "wits-che"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-sveits.webp",
+    "caption": "Sveits har ingen kyst, men elver herfra renner ut i flere hav.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "sveits-1",
+      "title": "Fire språk i ett land",
+      "text": "Sveits har fire offisielle språk: tysk, fransk, italiensk og retoromansk. To av tre snakker tysk. Bare en halv prosent har retoromansk som morsmål.",
+      "sources": [
+        "snl-sveits"
+      ]
+    },
+    {
+      "id": "sveits-2",
+      "title": "Et firkantet flagg",
+      "text": "De fleste flagg er avlange, men det sveitsiske er et kvadrat. Det er rødt med et hvitt kors. Bytter du om fargene, får du merket til Røde Kors, som ble startet av en sveitser.",
+      "sources": [
+        "snl-sveits-flagg-og-vapen",
+        "snl-rode-kors"
+      ]
+    },
+    {
+      "id": "sveits-3",
+      "title": "Fjellet alle kjenner igjen",
+      "text": "Matterhorn ser ut som en pyramide og er 4478 meter høyt. I 1865 kom de første til toppen. På vei ned døde fire av de sju.",
+      "sources": [
+        "snl-matterhorn"
+      ]
+    },
+    {
+      "id": "sveits-4",
+      "title": "Kvinnene fikk vente til 1971",
+      "text": "I Sveits fikk ikke kvinner stemme i valg for hele landet før i 1971. Den siste kantonen ga seg i 1990. I Norge fikk alle kvinner stemmerett i 1913.",
+      "sources": [
+        "snl-det-politiske-system-i-sveits",
+        "snl-stemmerettens-historie-i-norge"
+      ]
+    },
+    {
+      "id": "sveits-5",
+      "title": "Eplet på hodet",
+      "text": "Sagnhelten Wilhelm Tell nektet å bøye seg for en streng fogd. Som straff måtte han skyte et eple av hodet til sin egen sønn med armbrøst. Han traff eplet.",
+      "sources": [
+        "snl-wilhelm-tell"
+      ]
+    },
+    {
+      "id": "sveits-6",
+      "title": "Toget inne i fjellet",
+      "text": "Den høyeste jernbanestasjonen i Europa ligger på Jungfraujoch, 3454 meter over havet. Det er nesten tusen meter høyere enn Galdhøpiggen. Mye av banen går i tunnel, og den åpnet i 1912.",
+      "sources": [
+        "snl-jungfrau",
+        "snl-galdhopiggen"
+      ],
+      "note": "3454 − 2469 = 985"
+    },
+    {
+      "id": "sveits-7",
+      "title": "Gull på topp i Sveits",
+      "text": "Gull var det Sveits solgte mest av til utlandet i 2023, for nesten 98 milliarder dollar. Medisiner og biologiske legemidler ga til sammen nesten like mye.",
+      "sources": [
+        "wits-che"
+      ],
+      "note": "97,8; 52 + 40,6 = 92,6"
+    },
+    {
+      "id": "sveits-8",
+      "title": "Klokker for milliarder",
+      "text": "I 2023 solgte Sveits klokker til utlandet for over 14 milliarder dollar. Det er rundt 1600 dollar for hver innbygger i landet. USA er den største kunden for alle varer samlet.",
+      "sources": [
+        "wits-che",
+        "vb-folketall"
+      ],
+      "note": "14,4 mrd / 9,09 mill = 1584"
+    },
+    {
+      "id": "sveits-9",
+      "title": "Verdens største forskningsring",
+      "text": "Under jorda ved Genève ligger en ringformet tunnel som er 27 kilometer lang. Der får forskere ved CERN bitte små partikler til å krasje. Norge var med og startet CERN.",
+      "sources": [
+        "snl-cern"
+      ]
+    },
+    {
+      "id": "sveits-10",
+      "title": "Nettet ble født her",
+      "text": "World Wide Web ble utviklet ved CERN i Genève rundt 1990. Forskerne trengte en enkel måte å dele det de visste på. Året etter fikk hele verden bruke det.",
+      "sources": [
+        "snl-cern",
+        "snl-tim-berners-lee"
+      ]
+    },
+    {
+      "id": "sveits-11",
+      "title": "Einsteins første jobb",
+      "text": "Albert Einstein studerte i Zürich, men fant ingen jobb som lærer. Da begynte han på et patentkontor. Der jobbet han mens han skrev noen av sine viktigste arbeider i 1905.",
+      "sources": [
+        "snl-albert-einstein"
+      ]
+    },
+    {
+      "id": "sveits-12",
+      "title": "Mannen bak Røde Kors",
+      "text": "Sveitseren Henri Dunant så hvordan sårede soldater lå uten hjelp i 1859. Det førte til at Røde Kors ble startet i 1863. I 1901 fikk han den aller første fredsprisen.",
+      "sources": [
+        "snl-henri-dunant",
+        "snl-rode-kors"
+      ]
+    },
+    {
+      "id": "sveits-13",
+      "title": "Jenta i fjellet",
+      "text": "Bøkene om Heidi kom i 1880 og 1881. De er skrevet av Johanna Spyri fra Sveits og blir fortsatt lest over hele verden. Heidi bor hos bestefaren sin høyt oppe i Alpene.",
+      "sources": [
+        "snl-johanna-spyri"
+      ]
+    },
+    {
+      "id": "sveits-14",
+      "title": "Paven har sveitsiske vakter",
+      "text": "Siden 1506 har paven hatt soldater fra Sveits som livvakter. For å bli med må du være sveitsisk mann, ugift, katolikk og mellom 19 og 30 år.",
+      "sources": [
+        "snl-sveitsergarde"
+      ]
+    },
+    {
+      "id": "sveits-15",
+      "title": "Ost med hull",
+      "text": "Hullene i osten emmentaler kommer av bakterier som blir satt til melka. En hel ost er nesten en meter bred og kan veie 120 kilo. Det er mer enn de fleste voksne veier.",
+      "sources": [
+        "snl-emmentaler"
+      ]
+    },
+    {
+      "id": "sveits-16",
+      "title": "Et horn på fire meter",
+      "text": "Alpehornet er laget av tre og kan være opptil fire meter langt. Det er i slekt med den norske neverluren. Folk i fjellet har brukt slike lurer når de gjetet dyr.",
+      "sources": [
+        "snl-alpehorn"
+      ]
+    },
+    {
+      "id": "sveits-17",
+      "title": "Hovedstad oppkalt etter bjørn",
+      "text": "Byen Bern har navn etter bjørnen, men dyrene ble utryddet i Sveits. I 2005 så folk den første på hundre år. Den hadde vandret inn fra Italia.",
+      "sources": [
+        "snl-dyreliv-i-sveits",
+        "snl-sveits"
+      ]
+    },
+    {
+      "id": "sveits-18",
+      "title": "Elver til tre hav",
+      "text": "Fjellene i Sveits deler vannet i Europa. Rhinen renner nordover til Nordsjøen. Rhône går til Middelhavet, og Inn sender vannet sitt videre helt til Svartehavet.",
+      "sources": [
+        "snl-sveits"
+      ]
+    },
+    {
+      "id": "sveits-19",
+      "title": "Folket får avgjøre",
+      "text": "I Sveits er det ofte folkeavstemning. Folk kan selv foreslå å endre Grunnloven. Landet har sju ledere, og de bytter på å være president ett år om gangen.",
+      "sources": [
+        "snl-det-politiske-system-i-sveits"
+      ]
+    },
+    {
+      "id": "sveits-20",
+      "title": "Tjue store seire",
+      "text": "Tennisspilleren Roger Federer fra Sveits vant 20 av de aller største turneringene. Åtte av dem var i Wimbledon i England. Han la opp i 2022.",
+      "sources": [
+        "snl-roger-federer"
+      ]
+    }
+  ]
+}

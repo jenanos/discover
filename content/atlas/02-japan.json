@@ -63,11 +63,35 @@
       "note": "377 969 / 323 807 = 1,17. 123,4 / 5,61 = 22,0."
     },
     {
+      "id": "japan-9",
+      "title": "Bryting uten vektklasser",
+      "text": "Sumobrytere kan veie over 200 kilo, og en liten bryter kan møte en stor. Den som tvinges ut av ringen eller rører matta med annet enn fotsålene, taper. Ofte er kampen over på ti sekunder.",
+      "sources": [
+        "snl-sumo"
+      ]
+    },
+    {
       "id": "japan-2",
       "title": "Byen som heter Toyota",
       "text": "Bilmerket Toyota har hovedkontoret i en by som også heter Toyota. I 2022 var Toyota Corolla den mest solgte personbilen i verden, med rundt 1,12 millioner biler.",
       "sources": [
         "snl-toyota"
+      ]
+    },
+    {
+      "id": "japan-10",
+      "title": "Apene som bader i varme kilder",
+      "text": "I fjellene ikke langt fra Nagano sitter ville aper i varmt vann om vinteren. De begynte med det for rundt 60 år siden, etter å ha sett at mennesker badet. Nå har de sitt eget basseng.",
+      "sources": [
+        "snl-dyreliv-i-japan"
+      ]
+    },
+    {
+      "id": "japan-11",
+      "title": "Mannen bak karaoke",
+      "text": "Musikeren Daisuke Inoue fikk laget elleve maskiner i 1971 og satte dem ut på barer i Kobe. De hadde mikrofon, høyttaler og myntinnkast. Dermed kunne hvem som helst synge med.",
+      "sources": [
+        "snl-karaoke"
       ]
     },
     {
@@ -79,11 +103,35 @@
       ]
     },
     {
+      "id": "japan-12",
+      "title": "Emojiene kommer herfra",
+      "text": "På slutten av 1990-tallet tegnet Shigetaka Kurita små bilder til bruk på mobiltelefoner i Japan. Blant de første var hjerter, stjerner og tegn for vær. På japansk betyr «e» bilde og «moji» tegn.",
+      "sources": [
+        "snl-emoji"
+      ]
+    },
+    {
       "id": "japan-4",
       "title": "Lyntoget fra 1964",
       "text": "Japan var først i verden med å bygge et nett av lyntog. Den første linja, mellom Tokyo og Osaka, åpnet i 1964. Togene, som heter shinkansen, går i rundt 300 kilometer i timen.",
       "sources": [
         "snl-shinkansen"
+      ]
+    },
+    {
+      "id": "japan-13",
+      "title": "Et ark papir blir til en fugl",
+      "text": "Origami er kunsten å brette figurer av ett firkantet ark, uten saks og uten lim. Det kan bli blomster, fugler og andre dyr. I Japan lærer alle barn origami på skolen.",
+      "sources": [
+        "snl-origami"
+      ]
+    },
+    {
+      "id": "japan-14",
+      "title": "Japan først, Norge på andreplass",
+      "text": "Japanske tegneserier heter manga. Ifølge en bok fra 1986 var det bare japanerne som leste flere tegneserier enn nordmenn. Noen mangaer er enorme: Én serie om samuraier er på rundt 8000 sider.",
+      "sources": [
+        "snl-manga"
       ]
     },
     {
@@ -97,12 +145,36 @@
       "note": "38 / 5,61 = 6,8."
     },
     {
+      "id": "japan-15",
+      "title": "Toget som går under havet",
+      "text": "Seikantunnelen går mellom øyene Honshu og Hokkaido og er nesten 54 kilometer lang. På det dypeste er den 240 meter under havflata. Den var verdens lengste jernbanetunnel fra 1988 til 2016.",
+      "sources": [
+        "snl-seikantunnelen"
+      ]
+    },
+    {
       "id": "japan-6",
       "title": "Fabrikkene er fulle av roboter",
       "text": "I 2024 var det rundt 450 000 industriroboter i arbeid i Japan. Bare Kina satte inn flere nye roboter det året. De brukes blant annet til å bygge biler.",
       "sources": [
         "ifr-2024",
         "snl-japan-okonomi"
+      ]
+    },
+    {
+      "id": "japan-16",
+      "title": "Dikt på 17 stavelser",
+      "text": "Et haiku er et japansk dikt på bare tre linjer, med fem, sju og fem stavelser. Et av de mest kjente ble skrevet av Basho på 1600-tallet. Det handler om en frosk som hopper i en dam.",
+      "sources": [
+        "snl-haiku"
+      ]
+    },
+    {
+      "id": "japan-17",
+      "title": "Lommemonstrene",
+      "text": "De første Pokémon-spillene kom i Japan i 1996 og hadde 151 ulike figurer. I 2022 var det blitt over tusen. Navnet er satt sammen av de engelske ordene for lomme og monster.",
+      "sources": [
+        "snl-pokimon"
       ]
     },
     {
@@ -114,12 +186,38 @@
       ]
     },
     {
+      "id": "japan-18",
+      "title": "Fra krigere til kontorfolk",
+      "text": "Samuraiene var krigere som fikk bære to sverd. Fra 1600-tallet var det fred i Japan i over 250 år. Da arbeidet mange av dem på kontor i stedet, og de skulle være gode til både kamp og litteratur.",
+      "sources": [
+        "snl-samurai"
+      ]
+    },
+    {
       "id": "japan-8",
       "title": "Fjellet er en vulkan",
       "text": "Fuji-san er Japans høyeste fjell og en vulkan. Toppen er 3776 meter over havet, rundt 1300 meter høyere enn Galdhøpiggen. Fjellet ligger ni mil fra Tokyo.",
       "sources": [
         "snl-fuji",
         "snl-galdhopiggen"
+      ]
+    },
+    {
+      "id": "japan-19",
+      "title": "Tegnefilmen som vant Oscar",
+      "text": "Hayao Miyazaki laget «Chihiro og heksene», som vant Oscar for beste animasjonsfilm i 2003. Han var med på å starte Studio Ghibli, som er kjent for håndtegnede filmer med modige jenter.",
+      "sources": [
+        "snl-hayao-miyazaki",
+        "snl-studio-ghibli"
+      ]
+    },
+    {
+      "id": "japan-20",
+      "title": "Landet der sola står opp",
+      "text": "Japanerne kaller landet sitt Nippon, som betyr solopphavsland. Navnet Japan kommer fra portugisisk. Landet har fortsatt en keiser. Han heter Naruhito og har sittet siden 2019.",
+      "sources": [
+        "snl-japan",
+        "snl-statsoverhoder-i-japan"
       ]
     }
   ]

@@ -1,0 +1,236 @@
+{
+  "id": "kosovo",
+  "order": 12,
+  "name": "Kosovo",
+  "label": "Land på Balkan",
+  "place": "kosovo",
+  "status": "published",
+  "accent": "#a9c7ee",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Pristina",
+      "sources": [
+        "snl-pristina"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "1,6 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "10 900 km²",
+      "sources": [
+        "snl-kosovo"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Deravica, 2656 m",
+      "sources": [
+        "snl-kosovo"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-kosovo.webp",
+    "caption": "Kosovo er omgitt av fjell. Serbia godtar ikke grensen i nord og øst.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "kosovo-1",
+      "title": "Et av Europas nyeste land",
+      "text": "Kosovo erklærte seg selvstendig 17. februar 2008. Norge og mange andre land har godkjent det, men Serbia har ikke. Derfor er Kosovo heller ikke medlem av FN.",
+      "sources": [
+        "snl-kosovo"
+      ],
+      "note": ""
+    },
+    {
+      "id": "kosovo-2",
+      "title": "Nasjonalsang uten ord",
+      "text": "Nasjonalsangen til Kosovo heter «Europa» og har bare musikk, ingen tekst. Slik slipper landet å velge ett språk framfor et annet, for flere folkegrupper bor der sammen.",
+      "sources": [
+        "snl-kosovo"
+      ],
+      "note": ""
+    },
+    {
+      "id": "kosovo-3",
+      "title": "Europas yngste befolkning",
+      "text": "Folk i Kosovo er i gjennomsnitt bare 32 år gamle. Det er lavere enn noe annet land i Europa. Mange unge søker jobb i andre land, særlig i Tyskland og Sveits.",
+      "sources": [
+        "snl-kosovo",
+        "snl-okonomi-og-naringsliv-i-kosovo"
+      ],
+      "note": "Tall fra 2024"
+    },
+    {
+      "id": "kosovo-4",
+      "title": "Seks stjerner for seks folk",
+      "text": "Flagget viser formen på landet i gull på blå bunn. De seks stjernene står for albanere, serbere, tyrkere, gorani, romer og bosnjaker. Få andre flagg har et kart på seg.",
+      "sources": [
+        "snl-kosovos-flagg-og-vapen"
+      ],
+      "note": "Kypros er det andre kjente"
+    },
+    {
+      "id": "kosovo-5",
+      "title": "Slaget som ingen glemmer",
+      "text": "I 1389 møttes serberne og osmanene på sletta Kosovo Polje. Både den serbiske prinsen og den osmanske sultanen ble drept. Serberne tapte, og slaget er fortsatt viktig for dem.",
+      "sources": [
+        "snl-kosovo-polje"
+      ],
+      "note": ""
+    },
+    {
+      "id": "kosovo-6",
+      "title": "Penger fra familien i utlandet",
+      "text": "Mange fra Kosovo bor i Tyskland, Sveits og Norden og sender penger hjem til familien. I 2017 utgjorde pengene rundt 17 prosent av hele økonomien.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-kosovo"
+      ],
+      "note": "Private overføringer"
+    },
+    {
+      "id": "kosovo-7",
+      "title": "Bruker euro uten å være med i EU",
+      "text": "Kosovo er ikke medlem av EU, men har betalt med euro siden 2002. Det samme gjør nabolandet Montenegro. De fleste andre land som bruker euro, er med i EU.",
+      "sources": [
+        "snl-euro",
+        "snl-kosovo"
+      ]
+    },
+    {
+      "id": "kosovo-8",
+      "title": "Elver til to hav",
+      "text": "Fjellene deler Kosovo i to. Vannet i den ene delen renner nordover til Donau og havner i Svartehavet. I den andre delen renner det sørvestover og ut i Adriaterhavet.",
+      "sources": [
+        "snl-kosovos-geografi",
+        "snl-kosovo"
+      ],
+      "note": "Donau munner ut i Svartehavet"
+    },
+    {
+      "id": "kosovo-9",
+      "title": "Noe av den beste jorda på Balkan",
+      "text": "Mye av Kosovo er en høyslette med svært fruktbar jord. Der dyrkes hvete, mais, paprika, frukt og bær. Over halvparten av landet er jordbruksområde.",
+      "sources": [
+        "snl-kosovos-geografi",
+        "snl-kosovo",
+        "snl-okonomi-og-naringsliv-i-kosovo"
+      ],
+      "note": "53 prosent"
+    },
+    {
+      "id": "kosovo-10",
+      "title": "Kull under hovedstaden",
+      "text": "Rundt Pristina ligger det store mengder brunkull, og det brukes til å lage strøm. Brunkull er yngre og våtere enn vanlig kull. Derfor gir det mindre energi og mer utslipp.",
+      "sources": [
+        "snl-kosovo",
+        "snl-okonomi-og-naringsliv-i-kosovo",
+        "snl-brunkull"
+      ],
+      "note": ""
+    },
+    {
+      "id": "kosovo-11",
+      "title": "Norske soldater i tjue år",
+      "text": "Etter krigen i 1999 sendte NATO en styrke til Kosovo for å holde fred. Norge var med fra starten og helt til 2020. Styrken heter KFOR og er der fremdeles.",
+      "sources": [
+        "snl-kfor"
+      ],
+      "note": ""
+    },
+    {
+      "id": "kosovo-12",
+      "title": "En kløft på 25 kilometer",
+      "text": "Ved byen Peja ligger Rugova-kløften, der veien snor seg mellom høye fjellvegger. Den er 25 kilometer lang, og er noe av det turister helst vil se i Kosovo.",
+      "sources": [
+        "snl-rugova",
+        "snl-pe"
+      ],
+      "note": ""
+    },
+    {
+      "id": "kosovo-13",
+      "title": "Klostre på verdensarvlista",
+      "text": "I og ved byen Peja står kirker og klostre fra 1200-tallet, bygget av serbere. Fire av dem ble verdensarv i 2004. Nå bor det nesten bare albanere i området.",
+      "sources": [
+        "snl-pe"
+      ],
+      "note": ""
+    },
+    {
+      "id": "kosovo-14",
+      "title": "Helten med dobbeltørnen",
+      "text": "Skanderbeg ble tatt fra familien som barn og opplært til soldat hos osmanene. Så skiftet han side og kjempet mot dem i over 20 år. Han er nasjonalhelt for albanere, også i Kosovo.",
+      "sources": [
+        "snl-skanderbeg"
+      ],
+      "note": "1444–1466"
+    },
+    {
+      "id": "kosovo-15",
+      "title": "Muslimer i et verdslig land",
+      "text": "Over ni av ti i Kosovo var muslimer i 2011. Likevel er staten verdslig, så religion og styre holdes fra hverandre. Landet har også katolikker og ortodokse kristne.",
+      "sources": [
+        "snl-religion-i-kosovo"
+      ],
+      "note": "95,6 prosent i 2011"
+    },
+    {
+      "id": "kosovo-16",
+      "title": "Presidenten som kjempet uten våpen",
+      "text": "Ibrahim Rugova forsket på litteratur og ledet kosovoalbanerne gjennom 1990-tallet. Han mente at de skulle kjempe uten vold. Senere ble han president, men døde to år før landet ble fritt.",
+      "sources": [
+        "snl-ibrahim-rugova"
+      ],
+      "note": "Døde 2006"
+    },
+    {
+      "id": "kosovo-17",
+      "title": "To språk og to alfabeter",
+      "text": "Både albansk og serbisk er offisielle språk i Kosovo, og de ligner ikke på hverandre. Serbisk kan også skrives med kyrilliske bokstaver. Noen steder er tyrkisk offisielt i tillegg.",
+      "sources": [
+        "snl-sprak-i-kosovo",
+        "snl-serbisk"
+      ],
+      "note": ""
+    },
+    {
+      "id": "kosovo-18",
+      "title": "Et språk uten nære slektninger",
+      "text": "Nesten alle i Kosovo snakker albansk. Det er i slekt med norsk langt tilbake, men står på en helt egen gren. Rundt seks millioner snakker språket på Balkan, de fleste i Albania.",
+      "sources": [
+        "snl-albansk",
+        "snl-sprak-i-kosovo"
+      ],
+      "note": "Albania ca. 3 millioner, Kosovo nesten 2"
+    },
+    {
+      "id": "kosovo-19",
+      "title": "Fra militærleir til gründere",
+      "text": "Utenfor byen Prizren hadde NATO en stor militærbase. Nå er den gjort om til et senter for nye bedrifter. Over byen ligger en borg som ble bygget allerede på 1000-tallet.",
+      "sources": [
+        "snl-prizren"
+      ],
+      "note": ""
+    },
+    {
+      "id": "kosovo-20",
+      "title": "Europas laveste inntekt",
+      "text": "Kosovo skapte verdier for rundt 6000 dollar per innbygger i 2023, og ingen land i Europa hadde lavere tall. Men det går framover: På ti år vokste økonomien med over halvparten.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-kosovo"
+      ],
+      "note": "5960 USD; BNP + 55 prosent 2013–2023"
+    }
+  ]
+}

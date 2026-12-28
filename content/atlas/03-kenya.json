@@ -60,12 +60,36 @@
       ]
     },
     {
+      "id": "kenya-9",
+      "title": "Hun plantet trær og fikk fredsprisen",
+      "text": "Wangari Maathai startet Green Belt Movement i 1977. Bevegelsen plantet trær for å stanse ørkenen og hogsten. Hun ble fengslet flere ganger, men fikk Nobels fredspris i 2004.",
+      "sources": [
+        "snl-wangari-maathai"
+      ]
+    },
+    {
       "id": "kenya-2",
       "title": "Roser fra ekvator",
       "text": "Kenya solgte blomster til utlandet for rundt 660 millioner dollar i 2023. Mange av dem er roser. Bare te ga større inntekter fra eksport.",
       "sources": [
         "wits-ken",
         "snl-kenya-okonomi"
+      ]
+    },
+    {
+      "id": "kenya-10",
+      "title": "Byen som heter «kjølig vann»",
+      "text": "Navnet Nairobi kommer fra masaienes språk og betyr kjølig vann. Byen ble grunnlagt rundt 1899 som lager for dem som bygget jernbanen fra kysten. I 2019 bodde det over fire millioner mennesker der.",
+      "sources": [
+        "snl-nairobi"
+      ]
+    },
+    {
+      "id": "kenya-11",
+      "title": "Presidenten med en kenyansk far",
+      "text": "Barack Obama ble USAs president i 2009. Faren hans kom fra Kenya og møtte moren på universitetet på Hawaii. Obama vokste opp uten faren, men har besøkt slekta i Kenya flere ganger.",
+      "sources": [
+        "snl-barack-obama"
       ]
     },
     {
@@ -78,6 +102,16 @@
       ]
     },
     {
+      "id": "kenya-12",
+      "title": "Rosa av maten de spiser",
+      "text": "I saltsjøer som Nakuru samler det seg store flokker av flamingoer. De er rosa fordi de får i seg fargestoff fra alger og andre bitte små organismer.",
+      "sources": [
+        "snl-flamingoer",
+        "snl-nakuru",
+        "snl-dyreliv-i-kenya"
+      ]
+    },
+    {
       "id": "kenya-4",
       "title": "Strøm fra varmen i jorda",
       "text": "Nesten halvparten av strømmen i Kenya ble laget med varme fra jorda i 2023. Til sammen kom nesten 90 prosent av strømmen fra fornybare kilder.",
@@ -87,11 +121,36 @@
       "note": "47 prosent geotermisk."
     },
     {
+      "id": "kenya-13",
+      "title": "To runder raskere enn noen annen",
+      "text": "I OL-finalen i 2012 ble kenyanske David Rudisha den første som løp 800 meter på under 1 minutt og 41 sekunder. Faren hans vant sølv på stafett i OL i 1968.",
+      "sources": [
+        "snl-david-rudisha"
+      ]
+    },
+    {
+      "id": "kenya-14",
+      "title": "Snabelen kan nesten alt",
+      "text": "Elefantene på savannen i Kenya bruker snabelen til å drikke, dusje, gripe mat og lage lyder. De kan også puste gjennom den som en snorkel, og rykke opp trær med den.",
+      "sources": [
+        "snl-elefanter",
+        "snl-dyreliv-i-kenya"
+      ]
+    },
+    {
       "id": "kenya-5",
       "title": "Den store dyrevandringen",
       "text": "Hvert år vandrer flere hundre tusen gnuer og sebraer gjennom Maasai Mara på jakt etter gress og vann. I nasjonalparken lever også løver, elefanter og geparder.",
       "sources": [
         "snl-maasai-mara"
+      ]
+    },
+    {
+      "id": "kenya-15",
+      "title": "Dansken som dyrket kaffe",
+      "text": "Den danske forfatteren Karen Blixen drev en kaffefarm utenfor Nairobi i 17 år. I 1931 måtte hun gi den opp. Hjemme i Danmark skrev hun boka «Den afrikanske farm», som ble berømt.",
+      "sources": [
+        "snl-karen-blixen"
       ]
     },
     {
@@ -103,6 +162,22 @@
       ]
     },
     {
+      "id": "kenya-16",
+      "title": "Handelsbyen på øya",
+      "text": "Den eldste delen av byen Lamu er fra 1300-tallet. Den har de eldste og best bevarte swahilihusene i Øst-Afrika og står på UNESCOs verdensarvliste. Folk her drev handel med Arabia.",
+      "sources": [
+        "snl-lamu"
+      ]
+    },
+    {
+      "id": "kenya-17",
+      "title": "Ett språk for 100 millioner",
+      "text": "Swahili vokste fram langs kysten, der afrikanere møtte handelsfolk fra Arabia, Persia og India. I dag snakkes språket av over 100 millioner mennesker i Øst-Afrika.",
+      "sources": [
+        "snl-swahili"
+      ]
+    },
+    {
       "id": "kenya-7",
       "title": "Menneskehetens vugge",
       "text": "Ved Turkanasjøen er det funnet fossiler av menneskets slektninger som er over to millioner år gamle. Vannet i sjøen er salt, og den er 290 kilometer lang.",
@@ -111,11 +186,36 @@
       ]
     },
     {
+      "id": "kenya-18",
+      "title": "Dyra betyr alt",
+      "text": "Masaiene er et gjeterfolk i Kenya og Tanzania. Kuene gir dem melk, skinn og høy status. Tradisjonelt blandes melken gjerne med litt blod, som tappes uten at dyret må slaktes.",
+      "sources": [
+        "snl-masai"
+      ]
+    },
+    {
       "id": "kenya-8",
       "title": "To raske kenyanere",
       "text": "Eliud Kipchoge vant maraton i OL i både 2016 og 2021. I 2022 løp han distansen på 2 timer, 1 minutt og 9 sekunder. Året etter ble rekorden slått av Kelvin Kiptum, som også var fra Kenya.",
       "sources": [
         "snl-kipchoge"
+      ]
+    },
+    {
+      "id": "kenya-19",
+      "title": "Løvinnen Elsa",
+      "text": "Joy Adamson fikk i oppdrag å male folkene i Kenya. Verdenskjent ble hun for bøkene om løvinnen Elsa. Den første, «Born Free», kom i 1959 og ble både film og TV-serie.",
+      "sources": [
+        "snl-joy-adamson"
+      ]
+    },
+    {
+      "id": "kenya-20",
+      "title": "Opprør mot britene",
+      "text": "På 1950-tallet gjorde folk fra kikuyu opprør mot det britiske styret for å få jord og frihet. Britene kalte opprøret Mau Mau. I 1964 ble Kenya republikk, med Jomo Kenyatta som president.",
+      "sources": [
+        "snl-mau-mau",
+        "snl-kenya"
       ]
     }
   ]

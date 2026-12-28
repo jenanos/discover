@@ -1,0 +1,225 @@
+{
+  "id": "slovakia",
+  "order": 39,
+  "name": "Slovakia",
+  "label": "Land i Mellom-Europa",
+  "place": "slovakia",
+  "status": "published",
+  "accent": "#a9dbe8",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Bratislava",
+      "sources": [
+        "snl-bratislava"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "5,41 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "49 000 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Gerlachovský štít, 2655 m",
+      "sources": [
+        "snl-slovakias-geografi"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Biler",
+      "sources": [
+        "wits-svk"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-slovakia.webp",
+    "caption": "Fjellkjeden Karpatene går gjennom landet. Bratislava ligger helt i vest.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "slovakia-1",
+      "title": "En norsk helt",
+      "text": "Bjørnstjerne Bjørnson er godt kjent i Slovakia. For over hundre år siden skrev han for at slovakene skulle få bruke sitt eget språk. I byen Košice fikk han et minnesmerke i 2018.",
+      "sources": [
+        "snl-slovakia",
+        "snl-bjornstjerne-bjornson"
+      ]
+    },
+    {
+      "id": "slovakia-2",
+      "title": "Et land av biler",
+      "text": "Slovakia har nesten like mange innbyggere som Norge. I 2023 solgte landet biler til utlandet for rundt 28 milliarder dollar. Det blir over 5000 dollar for hver innbygger.",
+      "sources": [
+        "wits-svk",
+        "vb-folketall"
+      ],
+      "note": "14,5 + 9,1 + 4,4 = 28,0; 28,0 mrd / 5,41 mill = 5175"
+    },
+    {
+      "id": "slovakia-3",
+      "title": "Fire store bilfabrikker",
+      "text": "Volkswagen begynte å lage biler i Bratislava i 1991. Siden har Peugeot Citroën, Kia og Jaguar Land Rover også åpnet fabrikker i Slovakia. Biler er landets viktigste vare.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-slovakia",
+        "wits-svk"
+      ]
+    },
+    {
+      "id": "slovakia-4",
+      "title": "Høyere enn et femetasjes hus",
+      "text": "I en kirke i byen Levoča står verdens høyeste alter av tre. Det er 18,6 meter høyt. Kunstneren het Pavel og levde for rundt 500 år siden.",
+      "sources": [
+        "snl-levo-a"
+      ]
+    },
+    {
+      "id": "slovakia-5",
+      "title": "Høyest i Karpatene",
+      "text": "Karpatene er en 1700 kilometer lang fjellkjede i flere land. Det høyeste fjellet ligger i Slovakia og er 2655 meter. Det er 186 meter høyere enn Galdhøpiggen.",
+      "sources": [
+        "snl-slovakias-geografi",
+        "snl-karpatene",
+        "snl-galdhopiggen"
+      ],
+      "note": "2655 − 2469 = 186"
+    },
+    {
+      "id": "slovakia-6",
+      "title": "Rovdyr i fjellene",
+      "text": "I Tatrafjellene lever både bjørn, ulv, gaupe og villkatt. Her finnes også gemser og murmeldyr. Til sammen har Slovakia 85 arter av pattedyr.",
+      "sources": [
+        "snl-dyreliv-i-slovakia"
+      ]
+    },
+    {
+      "id": "slovakia-7",
+      "title": "Forstår hverandre",
+      "text": "Slovakisk og tsjekkisk ligner så mye at folk forstår hverandre, omtrent som nordmenn og svensker. I slovakisk ligger trykket alltid på første del av ordet.",
+      "sources": [
+        "snl-slovakisk"
+      ]
+    },
+    {
+      "id": "slovakia-8",
+      "title": "Tusen år under Ungarn",
+      "text": "På 900-tallet ble området en del av Ungarn, og det varte helt til 1918. Så ble det en del av Tsjekkoslovakia. Først i 1993 ble Slovakia et eget land.",
+      "sources": [
+        "snl-slovakias-historie"
+      ]
+    },
+    {
+      "id": "slovakia-9",
+      "title": "Kongene ble kronet her",
+      "text": "Da tyrkerne hadde tatt Budapest, ble Bratislava hovedstad for Ungarn. I den store gamle katedralen i byen ble de ungarske kongene kronet.",
+      "sources": [
+        "snl-bratislava",
+        "snl-slovakias-historie"
+      ]
+    },
+    {
+      "id": "slovakia-10",
+      "title": "Trikk til Wien",
+      "text": "Bratislava og Wien ligger så nær hverandre at det gikk trikk mellom dem fra 1914. Banen ble ødelagt under andre verdenskrig. Nå går det tog.",
+      "sources": [
+        "snl-bratislava"
+      ]
+    },
+    {
+      "id": "slovakia-11",
+      "title": "Tre VM-gull på rad",
+      "text": "Syklisten Peter Sagan ble verdensmester i 2015, 2016 og 2017. I Frankrike rundt vant han den grønne trøya sju ganger. Den går til rytteren med flest poeng.",
+      "sources": [
+        "snl-peter-sagan"
+      ]
+    },
+    {
+      "id": "slovakia-12",
+      "title": "Gull i slalåm",
+      "text": "Alpinisten Petra Vlhová vant gull i slalåm i OL i Beijing i 2022. Hun har også vunnet verdenscupen sammenlagt og blitt verdensmester.",
+      "sources": [
+        "snl-petra-vlhova"
+      ]
+    },
+    {
+      "id": "slovakia-13",
+      "title": "Foreldrene til Andy Warhol",
+      "text": "Kunstneren Andy Warhol ble berømt for bilder av suppebokser og colaflasker. Familien hans utvandret fra Slovakia til USA rundt 1921.",
+      "sources": [
+        "snl-andy-warhol"
+      ]
+    },
+    {
+      "id": "slovakia-14",
+      "title": "Fra leder til skogen",
+      "text": "Alexander Dubček fra Slovakia ledet Tsjekkoslovakia i 1968 og ga folk mer frihet. Sovjetunionen stoppet ham. Etterpå måtte han jobbe i skogvesenet.",
+      "sources": [
+        "snl-alexander-dub-ek"
+      ]
+    },
+    {
+      "id": "slovakia-15",
+      "title": "Byen som levde av sølv",
+      "text": "I Banská Štiavnica fant folk gull, sølv og bly. På 1600- og 1700-tallet var byen et av de viktigste stedene i Europa for gruver og teknikk. Nå er den på verdensarvlisten.",
+      "sources": [
+        "snl-banska-tiavnica"
+      ]
+    },
+    {
+      "id": "slovakia-16",
+      "title": "Gamle kirker av tre",
+      "text": "Åtte trekirker i fjellene i Slovakia står på verdensarvlisten til Unesco. De eldste er fra 1500-tallet. I Norge står Urnes stavkirke på den samme listen.",
+      "sources": [
+        "snl-slovakias-geografi",
+        "snl-urnes-stavkirke"
+      ],
+      "note": "2 + 3 + 3 = 8"
+    },
+    {
+      "id": "slovakia-17",
+      "title": "Fjell i flagget",
+      "text": "Slovakia har tre blå fjelltopper i flagget og riksvåpenet. Over dem står et hvitt kors med to tverrstreker. Det minner om to brødre som spredte kristendommen.",
+      "sources": [
+        "snl-slovakias-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "slovakia-18",
+      "title": "Halvparten bor på landet",
+      "text": "Bare litt over halvparten av folk i Slovakia bodde i byer og tettsteder i 2022. Bratislava og Košice er de eneste byene med over hundre tusen innbyggere.",
+      "sources": [
+        "snl-slovakias-befolkning"
+      ]
+    },
+    {
+      "id": "slovakia-19",
+      "title": "Fjernsyn til hele Europa",
+      "text": "Slovakia lager mye mer enn biler. I 2023 solgte landet fjernsyn til utlandet for 3,4 milliarder dollar, og telefoner og sendeutstyr for nesten fem.",
+      "sources": [
+        "wits-svk"
+      ],
+      "note": "3,4 og 4,9"
+    },
+    {
+      "id": "slovakia-20",
+      "title": "Fløyta fujara",
+      "text": "Slovakia har mange slags fløyter i folkemusikken. Den mest kjente heter fujara. Sekkepipe og fele hører også til blant de gamle instrumentene.",
+      "sources": [
+        "snl-musikk-i-slovakia"
+      ]
+    }
+  ]
+}

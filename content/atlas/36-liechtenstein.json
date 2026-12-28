@@ -1,0 +1,227 @@
+{
+  "id": "liechtenstein",
+  "order": 36,
+  "name": "Liechtenstein",
+  "label": "Land i Alpene",
+  "place": "liechtenstein",
+  "compare": {
+    "place": "karmoy",
+    "name": "Karmøy"
+  },
+  "status": "published",
+  "accent": "#aebcf2",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Vaduz",
+      "sources": [
+        "snl-vaduz"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "41 100",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "160 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Grauspitz, 2599 m",
+      "sources": [
+        "snl-liechtensteins-geografi"
+      ]
+    },
+    {
+      "label": "Mest eksport (2015)",
+      "value": "Maskiner og kunsttenner",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-liechtenstein"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-liechtenstein.webp",
+    "caption": "Rhinen er grensen i vest, og Alpene reiser seg i øst.",
+    "credit": "atlas-kart-smaa"
+  },
+  "facts": [
+    {
+      "id": "liechtenstein-1",
+      "title": "Kunstige tenner til hele verden",
+      "text": "Liechtenstein er stort på noe ganske spesielt: kunstige tenner. De er blant de varene landet selger mest av til utlandet. Det lages også boremaskiner og utstyr med linser her.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-liechtenstein"
+      ]
+    },
+    {
+      "id": "liechtenstein-2",
+      "title": "Samme flagg i OL",
+      "text": "I OL i 1936 oppdaget Liechtenstein at de hadde akkurat samme flagg som Haiti. Året etter satte de en gullkrone på sitt, så ingen skulle ta feil.",
+      "sources": [
+        "snl-liechtensteins-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "liechtenstein-3",
+      "title": "Landet som la ned hæren",
+      "text": "Liechtenstein kvittet seg med hæren sin allerede på 1800-tallet. Siden har det klart seg uten. Landet var nøytralt i begge verdenskrigene.",
+      "sources": [
+        "snl-liechtensteins-historie",
+        "snl-liechtenstein"
+      ]
+    },
+    {
+      "id": "liechtenstein-4",
+      "title": "Uten kyst to ganger",
+      "text": "Liechtenstein har ikke kyst, og det har ingen av nabolandene heller. Du må gjennom minst to land for å komme til havet. Bare Usbekistan har det på samme måte.",
+      "sources": [
+        "snl-liechtenstein"
+      ]
+    },
+    {
+      "id": "liechtenstein-5",
+      "title": "Familien som kjøpte et land",
+      "text": "En fyrste fra slekten Liechtenstein kjøpte to små områder i Alpene, det ene i 1699 og det andre i 1712. I 1719 slo keiseren dem sammen til et land og ga det navn etter familien.",
+      "sources": [
+        "snl-liechtensteins-historie"
+      ]
+    },
+    {
+      "id": "liechtenstein-6",
+      "title": "Fyrsten kan si nei",
+      "text": "Fyrsten i Liechtenstein kan stoppe lover og avsette regjeringen. I 2012 ble folket spurt om de ville ta fra ham retten til å si nei. 76 prosent ville at han skulle beholde den.",
+      "sources": [
+        "snl-liechtenstein",
+        "snl-hans-adam-2"
+      ]
+    },
+    {
+      "id": "liechtenstein-7",
+      "title": "Best i verden på ski",
+      "text": "I 1980 vant Liechtenstein verdenscupen i alpint sammenlagt både for kvinner og menn. Vinnerne het Hanni og Andreas Wenzel. Selv i dag bor det bare rundt 41 000 mennesker i landet.",
+      "sources": [
+        "snl-alpint-vinnere-av-verdenscupen-sammenlagt"
+      ]
+    },
+    {
+      "id": "liechtenstein-8",
+      "title": "Naboen til Norge i EØS",
+      "text": "Tre land er med i EØS uten å være med i EU: Norge, Island og Liechtenstein. Sveits, som ligger rett ved siden av, sa nei. Liechtenstein ble med i 1995.",
+      "sources": [
+        "snl-liechtenstein",
+        "snl-eos"
+      ]
+    },
+    {
+      "id": "liechtenstein-9",
+      "title": "Svært høy inntekt",
+      "text": "Ifølge Verdensbanken var Liechtenstein blant landene i verden med høyest inntekt per innbygger i 2023. Mange utenlandske firmaer er registrert der av skattegrunner.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-liechtenstein"
+      ]
+    },
+    {
+      "id": "liechtenstein-10",
+      "title": "Går på jobb over grensen",
+      "text": "Mer enn halvparten av utlendingene som jobber i Liechtenstein, bor ikke der. De reiser over grensen fra Østerrike, Sveits eller Tyskland om morgenen og hjem igjen om kvelden.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-liechtenstein"
+      ]
+    },
+    {
+      "id": "liechtenstein-11",
+      "title": "Landet med frimerkene",
+      "text": "Liechtenstein er kjent for frimerkene sine. Hvert år kommer det flere nye serier, som blir solgt til turister og samlere. I hovedstaden Vaduz er det til og med et eget museum for frimerker.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-liechtenstein",
+        "snl-vaduz"
+      ]
+    },
+    {
+      "id": "liechtenstein-12",
+      "title": "Mindre enn Karmøy",
+      "text": "Liechtenstein er 25 kilometer langt og ti kilometer bredt. Det er altså mindre enn Karmøy. En god syklist kan komme fra den ene enden av landet til den andre på en time.",
+      "sources": [
+        "snl-liechtensteins-geografi",
+        "snl-karmoy"
+      ]
+    },
+    {
+      "id": "liechtenstein-13",
+      "title": "Ni kilometer jernbane",
+      "text": "Toget mellom Paris og Wien kjører gjennom Liechtenstein, men landet har bare ni kilometer spor og fire stasjoner. Det har ingen flyplass. Den nærmeste store ligger ved Zürich i Sveits.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-liechtenstein"
+      ]
+    },
+    {
+      "id": "liechtenstein-14",
+      "title": "Penger fra naboen",
+      "text": "Liechtenstein har ikke sine egne penger. Folk betaler med sveitsiske franc. Siden 1923 har det heller ikke vært toll mellom de to landene.",
+      "sources": [
+        "snl-liechtenstein"
+      ]
+    },
+    {
+      "id": "liechtenstein-15",
+      "title": "Fra bønder til fabrikker",
+      "text": "I 1930 jobbet sju av ti i Liechtenstein på gård. I 2015 var det under én av hundre. Nå har det lille landet nesten 600 bedrifter som lager ting.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-liechtenstein"
+      ]
+    },
+    {
+      "id": "liechtenstein-16",
+      "title": "Fjell høyere enn Norges",
+      "text": "Den høyeste toppen i Liechtenstein heter Grauspitz og er 2599 meter. Det er 130 meter høyere enn Galdhøpiggen. Men ned til sletta ved Rhinen er det bare noen kilometer.",
+      "sources": [
+        "snl-liechtensteins-geografi",
+        "snl-galdhopiggen"
+      ],
+      "note": "2599 − 2469 = 130"
+    },
+    {
+      "id": "liechtenstein-17",
+      "title": "Sumpen som ble åker",
+      "text": "Sletta langs Rhinen var en gang en sump. På 1800-tallet ble den tørrlagt, så folk kunne dyrke der. Nå bor de fleste i landet nettopp på denne sletta.",
+      "sources": [
+        "snl-liechtensteins-geografi",
+        "snl-liechtensteins-befolkning"
+      ]
+    },
+    {
+      "id": "liechtenstein-18",
+      "title": "Romerne var her",
+      "text": "En gang gikk det en romersk vei tvers gjennom Liechtenstein. Det er funnet rester av fine romerske hus, og i Schaan sto et fort. Der forsvarte romerne seg mot germanske stammer.",
+      "sources": [
+        "snl-liechtensteins-historie"
+      ]
+    },
+    {
+      "id": "liechtenstein-19",
+      "title": "Slottet over byen",
+      "text": "Fyrsten bor i et slott som ligger høyt over hovedstaden Vaduz. Byen ble nevnt for første gang i 1150. Fyrsten heter Hans Adam 2., men sønnen Alois har styrt siden 2004.",
+      "sources": [
+        "snl-vaduz",
+        "snl-hans-adam-2"
+      ]
+    },
+    {
+      "id": "liechtenstein-20",
+      "title": "Villsvin og 247 fugler",
+      "text": "Over 40 prosent av Liechtenstein er skog. Der lever villsvin, mår og gemser, som er en slags fjellgeit. Folk har sett 247 ulike fuglearter i landet.",
+      "sources": [
+        "snl-liechtenstein"
+      ]
+    }
+  ]
+}

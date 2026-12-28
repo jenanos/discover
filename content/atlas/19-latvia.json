@@ -1,0 +1,238 @@
+{
+  "id": "latvia",
+  "order": 19,
+  "name": "Latvia",
+  "label": "Land i Baltikum",
+  "place": "latvia",
+  "status": "published",
+  "accent": "#e5a4ae",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Riga",
+      "sources": [
+        "snl-riga"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "1,9 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "64 600 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Gaiziņkalns, 312 m",
+      "sources": [
+        "snl-latvias-geografi"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Mobilutstyr og trelast",
+      "sources": [
+        "wits-lva"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-latvia.webp",
+    "caption": "Bukta midt i kartet heter Rigabukta. Der er det sandstrender mil etter mil.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "latvia-1",
+      "title": "Beverne kom fra Norge",
+      "text": "I 1927 ble noen bevere hentet fra Norge og sluppet ut i Latvia. De må ha trivdes. I 2005 var det minst 45 000 av dem, og de bygger demninger over hele landet.",
+      "sources": [
+        "snl-dyreliv-i-latvia"
+      ]
+    },
+    {
+      "id": "latvia-2",
+      "title": "Byen med ansikter på husene",
+      "text": "Riga er kjent for hus i jugendstil fra rundt år 1900, med blomster, dyr og ansikter på veggene. I Norge finnes stilen særlig i Ålesund. Sentrum i Riga er på verdensarvlista.",
+      "sources": [
+        "snl-riga",
+        "snl-jugendstil"
+      ]
+    },
+    {
+      "id": "latvia-3",
+      "title": "Stranda på 33 kilometer",
+      "text": "Badebyen Jūrmala ligger rett ved Riga og har en sandstrand på 33 kilometer. Under sovjettiden var den et av de mest populære feriestedene i hele unionen.",
+      "sources": [
+        "snl-j-rmala"
+      ],
+      "note": ""
+    },
+    {
+      "id": "latvia-4",
+      "title": "Er landet på størrelse med Svalbard?",
+      "text": "Ja, Latvia er omtrent like stort som Svalbard. Men i Latvia bor det 1,9 millioner mennesker, og på Svalbard bodde det under 3000 i 2026.",
+      "sources": [
+        "snl-latvia",
+        "snl-svalbard"
+      ]
+    },
+    {
+      "id": "latvia-5",
+      "title": "Flagget som var forbudt",
+      "text": "Flagget til Latvia er mørkerødt med en hvit stripe, tegnet av en kunstner i 1917. Da landet var en del av Sovjetunionen, måtte det brukes et rødt flagg med hammer og sigd i stedet.",
+      "sources": [
+        "snl-latvias-flagg-og-vapen"
+      ],
+      "note": ""
+    },
+    {
+      "id": "latvia-6",
+      "title": "Bare to søskenspråk igjen",
+      "text": "Latvisk og litauisk er de eneste baltiske språkene som fortsatt snakkes. Et tredje, gammelprøyssisk, døde ut på 1600-tallet. Rundt 1,4 millioner i Latvia har latvisk som førstespråk.",
+      "sources": [
+        "snl-latvisk",
+        "snl-baltiske-sprak"
+      ],
+      "note": ""
+    },
+    {
+      "id": "latvia-7",
+      "title": "Tusenvis synger sammen",
+      "text": "Hvert femte år kommer mange tusen sangere og dansere til en stor fest i Riga. Den første var i 1873. Slike sangfester i Baltikum er på UNESCOs liste over levende kulturarv.",
+      "sources": [
+        "snl-riga",
+        "snl-musikk-i-latvia"
+      ],
+      "note": ""
+    },
+    {
+      "id": "latvia-8",
+      "title": "En firedel er russere",
+      "text": "I 1989 var bare litt over halvparten av folk i Latvia latviere, fordi så mange hadde flyttet inn fra Sovjetunionen. I 2018 var andelen 62 prosent, og 25 prosent var russere.",
+      "sources": [
+        "snl-latvias-befolkning"
+      ]
+    },
+    {
+      "id": "latvia-9",
+      "title": "Fritt for andre gang",
+      "text": "Latvia ble et eget land etter første verdenskrig, men ble tatt av Sovjetunionen i 1940. I 1991 ble landet fritt igjen. Siden 2004 har det vært med i både EU og NATO.",
+      "sources": [
+        "snl-latvia",
+        "snl-latvias-historie"
+      ]
+    },
+    {
+      "id": "latvia-10",
+      "title": "Hånd i hånd gjennom tre land",
+      "text": "I august 1989 holdt folk hverandre i hendene i en kjede fra Tallinn over Riga til Vilnius. De ville bli fri fra Sovjetunionen. To år senere var alle de tre landene selvstendige.",
+      "sources": [
+        "snl-latvias-historie"
+      ],
+      "note": ""
+    },
+    {
+      "id": "latvia-11",
+      "title": "Ulv og gaupe i furuskogen",
+      "text": "Nesten halvparten av Latvia er skog, mest av furu, bjørk og gran. Der lever elg, hjort, bjørn, 200–300 ulver og enda flere gauper. Også stork og svartstork hekker her.",
+      "sources": [
+        "snl-latvias-geografi",
+        "snl-dyreliv-i-latvia"
+      ],
+      "note": ""
+    },
+    {
+      "id": "latvia-12",
+      "title": "Elva som fryser",
+      "text": "Daugava er over 1000 kilometer lang og renner gjennom Riga før den når havet. Den er dekket av is fra november til april. Den kommer fra de samme høydene i Russland som Volga.",
+      "sources": [
+        "snl-daugava",
+        "snl-volga"
+      ],
+      "note": ""
+    },
+    {
+      "id": "latvia-13",
+      "title": "Gull fra gamle trær",
+      "text": "I Baltikum finnes det rav. Det er kvae fra nåletrær som vokste her for 20–40 millioner år siden. Noen biter har små insekter inni seg, like hele som da de satte seg fast.",
+      "sources": [
+        "snl-rav"
+      ]
+    },
+    {
+      "id": "latvia-14",
+      "title": "Desserten av gammelt brød",
+      "text": "Maizes zupa betyr brødsuppe og er en latvisk dessert. Den ble laget av brødrester så ingenting skulle kastes. Nå er den blitt en av rettene landet er kjent for.",
+      "sources": [
+        "snl-maizes-zupa"
+      ],
+      "note": ""
+    },
+    {
+      "id": "latvia-15",
+      "title": "Kvinner lever ti år lenger",
+      "text": "Kvinner i Latvia kan vente å bli 80 år, men menn bare 70. Det er en stor forskjell til Europa å være. I tillegg har landet hatt færre innbyggere for hvert år siden 1991.",
+      "sources": [
+        "snl-latvias-befolkning",
+        "snl-latvia"
+      ],
+      "note": "Levealder i 2020"
+    },
+    {
+      "id": "latvia-16",
+      "title": "Narvesen i Riga",
+      "text": "Kioskene til Narvesen finnes ikke bare i Norge, men også i Latvia og Litauen. Kjeden begynte i Norge i 1894. En nordmann på tur kan altså kjøpe pølse på et kjent sted i Riga.",
+      "sources": [
+        "snl-narvesen"
+      ],
+      "note": ""
+    },
+    {
+      "id": "latvia-17",
+      "title": "Høyeste topp er 312 meter",
+      "text": "Det høyeste punktet i Latvia er 312 meter over havet, lavere enn Holmenkollen. Over halvparten av landet ligger under 100 meter. Langs kysten er det sanddyner og små laguner.",
+      "sources": [
+        "snl-latvias-geografi",
+        "snl-holmenkollen"
+      ],
+      "note": "371 m"
+    },
+    {
+      "id": "latvia-18",
+      "title": "Riga var en Hansa-by",
+      "text": "Riga ble grunnlagt av en tysk biskop i 1201 og ble en rik handelsby i Hansaen. Det var det samme forbundet som hadde kontor på Bryggen i Bergen. Senere tok svenskene byen i 1621.",
+      "sources": [
+        "snl-riga",
+        "snl-hansaforbundet"
+      ],
+      "note": ""
+    },
+    {
+      "id": "latvia-19",
+      "title": "Naboene handler mest",
+      "text": "Latvia selger mest til Litauen og Estland, for de tre baltiske landene handler mye med hverandre. I 2023 solgte Latvia også tømmer, planker og hvete for over en milliard dollar.",
+      "sources": [
+        "wits-lva"
+      ],
+      "note": "Litauen 18 prosent, Estland 11. Trelast 0,7 + hvete 0,6"
+    },
+    {
+      "id": "latvia-20",
+      "title": "Erobret av sverdriddere",
+      "text": "På 1200-tallet kom tyske riddere på korstog til Latvia. De ble kalt sverdridderne og tok nesten hele landet på få tiår. Tyskerne styrte lenge etterpå, og så kom svensker og russere.",
+      "sources": [
+        "snl-latvias-historie"
+      ],
+      "note": ""
+    }
+  ]
+}

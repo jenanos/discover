@@ -1,0 +1,220 @@
+{
+  "id": "osterrike",
+  "order": 37,
+  "name": "Østerrike",
+  "label": "Land i Mellom-Europa",
+  "place": "osterrike",
+  "status": "published",
+  "accent": "#f7a6b9",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Wien",
+      "sources": [
+        "snl-wien"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "9,21 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "83 900 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Grossglockner, 3797 m",
+      "sources": [
+        "snl-grossglockner"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Biologiske medisiner",
+      "sources": [
+        "wits-aut"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-osterrike.webp",
+    "caption": "Alpene dekker rundt 60 prosent av landet. Wien ligger på lavlandet i øst.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "osterrike-1",
+      "title": "«Glade jul» er herfra",
+      "text": "Melodien til «Glade jul» ble skrevet på julaften i 1818 i en liten by nær Salzburg. Den ble sunget samme kveld, av to menn med gitar. Siden har den gått verden rundt.",
+      "sources": [
+        "snl-glade-jul"
+      ]
+    },
+    {
+      "id": "osterrike-2",
+      "title": "Skrev musikk som seksåring",
+      "text": "Wolfgang Amadeus Mozart ble født i Salzburg. Han spilte flott piano da han var fem år og skrev egen musikk året etter. Han ble bare 35 år, men lagde over 600 verk.",
+      "sources": [
+        "snl-wolfgang-amadeus-mozart"
+      ]
+    },
+    {
+      "id": "osterrike-3",
+      "title": "Døv komponist i Wien",
+      "text": "Ludwig van Beethoven flyttet til Wien i 1792. Han ble døv da han var i 30-årene. Likevel fortsatte han å skrive noe av den mest kjente musikken i verden.",
+      "sources": [
+        "snl-ludwig-van-beethoven"
+      ]
+    },
+    {
+      "id": "osterrike-4",
+      "title": "Wienerbrød heter noe annet",
+      "text": "I Østerrike heter wienerbrød «Kopenhagener», altså noe fra København. En dansk baker skal ha smakt på bakverk i Wien i 1843 og fylt det med noe søtt da han kom hjem.",
+      "sources": [
+        "snl-wienerbrod"
+      ]
+    },
+    {
+      "id": "osterrike-5",
+      "title": "Hun fant på fredsprisen",
+      "text": "Bertha von Suttner fra Østerrike var venn med Alfred Nobel. Hun fikk ham til å tenke på en fredspris. I 1905 ble hun den første kvinnen som fikk den.",
+      "sources": [
+        "snl-bertha-von-suttner"
+      ]
+    },
+    {
+      "id": "osterrike-6",
+      "title": "Energi på boks",
+      "text": "Red Bull kommer fra Østerrike og ble laget etter en drikk fra Thailand. I 2021 solgte selskapet 9,8 milliarder bokser. Det er mer enn én til hvert menneske på jorda.",
+      "sources": [
+        "snl-red-bull"
+      ]
+    },
+    {
+      "id": "osterrike-7",
+      "title": "Skog høyt til fjells",
+      "text": "Rundt 40 prosent av Østerrike er skog. Trærne vokser helt opp til rundt 2000 meter over havet. Det er mindre enn 500 meter lavere enn toppen av Galdhøpiggen.",
+      "sources": [
+        "snl-osterrike",
+        "snl-galdhopiggen"
+      ],
+      "note": "skoggrense 1800–2200 moh."
+    },
+    {
+      "id": "osterrike-8",
+      "title": "Saltgruve i 3000 år",
+      "text": "I Hallstatt gravde folk etter salt allerede rundt tusen år før vår tidsregning. Navnet kommer av et gammelt ord for salt. En hel tidsalder i Europa er oppkalt etter byen.",
+      "sources": [
+        "snl-hallstatt"
+      ]
+    },
+    {
+      "id": "osterrike-9",
+      "title": "Dansende hester",
+      "text": "På Den spanske rideskole i Wien viser hester og ryttere fram kunstene sine i store forestillinger. Hestene kom først fra Spania. Nå avler skolen dem selv i byen Piber.",
+      "sources": [
+        "snl-den-spanske-rideskole"
+      ]
+    },
+    {
+      "id": "osterrike-10",
+      "title": "Et keiserrike som forsvant",
+      "text": "For litt over hundre år siden var Østerrike-Ungarn et rike med over 50 millioner mennesker. Etter første verdenskrig ble det delt. Østerrike satt igjen med vel seks millioner.",
+      "sources": [
+        "snl-wien",
+        "snl-osterrikes-historie"
+      ]
+    },
+    {
+      "id": "osterrike-11",
+      "title": "Skuddet som startet krigen",
+      "text": "Franz Ferdinand skulle bli keiser i Østerrike-Ungarn. I 1914 ble han og kona skutt i Sarajevo. Få uker senere var første verdenskrig i gang.",
+      "sources": [
+        "snl-skuddene-i-sarajevo"
+      ]
+    },
+    {
+      "id": "osterrike-12",
+      "title": "Legen som fant blodtypene",
+      "text": "I 1901 viste Karl Landsteiner i Wien at mennesker har ulike blodtyper. Da ble det mulig å gi blod trygt fra ett menneske til et annet. Han fikk nobelprisen for det.",
+      "sources": [
+        "snl-karl-landsteiner"
+      ]
+    },
+    {
+      "id": "osterrike-13",
+      "title": "Strøm fra fjellene",
+      "text": "Østerrike solgte strøm til utlandet for 4,5 milliarder dollar i 2023. Mange elver renner ned fra Alpene. Tyskland er den største kunden og kjøper 29 prosent av alt landet selger.",
+      "sources": [
+        "wits-aut"
+      ]
+    },
+    {
+      "id": "osterrike-14",
+      "title": "Medisin på topp",
+      "text": "Østerrike solgte mest biologiske legemidler i 2023, for nesten ti milliarder dollar. Det er slikt som vaksiner og stoffer laget av blod.",
+      "sources": [
+        "wits-aut"
+      ],
+      "note": "9,8 mrd."
+    },
+    {
+      "id": "osterrike-15",
+      "title": "Lever av gjester",
+      "text": "Nesten tre firedeler av økonomien i Østerrike er tjenester, og turismen er en stor del. Mange kommer for å gå på ski om vinteren og i fjellet om sommeren.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-osterrike"
+      ],
+      "note": "73 prosent (2024)"
+    },
+    {
+      "id": "osterrike-16",
+      "title": "Nesten som Holmenkollen",
+      "text": "Hver vinter er det alpint i Kitzbühel. Rennene der betyr like mye for folk i Østerrike som Holmenkollen gjør for oss. Innsbruck har hatt vinter-OL to ganger, i 1964 og 1976.",
+      "sources": [
+        "snl-kitzbuhel",
+        "snl-innsbruck"
+      ]
+    },
+    {
+      "id": "osterrike-17",
+      "title": "Bodybuilderen som ble guvernør",
+      "text": "Skuespilleren Arnold Schwarzenegger ble født i Østerrike. Han ble filmstjerne i USA og var guvernør i California fra 2003 til 2011.",
+      "sources": [
+        "snl-arnold-schwarzenegger"
+      ]
+    },
+    {
+      "id": "osterrike-18",
+      "title": "Filmstjerne og oppfinner",
+      "text": "Hedy Lamarr fra Wien var filmstjerne i Hollywood. Under krigen fant hun på en måte å styre torpedoer på uten at fienden kunne forstyrre signalet. Hun tok patent på det.",
+      "sources": [
+        "snl-hedy-lamarr"
+      ]
+    },
+    {
+      "id": "osterrike-19",
+      "title": "Postkort fra 1869",
+      "text": "Østerrike begynte med postkort i 1869. Norge fikk dem to år etter. Da kunne folk sende en kort hilsen uten konvolutt.",
+      "sources": [
+        "snl-postkort"
+      ]
+    },
+    {
+      "id": "osterrike-20",
+      "title": "Drømmenes lege",
+      "text": "Sigmund Freud bodde det meste av livet i Wien. Han mente at drømmer kan si noe om det vi ikke vet at vi tenker på. I 1938 måtte han flykte fra nazistene.",
+      "sources": [
+        "snl-sigmund-freud"
+      ]
+    }
+  ]
+}

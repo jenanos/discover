@@ -63,6 +63,14 @@
       "note": "267 710 / 323 807 = 0,83."
     },
     {
+      "id": "new-zealand-9",
+      "title": "Navnet kom fra Nederland",
+      "text": "Nederlenderen Abel Tasman kom hit i 1642, trolig som den første fra Europa. Øyene fikk navn etter Zeeland, et område i Nederland. Derfor heter det New Zealand, selv om britene tok over senere.",
+      "sources": [
+        "snl-new-zealand"
+      ]
+    },
+    {
       "id": "new-zealand-2",
       "title": "Fire sauer til hver",
       "text": "I juni 2025 var det rundt 23 millioner sauer på New Zealand. Det er mer enn fire sauer for hver innbygger. Tallet går sakte nedover fra år til år.",
@@ -71,6 +79,23 @@
         "vb-folketall"
       ],
       "note": "23,36 / 5,32 = 4,4."
+    },
+    {
+      "id": "new-zealand-10",
+      "title": "Den lange hvite skya",
+      "text": "Maoriene kaller landet Aotearoa, som gjerne oversettes med «den lange hvite skyas land». De var de første som bodde her. Dansen haka er en del av kulturen deres.",
+      "sources": [
+        "snl-maori",
+        "snl-new-zealand"
+      ]
+    },
+    {
+      "id": "new-zealand-11",
+      "title": "Fuglen som lukter seg fram",
+      "text": "Kivien kan ikke fly og har vinger så små at de ikke synes. Den er ute om natta og leter etter mark. Neseborene sitter ytterst på det lange nebbet, og luktesansen er god.",
+      "sources": [
+        "snl-kivier"
+      ]
     },
     {
       "id": "new-zealand-3",
@@ -82,11 +107,36 @@
       "note": "4,52 + 2,57 = 7,09 milliarder."
     },
     {
+      "id": "new-zealand-12",
+      "title": "Et levende fossil",
+      "text": "Broøgla ligner en stor firfisle, men er noe helt annet. Alle slektningene døde ut for lenge siden. Den blir opptil 75 centimeter lang og lever nå bare på rundt 30 småøyer.",
+      "sources": [
+        "snl-tuatara"
+      ]
+    },
+    {
       "id": "new-zealand-4",
       "title": "Kvinner fikk stemme i 1893",
       "text": "New Zealand ga kvinner stemmerett allerede i 1893. Det var tidligere enn i de fleste andre land. I Norge fikk alle kvinner stemme ved stortingsvalg først i 1913.",
       "sources": [
         "snl-stemmerett"
+      ]
+    },
+    {
+      "id": "new-zealand-13",
+      "title": "Kjempefuglene som ble borte",
+      "text": "Moaene var fugler uten evne til å fly. De største veide 250 kilo, og eggene kunne romme åtte liter. Så kom menneskene. De jaktet på fuglene og ødela skogen, og til slutt var alle borte.",
+      "sources": [
+        "snl-dinornithiformes"
+      ]
+    },
+    {
+      "id": "new-zealand-14",
+      "title": "20 000 jordskjelv i året",
+      "text": "New Zealand har rundt 20 000 jordskjelv hvert år, men bare omkring 200 kan merkes. I 2011 ble byen Christchurch rammet av et skjelv som tok rundt 180 liv og gjorde store skader.",
+      "sources": [
+        "snl-new-zealand",
+        "snl-christchurch"
       ]
     },
     {
@@ -98,12 +148,39 @@
       ]
     },
     {
+      "id": "new-zealand-15",
+      "title": "Mannen bak Ringenes herre",
+      "text": "Regissøren Peter Jackson kommer fra New Zealand. Han begynte som amatør og debuterte på kino med en blodig komedie. Senere laget han de tre filmene om Ringenes herre, og vant Oscar for beste regi i 2004.",
+      "sources": [
+        "snl-peter-jackson"
+      ],
+      "note": "Filmen er fra 2003, prisen ble delt ut i 2004"
+    },
+    {
       "id": "new-zealand-6",
       "title": "Frukten med navn etter en fugl",
       "text": "Kiwifrukten har fått navnet sitt etter kivien, nasjonalfuglen på New Zealand. Frukten er brun og lodden utenpå, grønn inni og full av C-vitamin.",
       "sources": [
         "snl-kiwi"
       ]
+    },
+    {
+      "id": "new-zealand-16",
+      "title": "Verdens sørligste hovedstad",
+      "text": "Ingen annen hovedstad ligger så langt sør som Wellington. Byen tok over etter Auckland i 1865, fordi den ligger midt i landet. Regjeringen holder til i et rundt hus som kalles Bikuben.",
+      "sources": [
+        "snl-wellington"
+      ]
+    },
+    {
+      "id": "new-zealand-17",
+      "title": "En fjord med mer regn enn Bergen",
+      "text": "Milford Sound ligner en norsk fjord. Den er 18 kilometer lang, og fjellene rundt er opptil 2000 meter høye. Det regner over seks meter i året, nesten tre ganger så mye som i Bergen.",
+      "sources": [
+        "snl-milford-sound",
+        "snl-cherrapunji"
+      ],
+      "note": "6000 / 2250 = 2,7. Tallet for Bergen står i artikkelen om Cherrapunji"
     },
     {
       "id": "new-zealand-7",
@@ -114,11 +191,35 @@
       ]
     },
     {
+      "id": "new-zealand-18",
+      "title": "Pingvinen på størrelse med en måke",
+      "text": "Dvergpingvinen lever ved kysten av New Zealand og Australia. Den er omtrent 40 centimeter lang og veier litt over ett kilo. Ungene forlater reiret når de er rundt seks uker gamle.",
+      "sources": [
+        "snl-dvergpingvin"
+      ]
+    },
+    {
       "id": "new-zealand-8",
       "title": "Et av de siste stedene folk kom til",
       "text": "New Zealand er et av de siste store landområdene der mennesker slo seg ned. Maoriene kom fra Polynesia på 1200- og 1300-tallet. Dyrene hadde vært alene til da.",
       "sources": [
         "snl-new-zealand"
+      ]
+    },
+    {
+      "id": "new-zealand-19",
+      "title": "Nesten ingen egne pattedyr",
+      "text": "Før menneskene kom, var to arter flaggermus de eneste pattedyrene på land. Senere tok nybyggere med 53 nye arter. De gjorde stor skade, for fuglene var ikke vant til rovdyr.",
+      "sources": [
+        "snl-dyreliv-pa-new-zealand"
+      ]
+    },
+    {
+      "id": "new-zealand-20",
+      "title": "Papegøyen i snøen",
+      "text": "Keaen er en olivengrønn papegøye på størrelse med en ravn. Den lever helt opp til 2000 meter over havet og går gjerne rundt i snøen. Det krumme nebbet bruker den til å spise døde dyr.",
+      "sources": [
+        "snl-kea"
       ]
     }
   ]
