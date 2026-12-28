@@ -1,5 +1,46 @@
 # Rapport
 
+## Atlas: Europa del 2 og Vest-Asia, 28. desember 2026
+
+31 nye land, fra Kroatia til Jemen. Atlas har nå 72 land og 1440 faktatekster. 124 land gjenstår i planen.
+
+### Kontroll
+
+- Tre agenter uten forhistorie sjekket alle 620 faktatekstene og egenskapene mot kildene. De fant omtrent 25 klare feil eller påstander uten dekning, og en del småting. Det som hadde grunnlag, er rettet. De rettede tekstene er ikke sjekket av en ny agent.
+- De fleste kildene er artikler i Store norske leksikon. Tar leksikonet feil, fanger ikke kontrollen det alltid.
+- Innholdskontrollen og 292 enhetstester er bestått, og 952 nettlesertester er kjørt. Fire feilet først fordi en tekst om Montenegro var for lang. Den er kortet ned, og testene for Montenegro og Saudi-Arabia er kjørt på nytt etter de siste endringene.
+- Alle 31 oppslagene er sett på som skjermbilder på PC. Kypros, Montenegro og Bahrain er også sett på i Chromium 61. Oppslagene er **ikke prøvd på TV**.
+
+### Omstridte grenser
+
+Kartene følger Natural Earth, som viser hvem som styrer. Bildetekstene sier hva som er omstridt: Kosovo, Transnistria, Krim, Kypros, Abkhasia og Sør-Ossetia, Golanhøydene, Vestbredden og Gaza. Arealet til Ukraina (603 550 km²) er med Krim, men kartet er uten.
+
+### Der kildene er uenige eller tar feil
+
+| Tema | Det vi valgte |
+| --- | --- |
+| Korab, høyest i både Albania og Nord-Makedonia | 2764 og 2754 m. Vi bruker 2764 begge steder |
+| Aragats i Armenia | 4090 og 4095 m. Vi bruker 4090 |
+| Høyeste punkt i Qatar | 103 og 105 m. Vi bruker 103 |
+| Høyeste fjell i Jemen | 3660 og 3666 m. Vi bruker 3660 |
+| Gravfeltet ved Varna | Leksikonet sier rundt 3500 før vår tidsregning, men det er trolig eldre. Vi skriver «godt over 5000 år» |
+| Utbruddet på Santorini | Rundt 1500 eller 1600 før vår tidsregning. Vi skriver «rundt 3500 år siden» |
+| Dødehavsrullene | Funnet i 1946 eller 1947. Vi bruker 1947 |
+| Romerne tok Petra | År 105 eller 106. Vi bruker 105 |
+| Latinske bokstaver i Aserbajdsjan | 1923 eller 1929. Vi bruker 1929 |
+| Taras dal i Montenegro | Leksikonet sier «dypeste og lengste elvedal i Europa». «Lengste» er ikke brukt |
+| «Brent av solen» | Leksikonet kaller Rustam Ibragimbekov regissør. Det var Nikita Mikhalkov |
+| Valg i Qatar | En artikkel sier at de fleste i rådet velges. En nyere sier at emiren utpeker alle siden 2024. Vi bruker den nyeste |
+| Burj Khalifa | 828 og 829,8 m. Vi bruker 828 |
+| Olje under Aserbajdsjan rundt 1900 | Halvparten eller 59 prosent av verdens olje. Vi skriver «omtrent halvparten» |
+
+### Verdt å vite
+
+- **Areal:** Verdensbanken regner med havområder eller usikre grenser for flere land. Kroatia og Serbia bruker tall fra Store norske leksikon. Iran og Emiratene bruker landareal. For Saudi-Arabia og Jemen er kartkilden mye mindre enn arealet, så omrisstesten har unntak.
+- **Eksport** er for 2023, unntatt Iran (2022), Irak (2014) og Syria (2010). Belarus og Jemen har ikke brukbare tall og viser noe annet.
+- Kakhovka-reservoaret i Ukraina er fjernet fra kartet, for det ble tappet da demningen ble ødelagt i 2023.
+- Noen tekster kan bli foreldet fort: krigene i Ukraina, Gaza, Iran og Jemen, og styret i Syria.
+
 ## Atlas: 20 fakta per land og 31 nye land, 28. desember 2026
 
 Du ønsket flere faktatekster på TV-en, om mer enn økonomi, og flere land.

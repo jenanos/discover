@@ -4,7 +4,7 @@
   "name": "Saudi-Arabia",
   "label": "Land i Midtøsten",
   "place": "saudi-arabia",
-  "status": "draft",
+  "status": "published",
   "accent": "#a6e08f",
   "background": "#07121c",
   "properties": [
@@ -130,7 +130,7 @@
     },
     {
       "id": "saudi-arabia-10",
-      "title": "Verdens mest verdifulle selskap",
+      "title": "Verdens største børsstart",
       "text": "Oljeselskapet Saudi Aramco kom på børsen i desember 2019. Da ble det verdsatt til 1700 milliarder dollar og var det største selskapet i verden.",
       "sources": [
         "snl-saudi-aramco"
@@ -148,7 +148,7 @@
     {
       "id": "saudi-arabia-12",
       "title": "Antilopen som ble reddet",
-      "text": "Den hvite antilopen arabiaoryx forsvant fra naturen i 1972 fordi folk jaktet for mye. Noen levde videre i fangenskap. Etterkommerne deres er satt ut igjen i vernede områder.",
+      "text": "Den hvite antilopen arabiaoryx forsvant fra naturen i 1972. Noen levde videre i fangenskap. Etterkommerne deres er satt ut igjen i vernede områder.",
       "sources": [
         "snl-dyreliv-i-saudi-arabia",
         "snl-oryxantiloper"
@@ -199,7 +199,7 @@
     {
       "id": "saudi-arabia-18",
       "title": "Bare for muslimer",
-      "text": "Byen Mekka har over 1,6 millioner innbyggere, men bare muslimer får komme inn. Slik har det vært i nesten 1400 år.",
+      "text": "Byen Mekka hadde over 1,6 millioner innbyggere i 2018, men bare muslimer får komme inn. Slik har det vært i nesten 1400 år.",
       "sources": [
         "snl-mekka"
       ]

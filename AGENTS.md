@@ -34,6 +34,10 @@ Discover er en illustrert faktabok for TV. Homey caster nettsiden til en Chromec
 - Halveringstider for de tyngste grunnstoffene bygger på få atomer og endres ofte. Skriv «rundt», og før uenighet i rapporten. Nominasjoner til Nobelprisen sjekkes i arkivet på nobelprize.org: SNL oppga 12 for Lise Meitner, arkivet har 49.
 - Send aldri navn, e-post eller prosjektnavn til tjenestene du henter fra. Bruk en nøytral User-Agent.
 
+- WITS bruker gamle landkoder: Serbia er SER, Romania ROM og Montenegro MNT. Mye av eksporten kan stå som «Unspecified», så største vare kan være misvisende. Sjekk andelen.
+- Unescos verdensarvsider svarer 403 på automatiske oppslag.
+- Søket i `snl.py` kan gi feil artikkel med samme navn (`Petra` er et jentenavn, ruinbyen er `Petra_-_ruinby`). Sjekk tittelen som skrives ut.
+- La agenter uten forhistorie sjekke faktaene, rundt ti land hver. I pulje 7 fant de omtrent 25 feil den som skrev, hadde oversett.
 - ESAs sider for Hubble svarer iblant 520. Kreditt og lisens står også i metadataene i bildefila.
 
 ## Bilder og kart
@@ -50,6 +54,8 @@ Discover er en illustrert faktabok for TV. Homey caster nettsiden til en Chromec
 - Navn på kartet kan kollidere med bildeteksten nederst. Legg dem høyere, eller kort ned bildeteksten.
 - Polygoner fra andre siden av kloden kan brette seg over og farge havet som land. `atlas.py` klipper dem, men se etter det i store land.
 - Natural Earth er for grovt til svært små land. Bruk `lite=True`, og `kyst=True` når kysten blir kantete.
+- Noen områder er egne land i Natural Earth. `SAMLET` i `atlas_land.py` slår dem sammen, og `deling` tegner delelinja, som på Kypros.
+- Skriftene har bare latinske standardtegn. Se etter bokstaver som ș og ă, og bruk norske navn som Bukarest.
 - En bildetekst i Atlas på over 80 tegn går over to linjer og treffer navn på kartet. Hold den under 75.
 - Grenser følger Natural Earth, som viser hvem som kontrollerer området i praksis. Si det i bildeteksten når grensen er omstridt.
 
@@ -58,6 +64,7 @@ Discover er en illustrert faktabok for TV. Homey caster nettsiden til en Chromec
 - `npm run check` og `npm run test:e2e` må være grønne før publisering. `OPPSLAG=10,japan` begrenser nettlesertestene mens du jobber.
 - I et skymiljø med ferdig installert Chromium: `export CHROMIUM=/opt/pw-browsers/chromium` før testene og `tools/sjekk/`.
 - Se alltid på skjermbildene også. Testene har oversett ting som var lett å se, for eksempel at gammelt bilde lå bak ny tekst midt i et bytte. Bruk `tools/sjekk/overgang.mjs` når visningen endres.
+- Chromium 61 kan også hentes i et skymiljø. Mangler `libgconf-2.so.4` eller `libdbus-glib-1.so.2`, pakk ut `libgconf-2-4` og `libdbus-glib-1-2` fra Ubuntu 22.04 i `.data/libs`.
 - Hver sjekk i `tools/sjekk/` tar under et minutt. Kjør dem gjerne samtidig.
 - En avbrutt testkjøring kan etterlate serveren på port 4173. Stopp den bare hvis du startet den selv.
 - Skill alltid mellom det som er testet på PC, og det som er prøvd på TV. Per 28. desember 2026 er Elements og Atlas prøvd på TV, så vidt vi vet.

@@ -4,7 +4,7 @@
   "name": "Kroatia",
   "label": "Land ved Adriaterhavet",
   "place": "kroatia",
-  "status": "draft",
+  "status": "published",
   "accent": "#a9cdf2",
   "background": "#07121c",
   "properties": [
@@ -79,7 +79,7 @@
     {
       "id": "kroatia-4",
       "title": "Hunden med flekkene",
-      "text": "Hunderasen dalmatiner har navn etter Dalmatia, kysten i Kroatia. Før løp den foran hestevogner for å beskytte dem mot røvere. Flekkene kan være svarte eller brune.",
+      "text": "Hunderasen dalmatiner har navn etter Dalmatia, kysten i Kroatia. På 1700- og 1800-tallet fulgte den hestevogner for å beskytte dem mot røvere. Flekkene kan være svarte eller brune.",
       "sources": [
         "snl-dalmatiner"
       ]
@@ -127,11 +127,10 @@
     {
       "id": "kroatia-10",
       "title": "Plass til 23 000 på tribunen",
-      "text": "I byen Pula står et romersk amfiteater, en rund arena under åpen himmel. Der var det plass til 23 000 tilskuere. Byen har også et tempel og en triumfbue som er rundt 2000 år gamle.",
+      "text": "I byen Pula står et romersk amfiteater, en stor arena under åpen himmel. Der var det plass til 23 000 tilskuere. Byen har også et tempel og en triumfbue som er rundt 2000 år gamle.",
       "sources": [
         "snl-pula"
-      ],
-      "note": "tempel for Augustus, triumfbue fra 30 fvt."
+      ]
     },
     {
       "id": "kroatia-11",

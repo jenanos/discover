@@ -4,7 +4,7 @@
   "name": "Kypros",
   "label": "Øy i Middelhavet",
   "place": "kypros",
-  "status": "draft",
+  "status": "published",
   "accent": "#f6c79a",
   "background": "#07121c",
   "properties": [
@@ -122,9 +122,10 @@
     {
       "id": "kypros-9",
       "title": "Erobret av Rikard Løvehjerte",
-      "text": "I 1191 var den engelske kongen Rikard Løvehjerte på korstog da en storm sendte skipene hans til Kypros. Han tok hele øya. Riket han la grunnlaget for, varte i nesten 400 år.",
+      "text": "I 1191 var den engelske kongen Rikard Løvehjerte på korstog da en storm sendte noen av skipene hans til Kypros. Han tok øya og solgte den siden videre. Korsfarere styrte der i nesten 300 år.",
       "sources": [
-        "snl-rikard-1-lovehjerte"
+        "snl-rikard-1-lovehjerte",
+        "snl-kypros-historie"
       ]
     },
     {
@@ -188,7 +189,7 @@
     {
       "id": "kypros-17",
       "title": "Malte kirker i fjellet",
-      "text": "I fjellene i Troodos ligger små kirker med bratte tak. Utenpå er de enkle, men inni er veggene dekket av malerier. De eldste er fra 1100-tallet.",
+      "text": "I fjellene i Troodos ligger små kirker med bratte tak. Utenpå er de enkle, men inni er veggene dekket av malerier. Mange er bygd fra 1100-tallet og framover.",
       "sources": [
         "snl-kunst-pa-kypros"
       ]
@@ -205,7 +206,7 @@
     {
       "id": "kypros-19",
       "title": "Sitroner i nord, poteter i sør",
-      "text": "Etter at øya ble delt, lå de fleste sitronlundene i nord. I sør dyrkes mye poteter og grønnsaker. Begge steder mangler de vann, og nord har fått vann fra Tyrkia.",
+      "text": "Da øya ble delt i 1974, lå de fleste lundene med appelsiner og sitroner i nord. I sør dyrkes mye poteter og grønnsaker. Begge steder mangler de vann, og nord har fått vann fra Tyrkia.",
       "sources": [
         "snl-okonomi-og-naringsliv-pa-kypros"
       ]

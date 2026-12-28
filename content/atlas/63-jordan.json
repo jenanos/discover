@@ -4,7 +4,7 @@
   "name": "Jordan",
   "label": "Land i Midtøsten",
   "place": "jordan",
-  "status": "draft",
+  "status": "published",
   "accent": "#f3c3a0",
   "background": "#07121c",
   "properties": [
@@ -151,7 +151,7 @@
     {
       "id": "jordan-13",
       "title": "Klær til Amerika",
-      "text": "I 2023 var klær det Jordan solgte mest av til utlandet. USA er den største kunden. Jordan har nesten ikke olje, i motsetning til naboene.",
+      "text": "I 2023 var klær det Jordan solgte mest av til utlandet. USA er den største kunden. Jordan har nesten ikke olje, i motsetning til de fleste andre land i Midtøsten.",
       "sources": [
         "wits-jor",
         "snl-okonomi-og-naringsliv-i-jordan"

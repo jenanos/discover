@@ -941,6 +941,12 @@
     "url": "https://snl.no/Bollywood",
     "checked": "2026-12-28"
   },
+  "snl-boraks": {
+    "title": "boraks",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/boraks",
+    "checked": "2026-12-28"
+  },
   "snl-borsjtsj": {
     "title": "borsj",
     "publisher": "Store norske leksikon",
@@ -4505,6 +4511,12 @@
     "url": "https://snl.no/Mekka",
     "checked": "2026-12-28"
   },
+  "snl-mennesket": {
+    "title": "mennesket",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/mennesket",
+    "checked": "2026-12-28"
+  },
   "snl-mesopotamia": {
     "title": "Mesopotamia",
     "publisher": "Store norske leksikon",
@@ -5031,6 +5043,12 @@
     "title": "Nicolaus Copernicus",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Nicolaus_Copernicus",
+    "checked": "2026-12-28"
+  },
+  "snl-nikita-mikhalkov": {
+    "title": "Nikita Mikhalkov",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Nikita_Mikhalkov",
     "checked": "2026-12-28"
   },
   "snl-nikola-1-konge-av-montenegro": {
@@ -6171,6 +6189,12 @@
     "title": "Qatars politiske system",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Qatars_politiske_system",
+    "checked": "2026-12-28"
+  },
+  "snl-qatars-samtidshistorie": {
+    "title": "Qatars samtidshistorie",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Qatars_samtidshistorie",
     "checked": "2026-12-28"
   },
   "snl-radio-luxembourg": {

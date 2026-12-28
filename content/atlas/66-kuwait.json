@@ -4,7 +4,7 @@
   "name": "Kuwait",
   "label": "Land ved Persiabukta",
   "place": "kuwait",
-  "status": "draft",
+  "status": "published",
   "accent": "#a5e3d0",
   "background": "#07121c",
   "properties": [
@@ -46,7 +46,7 @@
   ],
   "image": {
     "file": "atlas-kuwait.webp",
-    "caption": "Kuwait ligger innerst i Persiabukta. Hele landet er flat ørken.",
+    "caption": "Kuwait ligger innerst i Persiabukta. Nesten hele landet er flat ørken.",
     "credit": "atlas-kart"
   },
   "facts": [
@@ -68,7 +68,7 @@
     },
     {
       "id": "kuwait-3",
-      "title": "Femti grader i skyggen",
+      "title": "Femti varmegrader",
       "text": "Om sommeren blir det ofte opptil 50 grader i Kuwait. Om vinteren kan det gå ned mot null. Landet er et av de tørreste i verden.",
       "sources": [
         "snl-kuwait"
@@ -163,7 +163,7 @@
     {
       "id": "kuwait-14",
       "title": "Drikkevann fra havet",
-      "text": "Kuwait har ingen elver som renner hele året. Mye av vannet lages av sjøvann. Det krever mye strøm. Derfor er Kuwait blant de landene som bruker mest strøm for hver innbygger.",
+      "text": "Kuwait har ingen elver som renner hele året. Mye av vannet lages av sjøvann. Det krever mye strøm, og det gjør kjøling av hus også. Kuwait er blant de landene som bruker mest strøm for hver innbygger.",
       "sources": [
         "snl-okonomi-og-naringsliv-i-kuwait",
         "snl-kuwaits-geografi"
@@ -181,7 +181,7 @@
     {
       "id": "kuwait-16",
       "title": "Sparegrisen reddet landet",
-      "text": "Kuwait sparte oljepenger til dem som kommer senere, litt som i det norske oljefondet. Etter krigen i 1991 måtte omtrent halvparten brukes til å bygge opp landet igjen.",
+      "text": "Kuwait har spart oljepenger til dem som kommer senere, litt som i det norske oljefondet. Etter at Irak angrep i 1990, gikk omtrent halvparten til krigen og til å bygge opp landet igjen.",
       "sources": [
         "snl-okonomi-og-naringsliv-i-kuwait"
       ]

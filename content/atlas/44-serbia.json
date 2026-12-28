@@ -4,7 +4,7 @@
   "name": "Serbia",
   "label": "Land på Balkan",
   "place": "serbia",
-  "status": "draft",
+  "status": "published",
   "accent": "#f2b0a8",
   "background": "#07121c",
   "properties": [
@@ -60,8 +60,8 @@
     },
     {
       "id": "serbia-2",
-      "title": "Seks timer uten å røre seg",
-      "text": "I 1974 stilte kunstneren Marina Abramović seg foran publikum i seks timer. På et bord lå 72 ting, blant annet en rose, en fjær og en revolver. De kunne gjøre hva de ville med henne.",
+      "title": "Kunst som ble farlig",
+      "text": "I 1974 sto kunstneren Marina Abramović fra Beograd foran publikum ved et bord med 72 ting, blant annet en rose og en revolver. De kunne gjøre hva de ville med henne. Til slutt ble det så farlig at det måtte stoppes.",
       "sources": [
         "snl-marina-abramovic"
       ]
@@ -85,11 +85,10 @@
     {
       "id": "serbia-5",
       "title": "Folk ved Donau for 8000 år siden",
-      "text": "Ved Donau i Serbia ligger Lepenski Vir. Der bodde det folk for rundt 8000 år siden, mens Norge ennå var i steinalderen. Det er den eldste bosetningen man kjenner i landet.",
+      "text": "Ved Donau i Serbia ligger Lepenski Vir. Der bodde det folk i steinalderen, for rundt 8000 år siden. Det er den eldste bosetningen man kjenner i landet.",
       "sources": [
         "snl-serbias-historie"
-      ],
-      "note": "«eldste kjente bosetting»"
+      ]
     },
     {
       "id": "serbia-6",
@@ -162,7 +161,7 @@
     {
       "id": "serbia-14",
       "title": "Kulturhovedstad ved Donau",
-      "text": "Novi Sad er Serbias nest største by, med rundt 260 000 innbyggere i 2022. Det var blant de europeiske kulturhovedstedene i 2021. Tre av broene over Donau ble ødelagt av NATO-fly i 1999.",
+      "text": "Novi Sad er Serbias nest største by, med rundt 260 000 innbyggere i 2022. Byen var en av de europeiske kulturhovedstedene i 2021. Tre av broene over Donau ble ødelagt av NATO-fly i 1999.",
       "sources": [
         "snl-novi-sad"
       ]
@@ -178,7 +177,7 @@
     {
       "id": "serbia-16",
       "title": "Lederen som holdt Jugoslavia samlet",
-      "text": "Josip Broz Tito styrte Jugoslavia fra Beograd i 35 år. Han var kommunist, men brøt med Stalin og Sovjetunionen. Han døde i 1980, og rundt ti år senere falt landet fra hverandre.",
+      "text": "Josip Broz Tito styrte Jugoslavia fra Beograd i 35 år. Han var kommunist, men ble uvenn med Stalin og gikk sin egen vei. Han døde i 1980, og rundt ti år senere falt landet fra hverandre.",
       "sources": [
         "snl-josip-broz-tito"
       ]

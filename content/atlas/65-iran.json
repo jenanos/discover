@@ -4,7 +4,7 @@
   "name": "Iran",
   "label": "Land i Midtøsten",
   "place": "iran",
-  "status": "draft",
+  "status": "published",
   "accent": "#f0b7a4",
   "background": "#07121c",
   "properties": [
@@ -120,7 +120,7 @@
     {
       "id": "iran-9",
       "title": "Fredspris bak murene",
-      "text": "Narges Mohammadi fikk Nobels fredspris i 2023. Hun er fysiker og har kjempet for kvinner i Iran og mot dødsstraff i mange år. For det er hun til sammen dømt til 31 år i fengsel.",
+      "text": "Narges Mohammadi fikk Nobels fredspris i 2023. Hun er fysiker og har kjempet for kvinner i Iran og mot dødsstraff i mange år. Da hun fikk prisen, var hun til sammen dømt til 31 år i fengsel.",
       "sources": [
         "snl-narges-mohammadi"
       ]
@@ -168,7 +168,7 @@
     {
       "id": "iran-15",
       "title": "Diktene om vin og kjærlighet",
-      "text": "Hafez levde i byen Shiraz og er den mest berømte persiske dikteren. Han skrev nesten 500 korte dikt om kjærlighet, vin og tro. Forskere er fortsatt uenige om hva han mente.",
+      "text": "Hafez levde i byen Shiraz og er en av de mest berømte persiske dikterne. Han skrev nesten 500 korte dikt om kjærlighet, vin og tro. Forskere er fortsatt uenige om hva han mente.",
       "sources": [
         "snl-hafez"
       ]
@@ -184,7 +184,7 @@
     {
       "id": "iran-17",
       "title": "Det trange sundet",
-      "text": "Skip fra landene ved Persiabukta må gjennom Hormuzstredet mellom Iran og Oman. Mer enn 20 prosent av oljen og gassen som eksporteres i verden, går den veien.",
+      "text": "Skip fra landene ved Persiabukta må gjennom Hormuzstredet mellom Iran og Oman. Mer enn 20 prosent av oljen og gassen som eksporteres i verden, går vanligvis den veien.",
       "sources": [
         "snl-hormuzstredet"
       ]
@@ -192,7 +192,7 @@
     {
       "id": "iran-18",
       "title": "Tett skog og ørken",
-      "text": "Nord for Elbursfjellene regner det mye, og skogen er tett. På sørsiden er det nesten ørken. Hovedstaden Teheran ligger der, 1200 meter over havet.",
+      "text": "Nord for Elbursfjellene regner det mye, og skogen er tett. Sørsiden er mye tørrere, og deler av den er ørken. Hovedstaden Teheran ligger sør for fjellene, 1200 meter over havet.",
       "sources": [
         "snl-elburs",
         "snl-teheran"

@@ -4,7 +4,7 @@
   "name": "Irak",
   "label": "Land i Midtøsten",
   "place": "irak",
-  "status": "draft",
+  "status": "published",
   "accent": "#e8d28c",
   "background": "#07121c",
   "properties": [
@@ -197,7 +197,7 @@
     {
       "id": "irak-18",
       "title": "Nesten uten kyst",
-      "text": "Irak har bare en kort bit kyst innerst i Persiabukta. Bagdad ligger langt inne i landet, men bare 35 meter over havet. Derfor kan elvene lett flomme over.",
+      "text": "Irak har bare en kort bit kyst innerst i Persiabukta. Bagdad ligger langt inne i landet, men bare 35 meter over havet. Elvebreddene er noen steder høyere enn landet rundt, så det blir ofte flom.",
       "sources": [
         "snl-iraks-geografi"
       ]

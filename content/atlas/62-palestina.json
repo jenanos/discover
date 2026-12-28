@@ -4,7 +4,7 @@
   "name": "Palestina",
   "label": "Land i Midtøsten",
   "place": "palestina",
-  "status": "draft",
+  "status": "published",
   "accent": "#a9dfb4",
   "background": "#07121c",
   "properties": [
@@ -70,7 +70,7 @@
     {
       "id": "palestina-3",
       "title": "Norge sa ja i 2024",
-      "text": "Den 28. mai 2024 anerkjente Norge Palestina som en egen stat. I alt har 146 land gjort det. I mange år mente Norge at det burde vente til det var fred med Israel.",
+      "text": "Den 28. mai 2024 anerkjente Norge Palestina som en egen stat. Da hadde over 140 land gjort det. I mange år mente Norge at det burde vente til det var fred med Israel.",
       "sources": [
         "snl-palestina"
       ]
@@ -128,7 +128,7 @@
     {
       "id": "palestina-10",
       "title": "Millioner på flukt",
-      "text": "Rundt 5,9 millioner palestinere er registrert som flyktninger. Omtrent halvparten av dem bor i Jordan, Libanon og Syria. Noen familier har bodd i leirer siden 1948.",
+      "text": "I 2024 var rundt 5,9 millioner palestinere registrert som flyktninger. Omtrent halvparten av dem bor i Jordan, Libanon og Syria. Noen familier har bodd i leirer siden 1948.",
       "sources": [
         "snl-palestinas-befolkning"
       ]
@@ -162,7 +162,7 @@
     },
     {
       "id": "palestina-14",
-      "title": "Nesten halvparten er barn",
+      "title": "Fire av ti er under 15 år",
       "text": "Palestinerne er et ungt folk. Omtrent 40 av 100 innbyggere var under 15 år i 2024. Bare fem av 100 var over 65. Hver kvinne får i gjennomsnitt fire barn.",
       "sources": [
         "snl-palestinas-befolkning"

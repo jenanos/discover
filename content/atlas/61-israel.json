@@ -4,7 +4,7 @@
   "name": "Israel",
   "label": "Land i Midtøsten",
   "place": "israel",
-  "status": "draft",
+  "status": "published",
   "accent": "#a8c8ff",
   "background": "#07121c",
   "properties": [
@@ -150,23 +150,24 @@
     {
       "id": "israel-12",
       "title": "Angrepet og krigen",
-      "text": "Den 7. oktober 2023 drepte Hamas rundt 1200 mennesker i Israel og tok 251 gisler. Israel gikk til krig i Gaza, der titusener er drept. Høsten 2025 ble det våpenhvile.",
+      "text": "Den 7. oktober 2023 drepte Hamas rundt 1200 mennesker i Israel og tok 251 gisler. Israel gikk til krig i Gaza, der over 72 000 er drept. I oktober 2025 ble det våpenhvile, men flere hundre er drept siden.",
       "sources": [
         "snl-gaza-krigen-2023"
       ]
     },
     {
       "id": "israel-13",
-      "title": "Slipt i Israel",
-      "text": "Israel kjøper inn diamanter fra andre land, sliper dem og selger dem videre for nesten dobbelt så mye. I 2023 var diamanter det landet solgte mest av til utlandet.",
+      "title": "Milliarder i diamanter",
+      "text": "I 2023 var diamanter det Israel solgte mest av til utlandet, for over seks milliarder dollar. Landet kjøper også inn diamanter for flere milliarder. Diamantbørsen ligger like ved Tel Aviv.",
       "sources": [
-        "wits-isr"
+        "wits-isr",
+        "snl-tel-aviv"
       ]
     },
     {
       "id": "israel-14",
       "title": "Mange nye bedrifter",
-      "text": "Israel har flere nye teknologibedrifter for hver innbygger enn noe annet land. Mange av dem holder til i og rundt Tel Aviv, der 4,5 millioner mennesker bor.",
+      "text": "Israel har flere nye teknologibedrifter for hver innbygger enn noe annet land. Mange av dem holder til i og rundt Tel Aviv, landets største byområde.",
       "sources": [
         "snl-okonomi-og-naringsliv-i-israel",
         "snl-tel-aviv"
@@ -175,8 +176,9 @@
     {
       "id": "israel-15",
       "title": "Den hvite byen",
-      "text": "Tel Aviv ble grunnlagt i 1909. Midt i byen ligger mange lyse, enkle hus fra 1930-årene, tegnet i den tidens nyeste stil. De står på verdensarvlisten.",
+      "text": "Tel Aviv ble grunnlagt i 1909. Midt i byen ligger mange lyse, enkle hus fra 1930- til 1950-årene, tegnet i den tidens nyeste stil. De står på verdensarvlisten.",
       "sources": [
+        "snl-tel-aviv",
         "snl-tel-aviv"
       ]
     },

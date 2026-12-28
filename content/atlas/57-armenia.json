@@ -4,7 +4,7 @@
   "name": "Armenia",
   "label": "Land i Kaukasus",
   "place": "armenia",
-  "status": "draft",
+  "status": "published",
   "accent": "#ffc48c",
   "background": "#07121c",
   "properties": [
@@ -104,7 +104,7 @@
     {
       "id": "armenia-7",
       "title": "Små, men best i sjakk",
-      "text": "Armenia har bare tre millioner innbyggere, men og Ukraina vant alle de fem sjakk-OL-ene etter 2002. På 1960-tallet var armenske Tigran Petrosjan verdensmester.",
+      "text": "Armenia hadde bare 3,1 millioner innbyggere i 2025. Likevel vant Armenia og Ukraina alle de fem sjakk-OL-ene fra 2004 til 2012. På 1960-tallet var Tigran Petrosjan verdensmester. Foreldrene hans var armenere.",
       "sources": [
         "snl-sjakk-ol",
         "snl-tigran-vartanovitsj-petrosjan",
@@ -114,7 +114,7 @@
     {
       "id": "armenia-8",
       "title": "Innsjøen i himmelen",
-      "text": "Sevan ligger 1905 meter over havet, høyere enn de fleste norske fjell. Den er mer enn tre ganger så stor som Mjøsa. På ei øy i sjøen ligger det et armensk kloster.",
+      "text": "Sevan ligger 1905 meter over havet, høyere enn de fleste norske fjell. Den er mer enn tre ganger så stor som Mjøsa. Ute i sjøen ligger et gammelt armensk kloster.",
       "sources": [
         "snl-sevan",
         "snl-mjosa"
@@ -180,7 +180,7 @@
     {
       "id": "armenia-16",
       "title": "Gull på vei videre",
-      "text": "I 2023 solgte Armenia mye gull og smykker til utlandet. Mest gikk til Russland og Emiratene. Landet har også gruver med kobber.",
+      "text": "I 2023 solgte Armenia mye gull og smykker til utlandet. Landet kjøpte også inn gull for omtrent like mye som det solgte. Armenia har dessuten gruver med kobber.",
       "sources": [
         "wits-arm",
         "snl-okonomi-og-naringsliv-i-armenia"

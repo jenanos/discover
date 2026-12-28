@@ -4,7 +4,7 @@
   "name": "Jemen",
   "label": "Land på Den arabiske halvøy",
   "place": "jemen",
-  "status": "draft",
+  "status": "published",
   "accent": "#f5d08a",
   "background": "#07121c",
   "properties": [
@@ -68,8 +68,8 @@
     },
     {
       "id": "jemen-3",
-      "title": "Verdens dyreste honning",
-      "text": "I dalen Wadi Duan i Jemen har folk holdt bier i tusen år. Honningen derfra er den dyreste i verden. En kilo kan koste 100 dollar.",
+      "title": "Honning i verdensklasse",
+      "text": "I dalen Wadi Duan i Jemen har folk holdt bier i tusen år. Honningen derfra regnes som en av de dyreste og beste i verden. En kilo kan koste 100 dollar.",
       "sources": [
         "snl-honning"
       ]

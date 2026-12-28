@@ -4,7 +4,7 @@
   "name": "Nord-Makedonia",
   "label": "Land på Balkan",
   "place": "nord-makedonia",
-  "status": "draft",
+  "status": "published",
   "accent": "#f4c58a",
   "background": "#07121c",
   "properties": [
@@ -31,9 +31,9 @@
     },
     {
       "label": "Høyeste punkt",
-      "value": "Korab, 2754 m",
+      "value": "Korab, 2764 m",
       "sources": [
-        "snl-nord-makedonias-geografi"
+        "snl-albanias-geografi"
       ]
     },
     {
@@ -180,7 +180,7 @@
     },
     {
       "id": "nord-makedonia-16",
-      "title": "Teater ute i 2000 år",
+      "title": "Et teater fra oldtiden",
       "text": "I Ohrid ligger et amfiteater som er over 2000 år gammelt. Hvert år kommer folk til byen for festivaler med teater, kor og musikk.",
       "sources": [
         "snl-ohrid"
@@ -189,7 +189,7 @@
     {
       "id": "nord-makedonia-17",
       "title": "Stengt inne fra to kanter",
-      "text": "Da landet ble selvstendig i 1991, stengte Hellas havna i Thessaloniki for makedonske varer. Samtidig var handelen med Jugoslavia i nord stoppet. Det varte til 1995 og gikk hardt ut over økonomien.",
+      "text": "På 1990-tallet stengte Hellas havna i Thessaloniki for makedonske varer. Samtidig var handelen med Jugoslavia i nord stoppet. Den greske blokaden varte til 1995, og økonomien gikk dårlig lenge etterpå.",
       "sources": [
         "snl-okonomi-og-naringsliv-i-nord-makedonia"
       ]
@@ -205,7 +205,7 @@
     {
       "id": "nord-makedonia-19",
       "title": "Borgen i Skopje",
-      "text": "I gamlebyen i Skopje ligger borgen Kale. Den ble først bygd rundt år 600 og ble større på 900- og 1000-tallet. Mye annet gammelt i byen forsvant i jordskjelvet i 1963.",
+      "text": "I gamlebyen i Skopje ligger borgen Kale. Den ble først bygd rundt år 600 og ble større på 900- og 1000-tallet. Basaren i nærheten er en av de eldste markedsplassene på Balkan.",
       "sources": [
         "snl-skopje"
       ]

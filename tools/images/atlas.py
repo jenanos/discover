@@ -10,13 +10,14 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 from pyproj import CRS, Transformer
 from scipy.ndimage import distance_transform_edt, gaussian_filter, map_coordinates
 from shapely.geometry import box, shape
-from shapely.ops import transform as project, unary_union
+from shapely.ops import linemerge, transform as project, unary_union
 
 W, H = 1920, 1080
 SS = 2                      # tegner masker i dobbel størrelse
 BOX = (90, 60, 1080, 700)   # der landet skal ligge: venstre, topp, høyre, bunn
 # id: ISO, midtpunkt lon/lat, utsnitt av landet (lon0, lat0, lon1, lat1), farge, navn på naboer og hav
 LAND = {}; SAMLET = {}
+TOMT = {'Kakhovka Reservoir'}  # tappet da demningen ble ødelagt i 2023
 exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'atlas_land.py')).read())
 
 
@@ -26,12 +27,13 @@ def read_dem(path):
     return np.asarray(d['latitude'][:]), np.asarray(d['longitude'][:]), z
 
 
-def sample(dem, lon, lat):
+def sample(dem, lon, lat, utenfor=False):
     la, lo, z = dem
     r = (lat - la[0]) / (la[-1] - la[0]) * (len(la) - 1)
     c = (lon - lo[0]) / (lo[-1] - lo[0]) * (len(lo) - 1)
     inside = (r >= 0) & (r <= len(la) - 1) & (c >= 0) & (c <= len(lo) - 1)
-    return np.where(inside, map_coordinates(z, [r, c], order=3 if len(la) < 900 else 1, mode='nearest'), np.nan)
+    v = map_coordinates(z, [r, c], order=3 if len(la) < 900 else 1, mode='nearest')
+    return v if utenfor else np.where(inside, v, np.nan)
 
 
 def countries(data):
@@ -39,6 +41,21 @@ def countries(data):
     parts = {}
     for s in r.iterShapeRecords(): parts.setdefault(SAMLET.get(s.record['ADM0_A3'], s.record['ADM0_A3']), []).append(shape(s.shape.__geo_interface__))
     return [(k, unary_union([p.buffer(1e-3) for p in g]).buffer(-1e-3) if len(g) > 1 else g[0]) for k, g in parts.items()]
+
+
+def dividing(data, isos):
+    """Linja mellom delene som SAMLET slår sammen."""
+    r = shapefile.Reader(f'{data}/ne/ne_10m_admin_0_countries/ne_10m_admin_0_countries.shp', encoding='utf-8')
+    parts = {s.record['ADM0_A3']: shape(s.shape.__geo_interface__) for s in r.iterShapeRecords() if s.record['ADM0_A3'] in isos + list(SAMLET)}
+    a = parts[isos[0]]
+    rest = unary_union([parts[k] for k in isos[1:]])
+    line = a.boundary.intersection(rest.buffer(1e-2))
+    return [g for g in getattr(line, 'geoms', [line]) if g.geom_type == 'LineString']
+
+
+def unary_line(parts):
+    merged = linemerge(parts)
+    return list(getattr(merged, 'geoms', [merged]))
 
 
 def small(data, key, iso):
@@ -50,7 +67,7 @@ def small(data, key, iso):
 
 def lakes(data):
     r = shapefile.Reader(f'{data}/ne/ne_10m_lakes/ne_10m_lakes.shp', encoding='utf-8')
-    return [shape(s.shape.__geo_interface__) for s in r.iterShapeRecords() if (s.record['scalerank'] or 0) <= 6]
+    return [shape(s.shape.__geo_interface__) for s in r.iterShapeRecords() if (s.record['scalerank'] or 0) <= 6 and s.record['name'] not in TOMT]
 
 
 def lines(data, name):
@@ -104,7 +121,7 @@ def render(key, data, out, geo):
     x0, y0, x1, y1 = P.bounds; lon0 = c['mid'][0]
     z = np.full(lon.shape, np.nan)
     for name in c.get('dem', [key]):
-        part = sample(geo['dem'](name), lon, lat)
+        part = sample(geo['dem'](name), lon, lat, c.get('utenfor'))  # utenfor=True: strekk høydene ved kanten
         z = np.where(np.isnan(z), part, z)
     z = np.nan_to_num(z, nan=-3000)
 
@@ -158,6 +175,10 @@ def render(key, data, out, geo):
     img = img * (1 - .38 * (border * (1 - mine))[..., None]) + .38 * (border * (1 - mine))[..., None] * .8
     dash = ((np.add.outer(np.arange(H), np.arange(W)) // 7) % 2)
     img = img * (1 - .5 * (doubt * dash)[..., None]) + .5 * (doubt * dash)[..., None] * .85
+
+    if c.get('deling'):
+        split = mask(unary_line(dividing(data, c['deling'])), 5)
+        img = img * (1 - .85 * (split * dash)[..., None])
 
     # Lys kant rundt landet og skygge mot naboene løfter det fram.
     solid = mine > .5

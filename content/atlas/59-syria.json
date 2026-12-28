@@ -4,7 +4,7 @@
   "name": "Syria",
   "label": "Land i Midtøsten",
   "place": "syria",
-  "status": "draft",
+  "status": "published",
   "accent": "#c4e09a",
   "background": "#07121c",
   "properties": [
@@ -127,7 +127,7 @@
     {
       "id": "syria-10",
       "title": "Norsk skip hentet giften",
-      "text": "Etter et angrep med giftgass i 2013 måtte Syria gi fra seg de kjemiske våpnene sine. Det norske skipet Taiko hentet dem, og en norsk fregatt passet på.",
+      "text": "Etter et angrep med giftgass i 2013 måtte Syria gi fra seg de kjemiske våpnene sine. Det norske skipet Taiko og danske skip hentet dem, og en norsk fregatt passet på.",
       "sources": [
         "snl-syrias-kjemiske-vapen-og-norge"
       ]
@@ -151,7 +151,7 @@
     {
       "id": "syria-13",
       "title": "Butikker under tak",
-      "text": "I Aleppo ligger lange, overbygde handlegater fra 1500- og 1600-tallet. Over byen troner en borg. Fra 2012 til 2016 var byen midt i de hardeste kampene i krigen.",
+      "text": "Aleppo er kjent for lange, overbygde handlegater fra 1500- og 1600-tallet og en stor borg. Fra 2012 til 2016 var byen midt i de hardeste kampene i krigen, og deler av gamlebyen ble lagt i ruiner.",
       "sources": [
         "snl-aleppo"
       ]

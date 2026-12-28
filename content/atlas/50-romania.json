@@ -4,7 +4,7 @@
   "name": "Romania",
   "label": "Land i Øst-Europa",
   "place": "romania",
-  "status": "draft",
+  "status": "published",
   "accent": "#f7d774",
   "background": "#07121c",
   "properties": [
@@ -77,7 +77,7 @@
     {
       "id": "romania-4",
       "title": "Latin i øst",
-      "text": "Rumensk er i slekt med italiensk og spansk, ikke med språkene til naboene rundt. Det stammer fra latin, for romerne styrte her i oldtiden. Selve navnet minner om Roma.",
+      "text": "Rumensk er i slekt med italiensk og spansk, mens de fleste naboene snakker slaviske språk eller ungarsk. Rumensk stammer fra latin, for romerne styrte her i oldtiden. Selve navnet minner om Roma.",
       "sources": [
         "snl-rumensk",
         "snl-romania"
@@ -186,8 +186,8 @@
     },
     {
       "id": "romania-17",
-      "title": "Hester fikk sko fra Norge",
-      "text": "Mellom de to verdenskrigene hadde den norske familiebedriften Mustad fabrikk i byen Galați. Der laget de spiker til hestesko. Det var den største norske bedriften i landet.",
+      "title": "Norsk fabrikk i Galați",
+      "text": "Mellom de to verdenskrigene hadde den norske familiebedriften Mustad fabrikk i byen Galați. Der laget de spiker til hestesko. Ingen andre fra Norge hadde satset så mye penger i Romania.",
       "sources": [
         "snl-romania"
       ]

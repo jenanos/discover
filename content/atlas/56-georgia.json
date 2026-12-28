@@ -4,7 +4,7 @@
   "name": "Georgia",
   "label": "Land i Kaukasus",
   "place": "georgia",
-  "status": "draft",
+  "status": "published",
   "accent": "#ffb9b0",
   "background": "#07121c",
   "properties": [
@@ -182,11 +182,11 @@
     {
       "id": "georgia-16",
       "title": "Biler på gjennomreise",
-      "text": "I 2023 var biler det Georgia tjente mest på å selge til andre land.  Men landet er mest en mellomstasjon. Det kjøper inn enda flere biler enn det selger.",
+      "text": "I 2023 var biler det Georgia tjente mest på å selge til andre land. Men de fleste er bruktbiler som er kjøpt inn fra utlandet og sendes videre. Landet lager få biler selv.",
       "sources": [
-        "wits-geo"
-      ],
-      "note": "eksport 862 mill. til Aserbajdsjan, 787 til Armenia, 703 til Kasakhstan i alt"
+        "wits-geo",
+        "snl-okonomi-og-naringsliv-i-georgia"
+      ]
     },
     {
       "id": "georgia-17",
@@ -215,7 +215,7 @@
     {
       "id": "georgia-20",
       "title": "Geiter på kanten",
-      "text": "I fjellene lever flere slags ville geiter og steinbukker som bare finnes i Kaukasus. Lammegribben svever over dem. Leoparden er nesten borte.",
+      "text": "I fjellene lever ville geiter og steinbukker, og noen av dem finnes bare i Kaukasus. Lammegribben svever over dem. Leoparden er nesten borte.",
       "sources": [
         "snl-dyreliv-i-georgia"
       ]

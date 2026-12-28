@@ -4,7 +4,7 @@
   "name": "Bulgaria",
   "label": "Land ved Svartehavet",
   "place": "bulgaria",
-  "status": "draft",
+  "status": "published",
   "accent": "#a9e0a5",
   "background": "#07121c",
   "properties": [
@@ -61,7 +61,7 @@
     {
       "id": "bulgaria-2",
       "title": "Kongen som ble statsminister",
-      "text": "Simeon 2. var bare seks år da han ble konge i 1943. Tre år senere måtte han flykte. I 2001 kom han tilbake og ble valgt til statsminister i landet han hadde vært konge i.",
+      "text": "Simeon 2. var bare seks år da han ble konge i 1943. Tre år senere måtte han flykte. Først i 1996 kom han tilbake, og i 2001 ble han statsminister i landet han hadde vært konge i.",
       "sources": [
         "snl-simeon-2"
       ]
@@ -85,7 +85,7 @@
     {
       "id": "bulgaria-5",
       "title": "Smykker som er over 5000 år",
-      "text": "Ved byen Varna er det funnet et gravfelt fra rundt 3500 før Kristus. De døde hadde fått med seg smykker av gull og ting av kobber.",
+      "text": "Ved byen Varna er det funnet et gravfelt som er godt over 5000 år gammelt. De døde hadde fått med seg smykker av gull og ting av kobber i graven.",
       "sources": [
         "snl-varna"
       ]
@@ -178,10 +178,11 @@
     {
       "id": "bulgaria-16",
       "title": "Fem hundre år i et annet rike",
-      "text": "Bulgaria var en del av Det osmanske riket i rundt 500 år. I 1878 ble landet fritt med hjelp fra Russland. Den største katedralen i Sofia ble bygd som takk.",
+      "text": "Bulgaria var en del av Det osmanske riket i rundt 500 år. I 1878 fikk landet styre seg selv med hjelp fra Russland, og i 1908 ble det helt fritt. Den største katedralen i Sofia ble bygd som takk.",
       "sources": [
         "snl-bulgaria",
-        "snl-sofia-i-bulgaria"
+        "snl-sofia-i-bulgaria",
+        "snl-bulgarias-historie"
       ]
     },
     {

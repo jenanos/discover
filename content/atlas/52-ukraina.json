@@ -4,7 +4,7 @@
   "name": "Ukraina",
   "label": "Land i Øst-Europa",
   "place": "ukraina",
-  "status": "draft",
+  "status": "published",
   "accent": "#ffe07a",
   "background": "#07121c",
   "properties": [
@@ -53,7 +53,7 @@
     {
       "id": "ukraina-1",
       "title": "Den norske dronningen fra Kyiv",
-      "text": "Harald Hardråde giftet seg med Ellisiv, datter av fyrsten i Kyiv, rundt 1043. Snorre forteller at de fikk to døtre. Slik kom det en ukrainsk prinsesse på den norske tronen.",
+      "text": "Harald Hardråde giftet seg med Ellisiv, datter av fyrsten i Kyiv, rundt 1043. Snorre forteller at de fikk to døtre. Slik fikk Norge en dronning fra byen som nå er hovedstad i Ukraina.",
       "sources": [
         "snl-ellisiv-norsk-dronning"
       ]
@@ -102,7 +102,7 @@
     {
       "id": "ukraina-7",
       "title": "Verdens verste atomulykke",
-      "text": "Natt til 26. april 1986 eksploderte en reaktor i Tsjernobyl nord for Kyiv. Rundt 115 000 mennesker måtte flytte. Radioaktivt nedfall drev over store deler av Europa, også til Norge.",
+      "text": "Natt til 26. april 1986 eksploderte en reaktor i Tsjernobyl nord for Kyiv. Over 300 000 mennesker i Ukraina, Belarus og Russland måtte flytte. Radioaktivt nedfall drev over store deler av Europa, også til Norge.",
       "sources": [
         "snl-tsjernobyl"
       ]
@@ -200,7 +200,7 @@
     {
       "id": "ukraina-19",
       "title": "Klosteret under bakken",
-      "text": "I Kyiv ligger Grotteklosteret. Under det er det huler der munker og fyrster er gravlagt. Ikke langt unna står Sofia-katedralen, som er nesten 1000 år gammel.",
+      "text": "I Kyiv ligger Grotteklosteret. Under det er det huler der blant andre grunnleggeren av Moskva er gravlagt. Byen har også Sofia-katedralen, som er nesten 1000 år gammel.",
       "sources": [
         "snl-kyiv"
       ]

@@ -4,7 +4,7 @@
   "name": "Libanon",
   "label": "Land i Midtøsten",
   "place": "libanon",
-  "status": "draft",
+  "status": "published",
   "accent": "#ffaaa2",
   "background": "#07121c",
   "properties": [
@@ -153,7 +153,7 @@
     },
     {
       "id": "libanon-13",
-      "title": "Flest i utlandet",
+      "title": "900 000 dro under krigen",
       "text": "Bølger av krig og nød har fått mange til å flytte fra Libanon. Bare under borgerkrigen fra 1975 til 1990 reiste rundt 900 000 mennesker.",
       "sources": [
         "snl-okonomi-og-naringsliv-i-libanon"
@@ -195,7 +195,7 @@
     {
       "id": "libanon-18",
       "title": "Vin fra Bekaa",
-      "text": "Bekaadalen ligger 900 meter over havet mellom to fjellrekker. Der dyrkes det meste av maten i Libanon, og druer til vin.",
+      "text": "Bekaadalen ligger 900 meter over havet mellom to fjellrekker. Det er det viktigste jordbruksområdet i Libanon. Der dyrkes mye korn, og druer til vin.",
       "sources": [
         "snl-libanons-geografi",
         "snl-okonomi-og-naringsliv-i-libanon"
@@ -204,7 +204,7 @@
     {
       "id": "libanon-19",
       "title": "Prinsessen Europa",
-      "text": "Verdensdelen vår har navn etter en prinsesse fra Fønikia, forteller et gresk sagn. Guden Zevs bortførte Europa, og broren Kadmos lette etter henne.",
+      "text": "I et gresk sagn er Europa en prinsesse fra Fønikia, der Libanon ligger nå. Hun har samme navn som verdensdelen vår. Guden Zevs bortførte henne, og broren Kadmos lette etter henne.",
       "sources": [
         "snl-kadmos",
         "snl-europa-gresk-mytologi"

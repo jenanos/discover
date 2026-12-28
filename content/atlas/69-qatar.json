@@ -4,7 +4,7 @@
   "name": "Qatar",
   "label": "Land ved Persiabukta",
   "place": "qatar",
-  "status": "draft",
+  "status": "published",
   "accent": "#e6b8d6",
   "background": "#07121c",
   "properties": [
@@ -86,7 +86,7 @@
     {
       "id": "qatar-5",
       "title": "TV-kanalen fra Doha",
-      "text": "Al Jazeera startet i Qatar i 1996 og ble snart kjent i hele verden. I 2017 krevde blant andre Saudi-Arabia og Jordan at kanalen skulle stenges. Den sender fortsatt og har kontorer i 95 land (2024).",
+      "text": "Al Jazeera startet i Qatar i 1996 og ble snart kjent i hele verden. I 2017 krevde blant andre Saudi-Arabia og Jordan at kanalen skulle stenges. Den sender fortsatt og har over 3000 ansatte i 95 land (2024).",
       "sources": [
         "snl-al-jazeera"
       ]
@@ -120,7 +120,7 @@
     {
       "id": "qatar-9",
       "title": "Flatt som en pannekake",
-      "text": "Det høyeste punktet i Qatar er bare 103 meter over havet. Resten er flat ørken med sand og stein. Halvøya er 160 kilometer lang og under 90 kilometer bred, og nesten hele kanten er kyst.",
+      "text": "Det høyeste punktet i Qatar er bare 103 meter over havet. Resten er flat ørken med sand og stein. Halvøya er 160 kilometer lang og opptil 90 kilometer bred, og nesten hele kanten er kyst.",
       "sources": [
         "snl-qatar"
       ]
@@ -152,7 +152,7 @@
     },
     {
       "id": "qatar-13",
-      "title": "Gass på flaske til verden",
+      "title": "Flytende gass til hele verden",
       "text": "Qatar har verdens tredje største lagre av naturgass, etter Russland og Iran. Gassen kjøles ned til den blir flytende og fraktes med skip. I 2023 var det over halvparten av eksporten.",
       "sources": [
         "snl-okonomi-og-naringsliv-i-qatar",
@@ -171,7 +171,7 @@
     {
       "id": "qatar-15",
       "title": "Havnebyen som vokste",
-      "text": "Doha ble grunnlagt i 1825 og var lenge en liten havn for fiskere og perledykkere. I 2018 bodde det 2,4 millioner mennesker der, nesten alle som bor i landet.",
+      "text": "Doha ble grunnlagt i 1825 og var lenge en liten havn for fiskere og perledykkere. I 2018 bodde det 2,4 millioner mennesker der, de aller fleste av dem som bor i landet.",
       "sources": [
         "snl-doha"
       ]
@@ -187,27 +187,27 @@
     {
       "id": "qatar-17",
       "title": "Krise med naboene",
-      "text": "Saudi-Arabia er det eneste landet Qatar grenser til på land. I 2017 kom det til krise mellom Qatar og flere naboland, og de innførte handelsblokade.",
+      "text": "Saudi-Arabia er det eneste landet Qatar grenser til på land. I 2017 brøt Saudi-Arabia og flere andre land med Qatar og innførte handelsblokade. Krisen varte til januar 2021.",
       "sources": [
         "snl-qatar",
-        "snl-qatars-geografi",
+        "snl-qatars-samtidshistorie",
         "snl-al-jazeera"
       ]
     },
     {
       "id": "qatar-18",
       "title": "En familie med mye makt",
-      "text": "Familien Al Thani har styrt i Qatar siden midten av 1800-tallet. Lederen kalles emir. Folket velger de fleste av dem som gir emiren råd, men politiske partier er ikke lov.",
+      "text": "Familien Al Thani har styrt i Qatar siden midten av 1800-tallet. Lederen kalles emir og har nesten all makt. Han velger selv ut alle de 45 medlemmene i rådet sitt. Politiske partier er ikke lov.",
       "sources": [
         "snl-qatars-historie",
-        "snl-qatar",
-        "snl-qatars-politiske-system"
+        "snl-qatars-politiske-system",
+        "snl-qatar"
       ]
     },
     {
       "id": "qatar-19",
-      "title": "Kameler, hester og perler",
-      "text": "I middelalderen var Qatar kjent for å avle kameler og hester. Handelsskip på vei mellom Mesopotamia og India passerte like utenfor, og perlene herfra var ettertraktet.",
+      "title": "Kameler og hester",
+      "text": "I middelalderen var Qatar kjent for å avle kameler og hester. Handelsskip mellom Mesopotamia og India passerte like utenfor. Nye byer vokste fram langs kysten i nord.",
       "sources": [
         "snl-qatars-historie"
       ]

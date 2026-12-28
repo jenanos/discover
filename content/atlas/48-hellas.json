@@ -4,7 +4,7 @@
   "name": "Hellas",
   "label": "Land i Sør-Europa",
   "place": "hellas",
-  "status": "draft",
+  "status": "published",
   "accent": "#9fd0ff",
   "background": "#07121c",
   "properties": [
@@ -53,7 +53,7 @@
     {
       "id": "hellas-1",
       "title": "En datamaskin fra oldtiden",
-      "text": "I et skipsvrak ved en gresk øy ble det i 1900 funnet en gjenstand av bronse med tannhjul. Den er over 2000 år gammel og ble brukt til å regne ut når det ble sol- og måneformørkelse.",
+      "text": "I et skipsvrak ved en gresk øy ble det i 1900 funnet en gjenstand av bronse med tannhjul. Den er over 2000 år gammel og ble trolig brukt til å regne ut når det ble sol- og måneformørkelse.",
       "sources": [
         "snl-antikythiramekanismen"
       ]
@@ -111,7 +111,7 @@
     {
       "id": "hellas-8",
       "title": "Klostre på toppen av steinsøyler",
-      "text": "På Meteora ligger klostre høyt oppe på bratte klipper som ligner søyler. En gang var det 23 klostre her. Nå bor det folk i bare fire av dem.",
+      "text": "På Meteora ligger klostre høyt oppe på bratte klipper som ligner søyler. En gang var det 23 klostre her. Nå bor det munker og nonner i bare noen få av dem.",
       "sources": [
         "snl-meteora"
       ]

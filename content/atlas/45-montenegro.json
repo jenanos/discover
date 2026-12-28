@@ -4,7 +4,7 @@
   "name": "Montenegro",
   "label": "Land på Balkan",
   "place": "montenegro",
-  "status": "draft",
+  "status": "published",
   "accent": "#a8d8c4",
   "background": "#07121c",
   "properties": [
@@ -53,7 +53,7 @@
     {
       "id": "montenegro-1",
       "title": "Nordmannen som tok med skiene",
-      "text": "Offiseren Henrik Angell reiste til Montenegro på 1890-tallet og hadde skiene med. Han viste folk der hvordan man går på ski, og skrev bok om turen. Bøkene hans er oversatt og kjent i Montenegro.",
+      "text": "Offiseren Henrik Angell reiste til Montenegro på 1890-tallet og hadde skiene med. Han viste folk hvordan man går på ski, og skrev bok om turen. Bøkene hans er kjent i Montenegro.",
       "sources": [
         "snl-montenegro"
       ]
@@ -77,8 +77,8 @@
     },
     {
       "id": "montenegro-4",
-      "title": "Den dypeste elvedalen i Europa",
-      "text": "Elva Tara har gravd seg ned i kalksteinen og laget den dypeste og lengste elvedalen i Europa. Den ligger nord i landet og er en av verdens største kløfter.",
+      "title": "Den dypeste kløften i Europa",
+      "text": "Elva Tara har gravd seg ned i kalksteinen i Montenegro. Dalen den har laget, regnes som den dypeste elvekløften i Europa og er en av de største i verden.",
       "sources": [
         "snl-montenegros-geografi"
       ]
@@ -171,9 +171,10 @@
     {
       "id": "montenegro-15",
       "title": "Tre ganger flere gjester enn innbyggere",
-      "text": "Rundt 620 000 mennesker bor i Montenegro. I 2022 kom det to millioner turister fra andre land. De fleste skal til kysten, og store cruiseskip legger til i Kotor.",
+      "text": "I 2025 bodde det rundt 620 000 mennesker i Montenegro. Bare i 2022 kom det to millioner turister fra andre land. Mange drar til gamlebyen i Kotor, der også store cruiseskip legger til.",
       "sources": [
         "snl-okonomi-og-naringsliv-i-montenegro",
+        "vb-folketall",
         "vb-folketall"
       ]
     },

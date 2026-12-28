@@ -8,7 +8,7 @@
     "place": "hitra",
     "name": "Hitra"
   },
-  "status": "draft",
+  "status": "published",
   "accent": "#ffb0ba",
   "background": "#07121c",
   "properties": [
@@ -65,7 +65,7 @@
     {
       "id": "bahrain-2",
       "title": "Tett i tett på øyene",
-      "text": "Alle øyene i Bahrain er til sammen bare litt større enn Hitra i Trøndelag. Likevel bodde det 1,6 millioner mennesker der i 2025. Det er 2000 for hver kvadratkilometer.",
+      "text": "Alle øyene i Bahrain er til sammen bare litt større enn Hitra kommune i Trøndelag. Likevel bodde det 1,6 millioner mennesker der i 2025. Det er 2000 for hver kvadratkilometer.",
       "sources": [
         "vb-areal",
         "vb-folketall",
@@ -75,7 +75,7 @@
     {
       "id": "bahrain-3",
       "title": "Perlene som romerne ville ha",
-      "text": "Folk har dykket etter perler ved Bahrain i mer enn 2000 år. Den romerske forfatteren Plinius skrøt av dem. I 1930-årene tok det nesten slutt.",
+      "text": "Folk har dykket etter perler ved Bahrain siden oldtiden. Den romerske forfatteren Plinius skrøt av dem. I 1930-årene tok det nesten slutt.",
       "sources": [
         "snl-bahrains-historie",
         "snl-okonomi-og-naringsliv-i-bahrain"
@@ -124,7 +124,7 @@
     },
     {
       "id": "bahrain-9",
-      "title": "Fire av fem kommer utenfra",
+      "title": "Fire av fem arbeidere er utenfra",
       "text": "Rundt 80 prosent av dem som jobber i Bahrain, er fra andre land. De fleste kommer fra Asia. Under halvparten av innbyggerne er bahrainere.",
       "sources": [
         "snl-okonomi-og-naringsliv-i-bahrain",

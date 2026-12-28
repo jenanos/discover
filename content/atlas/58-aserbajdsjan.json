@@ -4,7 +4,7 @@
   "name": "Aserbajdsjan",
   "label": "Land i Kaukasus",
   "place": "aserbajdsjan",
-  "status": "draft",
+  "status": "published",
   "accent": "#9fdcec",
   "background": "#07121c",
   "properties": [
@@ -112,10 +112,11 @@
     {
       "id": "aserbajdsjan-8",
       "title": "Yngste verdensmester",
-      "text": "Garri Kasparov ble i 1985 den yngste verdensmesteren i sjakk til da. Familien hans er armensk og jødisk og måtte forlate Aserbajdsjan i 1990, da det var uro mellom folkegruppene.",
+      "text": "Garri Kasparov ble i 1985 den yngste verdensmesteren i sjakk til da. Familien hans er armensk og jødisk. De måtte forlate Aserbajdsjan i 1990, da armenere ble angrepet i Baku.",
       "sources": [
         "snl-garri-kasparov",
-        "snl-aserbajdsjan"
+        "snl-aserbajdsjan",
+        "snl-baku"
       ]
     },
     {
@@ -200,15 +201,17 @@
       "text": "I hula Azykh er det funnet redskaper som er minst 700 000 år gamle. De er laget av tidligere slags mennesker, lenge før vår egen art fantes.",
       "sources": [
         "snl-aserbajdsjan",
-        "snl-homo-sapiens"
+        "snl-homo-sapiens",
+        "snl-mennesket"
       ]
     },
     {
       "id": "aserbajdsjan-19",
-      "title": "Film før de fleste",
-      "text": "I 1898 begynte en franskmann å filme hverdagen i Baku. I 1995 vant filmen «Brent av solen» Oscar. Regissøren Rustam Ibragimbekov kom fra Aserbajdsjan.",
+      "title": "Filmet i Baku i 1898",
+      "text": "I 1898 begynte en franskmann å filme hverdagen i Baku. Senere ble Rustam Ibragimbekov herfra kjent i filmverdenen. Han var med på å lage «Brent av solen», en russisk film som vant Oscar.",
       "sources": [
-        "snl-aserbajdsjan"
+        "snl-aserbajdsjan",
+        "snl-nikita-mikhalkov"
       ]
     },
     {

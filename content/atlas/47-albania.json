@@ -4,7 +4,7 @@
   "name": "Albania",
   "label": "Land på Balkan",
   "place": "albania",
-  "status": "draft",
+  "status": "published",
   "accent": "#f3aaa6",
   "background": "#07121c",
   "properties": [
@@ -87,11 +87,10 @@
     {
       "id": "albania-5",
       "title": "Landet som ble venn med ingen",
-      "text": "Enver Hoxha styrte Albania i over 40 år. Han brøt først med Jugoslavia, så med Sovjetunionen og til slutt med Kina. Albania sto igjen nesten helt alene i verden.",
+      "text": "Enver Hoxha styrte Albania i over 40 år. Først ble det brudd med Jugoslavia, så med Sovjetunionen og til slutt med Kina. Albania sto igjen nesten helt alene i verden.",
       "sources": [
         "snl-enver-hoxha"
-      ],
-      "note": "1943–1985"
+      ]
     },
     {
       "id": "albania-6",

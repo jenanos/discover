@@ -4,7 +4,7 @@
   "name": "Emiratene",
   "label": "De forente arabiske emirater",
   "place": "emiratene",
-  "status": "draft",
+  "status": "published",
   "accent": "#b7e39a",
   "background": "#07121c",
   "properties": [
@@ -46,7 +46,7 @@
   ],
   "image": {
     "file": "atlas-emiratene.webp",
-    "caption": "De sju emiratene ligger ved Persiabukta. Mesteparten av landet er ørken.",
+    "caption": "Emiratene har kyst mot Persiabukta og Omanbukta. Det meste er ørken.",
     "credit": "atlas-kart"
   },
   "facts": [
@@ -61,7 +61,7 @@
     {
       "id": "emiratene-2",
       "title": "Sju små land i ett",
-      "text": "Emiratene består av sju områder som hver har sin egen leder, en emir. De slo seg sammen i 1971. Abu Dhabi er størst og rikest, og Dubai har flest innbyggere.",
+      "text": "Emiratene består av sju områder som hver har sin egen leder, en emir. Landet ble til i 1971. Abu Dhabi er størst og rikest, og Dubai har flest innbyggere.",
       "sources": [
         "snl-de-forente-arabiske-emirater",
         "snl-dubai"
@@ -112,7 +112,7 @@
     {
       "id": "emiratene-8",
       "title": "Katten som bor i sanden",
-      "text": "I ørkenen i Emiratene lever sandkatten. Kroppen er rundt en halv meter lang, og den veier 2–3 kilo. Den har brede ører og spiser smågnagere, øgler og insekter.",
+      "text": "I ørkenen i Emiratene lever sandkatten. Kroppen er rundt en halv meter lang, og den veier 2–3 kilo. Den har et veldig bredt hode og spiser smågnagere, krypdyr og insekter.",
       "sources": [
         "snl-de-forente-arabiske-emirater",
         "snl-sandkatt"
@@ -205,7 +205,7 @@
     },
     {
       "id": "emiratene-19",
-      "title": "Fugler på 450 slag",
+      "title": "Nesten 450 slags fugler",
       "text": "Nær 450 fuglearter er sett i Emiratene. Ti av dem er truet. I havet utenfor er det korallrev, haier, hvaler og tunfisk.",
       "sources": [
         "snl-de-forente-arabiske-emirater"

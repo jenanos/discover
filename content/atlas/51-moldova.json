@@ -4,7 +4,7 @@
   "name": "Moldova",
   "label": "Land i Øst-Europa",
   "place": "moldova",
-  "status": "draft",
+  "status": "published",
   "accent": "#e3b9f0",
   "background": "#07121c",
   "properties": [
@@ -69,7 +69,7 @@
     {
       "id": "moldova-3",
       "title": "Ett språk med to navn",
-      "text": "Folk i Moldova snakker det samme språket som i Romania. Noen kaller det moldovsk, andre rumensk. Grunnloven fra 1994 sier moldovsk, men de fleste forskjellene er bittesmå.",
+      "text": "Folk i Moldova snakker det samme språket som i Romania. Grunnloven fra 1994 kalte det moldovsk, men i 2013 bestemte en domstol at det heter rumensk. Forskjellene er bittesmå.",
       "sources": [
         "snl-moldova",
         "snl-sprak-i-moldova"
@@ -138,7 +138,7 @@
     {
       "id": "moldova-11",
       "title": "Fotballaget fra et land som ikke finnes",
-      "text": "Sheriff er det beste fotballaget i Moldova, men holder til i Transnistria. Der eier selskapet Sheriff også butikker, bensinstasjoner og tv-kanaler. Stadion er stort og moderne.",
+      "text": "Sheriff er den mest kjente fotballklubben i Moldova, men holder til i Transnistria. Der eier selskapet Sheriff også butikker, bensinstasjoner og tv-kanaler. Stadion er stort og moderne.",
       "sources": [
         "snl-tiraspol"
       ]
@@ -146,7 +146,7 @@
     {
       "id": "moldova-12",
       "title": "Fra 41 varmegrader til 36 kalde",
-      "text": "Moldova ligger langt fra de store havene og kan få svært varme somrer. Den høyeste temperaturen som er målt, er 41 grader. Den laveste er minus 36.",
+      "text": "Moldova har varme somrer og ganske milde vintrer, men været kan slå til. Den høyeste temperaturen som er målt, er 41 grader. Den laveste er minus 36.",
       "sources": [
         "snl-moldovas-geografi"
       ]
@@ -169,8 +169,8 @@
     },
     {
       "id": "moldova-15",
-      "title": "Nesten halvparten så mange folk",
-      "text": "Moldova hadde 4,3 millioner innbyggere da landet ble selvstendig. I 2024 var det 2,4 millioner. Mange har reist til andre land for å finne arbeid.",
+      "title": "Mange har reist fra landet",
+      "text": "Moldova hadde 4,3 millioner innbyggere i 1989. I 2024 var det 2,4 millioner igjen. Mange har reist til andre land for å finne arbeid, for det er mye fattigdom i landet.",
       "sources": [
         "snl-moldovas-befolkning"
       ]
