@@ -1,0 +1,219 @@
+{
+  "id": "iran",
+  "order": 65,
+  "name": "Iran",
+  "label": "Land i Midtøsten",
+  "place": "iran",
+  "status": "published",
+  "accent": "#f0b7a4",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Teheran",
+      "sources": [
+        "snl-teheran"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "92,4 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal (land)",
+      "value": "1 622 500 km²",
+      "sources": [
+        "vb-landareal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Demavend, 5670 m",
+      "sources": [
+        "snl-demavend"
+      ]
+    },
+    {
+      "label": "Mest eksport (2022)",
+      "value": "Råolje",
+      "sources": [
+        "wits-irn"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-iran.webp",
+    "caption": "Iran er en høyslette med fjell rundt. Det meste av midten er ørken.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "iran-1",
+      "title": "Jordas varmeste bakke",
+      "text": "I ørkenen Dasht-e Lut er det målt 70,7 grader på bakken. Den mørke jorda suger til seg varmen fra sola. I mange år var det rekord for hele verden.",
+      "sources": [
+        "snl-dasht-e-lut"
+      ]
+    },
+    {
+      "id": "iran-2",
+      "title": "De siste gepardene i Asia",
+      "text": "Før levde det geparder i store deler av Asia. Nå er det bare en liten flokk igjen, og den holder til i et ørkenområde i Iran.",
+      "sources": [
+        "snl-gepard"
+      ]
+    },
+    {
+      "id": "iran-3",
+      "title": "Tepper knyttet for hånd",
+      "text": "Et persisk teppe lages knute for knute i en vev. Ofte sitter flere og knytter side om side. Mange mønstre har navn etter byen de kommer fra, som Isfahan og Tabriz.",
+      "sources": [
+        "snl-persisk-teppe"
+      ]
+    },
+    {
+      "id": "iran-4",
+      "title": "Røde tråder i en blomst",
+      "text": "Safran er verdens dyreste krydder. Det er de små, røde arrene i en fiolett krokus, og hver plante har bare én eller to blomster. I Norge brukes safran mest i bakverk.",
+      "sources": [
+        "snl-safran"
+      ]
+    },
+    {
+      "id": "iran-5",
+      "title": "Ble kalt Persia",
+      "text": "Til 1935 het landet Persia. For rundt 2500 år siden bygde perserkongene opp et mektig rike. Kong Kyros tok først det meste av Iran og så landet Lydia, i det som nå er Tyrkia.",
+      "sources": [
+        "snl-iran",
+        "snl-irans-historie",
+        "snl-kyros-2-den-store"
+      ]
+    },
+    {
+      "id": "iran-6",
+      "title": "Palasset Aleksander brente",
+      "text": "Persepolis var byen til perserkongene, med palasser og en trapp som hester kunne gå i. Aleksander den store brente den ned i år 330 før vår tidsregning.",
+      "sources": [
+        "snl-persepolis"
+      ]
+    },
+    {
+      "id": "iran-7",
+      "title": "Høyere enn alle fjell i Europa",
+      "text": "Vulkanen Demavend er 5670 meter høy, litt høyere enn Elbrus. Den hadde utbrudd for 7300 år siden. Det kommer fortsatt gass med svovel opp av krateret.",
+      "sources": [
+        "snl-demavend",
+        "snl-europas-hoyeste-fjell"
+      ]
+    },
+    {
+      "id": "iran-8",
+      "title": "Dommeren som mistet jobben",
+      "text": "Shirin Ebadi var en av de første kvinnelige dommerne i Iran, men mistet jobben etter revolusjonen i 1979. I 2003 fikk hun Nobels fredspris for å kjempe for rettigheter.",
+      "sources": [
+        "snl-shirin-ebadi"
+      ]
+    },
+    {
+      "id": "iran-9",
+      "title": "Fredspris bak murene",
+      "text": "Narges Mohammadi fikk Nobels fredspris i 2023. Hun er fysiker og har kjempet for kvinner i Iran og mot dødsstraff i mange år. Da hun fikk prisen, var hun til sammen dømt til 31 år i fengsel.",
+      "sources": [
+        "snl-narges-mohammadi"
+      ]
+    },
+    {
+      "id": "iran-10",
+      "title": "Prestene tok makten",
+      "text": "I 1979 var det revolusjon i Iran. Sjahen måtte gå, og religiøse ledere tok over. Kvinner som ikke dekker håret, kan bli straffet med fengsel.",
+      "sources": [
+        "snl-iran"
+      ]
+    },
+    {
+      "id": "iran-11",
+      "title": "Tegneserien om en barndom",
+      "text": "Marjane Satrapi tegnet «Persepolis», en tegneserie om å vokse opp i Iran under revolusjonen. Den kom fra 2000 til 2003 og er oversatt til norsk.",
+      "sources": [
+        "snl-marjane-satrapi"
+      ]
+    },
+    {
+      "id": "iran-12",
+      "title": "Hockey på hesteryggen",
+      "text": "Polo ble spilt i Persia for 2500 år siden. Rytterne slår en ball i mål med lange køller. Spillet kom til Europa først på 1800-tallet, fra India.",
+      "sources": [
+        "snl-polo"
+      ]
+    },
+    {
+      "id": "iran-13",
+      "title": "De første vindmøllene",
+      "text": "Vindmøller dukket opp i Persia på 600-tallet. Vingene gikk rundt som en karusell, for akselen sto rett opp. Møllene malte korn. I Europa bygde de senere møller med liggende aksel.",
+      "sources": [
+        "snl-vindmolle"
+      ]
+    },
+    {
+      "id": "iran-14",
+      "title": "Halve verden",
+      "text": "«Isfahan er halve verden» er et gammelt ordtak. Byen er kjent for flott håndverk, og over 9000 verksteder lager alt fra tepper til trykte stoffer.",
+      "sources": [
+        "snl-isfahan"
+      ]
+    },
+    {
+      "id": "iran-15",
+      "title": "Diktene om vin og kjærlighet",
+      "text": "Hafez levde i byen Shiraz og er en av de mest berømte persiske dikterne. Han skrev nesten 500 korte dikt om kjærlighet, vin og tro. Forskere er fortsatt uenige om hva han mente.",
+      "sources": [
+        "snl-hafez"
+      ]
+    },
+    {
+      "id": "iran-16",
+      "title": "Bombet i 2025 og 2026",
+      "text": "Israel og USA bombet flere mål i Iran i juni 2025 og i februar 2026. Blant målene var atomanleggene i landet. Iran svarte med angrep på Israel og på amerikanske baser.",
+      "sources": [
+        "snl-iran"
+      ]
+    },
+    {
+      "id": "iran-17",
+      "title": "Det trange sundet",
+      "text": "Skip fra landene ved Persiabukta må gjennom Hormuzstredet mellom Iran og Oman. Mer enn 20 prosent av oljen og gassen som eksporteres i verden, går vanligvis den veien.",
+      "sources": [
+        "snl-hormuzstredet"
+      ]
+    },
+    {
+      "id": "iran-18",
+      "title": "Tett skog og ørken",
+      "text": "Nord for Elbursfjellene regner det mye, og skogen er tett. Sørsiden er mye tørrere, og deler av den er ørken. Hovedstaden Teheran ligger sør for fjellene, 1200 meter over havet.",
+      "sources": [
+        "snl-elburs",
+        "snl-teheran"
+      ]
+    },
+    {
+      "id": "iran-19",
+      "title": "Mange språk i Iran",
+      "text": "Persisk er det offisielle språket i Iran, men mange har et annet morsmål. De snakker for eksempel aserbajdsjansk, kurdisk eller arabisk. Persisk er et indoeuropeisk språk, akkurat som norsk.",
+      "sources": [
+        "snl-persisk",
+        "snl-iran"
+      ]
+    },
+    {
+      "id": "iran-20",
+      "title": "En skilsmisse som vant Oscar",
+      "text": "Asghar Farhadi laget filmen «Nader og Simin – et brudd» i 2011. Den vant Oscar som beste utenlandske film og Gullbjørnen i Berlin. Han begynte å lage kortfilmer allerede som tenåring.",
+      "sources": [
+        "snl-asghar-farhadi"
+      ]
+    }
+  ]
+}

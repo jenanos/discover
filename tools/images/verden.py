@@ -14,7 +14,9 @@ exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'atlas_land.p
 
 def read(name):
     r = shapefile.Reader(f'{data}/ne/{name}/{name}.shp', encoding='utf-8')
-    return {s.record['ADM0_A3']: shape(s.shape.__geo_interface__) for s in r.iterShapeRecords()}
+    parts = {}
+    for s in r.iterShapeRecords(): parts.setdefault(SAMLET.get(s.record['ADM0_A3'], s.record['ADM0_A3']), []).append(shape(s.shape.__geo_interface__))
+    return {k: unary_union([p.buffer(1e-3) for p in g]).buffer(-1e-3) if len(g) > 1 else g[0] for k, g in parts.items()}
 
 def polys(g): return [p for p in getattr(g, 'geoms', [g]) if p.geom_type == 'Polygon']
 def path(g, k, dx, dy, least, digits=0):

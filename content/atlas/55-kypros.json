@@ -1,0 +1,224 @@
+{
+  "id": "kypros",
+  "order": 55,
+  "name": "Kypros",
+  "label": "Øy i Middelhavet",
+  "place": "kypros",
+  "status": "published",
+  "accent": "#f6c79a",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Nikosia",
+      "sources": [
+        "snl-nikosia"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "1,37 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "9250 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Olympos, 1952 m",
+      "sources": [
+        "snl-kypros-geografi"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Oljeprodukter",
+      "sources": [
+        "wits-cyp"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-kypros.webp",
+    "caption": "Øya er delt siden 1974. Den nordlige delen styres av tyrkisk-kyprioter.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "kypros-1",
+      "title": "En hovedstad delt i to",
+      "text": "Nikosia er hovedstad på begge sider av en grense. Siden 1974 har Kypros vært delt, og FN passer på en stripe land mellom delene. Stripa går tvers gjennom byen.",
+      "sources": [
+        "snl-nord-kypros",
+        "snl-nikosia"
+      ]
+    },
+    {
+      "id": "kypros-2",
+      "title": "Kobber har navn etter øya",
+      "text": "I oldtiden kom mye av kobberet fra Kypros. Romerne kalte det «metallet fra Kypros», og det ble til ordet kobber. Navnet på grunnstoffet kommer altså fra en øy.",
+      "sources": [
+        "snl-kobber"
+      ]
+    },
+    {
+      "id": "kypros-3",
+      "title": "Osten du kan steke",
+      "text": "Halloumi er en ost fra Kypros som ikke smelter i steikepanna. Den lages av melk fra sau, geit og litt ku. Siden 2021 har navnet vært beskyttet i EU.",
+      "sources": [
+        "snl-halloumi"
+      ]
+    },
+    {
+      "id": "kypros-4",
+      "title": "Gudinnen som steg opp av havet",
+      "text": "Et gammelt sagn sier at kjærlighetsgudinnen Afrodite ble født av skummet i havet utenfor Pafos. Folk kom dit fra hele Middelhavet for å tilbe henne.",
+      "sources": [
+        "snl-pafos",
+        "snl-afrodite"
+      ]
+    },
+    {
+      "id": "kypros-5",
+      "title": "Tredje størst i Middelhavet",
+      "text": "Bare Sicilia og Sardinia er større enn Kypros i Middelhavet. Øya er omtrent like stor som Rogaland. Avstanden til Tyrkia er bare 65 kilometer.",
+      "sources": [
+        "snl-kypros",
+        "snl-kypros-geografi"
+      ]
+    },
+    {
+      "id": "kypros-6",
+      "title": "Villsauen i fjellet",
+      "text": "I fjellene på Kypros lever muflonen, en sjelden villsau med store, buede horn. Den er den minste av alle ville sauer og den eneste som finnes i Europa.",
+      "sources": [
+        "snl-muflon",
+        "snl-kypros"
+      ]
+    },
+    {
+      "id": "kypros-7",
+      "title": "Flamingoer om vinteren",
+      "text": "Når det blir vinter lenger nord, kommer flokker av flamingoer til saltsjøene på Kypros. De spiser og hviler der til våren. Om sommeren tørker mange av elvene ut.",
+      "sources": [
+        "snl-kypros"
+      ]
+    },
+    {
+      "id": "kypros-8",
+      "title": "Britiske baser på øya",
+      "text": "Kypros var britisk til 1960. Storbritannia beholdt to militærbaser, Akrotiri og Dhekelia. De dekker nesten tre prosent av øya og hører ikke til republikken.",
+      "sources": [
+        "snl-kypros",
+        "snl-kypros-historie"
+      ]
+    },
+    {
+      "id": "kypros-9",
+      "title": "Erobret av Rikard Løvehjerte",
+      "text": "I 1191 var den engelske kongen Rikard Løvehjerte på korstog da en storm sendte noen av skipene hans til Kypros. Han tok øya og solgte den siden videre. Korsfarere styrte der i nesten 300 år.",
+      "sources": [
+        "snl-rikard-1-lovehjerte",
+        "snl-kypros-historie"
+      ]
+    },
+    {
+      "id": "kypros-10",
+      "title": "Folk for 9000 år siden",
+      "text": "De første menneskene vi vet om på Kypros, bodde der for rundt 9000 år siden. Så ble de borte, og øya sto trolig tom i et par tusen år.",
+      "sources": [
+        "snl-kypros-historie"
+      ]
+    },
+    {
+      "id": "kypros-11",
+      "title": "Gammel dessertvin",
+      "text": "Commandaria er en søt vin fra tiden da korsfarerne styrte øya. Druene tørkes i sola først. Den kan være den vinen i verden som er laget lengst under samme navn.",
+      "sources": [
+        "snl-grand-commandaria"
+      ]
+    },
+    {
+      "id": "kypros-12",
+      "title": "Gulv av små steiner",
+      "text": "I byen Pafos ligger ruiner av romerske villaer. Gulvene er store bilder satt sammen av små steiner, og de fleste viser greske guder og helter.",
+      "sources": [
+        "snl-pafos",
+        "snl-kunst-pa-kypros"
+      ]
+    },
+    {
+      "id": "kypros-13",
+      "title": "Sedertrær som bare vokser her",
+      "text": "I fjellene på Kypros vokser et sedertre som ikke finnes andre steder. I alt 120 planter finnes bare her, for øya har ligget alene ute i havet svært lenge.",
+      "sources": [
+        "snl-kypros"
+      ]
+    },
+    {
+      "id": "kypros-14",
+      "title": "Snø på toppen, bading ved stranda",
+      "text": "Den høyeste toppen på Kypros er 1952 meter over havet. Om vinteren kommer det snø der oppe, mens det er mildt nede ved kysten.",
+      "sources": [
+        "snl-kypros",
+        "snl-kypros-geografi"
+      ]
+    },
+    {
+      "id": "kypros-15",
+      "title": "Skilpadder på stranda",
+      "text": "Den grønne havskilpadda graver ned eggene sine på strender på Kypros. Når ungene klekkes, må de krabbe ned til havet på egen hånd.",
+      "sources": [
+        "snl-gronn-havskilpadde"
+      ]
+    },
+    {
+      "id": "kypros-16",
+      "title": "Presten som ble president",
+      "text": "Makarios var erkebiskop på Kypros og kjempet mot britisk styre. Britene sendte ham i eksil på Seychellene. I 1960 ble han den første presidenten i det nye landet.",
+      "sources": [
+        "snl-makarios-3"
+      ]
+    },
+    {
+      "id": "kypros-17",
+      "title": "Malte kirker i fjellet",
+      "text": "I fjellene i Troodos ligger små kirker med bratte tak. Utenpå er de enkle, men inni er veggene dekket av malerier. Mange er bygd fra 1100-tallet og framover.",
+      "sources": [
+        "snl-kunst-pa-kypros"
+      ]
+    },
+    {
+      "id": "kypros-18",
+      "title": "Turister i millionklassen",
+      "text": "I 2025 kom det over 4,5 millioner turister til Kypros. Det er mer enn tre for hver innbygger. De fleste kom fra Storbritannia, Israel og Tyskland.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-pa-kypros",
+        "vb-folketall"
+      ]
+    },
+    {
+      "id": "kypros-19",
+      "title": "Sitroner i nord, poteter i sør",
+      "text": "Da øya ble delt i 1974, lå de fleste lundene med appelsiner og sitroner i nord. I sør dyrkes mye poteter og grønnsaker. Begge steder mangler de vann, og nord har fått vann fra Tyrkia.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-pa-kypros"
+      ]
+    },
+    {
+      "id": "kypros-20",
+      "title": "Skip og steikeost",
+      "text": "I 2023 var skip og ost blant det Kypros solgte mest av til andre land. Osten ga alene over 300 millioner dollar. Mange norske redere har også selskaper her.",
+      "sources": [
+        "wits-cyp",
+        "snl-kypros"
+      ]
+    }
+  ]
+}

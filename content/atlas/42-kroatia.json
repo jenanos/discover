@@ -1,0 +1,223 @@
+{
+  "id": "kroatia",
+  "order": 42,
+  "name": "Kroatia",
+  "label": "Land ved Adriaterhavet",
+  "place": "kroatia",
+  "status": "published",
+  "accent": "#a9cdf2",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Zagreb",
+      "sources": [
+        "snl-zagreb"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "3,87 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "56 590 km²",
+      "sources": [
+        "snl-kroatia"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Dinara, 1831 m",
+      "sources": [
+        "snl-kroatias-geografi"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Oljeprodukter",
+      "sources": [
+        "wits-hrv"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-kroatia.webp",
+    "caption": "Kroatia bøyer seg som en bumerang. Langs kysten ligger over tusen øyer.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "kroatia-1",
+      "title": "Slipset kommer fra Kroatia",
+      "text": "Kroatiske soldater i den franske hæren hadde et skjerf knyttet rundt halsen på 1600-tallet. Franskmennene likte det og tok det etter. Plagget ble til slipset, og ordet kravatt minner om kroatene.",
+      "sources": [
+        "snl-slips"
+      ]
+    },
+    {
+      "id": "kroatia-2",
+      "title": "Over tusen øyer",
+      "text": "Utenfor kysten av Kroatia ligger 1244 øyer, holmer og skjær. Regner du med alle øyene, har landet 6278 kilometer kyst. Det er lenger enn fra Oslo til New York.",
+      "sources": [
+        "snl-kroatias-geografi"
+      ],
+      "note": "Oslo–New York ca. 5900 km i luftlinje (regnet med storsirkel 59,9N 10,7E – 40,7N 74,0W: 5 910 km)"
+    },
+    {
+      "id": "kroatia-3",
+      "title": "Byen inne i et palass",
+      "text": "Rundt år 300 bygde den romerske keiseren Diokletian et enormt palass ved havet. Senere flyttet folk inn bak murene. Slik ble byen Split til, og folk bor og handler der fortsatt.",
+      "sources": [
+        "snl-diokletians-palass",
+        "snl-split"
+      ]
+    },
+    {
+      "id": "kroatia-4",
+      "title": "Hunden med flekkene",
+      "text": "Hunderasen dalmatiner har navn etter Dalmatia, kysten i Kroatia. På 1700- og 1800-tallet fulgte den hestevogner for å beskytte dem mot røvere. Flekkene kan være svarte eller brune.",
+      "sources": [
+        "snl-dalmatiner"
+      ]
+    },
+    {
+      "id": "kroatia-5",
+      "title": "Mannen bak vekselstrømmen",
+      "text": "Nikola Tesla ble født i landsbyen Smiljan i det som nå er Kroatia. Han regnes som både serber og amerikaner. Han laget de første store og pålitelige generatorene for vekselstrøm og fikk over 700 patenter.",
+      "sources": [
+        "snl-nikola-tesla"
+      ]
+    },
+    {
+      "id": "kroatia-6",
+      "title": "Marmorgater uten biler",
+      "text": "Rundt gamlebyen i Dubrovnik går en nesten to kilometer lang mur som er opptil seks meter tykk. Hovedgata er av blank marmor, og innenfor murene er det forbudt å kjøre bil.",
+      "sources": [
+        "snl-dubrovnik"
+      ]
+    },
+    {
+      "id": "kroatia-7",
+      "title": "Et sjakkbrett i flagget",
+      "text": "Midt i flagget til Kroatia er et skjold med 13 røde og 12 sølvfargede ruter. Kroatene kaller det «sjakkbrettet», og mønsteret er et gammelt symbol for landet.",
+      "sources": [
+        "snl-kroatias-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "kroatia-8",
+      "title": "Tretten år i Real Madrid",
+      "text": "Luka Modrić vant 28 titler med Real Madrid, flere enn noen annen spiller i klubbens historie. Han har også fått Gullballen, som går til verdens beste fotballspiller.",
+      "sources": [
+        "snl-luka-modri"
+      ]
+    },
+    {
+      "id": "kroatia-9",
+      "title": "Skidronningen fra et varmt land",
+      "text": "Janica Kostelić vant tre OL-gull i alpint i 2002 og ett til i 2006. Hun vant verdenscupen sammenlagt tre ganger. Broren Ivica vant den også, i 2011.",
+      "sources": [
+        "snl-janica-kosteli"
+      ]
+    },
+    {
+      "id": "kroatia-10",
+      "title": "Plass til 23 000 på tribunen",
+      "text": "I byen Pula står et romersk amfiteater, en stor arena under åpen himmel. Der var det plass til 23 000 tilskuere. Byen har også et tempel og en triumfbue som er rundt 2000 år gamle.",
+      "sources": [
+        "snl-pula"
+      ]
+    },
+    {
+      "id": "kroatia-11",
+      "title": "Marco Polos øy?",
+      "text": "Oppdageren Marco Polo reiste til Kina på 1200-tallet og ble der i mange år. Han regnes som venetianer, men på øya Korčula i Kroatia sier de at han ble født hos dem.",
+      "sources": [
+        "snl-kor-ula-oy",
+        "snl-marco-polo"
+      ]
+    },
+    {
+      "id": "kroatia-12",
+      "title": "Den gamle kroatiske skriften",
+      "text": "Før brukte slaverne et alfabet som heter glagolittisk. I Kroatia fikk bokstavene en egen, kantete form. Alfabetet er det eldste slaverne har, og det er eldre enn det kyrilliske.",
+      "sources": [
+        "snl-glagolittisk-skrift"
+      ]
+    },
+    {
+      "id": "kroatia-13",
+      "title": "Bjørn, ulv og gribb",
+      "text": "I fjellene i Kroatia lever bjørn, ulv og gemse. Over 370 fuglearter er sett i landet, blant annet gåsegribb, havørn og bronseibis. Langs kysten kan du se dvergskarv.",
+      "sources": [
+        "snl-dyreliv-i-kroatia"
+      ]
+    },
+    {
+      "id": "kroatia-14",
+      "title": "Tegnefilmenes by",
+      "text": "Zagreb har siden 1972 hatt en festival for animasjonsfilm, og bare én slik festival i verden er eldre. I 1962 fikk Dušan Vukotić fra Jugoslavia Oscar for en animert film.",
+      "sources": [
+        "snl-zagreb",
+        "snl-kroatia"
+      ]
+    },
+    {
+      "id": "kroatia-15",
+      "title": "Murer bygd av Venezia",
+      "text": "Byen Zadar ligger på en halvøy der folk har bodd siden 900 år før Kristus. Venezia bygde store murer her på 1500- og 1600-tallet, og de står nå på verdensarvlista.",
+      "sources": [
+        "snl-zadar"
+      ]
+    },
+    {
+      "id": "kroatia-16",
+      "title": "Turistene kom tilbake",
+      "text": "Tidlig på 1990-tallet var det krig i Kroatia, og turistene ble borte. Etter 2000 har de kommet tilbake. I 2024 reiste nesten tre millioner til eller fra flyplassen i lille Dubrovnik.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-kroatia",
+        "snl-kroatia",
+        "snl-dubrovnik"
+      ],
+      "note": "2 859 934 passasjerer"
+    },
+    {
+      "id": "kroatia-17",
+      "title": "Byttet til euro",
+      "text": "Kroatia var en del av Jugoslavia til 1991. Landet ble med i EU i 2013 og begynte å bruke euro 1. januar 2023. Året etter vokste økonomien nesten fire ganger så fort som snittet i EU.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-kroatia"
+      ],
+      "note": "3,8 mot 1,0 prosent"
+    },
+    {
+      "id": "kroatia-18",
+      "title": "Eik til møbler",
+      "text": "Omtrent en tredel av Kroatia er skog, og det meste eier staten. Eika er ettertraktet over hele verden, og mye av den blir til møbler.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-kroatia"
+      ],
+      "note": "34,7 prosent"
+    },
+    {
+      "id": "kroatia-19",
+      "title": "Makrell, sardiner og tusenvis av båter",
+      "text": "Kroatia har over 7500 fiskebåter. De fisker mest makrell og sardiner i Adriaterhavet. Inne i landet er det flatt og fruktbart, og der dyrkes mais, hvete og druer.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-kroatia"
+      ]
+    },
+    {
+      "id": "kroatia-20",
+      "title": "Norske bedrifter i Kroatia",
+      "text": "Tomra, som lager panteautomater, er blant de norske bedriftene som har virksomhet i Kroatia. Kroatia har også egne konsulater i Bergen, Trondheim og Tromsø.",
+      "sources": [
+        "snl-kroatia"
+      ]
+    }
+  ]
+}

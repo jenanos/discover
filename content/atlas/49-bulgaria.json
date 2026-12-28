@@ -1,0 +1,224 @@
+{
+  "id": "bulgaria",
+  "order": 49,
+  "name": "Bulgaria",
+  "label": "Land ved Svartehavet",
+  "place": "bulgaria",
+  "status": "published",
+  "accent": "#a9e0a5",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Sofia",
+      "sources": [
+        "snl-sofia-i-bulgaria"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "6,43 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "111 000 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Musala, 2925 m",
+      "sources": [
+        "snl-musala"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Oljeprodukter",
+      "sources": [
+        "wits-bgr"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-bulgaria.webp",
+    "caption": "Elva Donau er grense i nord. Balkanfjellene deler landet i to på midten.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "bulgaria-1",
+      "title": "Fire tonn roser gir én kilo olje",
+      "text": "I en dal i Bulgaria dyrker bøndene roser til parfyme. Det trengs minst 4000 kilo blomster for å lage én kilo rosenolje. Mesteparten av oljen i verden kommer herfra.",
+      "sources": [
+        "snl-rosenolje"
+      ]
+    },
+    {
+      "id": "bulgaria-2",
+      "title": "Kongen som ble statsminister",
+      "text": "Simeon 2. var bare seks år da han ble konge i 1943. Tre år senere måtte han flykte. Først i 1996 kom han tilbake, og i 2001 ble han statsminister i landet han hadde vært konge i.",
+      "sources": [
+        "snl-simeon-2"
+      ]
+    },
+    {
+      "id": "bulgaria-3",
+      "title": "Høyderekorden som sto i 37 år",
+      "text": "I 1987 hoppet Stefka Kostadinova 2,09 meter i høydehopp. Det var verdensrekord i nesten 37 år. Hun hoppet to meter eller høyere mer enn hundre ganger.",
+      "sources": [
+        "snl-stefka-kostadinova"
+      ]
+    },
+    {
+      "id": "bulgaria-4",
+      "title": "Kunstneren som pakket inn bygninger",
+      "text": "Christo fra Bulgaria og kona Jeanne-Claude pakket inn ting i stoff. De dekket en bro i Paris i 1985 og hele Riksdagsbygningen i Berlin ti år senere. Så ble alt pakket ut igjen.",
+      "sources": [
+        "snl-javacheff-christo"
+      ]
+    },
+    {
+      "id": "bulgaria-5",
+      "title": "Smykker som er over 5000 år",
+      "text": "Ved byen Varna er det funnet et gravfelt som er godt over 5000 år gammelt. De døde hadde fått med seg smykker av gull og ting av kobber i graven.",
+      "sources": [
+        "snl-varna"
+      ]
+    },
+    {
+      "id": "bulgaria-6",
+      "title": "Alfabetet som vokste fram her",
+      "text": "De kyrilliske bokstavene bygger på de greske, men utviklet seg fra en eldre bulgarsk skrift. Nå brukes de fra Bulgaria til Mongolia, og også til å skrive kildinsamisk.",
+      "sources": [
+        "snl-kyrillisk-alfabet"
+      ]
+    },
+    {
+      "id": "bulgaria-7",
+      "title": "Et kloster i fjellene",
+      "text": "Rilaklosteret er det største i Bulgaria og ligger 1147 meter over havet. Det er bygd opp igjen flere ganger siden 1100-tallet. Nå er det på verdensarvlista.",
+      "sources": [
+        "snl-rila-planina"
+      ]
+    },
+    {
+      "id": "bulgaria-8",
+      "title": "Høyest på Balkan",
+      "text": "Musala er 2925 meter høyt og det høyeste fjellet på Balkanhalvøya, åtte meter høyere enn Olympos i Hellas. En taubane går et godt stykke oppover fjellet.",
+      "sources": [
+        "snl-musala",
+        "snl-olympos"
+      ],
+      "note": "2925 − 2917 = 8 m"
+    },
+    {
+      "id": "bulgaria-9",
+      "title": "Byen oppkalt etter en konge",
+      "text": "Kong Filip av Makedonia grunnla Plovdiv i 342 før Kristus og kalte byen opp etter seg selv. På 1970-tallet gravde arkeologer fram et stort romersk teater i gamlebyen.",
+      "sources": [
+        "snl-plovdiv"
+      ]
+    },
+    {
+      "id": "bulgaria-10",
+      "title": "Sang som gir gåsehud",
+      "text": "Bulgarske kor synger med toner som gnisser mot hverandre. Koret til den bulgarske radioen ble grunnlagt i 1952 og ble verdenskjent på 1980-tallet.",
+      "sources": [
+        "snl-musikk-i-bulgaria"
+      ]
+    },
+    {
+      "id": "bulgaria-11",
+      "title": "Løve på marinens flagg",
+      "text": "Flagget er hvitt, grønt og rødt. Marinens flagg har i tillegg en løve i et rødt felt øverst. Løven er også i riksvåpenet til Bulgaria.",
+      "sources": [
+        "snl-bulgarias-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "bulgaria-12",
+      "title": "Malte vegger fra 1259",
+      "text": "I utkanten av Sofia ligger den lille Bojanakirken. Veggene er dekket av malerier fra 1259, og de er så viktige at kirken er verdensarv.",
+      "sources": [
+        "snl-sofia-i-bulgaria"
+      ]
+    },
+    {
+      "id": "bulgaria-13",
+      "title": "Hovedstad under skifjellet",
+      "text": "Sofia ligger 550 meter over havet, og rett ved byen reiser fjellet Vitosja seg til 2290 meter. Der kan folk gå på ski bare en mil fra hovedstaden.",
+      "sources": [
+        "snl-sofia-i-bulgaria",
+        "snl-turisme-i-bulgaria"
+      ]
+    },
+    {
+      "id": "bulgaria-14",
+      "title": "Færre folk hvert år",
+      "text": "Folketallet i Bulgaria har gått ned siden 1990. Bare fra 2014 til 2024 forsvant ni prosent. Det dør nesten dobbelt så mange som det blir født.",
+      "sources": [
+        "snl-bulgaria"
+      ],
+      "note": "fødsler 7,9 og dødsfall 14,8 per 1000 i 2025"
+    },
+    {
+      "id": "bulgaria-15",
+      "title": "Oppkalt etter ryttere fra steppen",
+      "text": "I 679 kom et tyrkisk folk som het bulgarer, og tok landet. De ga det navnet sitt, men tok etter hvert over det slaviske språket. Det første bulgarske riket er fra 681.",
+      "sources": [
+        "snl-bulgaria",
+        "snl-bulgarias-historie"
+      ]
+    },
+    {
+      "id": "bulgaria-16",
+      "title": "Fem hundre år i et annet rike",
+      "text": "Bulgaria var en del av Det osmanske riket i rundt 500 år. I 1878 fikk landet styre seg selv med hjelp fra Russland, og i 1908 ble det helt fritt. Den største katedralen i Sofia ble bygd som takk.",
+      "sources": [
+        "snl-bulgaria",
+        "snl-sofia-i-bulgaria",
+        "snl-bulgarias-historie"
+      ]
+    },
+    {
+      "id": "bulgaria-17",
+      "title": "Bjørn, sjakal og pelikan",
+      "text": "I fjellene i Bulgaria lever bjørn og ulv. Gullsjakalen har kommet fra Asia. Langs Donau og ved kysten holder pelikaner, skjestorker og hegrer til.",
+      "sources": [
+        "snl-dyreliv-i-bulgaria",
+        "snl-bulgaria"
+      ]
+    },
+    {
+      "id": "bulgaria-18",
+      "title": "Sol om sommeren, ski om vinteren",
+      "text": "Bulgaria har både lange strender ved Svartehavet og skisteder i fjellene. I 2024 kom det over 13 millioner reisende dit fra andre land.",
+      "sources": [
+        "snl-turisme-i-bulgaria"
+      ]
+    },
+    {
+      "id": "bulgaria-19",
+      "title": "Hvete og kobber",
+      "text": "Bulgaria selger mye hvete og kobber til utlandet. Bøndene dyrker korn på nesten halvparten av jordene, og den store sletta ved Donau er den beste kornjorda.",
+      "sources": [
+        "wits-bgr",
+        "snl-okonomi-og-naringsliv-i-bulgaria"
+      ]
+    },
+    {
+      "id": "bulgaria-20",
+      "title": "Fattigst i EU",
+      "text": "Bulgaria ble med i EU i 2007. I 2024 var det landet i EU med lavest verdiskaping per innbygger, bare litt over en tredel av snittet. Men økonomien vokser raskt.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-bulgaria"
+      ],
+      "note": "36 prosent; +96 prosent på ti år"
+    }
+  ]
+}

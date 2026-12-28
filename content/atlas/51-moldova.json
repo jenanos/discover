@@ -1,0 +1,222 @@
+{
+  "id": "moldova",
+  "order": 51,
+  "name": "Moldova",
+  "label": "Land i Øst-Europa",
+  "place": "moldova",
+  "status": "published",
+  "accent": "#e3b9f0",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Chisinau",
+      "sources": [
+        "snl-chi-in-u"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "2,38 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "33 849 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Balanesti, 429 m",
+      "sources": [
+        "snl-moldovas-geografi"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Oljeprodukter",
+      "sources": [
+        "wits-mda"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-moldova.webp",
+    "caption": "Stripa Transnistria i øst styrer seg selv, med hjelp fra Russland.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "moldova-1",
+      "title": "Landet som nesten har kyst",
+      "text": "Moldova når ikke helt fram til Svartehavet. Men landet eier 450 meter av bredden langs Donau, og der har de bygd en havn. Fra den kan skip seile videre til havet.",
+      "sources": [
+        "snl-moldova"
+      ]
+    },
+    {
+      "id": "moldova-2",
+      "title": "Landet som ingen godtar",
+      "text": "Transnistria er en smal stripe øst i Moldova med egen regjering. Området erklærte seg selvstendig i 1990, men ingen andre land har anerkjent det. Russland har soldater der.",
+      "sources": [
+        "snl-transnistria"
+      ]
+    },
+    {
+      "id": "moldova-3",
+      "title": "Ett språk med to navn",
+      "text": "Folk i Moldova snakker det samme språket som i Romania. Grunnloven fra 1994 kalte det moldovsk, men i 2013 bestemte en domstol at det heter rumensk. Forskjellene er bittesmå.",
+      "sources": [
+        "snl-moldova",
+        "snl-sprak-i-moldova"
+      ]
+    },
+    {
+      "id": "moldova-4",
+      "title": "Vinlandet",
+      "text": "Moldova er best kjent for vin. I sovjettiden ble det meste sendt til Russland og naboene. Etter 2000 har Russland flere ganger nektet å kjøpe vinen for å presse landet.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-moldova"
+      ]
+    },
+    {
+      "id": "moldova-5",
+      "title": "Tre firedeler er jorder",
+      "text": "74 prosent av landet brukes til jordbruk, mer enn i noe annet land i Europa. Mye av jorda er svartjord, som er uvanlig fruktbar. Der vokser hvete, mais, solsikker og druer.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-moldova",
+        "snl-moldova"
+      ],
+      "note": "tall fra 2023"
+    },
+    {
+      "id": "moldova-6",
+      "title": "Oksen i flagget",
+      "text": "Flagget ligner på det rumenske, men har et våpen i midten med hodet til en urokse. Fyrsten i Moldova brukte oksehodet som merke allerede i 1387.",
+      "sources": [
+        "snl-moldovas-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "moldova-7",
+      "title": "Et tyrkisk språk i Europa",
+      "text": "Sør i Moldova ligger Gagaus, et område med eget styre. De fleste der er gagausere. Språket deres er i slekt med tyrkisk, men i hverdagen snakker de fleste russisk.",
+      "sources": [
+        "snl-gagaus",
+        "snl-moldova"
+      ]
+    },
+    {
+      "id": "moldova-8",
+      "title": "Et nytt land med gammel historie",
+      "text": "Fra 1812 var Moldova en del av Russland, så av Romania fra 1918 og av Sovjetunionen etter andre verdenskrig. Først i 1991 ble det et eget land.",
+      "sources": [
+        "snl-moldova"
+      ]
+    },
+    {
+      "id": "moldova-9",
+      "title": "Statsbesøk i Oslo",
+      "text": "Maia Sandu har vært president siden 2020. Våren 2024 var hun på statsbesøk i Oslo. Norge har også åpnet ambassade i Chisinau, i august 2026.",
+      "sources": [
+        "snl-maia-sandu",
+        "snl-moldova"
+      ]
+    },
+    {
+      "id": "moldova-10",
+      "title": "Dikteren som bodde her",
+      "text": "Den russiske dikteren Aleksandr Pusjkin bodde i Chisinau tidlig på 1820-tallet og skrev flere dikt der. Nå er det et museum om ham i byen.",
+      "sources": [
+        "snl-chi-in-u"
+      ]
+    },
+    {
+      "id": "moldova-11",
+      "title": "Fotballaget fra et land som ikke finnes",
+      "text": "Sheriff er den mest kjente fotballklubben i Moldova, men holder til i Transnistria. Der eier selskapet Sheriff også butikker, bensinstasjoner og tv-kanaler. Stadion er stort og moderne.",
+      "sources": [
+        "snl-tiraspol"
+      ]
+    },
+    {
+      "id": "moldova-12",
+      "title": "Fra 41 varmegrader til 36 kalde",
+      "text": "Moldova har varme somrer og ganske milde vintrer, men været kan slå til. Den høyeste temperaturen som er målt, er 41 grader. Den laveste er minus 36.",
+      "sources": [
+        "snl-moldovas-geografi"
+      ]
+    },
+    {
+      "id": "moldova-13",
+      "title": "Først trist, så vilt",
+      "text": "Doina er en musikkform i Moldova. Den begynner sakte og trist og slutter fort og glad, så folk kan danse. Musikerne spiller blant annet på panfløyte, sekkepipe og fele.",
+      "sources": [
+        "snl-musikk-i-moldova"
+      ]
+    },
+    {
+      "id": "moldova-14",
+      "title": "Andre bokstaver i samme land",
+      "text": "I Moldova skriver folk med de samme bokstavene som oss. I Transnistria bruker de kyrilliske bokstaver til det samme språket, slik det var i sovjettiden.",
+      "sources": [
+        "snl-sprak-i-moldova"
+      ]
+    },
+    {
+      "id": "moldova-15",
+      "title": "Mange har reist fra landet",
+      "text": "Moldova hadde 4,3 millioner innbyggere i 1989. I 2024 var det 2,4 millioner igjen. Mange har reist til andre land for å finne arbeid, for det er mye fattigdom i landet.",
+      "sources": [
+        "snl-moldovas-befolkning"
+      ]
+    },
+    {
+      "id": "moldova-16",
+      "title": "Penger i posten",
+      "text": "Mange familier i Moldova får penger fra slektninger som jobber i utlandet. I 2024 var det en tiendedel av hele økonomien. Tidlig på 2000-tallet var det mye mer.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-moldova"
+      ]
+    },
+    {
+      "id": "moldova-17",
+      "title": "Åtte slags hakkespetter",
+      "text": "Det er sett 281 fuglearter i Moldova. Åtte av dem er hakkespetter, og 25 er rovfugler, blant annet havørn og kongeørn. I skogene lever villsvin og ulv.",
+      "sources": [
+        "snl-moldova"
+      ]
+    },
+    {
+      "id": "moldova-18",
+      "title": "Et land uten fjell",
+      "text": "Hele Moldova er bakker og sletter. Den høyeste toppen er bare 429 meter over havet. Galdhøpiggen er nesten seks ganger så høy.",
+      "sources": [
+        "snl-moldovas-geografi",
+        "snl-galdhopiggen"
+      ],
+      "note": "2469 / 429 = 5,8"
+    },
+    {
+      "id": "moldova-19",
+      "title": "Vil bli med i EU",
+      "text": "I 2022 ble Moldova godkjent som søker til EU. Landet er et av de fattigste i Europa. Det prøver å slutte å kjøpe gass fra Russland.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-moldova",
+        "snl-moldova"
+      ]
+    },
+    {
+      "id": "moldova-20",
+      "title": "Byen som ble tegnet med linjal",
+      "text": "I 1834 fikk Chisinau en ny plan med brede, rette gater i et rutenett. Hovedgata er over tre kilometer lang og har navn etter en gammel fyrste.",
+      "sources": [
+        "snl-chi-in-u"
+      ]
+    }
+  ]
+}

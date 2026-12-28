@@ -1,0 +1,224 @@
+{
+  "id": "albania",
+  "order": 47,
+  "name": "Albania",
+  "label": "Land på Balkan",
+  "place": "albania",
+  "status": "published",
+  "accent": "#f3aaa6",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Tirana",
+      "sources": [
+        "snl-albania"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "2,35 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "28 750 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Korab, 2764 m",
+      "sources": [
+        "snl-albanias-geografi"
+      ]
+    },
+    {
+      "label": "Strøm fra",
+      "value": "Nesten bare vannkraft",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-albania"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-albania.webp",
+    "caption": "Albania har en lang kyst mot Italia. Bak den reiser fjellene seg bratt.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "albania-1",
+      "title": "Byen som ble malt på nytt",
+      "text": "Edi Rama ble borgermester i Tirana i 2000. Han fikk malt boligblokkene i sterke farger og ville mønstre. Siden 2013 har han vært statsminister.",
+      "sources": [
+        "snl-edi-rama"
+      ]
+    },
+    {
+      "id": "albania-2",
+      "title": "Strøm fra fossen, som i Norge",
+      "text": "Nesten all strøm i Albania blir laget av vannkraft. Norske Statkraft har bygd to kraftverk langs elva Devoll. Det første åpnet i 2016 og det andre i 2020.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-albania",
+        "snl-albania"
+      ]
+    },
+    {
+      "id": "albania-3",
+      "title": "Presidenten som gjorde seg til konge",
+      "text": "Ahmet Zogu var president i Albania. I 1928 utnevnte han seg selv til konge og tok navnet Zog 1. Han styrte til Italia tok landet i 1939.",
+      "sources": [
+        "snl-zog"
+      ]
+    },
+    {
+      "id": "albania-4",
+      "title": "Forbudt å tro",
+      "text": "Under kommunismen var religion forbudt i Albania. Forbudet sto til og med i grunnloven fra 1976. I dag sier de aller fleste at de tror på Gud. Mange er muslimer, og noen er kristne.",
+      "sources": [
+        "snl-religion-i-albania"
+      ],
+      "note": "87,5 prosent"
+    },
+    {
+      "id": "albania-5",
+      "title": "Landet som ble venn med ingen",
+      "text": "Enver Hoxha styrte Albania i over 40 år. Først ble det brudd med Jugoslavia, så med Sovjetunionen og til slutt med Kina. Albania sto igjen nesten helt alene i verden.",
+      "sources": [
+        "snl-enver-hoxha"
+      ]
+    },
+    {
+      "id": "albania-6",
+      "title": "Tre av ti planter i Europa",
+      "text": "Albania er mindre enn en tidel av Norge, men nesten en tredel av alle planteartene i Europa vokser her. Ved kysten er det fiken og oliven, og i fjellene står bøk og furu.",
+      "sources": [
+        "snl-albania",
+        "snl-albanias-geografi"
+      ],
+      "note": "28 750 / 323 807 = 8,9 %, «over 30 prosent»"
+    },
+    {
+      "id": "albania-7",
+      "title": "Et språk helt for seg selv",
+      "text": "Albansk er i slekt med norsk, men svært langt ute. Det er sin egen gren blant språkene i Europa. Rundt seks millioner snakker det, og mange av dem bor i Kosovo.",
+      "sources": [
+        "snl-albansk"
+      ]
+    },
+    {
+      "id": "albania-8",
+      "title": "Alfabetet er fra 1908",
+      "text": "Før skrev albanerne med greske, arabiske eller latinske bokstaver. Det kom an på hvilken religion de hadde. I 1908 møttes de og ble enige om ett latinsk alfabet.",
+      "sources": [
+        "snl-albania",
+        "snl-albansk"
+      ]
+    },
+    {
+      "id": "albania-9",
+      "title": "Naboer med hver sin tro",
+      "text": "Kristne og muslimer har lenge levd tett sammen i Albania. I byen Berat bodde de fleste muslimene på den ene siden av elva og de kristne på den andre, med en bro imellom.",
+      "sources": [
+        "snl-albania",
+        "snl-berat"
+      ]
+    },
+    {
+      "id": "albania-10",
+      "title": "Første vinner av storprisen",
+      "text": "Forfatteren Ismail Kadare var den første som fikk den internasjonale Bookerprisen, i 2005. Bøkene hans finnes på over 30 språk. Han flyttet til Frankrike i 1990.",
+      "sources": [
+        "snl-ismail-kadare"
+      ]
+    },
+    {
+      "id": "albania-11",
+      "title": "Diktatoren og dikteren fra samme by",
+      "text": "I byen Gjirokastër ble både diktatoren Enver Hoxha og forfatteren Ismail Kadare født. Barndomshjemmet til Hoxha er museum. Mange av husene i byen er fra 1600-tallet.",
+      "sources": [
+        "snl-gjirokast-r"
+      ]
+    },
+    {
+      "id": "albania-12",
+      "title": "Byen som sank i myra",
+      "text": "Butrint var en rik handelsby i oldtiden, med rundt 10 000 innbyggere. Så kom plyndring, jordskjelv og pest, og jorda rundt ble til myr. Nå er ruinene verdensarv.",
+      "sources": [
+        "snl-butrint"
+      ]
+    },
+    {
+      "id": "albania-13",
+      "title": "Fjellenes egen lov",
+      "text": "I fjellene i nord fulgte folk lenge sin egen lov, som heter Kanun. Den ga blant annet regler for blodhevn. Først på begynnelsen av 1900-tallet ble den skrevet ned.",
+      "sources": [
+        "snl-albania"
+      ]
+    },
+    {
+      "id": "albania-14",
+      "title": "Høyt fjell på grensen",
+      "text": "Korab ligger på grensen mellom Albania og Nord-Makedonia og er høyest i begge landene. Toppen er 2764 meter over havet, nesten 300 meter høyere enn Galdhøpiggen.",
+      "sources": [
+        "snl-albanias-geografi",
+        "snl-galdhopiggen",
+        "snl-nord-makedonias-geografi"
+      ],
+      "note": "2764 − 2469 = 295 m"
+    },
+    {
+      "id": "albania-15",
+      "title": "Fire stemmer på en gang",
+      "text": "Sør i Albania synger folk gamle sanger i kor med opptil fire stemmer. I nord synger de alene og spiller til på en fele med bare én streng.",
+      "sources": [
+        "snl-musikk-i-albania"
+      ]
+    },
+    {
+      "id": "albania-16",
+      "title": "Elva fra Hellas",
+      "text": "Elva Vjosa kommer fra fjellene i Hellas og renner gjennom Sør-Albania til Adriaterhavet. I Hellas har elva et annet navn, Aoös, og der er den rundt 80 kilometer lang.",
+      "sources": [
+        "snl-vjosa"
+      ]
+    },
+    {
+      "id": "albania-17",
+      "title": "Slanger på to meter",
+      "text": "I Albania lever minst åtte slags slanger. Æskulapsnoken kan bli to meter lang. Sandviperen regnes som den giftigste slangen i Europa.",
+      "sources": [
+        "snl-dyreliv-i-albania"
+      ]
+    },
+    {
+      "id": "albania-18",
+      "title": "Mange har flyttet ut",
+      "text": "Siden 1990 har folketallet i Albania gått ned nesten hvert år. Mange har reist til andre land for å jobbe, og det fødes færre barn enn før.",
+      "sources": [
+        "snl-albania"
+      ]
+    },
+    {
+      "id": "albania-19",
+      "title": "Skjelver ofte",
+      "text": "Ved kysten av Albania kommer det ofte jordskjelv. I november 2019 kom ett med styrke 6,4, og mange mistet livet. I 1979 døde 135 i et skjelv som rammet både Albania og Montenegro.",
+      "sources": [
+        "snl-albanias-geografi"
+      ]
+    },
+    {
+      "id": "albania-20",
+      "title": "Olje, krom og sko",
+      "text": "Albania har olje, kobber og krom i bakken. I 2023 var deler til sko blant de viktigste varene landet solgte til utlandet. Italia er den største kunden.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-albania",
+        "wits-alb"
+      ]
+    }
+  ]
+}

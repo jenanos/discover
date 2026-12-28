@@ -1,0 +1,223 @@
+{
+  "id": "emiratene",
+  "order": 70,
+  "name": "Emiratene",
+  "label": "De forente arabiske emirater",
+  "place": "emiratene",
+  "status": "published",
+  "accent": "#b7e39a",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Abu Dhabi",
+      "sources": [
+        "snl-abu-dhabi-by"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "11,5 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal (land)",
+      "value": "71 020 km²",
+      "sources": [
+        "vb-landareal"
+      ]
+    },
+    {
+      "label": "Antall emirater",
+      "value": "7",
+      "sources": [
+        "snl-de-forente-arabiske-emirater"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Råolje",
+      "sources": [
+        "wits-are"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-emiratene.webp",
+    "caption": "Emiratene har kyst mot Persiabukta og Omanbukta. Det meste er ørken.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "emiratene-1",
+      "title": "Verdens høyeste byggverk",
+      "text": "Burj Khalifa i Dubai er 828 meter høyt og har 163 etasjer. Det var ferdig i 2010. Heisene går i opptil 65 kilometer i timen, og det er svømmebasseng i 76. etasje.",
+      "sources": [
+        "snl-burj-khalifa"
+      ]
+    },
+    {
+      "id": "emiratene-2",
+      "title": "Sju små land i ett",
+      "text": "Emiratene består av sju områder som hver har sin egen leder, en emir. Landet ble til i 1971. Abu Dhabi er størst og rikest, og Dubai har flest innbyggere.",
+      "sources": [
+        "snl-de-forente-arabiske-emirater",
+        "snl-dubai"
+      ]
+    },
+    {
+      "id": "emiratene-3",
+      "title": "Øyer laget av mennesker",
+      "text": "Utenfor Dubai er det bygd kunstige øyer der folk bor. Byen vokste fram på 1700-tallet, da folk levde av perler og handel. Nå er den full av skyskrapere.",
+      "sources": [
+        "snl-dubai"
+      ]
+    },
+    {
+      "id": "emiratene-4",
+      "title": "Ni av ti kommer fra andre land",
+      "text": "Bare 11,6 prosent av innbyggerne var emiratarabere i 2020. Resten har flyttet dit for å jobbe. Mange kommer fra Sør-Asia og fra andre arabiske land.",
+      "sources": [
+        "snl-de-forente-arabiske-emiraters-befolkning"
+      ]
+    },
+    {
+      "id": "emiratene-5",
+      "title": "Louvre i ørkenen",
+      "text": "I 2017 åpnet Louvre Abu Dhabi, et museum som samarbeider med det berømte Louvre i Paris. Avtalen mellom de to landene gjelder i 30 år. Bygningen er tegnet av franske Jean Nouvel.",
+      "sources": [
+        "snl-louvre"
+      ]
+    },
+    {
+      "id": "emiratene-6",
+      "title": "Norsk sjømannskirke i Dubai",
+      "text": "Mange norske selskaper holder til i Emiratene, blant dem Equinor, Jotun og Hydro. I Dubai er det også en norsk sjømannskirke.",
+      "sources": [
+        "snl-de-forente-arabiske-emirater"
+      ]
+    },
+    {
+      "id": "emiratene-7",
+      "title": "Norsk skip under krigen",
+      "text": "Under Golfkrigen i 1990 og 1991 hadde kystvaktskipet KV «Andenes» base i en havn i Dubai. Da var Norge med på å støtte Kuwait, som Irak hadde angrepet.",
+      "sources": [
+        "snl-de-forente-arabiske-emirater",
+        "snl-dubai",
+        "snl-kuwait"
+      ]
+    },
+    {
+      "id": "emiratene-8",
+      "title": "Katten som bor i sanden",
+      "text": "I ørkenen i Emiratene lever sandkatten. Kroppen er rundt en halv meter lang, og den veier 2–3 kilo. Den har et veldig bredt hode og spiser smågnagere, krypdyr og insekter.",
+      "sources": [
+        "snl-de-forente-arabiske-emirater",
+        "snl-sandkatt"
+      ]
+    },
+    {
+      "id": "emiratene-9",
+      "title": "Trær som tåler saltvann",
+      "text": "Langs kysten i Emiratene er det plantet mangrove. Det er trær som kan stå med røttene i saltvann. Mange av dem har røtter som stikker opp for å få luft.",
+      "sources": [
+        "snl-de-forente-arabiske-emirater",
+        "snl-mangrove"
+      ]
+    },
+    {
+      "id": "emiratene-10",
+      "title": "Kjernekraft og sol",
+      "text": "Emiratene har fire kjernereaktorer, og den siste ble ferdig i 2024. I 2023 kom nesten en femdel av strømmen fra kjernekraft og 8 prosent fra sola. Før brukte landet nesten bare gass.",
+      "sources": [
+        "snl-kjernekraft-i-de-forente-arabiske-emirater"
+      ]
+    },
+    {
+      "id": "emiratene-11",
+      "title": "Et av verdens største flyselskaper",
+      "text": "Dubai startet sitt eget flyselskap, Emirates, i 1985. Nå er det et av de største i verden. Turister og reisende er blitt viktig for byen, som ikke har så mye olje selv.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-de-forente-arabiske-emirater",
+        "snl-dubai"
+      ]
+    },
+    {
+      "id": "emiratene-12",
+      "title": "Falken med sju stjerner",
+      "text": "Riksvåpenet viser en jaktfalk. På brystet har den flagget med sju stjerner rundt, én for hvert emirat. Falken er et gammelt symbol for den arabiske slekten Kuraish.",
+      "sources": [
+        "snl-de-forente-arabiske-emiraters-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "emiratene-13",
+      "title": "Flagget som vant en konkurranse",
+      "text": "Da Emiratene ble ett land i 1971, ble det holdt en konkurranse om flagget. Abdullah al-Maainah vant. Flagget er rødt, grønt, hvitt og svart, og de fargene går igjen hos flere arabiske land.",
+      "sources": [
+        "snl-de-forente-arabiske-emiraters-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "emiratene-14",
+      "title": "Mennesker for 100 000 år siden",
+      "text": "Ved Jebel Faya i Sharjah har arkeologer funnet spor etter mennesker som kan være minst 100 000 år gamle. Senere var det fuktigere her enn nå, og lettere å finne mat.",
+      "sources": [
+        "snl-de-forente-arabiske-emiraters-eldre-historie"
+      ]
+    },
+    {
+      "id": "emiratene-15",
+      "title": "En bit av nabolandet",
+      "text": "Helt i nord stikker halvøya Musandam ut i Hormuzstredet. Tuppen hører til Oman, men Emiratene ligger imellom. Omanerne må altså gjennom et annet land hvis de skal kjøre dit.",
+      "sources": [
+        "snl-de-forente-arabiske-emirater",
+        "snl-musandam",
+        "snl-oman"
+      ]
+    },
+    {
+      "id": "emiratene-16",
+      "title": "Over 50 grader",
+      "text": "Om sommeren kan det bli over 50 grader i Emiratene, og ved kysten er lufta fuktig. Ingen elver renner hele året. Den store ørkenen Rub al-Khali begynner helt i sør.",
+      "sources": [
+        "snl-de-forente-arabiske-emirater",
+        "snl-de-forente-arabiske-emiraters-geografi"
+      ]
+    },
+    {
+      "id": "emiratene-17",
+      "title": "Rike på olje i 60 år",
+      "text": "Det ble funnet olje ved Abu Dhabi i 1958. Fire år senere ble den første solgt til utlandet. Mesteparten av oljen ligger i Abu Dhabi, som hjelper de fattigere emiratene med penger.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-de-forente-arabiske-emirater"
+      ]
+    },
+    {
+      "id": "emiratene-18",
+      "title": "Ikke lov å kritisere",
+      "text": "Avisene i Emiratene får ikke lov til å kritisere regjeringen eller kongefamiliene. Lovene for medier er blant de strengeste i området. Heller ikke land som er venner med Emiratene, får avisene kritisere.",
+      "sources": [
+        "snl-medier-i-de-forente-arabiske-emirater"
+      ]
+    },
+    {
+      "id": "emiratene-19",
+      "title": "Nesten 450 slags fugler",
+      "text": "Nær 450 fuglearter er sett i Emiratene. Ti av dem er truet. I havet utenfor er det korallrev, haier, hvaler og tunfisk.",
+      "sources": [
+        "snl-de-forente-arabiske-emirater"
+      ]
+    },
+    {
+      "id": "emiratene-20",
+      "title": "Byen på en øy",
+      "text": "Abu Dhabi ligger på en øy like ved land, og flere bruer går over til ørkenen. I 2018 bodde det 1,42 millioner mennesker der. Skyskraperne står helt nede ved vannet.",
+      "sources": [
+        "snl-abu-dhabi-by"
+      ]
+    }
+  ]
+}

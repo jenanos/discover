@@ -1,0 +1,218 @@
+{
+  "id": "ukraina",
+  "order": 52,
+  "name": "Ukraina",
+  "label": "Land i Øst-Europa",
+  "place": "ukraina",
+  "status": "published",
+  "accent": "#ffe07a",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Kyiv",
+      "sources": [
+        "snl-kyiv"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "39,0 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "603 550 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Hoverla, 2061 m",
+      "sources": [
+        "snl-hoverla"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Mais",
+      "sources": [
+        "wits-ukr"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-ukraina.webp",
+    "caption": "Krim i sør er ikke med her. Russland tok den i 2014, men den er ukrainsk.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "ukraina-1",
+      "title": "Den norske dronningen fra Kyiv",
+      "text": "Harald Hardråde giftet seg med Ellisiv, datter av fyrsten i Kyiv, rundt 1043. Snorre forteller at de fikk to døtre. Slik fikk Norge en dronning fra byen som nå er hovedstad i Ukraina.",
+      "sources": [
+        "snl-ellisiv-norsk-dronning"
+      ]
+    },
+    {
+      "id": "ukraina-2",
+      "title": "Vikingene kalte byen Kønugard",
+      "text": "Kyiv lå på reiseveien mellom Norden og Konstantinopel. På 800-tallet tok vikinger byen og gjorde den til hovedstad i et stort rike. På norrønt het den Kønugard.",
+      "sources": [
+        "snl-kyiv",
+        "snl-det-kyivske-riket"
+      ]
+    },
+    {
+      "id": "ukraina-3",
+      "title": "Fra Hammerfest til Svartehavet",
+      "text": "På 1800-tallet ville forskere finne ut hvor stor jorda er. De målte en linje på 2822 kilometer gjennom ti land. Den begynner i Hammerfest og slutter ved Svartehavet i Ukraina.",
+      "sources": [
+        "snl-struves-meridianbue"
+      ]
+    },
+    {
+      "id": "ukraina-4",
+      "title": "Verdens tyngste fly",
+      "text": "Transportflyet An-225 hadde seks motorer og kunne løfte 250 tonn. Det ble bygd bare ett, og det satte over 200 rekorder. Flyet ble ødelagt da Russland angrep i 2022.",
+      "sources": [
+        "snl-an-225"
+      ]
+    },
+    {
+      "id": "ukraina-5",
+      "title": "Suppa som er rød av bete",
+      "text": "Borsjtsj er en suppe av rødbeter og kål, og den kommer fra Ukraina. Den serveres med rømme og biter av kjøtt. Om sommeren finnes det en kald variant.",
+      "sources": [
+        "snl-borsjtsj"
+      ]
+    },
+    {
+      "id": "ukraina-6",
+      "title": "Dansen der de sparker sittende",
+      "text": "I hopak setter danserne seg på huk og sparker ut det ene beinet av gangen. Dansen er ukrainsk, i slekt med kosakkdansen og har røtter fra 1500- og 1600-tallet.",
+      "sources": [
+        "snl-hopak"
+      ]
+    },
+    {
+      "id": "ukraina-7",
+      "title": "Verdens verste atomulykke",
+      "text": "Natt til 26. april 1986 eksploderte en reaktor i Tsjernobyl nord for Kyiv. Over 300 000 mennesker i Ukraina, Belarus og Russland måtte flytte. Radioaktivt nedfall drev over store deler av Europa, også til Norge.",
+      "sources": [
+        "snl-tsjernobyl"
+      ]
+    },
+    {
+      "id": "ukraina-8",
+      "title": "Stavhopperen med 35 rekorder",
+      "text": "Sergej Bubka fra Ukraina satte 35 verdensrekorder i stavhopp, flere enn noen annen i friidrett. Han vant også de seks første verdensmesterskapene på rad.",
+      "sources": [
+        "snl-sergej-bubka"
+      ]
+    },
+    {
+      "id": "ukraina-9",
+      "title": "Krigen siden 2022",
+      "text": "Den 24. februar 2022 gikk Russland til angrep på hele Ukraina. Angrepet på Kyiv mislyktes, men krigen fortsatte. Svært mange soldater og sivile er drept.",
+      "sources": [
+        "snl-krigen-i-ukraina-siden-2022"
+      ]
+    },
+    {
+      "id": "ukraina-10",
+      "title": "Spilte president før han ble det",
+      "text": "Volodymyr Zelenskyj var skuespiller og komiker. I en tv-serie spilte han en lærer som plutselig blir president. I 2019 vant han valget og ble president på ordentlig.",
+      "sources": [
+        "snl-volodymyr-zelenskyj"
+      ]
+    },
+    {
+      "id": "ukraina-11",
+      "title": "Brødkurven",
+      "text": "Nesten en tredel av Ukraina har svartjord, noe av det mest fruktbare som finnes. Før krigen kunne landet dyrke korn nok til 400 millioner mennesker i andre land.",
+      "sources": [
+        "snl-ukraina",
+        "snl-okonomi-og-naringsliv-i-ukraina"
+      ]
+    },
+    {
+      "id": "ukraina-12",
+      "title": "Olje av solsikker",
+      "text": "De store gule solsikkejordene gir olje til matlaging. I 2023 solgte Ukraina solsikkeolje for over fire milliarder dollar. Bare mais ga mer penger.",
+      "sources": [
+        "wits-ukr"
+      ]
+    },
+    {
+      "id": "ukraina-13",
+      "title": "Den store hungersnøden",
+      "text": "I 1932 og 1933 døde tre til fire millioner mennesker av sult i Ukraina. Styret i Sovjetunionen krevde mer korn enn bøndene klarte å dyrke. Ukrainerne kaller det holodomor.",
+      "sources": [
+        "snl-holodomor"
+      ]
+    },
+    {
+      "id": "ukraina-14",
+      "title": "Alle beltene i tungvekt",
+      "text": "Oleksandr Usyk er ubeseiret som profesjonell bokser. Han er den første på over 20 år som har samlet alle de store titlene i tungvekt. Han vant også OL i 2012.",
+      "sources": [
+        "snl-oleksandr-usyk"
+      ]
+    },
+    {
+      "id": "ukraina-15",
+      "title": "Tre seirer i Eurovision",
+      "text": "Ukraina har vunnet Eurovision tre ganger, i 2004, 2016 og 2022. Den siste seieren kom bare noen måneder etter at krigen begynte.",
+      "sources": [
+        "snl-eurovision-song-contest"
+      ]
+    },
+    {
+      "id": "ukraina-16",
+      "title": "Himmel over kornåker",
+      "text": "Flagget er blått øverst og gult nederst. Det ble først heist i byen Lviv i 1848. Riksvåpenet er et spyd med tre spisser, en trefork.",
+      "sources": [
+        "snl-ukrainas-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "ukraina-17",
+      "title": "Fra livegen til nasjonaldikter",
+      "text": "Taras Sjevtsjenko ble født livegen, så en godseier bestemte over ham. Kunstnervenner kjøpte ham fri i 1838. Han ble Ukrainas viktigste dikter og en god maler.",
+      "sources": [
+        "snl-taras-sjevtsjenko"
+      ]
+    },
+    {
+      "id": "ukraina-18",
+      "title": "Nesten dobbelt så stort som Norge",
+      "text": "Bare Russland er større enn Ukraina i Europa. Landet er mest slette. Bare helt i vest og sør på Krim er det fjell, og den høyeste toppen er Hoverla på 2061 meter.",
+      "sources": [
+        "snl-ukraina"
+      ],
+      "note": "603 550 / 323 807 = 1,86"
+    },
+    {
+      "id": "ukraina-19",
+      "title": "Klosteret under bakken",
+      "text": "I Kyiv ligger Grotteklosteret. Under det er det huler der blant andre grunnleggeren av Moskva er gravlagt. Byen har også Sofia-katedralen, som er nesten 1000 år gammel.",
+      "sources": [
+        "snl-kyiv"
+      ]
+    },
+    {
+      "id": "ukraina-20",
+      "title": "Bison og delfiner",
+      "text": "I Ukraina lever elg, bjørn og en stor flokk europeiske bisoner. Ute i Svartehavet svømmer niser og to slags delfiner.",
+      "sources": [
+        "snl-ukraina",
+        "snl-dyreliv-i-ukraina"
+      ]
+    }
+  ]
+}

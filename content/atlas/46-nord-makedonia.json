@@ -1,0 +1,222 @@
+{
+  "id": "nord-makedonia",
+  "order": 46,
+  "name": "Nord-Makedonia",
+  "label": "Land på Balkan",
+  "place": "nord-makedonia",
+  "status": "published",
+  "accent": "#f4c58a",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Skopje",
+      "sources": [
+        "snl-skopje"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "1,82 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "25 713 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Korab, 2764 m",
+      "sources": [
+        "snl-albanias-geografi"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Katalysatorer",
+      "sources": [
+        "wits-mkd"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-nord-makedonia.webp",
+    "caption": "Landet har ingen kyst, men over 50 innsjøer. Ohridsjøen er mest kjent.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "nord-makedonia-1",
+      "title": "Landet som måtte bytte navn",
+      "text": "Landet het Makedonia, men det gjør også et område i Hellas. Naboene kranglet om navnet i 27 år. I 2018 ble de enige, og året etter fikk landet navnet Nord-Makedonia.",
+      "sources": [
+        "snl-nord-makedonia"
+      ],
+      "note": "1991–2018"
+    },
+    {
+      "id": "nord-makedonia-2",
+      "title": "Mor Teresas fødeby",
+      "text": "Mor Teresa ble født i Skopje, i en katolsk familie. Som 18-åring reiste hun ut for å bli nonne. Hun hjalp fattige i India og fikk Nobels fredspris i 1979.",
+      "sources": [
+        "snl-mor-teresa"
+      ]
+    },
+    {
+      "id": "nord-makedonia-3",
+      "title": "Byen som falt sammen",
+      "text": "I 1963 ble Skopje rammet av et kraftig jordskjelv. Rundt 80 prosent av byen lå i ruiner, og nesten alt måtte bygges på nytt. Derfor er mye av hovedstaden ganske ny.",
+      "sources": [
+        "snl-skopje"
+      ]
+    },
+    {
+      "id": "nord-makedonia-4",
+      "title": "Innsjøen med egne arter",
+      "text": "Ohridsjøen har svært klart vann og er full av fisk. Her lever arter som er borte alle andre steder. Sjøen er nesten like stor som Mjøsa og ligger 695 meter over havet.",
+      "sources": [
+        "snl-ohridsjoen",
+        "snl-mjosa"
+      ],
+      "note": "367 km² mot Mjøsa 369 km²"
+    },
+    {
+      "id": "nord-makedonia-5",
+      "title": "Vann gjennom fjellet",
+      "text": "Prespasjøen ligger 158 meter høyere enn Ohridsjøen. Ingen elv går mellom dem, men vannet finner veien likevel: Det renner under jorda fra den ene sjøen til den andre.",
+      "sources": [
+        "snl-ohridsjoen",
+        "snl-prespasjoen"
+      ],
+      "note": "853 − 695 = 158 m"
+    },
+    {
+      "id": "nord-makedonia-6",
+      "title": "Sola som skapte bråk",
+      "text": "Det første flagget hadde en sol med 16 stråler, som er funnet på et kongelig gravskrin i Hellas. Grekerne protesterte. Siden 1995 har flagget en sol med åtte stråler.",
+      "sources": [
+        "snl-nord-makedonias-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "nord-makedonia-7",
+      "title": "Åtte hundre hellige bilder",
+      "text": "Museet i byen Ohrid har en samling med over 800 ikoner. Det er malte bilder av hellige personer, og de eldste er fra 1100-tallet. Tretti av dem er stilt ut i en kirke.",
+      "sources": [
+        "snl-ohrid"
+      ]
+    },
+    {
+      "id": "nord-makedonia-8",
+      "title": "Hunden fra Šarfjellene",
+      "text": "Hunderasen šarplaninac har fått navn etter Šarfjellene i nordvest. Der oppe lever også bjørn, ulv og gaupe. Gribber og kongeørn svever over dalene.",
+      "sources": [
+        "snl-nord-makedonia"
+      ]
+    },
+    {
+      "id": "nord-makedonia-9",
+      "title": "Tobakk og valmuer i riksvåpenet",
+      "text": "Riksvåpenet viser en soloppgang over fjell og en innsjø. Rundt er det hveteaks, tobakksblader og frøkapsler av opiumsvalmuer. Innsjøen er Ohridsjøen, og fjellene heter Šarfjellene.",
+      "sources": [
+        "snl-nord-makedonias-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "nord-makedonia-10",
+      "title": "En av de eldste basarene på Balkan",
+      "text": "I gamlebyen i Skopje ligger en basar der folk har handlet siden 1100-tallet. Den er blant de eldste og største på Balkan. Rett ved står en moské fra 1492.",
+      "sources": [
+        "snl-skopje"
+      ]
+    },
+    {
+      "id": "nord-makedonia-11",
+      "title": "Deler til bilene våre",
+      "text": "Den største eksportvaren i 2023 var stoff til katalysatorer, som renser eksosen fra biler. Nesten halvparten av alt landet solgte til utlandet, gikk til Tyskland.",
+      "sources": [
+        "wits-mkd"
+      ],
+      "note": "44 prosent til Tyskland"
+    },
+    {
+      "id": "nord-makedonia-12",
+      "title": "Et språk naboen ikke godtar",
+      "text": "Makedonsk ligner mye på bulgarsk. I Bulgaria regnes det ikke som et eget språk, men som en dialekt. Makedonerne selv er ikke i tvil, og skriver med kyrilliske bokstaver.",
+      "sources": [
+        "snl-makedonsk"
+      ]
+    },
+    {
+      "id": "nord-makedonia-13",
+      "title": "Danser i skjeve takter",
+      "text": "Folkedansene i Nord-Makedonia kan ha innviklede rytmer som er vanskelige å telle. Før spilte man til dansen på sekkepipe. Nå er det vanligere med et lite blåseorkester.",
+      "sources": [
+        "snl-musikk-i-nord-makedonia"
+      ]
+    },
+    {
+      "id": "nord-makedonia-14",
+      "title": "Fjell på alle kanter",
+      "text": "Mesteparten av landet er fjell. Midt gjennom går en bred dal der elva Vardar renner gjennom Skopje og videre til Hellas. Der har folk fraktet varer mellom Donau og Egeerhavet i lange tider.",
+      "sources": [
+        "snl-nord-makedonias-geografi",
+        "snl-vardar",
+        "snl-nord-makedonia"
+      ]
+    },
+    {
+      "id": "nord-makedonia-15",
+      "title": "Mange folk i ett land",
+      "text": "Ved folketellingen i 2021 var 58 prosent av innbyggerne makedonere. Hver fjerde var albaner. Det bor også tyrkere, romer og serbere i landet.",
+      "sources": [
+        "snl-nord-makedonia"
+      ]
+    },
+    {
+      "id": "nord-makedonia-16",
+      "title": "Et teater fra oldtiden",
+      "text": "I Ohrid ligger et amfiteater som er over 2000 år gammelt. Hvert år kommer folk til byen for festivaler med teater, kor og musikk.",
+      "sources": [
+        "snl-ohrid"
+      ]
+    },
+    {
+      "id": "nord-makedonia-17",
+      "title": "Stengt inne fra to kanter",
+      "text": "På 1990-tallet stengte Hellas havna i Thessaloniki for makedonske varer. Samtidig var handelen med Jugoslavia i nord stoppet. Den greske blokaden varte til 1995, og økonomien gikk dårlig lenge etterpå.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-nord-makedonia"
+      ]
+    },
+    {
+      "id": "nord-makedonia-18",
+      "title": "Vindruer, ris og sauer",
+      "text": "I elvedalene dyrkes blant annet vindruer, ris, bomull og tobakk. Mange av jordene må vannes. I fjellene holder bøndene særlig kyr og sauer.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-nord-makedonia"
+      ]
+    },
+    {
+      "id": "nord-makedonia-19",
+      "title": "Borgen i Skopje",
+      "text": "I gamlebyen i Skopje ligger borgen Kale. Den ble først bygd rundt år 600 og ble større på 900- og 1000-tallet. Basaren i nærheten er en av de eldste markedsplassene på Balkan.",
+      "sources": [
+        "snl-skopje"
+      ]
+    },
+    {
+      "id": "nord-makedonia-20",
+      "title": "Kaldt om vinteren, hett om sommeren",
+      "text": "Nord-Makedonia ligger mellom to typer klima. Somrene er varme og tørre, som ved Middelhavet. Om vinteren er det kaldt med mye snø, som lenger inne i Europa.",
+      "sources": [
+        "snl-nord-makedonia"
+      ]
+    }
+  ]
+}

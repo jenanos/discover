@@ -1,0 +1,217 @@
+{
+  "id": "syria",
+  "order": 59,
+  "name": "Syria",
+  "label": "Land i Midtøsten",
+  "place": "syria",
+  "status": "published",
+  "accent": "#c4e09a",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Damaskus",
+      "sources": [
+        "snl-damaskus"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "25,7 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "185 180 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Hermon, 2814 m",
+      "sources": [
+        "snl-syria"
+      ]
+    },
+    {
+      "label": "Mest eksport (2010)",
+      "value": "Råolje",
+      "sources": [
+        "wits-syr"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-syria.webp",
+    "caption": "Golanhøydene i sørvest hører til Syria, men er annektert av Israel.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "syria-1",
+      "title": "Alle hamstere kommer herfra",
+      "text": "I 1930 ble en gullhamster med tolv unger fanget i Syria. Ungene fikk nye unger i fangenskap. Alle tamme gullhamstere i verden stammer fra dem.",
+      "sources": [
+        "snl-gullhamster"
+      ]
+    },
+    {
+      "id": "syria-2",
+      "title": "Byens navn på duken",
+      "text": "Damask er et stoff med blanke mønstre, brukt i fine duker. Navnet kommer fra Damaskus. Mønsteret dannes ved at noen tråder blir blanke og andre matte. I Norge brukes damask også i bunader.",
+      "sources": [
+        "snl-damask",
+        "snl-damaskus"
+      ]
+    },
+    {
+      "id": "syria-3",
+      "title": "17 000 leirtavler",
+      "text": "Under et tempel i den gamle byen Ebla fant arkeologer et helt arkiv. Det var over 17 000 leirtavler, skrevet for mer enn 4000 år siden.",
+      "sources": [
+        "snl-ebla"
+      ]
+    },
+    {
+      "id": "syria-4",
+      "title": "Bonden som fant en by",
+      "text": "I 1928 støtte en bonde på en gammel grav ved en ren tilfeldighet. Under jorda lå Ugarit, en by som hadde vært glemt i 3000 år.",
+      "sources": [
+        "snl-ugarit"
+      ]
+    },
+    {
+      "id": "syria-5",
+      "title": "Et alfabet med 30 tegn",
+      "text": "I Ugarit skrev de med et eget alfabet på bare 30 tegn. Tegnene ble trykt i våt leire. Den vanlige kileskriften, som ble brukt i nabolandene, hadde rundt 600 tegn.",
+      "sources": [
+        "snl-ugarit",
+        "snl-kileskrift"
+      ]
+    },
+    {
+      "id": "syria-6",
+      "title": "Dronningen som utfordret Roma",
+      "text": "Zenobia styrte ørkenbyen Palmyra på 200-tallet. Hun tok Egypt og store deler av det som nå er Tyrkia. Da gikk den romerske keiseren til krig og slo henne.",
+      "sources": [
+        "snl-zenobia"
+      ]
+    },
+    {
+      "id": "syria-7",
+      "title": "Ruinene i ørkenen",
+      "text": "Palmyra var en rik by i en oase der karavanene stoppet. Under krigen i Syria ødela terrorgruppa IS deler av de 2000 år gamle ruinene.",
+      "sources": [
+        "snl-palmyra"
+      ]
+    },
+    {
+      "id": "syria-8",
+      "title": "Krigen som varte i 13 år",
+      "text": "I 2011 gjorde folk opprør mot president Assad. Det ble en krig der minst 400 000 mistet livet, og halve folket måtte flykte. I desember 2024 ble Assad styrtet.",
+      "sources": [
+        "snl-syria"
+      ]
+    },
+    {
+      "id": "syria-9",
+      "title": "Nytt flagg i 2024",
+      "text": "Da Assad falt, byttet Syria flagg. Det nye er grønt, hvitt og svart med tre røde stjerner. Opprørerne hadde brukt det under krigen.",
+      "sources": [
+        "snl-syrias-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "syria-10",
+      "title": "Norsk skip hentet giften",
+      "text": "Etter et angrep med giftgass i 2013 måtte Syria gi fra seg de kjemiske våpnene sine. Det norske skipet Taiko og danske skip hentet dem, og en norsk fregatt passet på.",
+      "sources": [
+        "snl-syrias-kjemiske-vapen-og-norge"
+      ]
+    },
+    {
+      "id": "syria-11",
+      "title": "Kirke ble moské",
+      "text": "Umayyademoskeen i Damaskus er fra år 705. Den ble bygd om fra en kirke for døperen Johannes, som igjen sto der det hadde vært et tempel.",
+      "sources": [
+        "snl-damaskus"
+      ]
+    },
+    {
+      "id": "syria-12",
+      "title": "Paulus snudde helt om",
+      "text": "Paulus var på vei til Damaskus for å forfølge de kristne. Underveis opplevde han at Jesus viste seg for ham. Han ble selv kristen og reiste rundt for å fortelle om troen.",
+      "sources": [
+        "snl-paulus-apostel"
+      ]
+    },
+    {
+      "id": "syria-13",
+      "title": "Butikker under tak",
+      "text": "Aleppo er kjent for lange, overbygde handlegater fra 1500- og 1600-tallet og en stor borg. Fra 2012 til 2016 var byen midt i de hardeste kampene i krigen, og deler av gamlebyen ble lagt i ruiner.",
+      "sources": [
+        "snl-aleppo"
+      ]
+    },
+    {
+      "id": "syria-14",
+      "title": "Handel til Suez kom",
+      "text": "Aleppo var lenge et knutepunkt for handel mellom øst og vest. Da Suezkanalen åpnet i 1869, kunne varene gå med skip i stedet, og byen ble mindre viktig.",
+      "sources": [
+        "snl-aleppo"
+      ]
+    },
+    {
+      "id": "syria-15",
+      "title": "De første bøndene",
+      "text": "Syria er en del av «den fruktbare halvmåne». Der begynte de første bøndene i verden å dyrke hvete. Forskerne tror mennesker har spist hvete i over 12 000 år.",
+      "sources": [
+        "snl-hvete",
+        "snl-syrias-historie"
+      ]
+    },
+    {
+      "id": "syria-16",
+      "title": "Elva fra Tyrkia",
+      "text": "Eufrat er Syrias lengste elv og viktigste vannkilde. Den kommer fra Tyrkia og renner videre til Irak. Øst i landet er det mest ørken, så vannet betyr mye.",
+      "sources": [
+        "snl-syria"
+      ]
+    },
+    {
+      "id": "syria-17",
+      "title": "Snø over ørkenen",
+      "text": "På grensen til Libanon ligger Hermon, 2814 meter over havet. Om vinteren er toppen hvit. Nede i ørkenen lever gaseller, kameleoner og slanger.",
+      "sources": [
+        "snl-syria"
+      ]
+    },
+    {
+      "id": "syria-18",
+      "title": "Bomull før olje",
+      "text": "Fram til 1974 solgte Syria mer bomull enn noe annet. Så tok oljen over. Krigen fra 2011 førte til at landet fikk solgt mye mindre.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-syria"
+      ]
+    },
+    {
+      "id": "syria-19",
+      "title": "Kjærlighetsdikteren",
+      "text": "Nizar Qabbani fra Syria ble elsket for sine dikt om kjærlighet. Han skrev også frimodig om politikk. En annen stor syrisk dikter kaller seg Adonis.",
+      "sources": [
+        "snl-syrias-litteratur"
+      ]
+    },
+    {
+      "id": "syria-20",
+      "title": "Et instrument fra oldtiden",
+      "text": "Oud er et av de mest elskede instrumentene i Syria og den arabiske verden. Den har kort hals og doble strenger. Slike instrumenter har vært spilt i tusenvis av år.",
+      "sources": [
+        "snl-oud"
+      ]
+    }
+  ]
+}

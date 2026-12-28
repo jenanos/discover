@@ -1,0 +1,224 @@
+{
+  "id": "palestina",
+  "order": 62,
+  "name": "Palestina",
+  "label": "Land i Midtøsten",
+  "place": "palestina",
+  "status": "published",
+  "accent": "#a9dfb4",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Øst-Jerusalem (krav)",
+      "sources": [
+        "snl-palestina"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "5,41 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "6025 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "1020 m",
+      "sources": [
+        "snl-palestinas-geografi"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Stein til bygg",
+      "sources": [
+        "wits-pse"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-palestina.webp",
+    "caption": "Vestbredden og Gaza henger ikke sammen. Israel okkuperte begge i 1967.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "palestina-1",
+      "title": "Byen fra juleevangeliet",
+      "text": "Betlehem ligger på Vestbredden, ei mil sør for Jerusalem. Her ble Jesus født, forteller Bibelen. Pilegrimer kommer fra hele verden for å se stedet.",
+      "sources": [
+        "snl-betlehem",
+        "snl-julekrybbe"
+      ]
+    },
+    {
+      "id": "palestina-2",
+      "title": "Den laveste byen i verden",
+      "text": "Jeriko ligger 258 meter under havet, lavere enn noen annen by. Den er også en av de eldste byene i verden. Taubanen opp til et kloster er den lavest liggende som finnes.",
+      "sources": [
+        "snl-jeriko"
+      ]
+    },
+    {
+      "id": "palestina-3",
+      "title": "Norge sa ja i 2024",
+      "text": "Den 28. mai 2024 anerkjente Norge Palestina som en egen stat. Da hadde over 140 land gjort det. I mange år mente Norge at det burde vente til det var fred med Israel.",
+      "sources": [
+        "snl-palestina"
+      ]
+    },
+    {
+      "id": "palestina-4",
+      "title": "Mønster av fiskegarn",
+      "text": "Palestinaskjerfet har et rutemønster som skal ligne et fiskegarn. De brede stripene står for gamle handelsveier, og kanten kan være olivenblad.",
+      "sources": [
+        "snl-palestinaskjerf"
+      ]
+    },
+    {
+      "id": "palestina-5",
+      "title": "To områder langt fra hverandre",
+      "text": "Palestina består av Vestbredden og Gaza. Israel ligger imellom. Gaza er omtrent like stor som Mjøsa, men der bodde det rundt 2,4 millioner mennesker i 2022.",
+      "sources": [
+        "snl-palestina",
+        "snl-gazastripen"
+      ]
+    },
+    {
+      "id": "palestina-6",
+      "title": "Krigen i Gaza",
+      "text": "Etter at Hamas angrep Israel 7. oktober 2023, gikk Israel til krig i Gaza. I desember 2025 hadde FN registrert over 72 000 drepte palestinere, 20 000 av dem barn.",
+      "sources": [
+        "snl-gaza-krigen-2023"
+      ]
+    },
+    {
+      "id": "palestina-7",
+      "title": "Okkupert siden 1967",
+      "text": "Israel tok Vestbredden og Gaza i en krig i 1967. Palestinerne styrer selv noen av byene. Rundt 700 000 israelere bodde i bosettinger på okkupert land i 2024.",
+      "sources": [
+        "snl-palestina",
+        "snl-palestinas-befolkning"
+      ]
+    },
+    {
+      "id": "palestina-8",
+      "title": "Nordmenn i Hebron",
+      "text": "I mer enn 20 år gikk ubevæpnede observatører fra blant annet Norge rundt i byen Hebron. De skrev ned brudd på reglene, så det skulle bli tryggere for folk der.",
+      "sources": [
+        "snl-tiph"
+      ]
+    },
+    {
+      "id": "palestina-9",
+      "title": "Dikteren som mistet landsbyen",
+      "text": "Mahmoud Darwish var barn da familien måtte flykte i 1948. Siden skrev han dikt om å lengte hjem. Han ble palestinernes mest kjente dikter og er oversatt til mange språk.",
+      "sources": [
+        "snl-mahmoud-darwish"
+      ]
+    },
+    {
+      "id": "palestina-10",
+      "title": "Millioner på flukt",
+      "text": "I 2024 var rundt 5,9 millioner palestinere registrert som flyktninger. Omtrent halvparten av dem bor i Jordan, Libanon og Syria. Noen familier har bodd i leirer siden 1948.",
+      "sources": [
+        "snl-palestinas-befolkning"
+      ]
+    },
+    {
+      "id": "palestina-11",
+      "title": "Oliventrær overalt",
+      "text": "Oliven er en av de viktigste plantene på Vestbredden. Frukten presses til olje. En del olivenlunder er blitt ødelagt i konflikten med Israel.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-palestina",
+        "snl-oliven"
+      ]
+    },
+    {
+      "id": "palestina-12",
+      "title": "Stein som blir hus",
+      "text": "Palestina har få råvarer i bakken, men mye god stein. Den kuttes og brukes til hus. I 2023 gikk det meste av det Palestina solgte, til Israel.",
+      "sources": [
+        "wits-pse",
+        "snl-okonomi-og-naringsliv-i-palestina"
+      ]
+    },
+    {
+      "id": "palestina-13",
+      "title": "Dadler fra dalen",
+      "text": "Ved Jeriko er det en oase med mye vann. Dadler var en av de viktigste varene Palestina solgte til andre land i 2023.",
+      "sources": [
+        "snl-jeriko",
+        "wits-pse"
+      ]
+    },
+    {
+      "id": "palestina-14",
+      "title": "Fire av ti er under 15 år",
+      "text": "Palestinerne er et ungt folk. Omtrent 40 av 100 innbyggere var under 15 år i 2024. Bare fem av 100 var over 65. Hver kvinne får i gjennomsnitt fire barn.",
+      "sources": [
+        "snl-palestinas-befolkning"
+      ]
+    },
+    {
+      "id": "palestina-15",
+      "title": "Glass og keramikk fra Hebron",
+      "text": "Hebron er den største byen på Vestbredden. Håndverkerne der er kjent for glass og keramikk. Byen har røtter mer enn 4000 år tilbake.",
+      "sources": [
+        "snl-hebron"
+      ]
+    },
+    {
+      "id": "palestina-16",
+      "title": "Abrahams grav",
+      "text": "I Hebron ligger det som skal være graven til Abraham. Han er viktig for både jøder, kristne og muslimer. Bygningen over graven har vært både kirke og moské.",
+      "sources": [
+        "snl-hebron"
+      ]
+    },
+    {
+      "id": "palestina-17",
+      "title": "Styrt fra Ramallah",
+      "text": "Palestinerne vil ha Øst-Jerusalem som hovedstad, men byen er kontrollert av Israel. Derfor holder regjeringen til i Ramallah, noen kilometer lenger nord.",
+      "sources": [
+        "snl-palestina",
+        "snl-ramallah"
+      ]
+    },
+    {
+      "id": "palestina-18",
+      "title": "Et orkester for fred",
+      "text": "Palestinske Edward Said og israelske Daniel Barenboim startet et orkester i 1999. Der spiller unge fra Israel og Palestina musikk sammen, selv om landene er i konflikt.",
+      "sources": [
+        "snl-daniel-barenboim",
+        "snl-edward-said"
+      ]
+    },
+    {
+      "id": "palestina-19",
+      "title": "Flagg i fire farger",
+      "text": "Flagget er svart, hvitt og grønt med en rød trekant. Det er de panarabiske fargene, som flere arabiske land bruker. Jordans flagg er nesten likt, men har en stjerne.",
+      "sources": [
+        "snl-palestinas-flagg-og-vapen",
+        "snl-jordans-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "palestina-20",
+      "title": "Der Johannes døpte",
+      "text": "Bibelen forteller at Jesus ble døpt i elva Jordan. Stedet skal ligge ikke langt fra Jeriko. Elva danner grensen mellom Vestbredden og landet Jordan.",
+      "sources": [
+        "snl-jordan-elv",
+        "snl-vestbredden"
+      ]
+    }
+  ]
+}

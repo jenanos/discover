@@ -1,0 +1,224 @@
+{
+  "id": "saudi-arabia",
+  "order": 67,
+  "name": "Saudi-Arabia",
+  "label": "Land i Midtøsten",
+  "place": "saudi-arabia",
+  "status": "published",
+  "accent": "#a6e08f",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Riyadh",
+      "sources": [
+        "snl-riyadh"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "37,0 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "2 149 690 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Al-Soudah, 3015 m",
+      "sources": [
+        "snl-saudi-arabias-geografi"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Råolje",
+      "sources": [
+        "wits-sau"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-saudi-arabia.webp",
+    "caption": "Den tomme fjerdedelen i sør er en ørken på størrelse med to Norge.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "saudi-arabia-1",
+      "title": "Landet uten elver",
+      "text": "Saudi-Arabia er mer enn seks ganger så stort som Fastlands-Norge, men har ikke en eneste elv som renner hele året. Mye av vannet lages av sjøvann.",
+      "sources": [
+        "snl-saudi-arabia",
+        "vb-areal",
+        "snl-okonomi-og-naringsliv-i-saudi-arabia"
+      ],
+      "note": "2 149 690 / 323 807 = 6,6"
+    },
+    {
+      "id": "saudi-arabia-2",
+      "title": "Den tomme fjerdedelen",
+      "text": "Ørkenen Rub al-Khali er dobbelt så stor som Fastlands-Norge. Navnet betyr «den tomme fjerdedelen», og nesten ingen bor der. Noen sanddyner er 200 meter høye.",
+      "sources": [
+        "snl-rub-al-khali"
+      ],
+      "note": "650 000 / 323 807 = 2,0"
+    },
+    {
+      "id": "saudi-arabia-3",
+      "title": "Byen alle vender seg mot",
+      "text": "Når muslimer ber, vender de seg mot Mekka. Midt i moskeen der står Kaba, en 15 meter høy bygning av stein dekket med et svart teppe.",
+      "sources": [
+        "snl-mekka",
+        "snl-kaba"
+      ]
+    },
+    {
+      "id": "saudi-arabia-4",
+      "title": "Reisen til Mekka",
+      "text": "Alle muslimer som kan, skal reise til Mekka minst én gang i livet. Reisen heter hajj. Pilegrimene går blant annet sju ganger rundt Kaba.",
+      "sources": [
+        "snl-hajj"
+      ]
+    },
+    {
+      "id": "saudi-arabia-5",
+      "title": "Verdens største oljefelt",
+      "text": "Ghawar i ørkenen er det største vanlige oljefeltet i verden. Det ble funnet i 1948. Hver dag pumpes det opp 3,8 millioner fat, viste tall fra 2019.",
+      "sources": [
+        "snl-ghawar"
+      ]
+    },
+    {
+      "id": "saudi-arabia-6",
+      "title": "Oppkalt etter en familie",
+      "text": "Saudi-Arabia har navn etter familien Saud og ble grunnlagt i 1932. Ibn Saud var den første kongen. Alle kongene etter ham har vært sønnene hans.",
+      "sources": [
+        "snl-saudi-arabia",
+        "snl-ibn-saud"
+      ]
+    },
+    {
+      "id": "saudi-arabia-7",
+      "title": "Lov å kjøre bil fra 2018",
+      "text": "Til 2018 var det forbudt for kvinner å kjøre bil i Saudi-Arabia. I 1990 satte en gruppe kvinner seg bak rattet for å protestere, og de ble fengslet over natten. Kvinner fikk stemmerett i 2015.",
+      "sources": [
+        "snl-kvinners-rettigheter-i-saudi-arabia"
+      ]
+    },
+    {
+      "id": "saudi-arabia-8",
+      "title": "Kinoen kom tilbake",
+      "text": "I 2018 åpnet den første kinoen i Saudi-Arabia siden 1980-årene. Film og musikk har i perioder vært forbudt av religiøse grunner.",
+      "sources": [
+        "snl-saudi-arabia"
+      ]
+    },
+    {
+      "id": "saudi-arabia-9",
+      "title": "Ronaldo i ørkenen",
+      "text": "Cristiano Ronaldo flyttet til Saudi-Arabia for å spille i klubben Al-Nassr. Fotballspilleren fra Portugal regnes som en av de beste gjennom tidene og er kjent for sin fart og teknikk.",
+      "sources": [
+        "snl-cristiano-ronaldo"
+      ]
+    },
+    {
+      "id": "saudi-arabia-10",
+      "title": "Verdens største børsstart",
+      "text": "Oljeselskapet Saudi Aramco kom på børsen i desember 2019. Da ble det verdsatt til 1700 milliarder dollar og var det største selskapet i verden.",
+      "sources": [
+        "snl-saudi-aramco"
+      ]
+    },
+    {
+      "id": "saudi-arabia-11",
+      "title": "Bavianer i fjellet",
+      "text": "Helt sørvest i Saudi-Arabia er det fjell på 3000 meter, og der regner det en del. Der lever flokker av kappebavianer og små klippegrevlinger, og det blir ikke færre av dem.",
+      "sources": [
+        "snl-dyreliv-i-saudi-arabia",
+        "snl-asir"
+      ]
+    },
+    {
+      "id": "saudi-arabia-12",
+      "title": "Antilopen som ble reddet",
+      "text": "Den hvite antilopen arabiaoryx forsvant fra naturen i 1972. Noen levde videre i fangenskap. Etterkommerne deres er satt ut igjen i vernede områder.",
+      "sources": [
+        "snl-dyreliv-i-saudi-arabia",
+        "snl-oryxantiloper"
+      ]
+    },
+    {
+      "id": "saudi-arabia-13",
+      "title": "En by bygd på en oase",
+      "text": "Riyadh ligger i en oase midt i ørkenen. I 2015 bodde det over seks millioner mennesker der. Der ligger både universiteter og store oljeraffinerier.",
+      "sources": [
+        "snl-riyadh"
+      ]
+    },
+    {
+      "id": "saudi-arabia-14",
+      "title": "Profetens by",
+      "text": "Muhammed ble født i Mekka, men flyttet til Medina i 622. Byen er den nest helligste i islam. Muhammed er gravlagt der, og pilegrimer kommer fra hele verden.",
+      "sources": [
+        "snl-medina",
+        "snl-saudi-arabia"
+      ]
+    },
+    {
+      "id": "saudi-arabia-15",
+      "title": "Trær som gir frukt i 150 år",
+      "text": "En daddelpalme kan gi over 100 kilo dadler i året og bære frukt til den er 150 år. I fastemåneden ramadan er det vanlig å spise en daddel først når sola er gått ned.",
+      "sources": [
+        "snl-daddelpalme",
+        "snl-daddel"
+      ]
+    },
+    {
+      "id": "saudi-arabia-16",
+      "title": "Et sverd på flagget",
+      "text": "Det saudiarabiske flagget er grønt, som var profeten Muhammeds favorittfarge. Midt på står trosbekjennelsen til islam med hvit skrift. Under ligger et sverd, som blant annet skal stå for streng lov.",
+      "sources": [
+        "snl-saudi-arabias-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "saudi-arabia-17",
+      "title": "Strøm til kjøling",
+      "text": "Det er så varmt at rundt 70 prosent av strømmen i Saudi-Arabia går til luftkjøling. En femdel brukes til å gjøre sjøvann om til drikkevann.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-saudi-arabia"
+      ]
+    },
+    {
+      "id": "saudi-arabia-18",
+      "title": "Bare for muslimer",
+      "text": "Byen Mekka hadde over 1,6 millioner innbyggere i 2018, men bare muslimer får komme inn. Slik har det vært i nesten 1400 år.",
+      "sources": [
+        "snl-mekka"
+      ]
+    },
+    {
+      "id": "saudi-arabia-19",
+      "title": "Kongefamilien styrer",
+      "text": "Saudi-Arabia har ingen politiske partier, og ingen har valgt lederne i landet. Kongen og familien hans bestemmer. Straffene kan være harde, og noen blir dømt til døden.",
+      "sources": [
+        "snl-saudi-arabia"
+      ]
+    },
+    {
+      "id": "saudi-arabia-20",
+      "title": "Gammel dans og nye konserter",
+      "text": "Ardah er en gammel dans som er populær i Saudi-Arabia, og myndighetene støtter den. Religiøse regler har lenge gjort det vanskelig å holde konserter for alle.",
+      "sources": [
+        "snl-musikk-i-saudi-arabia"
+      ]
+    }
+  ]
+}

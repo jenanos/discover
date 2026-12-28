@@ -181,6 +181,8 @@ describe('kartet i Atlas', () => {
     sverige: 447_000, // Verdensbanken regner med havområder. Tallet er fra Natural Earth.
     vatikanet: 0.49, // Traktaten sier 0,44. Omrisset fra OpenStreetMap er litt større.
     nederland: 37_400, // Verdensbanken regner med store havområder. Tallet er fra Natural Earth.
+    'saudi-arabia': 1_921_725, // Kildene er uenige om grensene i ørkenen. Tallet er fra Natural Earth.
+    jemen: 453_076, // Det samme gjelder grensen mot Saudi-Arabia og Oman.
   };
   const areaOf = (value: string): number => Number(/[\d ]+(,\d+)?/.exec(value)![0].replace(/ /g, '').replace(',', '.')) * (value.includes('million') ? 1e6 : 1);
   const outline = (shape: string): number => shape.split('M').filter(Boolean).reduce((sum, ring) => {

@@ -1,0 +1,224 @@
+{
+  "id": "irak",
+  "order": 64,
+  "name": "Irak",
+  "label": "Land i Midtøsten",
+  "place": "irak",
+  "status": "published",
+  "accent": "#e8d28c",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Bagdad",
+      "sources": [
+        "snl-bagdad"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "47,0 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "435 050 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Store elver",
+      "value": "Eufrat og Tigris",
+      "sources": [
+        "snl-irak"
+      ]
+    },
+    {
+      "label": "Mest eksport (2014)",
+      "value": "Råolje",
+      "sources": [
+        "wits-irq"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-irak.webp",
+    "caption": "Eufrat og Tigris møtes i sør. Mellom elvene vokste de første byene fram.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "irak-1",
+      "title": "Her lærte mennesker å skrive",
+      "text": "Sumererne i det sørlige Irak fant opp kileskriften for over 5000 år siden. De trykte tegn i våt leire. Skriften var i bruk i omtrent 3000 år.",
+      "sources": [
+        "snl-kileskrift",
+        "snl-sumerere"
+      ]
+    },
+    {
+      "id": "irak-2",
+      "title": "Landet mellom elvene",
+      "text": "I oldtiden het området Mesopotamia. Her begynte folk å dyrke korn, og her ble hjulet funnet opp. Noen av de første byene i verden lå ved elvene Eufrat og Tigris.",
+      "sources": [
+        "snl-mesopotamia",
+        "snl-bagdad"
+      ]
+    },
+    {
+      "id": "irak-3",
+      "title": "Øye for øye",
+      "text": "Kong Hammurabi av Babylon fikk skrevet ned lover på en høy stein for nesten 3800 år siden. En av reglene var at den som skadet noen, skulle få samme skade selv.",
+      "sources": [
+        "snl-hammurabis-lover"
+      ]
+    },
+    {
+      "id": "irak-4",
+      "title": "Tårnet som skulle nå himmelen",
+      "text": "Fortellingen om Babels tårn handler om Babylon. I Bibelen sprer Gud menneskene og gjør at de ikke lenger snakker samme språk. Ruinene av byen ligger sør for Bagdad.",
+      "sources": [
+        "snl-babylon"
+      ]
+    },
+    {
+      "id": "irak-5",
+      "title": "Aladdin og Ali Baba",
+      "text": "«Tusen og én natt» er en samling arabiske eventyr. Scheherazade forteller et nytt hver kveld for å redde livet. Kalifen Harun al-Rashid fra Bagdad er blitt kjent gjennom eventyrene.",
+      "sources": [
+        "snl-tusen-og-in-natt",
+        "snl-bagdad"
+      ]
+    },
+    {
+      "id": "irak-6",
+      "title": "En av verdens rikeste byer",
+      "text": "På 700- og 800-tallet var Bagdad en av de rikeste byene i verden. Skip kom fra India og Kina. Lærde oversatte greske bøker til arabisk, og det ga ny kunnskap.",
+      "sources": [
+        "snl-bagdad"
+      ]
+    },
+    {
+      "id": "irak-7",
+      "title": "Mannen bak algebra",
+      "text": "Matematikeren al-Khwarizmi arbeidet i Visdommens hus i Bagdad på 800-tallet. Ordet algebra kommer fra tittelen på en av bøkene hans, og ordet algoritme fra navnet hans.",
+      "sources": [
+        "snl-mohamed-ibn-musa-al-khwarizm",
+        "snl-algebra"
+      ]
+    },
+    {
+      "id": "irak-8",
+      "title": "Kongen som ville leve evig",
+      "text": "Fortellingen om Gilgamesj er en av verdens eldste. Kong Gilgamesj leter etter evig liv og finner en plante som kan gi det. Men en slange spiser den mens han bader.",
+      "sources": [
+        "snl-gilgamesj"
+      ]
+    },
+    {
+      "id": "irak-9",
+      "title": "Hus av siv",
+      "text": "Helt sør i Irak er det store sumper. Der bor sumparaberne, som lenge har levd av fiske. Allerede i oldtiden bygde folk her hytter av bunter med siv.",
+      "sources": [
+        "snl-iraks-geografi",
+        "snl-sivarkitektur"
+      ]
+    },
+    {
+      "id": "irak-10",
+      "title": "Dadler i 6000 år",
+      "text": "I den gamle byen Ur er det funnet tegn på at folk dyrket dadler for minst 6000 år siden. Daddelpalmen kan bli 30 meter høy og bære store klaser med frukt.",
+      "sources": [
+        "snl-daddel"
+      ]
+    },
+    {
+      "id": "irak-11",
+      "title": "Månegudens tårn",
+      "text": "I byen Ur bygde sumererne et høyt trappetårn til måneguden Nanna for rundt 4000 år siden. Tårnet er satt i stand og kan besøkes i dag.",
+      "sources": [
+        "snl-ur"
+      ]
+    },
+    {
+      "id": "irak-12",
+      "title": "Nobels fredspris til Nadia",
+      "text": "Nadia Murad er fra en landsby nord i Irak. I 2014 ble hun tatt til fange av terrorgruppa IS. Hun kom seg fri og fortalte verden om det. I 2018 fikk hun Nobels fredspris.",
+      "sources": [
+        "snl-nadia-murad"
+      ]
+    },
+    {
+      "id": "irak-13",
+      "title": "Folk uten eget land",
+      "text": "Mange kurdere bor i fjellene nord i Irak. Kurdisk er et offisielt språk, ved siden av arabisk. Det finnes minst 25 millioner kurdere, men de har ikke sitt eget land.",
+      "sources": [
+        "snl-kurdere",
+        "snl-irak"
+      ]
+    },
+    {
+      "id": "irak-14",
+      "title": "Diktatoren Saddam",
+      "text": "Saddam Hussein styrte Irak fra 1979. Han gikk til krig mot både Iran og Kuwait. USA invaderte Irak i 2003 og fjernet ham, men etterpå kom det borgerkrig.",
+      "sources": [
+        "snl-irak",
+        "snl-iraks-historie"
+      ]
+    },
+    {
+      "id": "irak-15",
+      "title": "En veldig ung befolkning",
+      "text": "I 2025 var 36 prosent av innbyggerne i Irak under 15 år. Rundt 70 prosent bodde i byer. De største er Bagdad, Mosul og Basra.",
+      "sources": [
+        "vb-under-15",
+        "vb-byer",
+        "snl-iraks-befolkning"
+      ]
+    },
+    {
+      "id": "irak-16",
+      "title": "Nesten bare olje",
+      "text": "I 2014 var over 99 prosent av det Irak solgte til utlandet, råolje. Landet har noen av de største oljelagrene i verden under bakken.",
+      "sources": [
+        "wits-irq",
+        "snl-irak"
+      ]
+    },
+    {
+      "id": "irak-17",
+      "title": "De siste løvene",
+      "text": "For litt over hundre år siden ble de siste løvene i Irak drept. I dag lever det sjakaler, gaseller, ulver og stripete hyener der.",
+      "sources": [
+        "snl-dyreliv-i-irak"
+      ]
+    },
+    {
+      "id": "irak-18",
+      "title": "Nesten uten kyst",
+      "text": "Irak har bare en kort bit kyst innerst i Persiabukta. Bagdad ligger langt inne i landet, men bare 35 meter over havet. Elvebreddene er noen steder høyere enn landet rundt, så det blir ofte flom.",
+      "sources": [
+        "snl-iraks-geografi"
+      ]
+    },
+    {
+      "id": "irak-19",
+      "title": "Hovedstad i 56 år",
+      "text": "Byen Samarra var hovedstad i det store arabiske riket fra 836 til 892. Så flyttet kalifen tilbake til Bagdad. Ruinene er på verdensarvlisten.",
+      "sources": [
+        "snl-samarra"
+      ]
+    },
+    {
+      "id": "irak-20",
+      "title": "Skrift på flagget",
+      "text": "Flagget er rødt, hvitt og svart. Midt på står det «Gud er størst» på arabisk med grønn skrift. Det ble innført i 2008 som en midlertidig løsning.",
+      "sources": [
+        "snl-iraks-flagg-og-vapen"
+      ]
+    }
+  ]
+}

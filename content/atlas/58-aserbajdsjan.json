@@ -1,0 +1,226 @@
+{
+  "id": "aserbajdsjan",
+  "order": 58,
+  "name": "Aserbajdsjan",
+  "label": "Land i Kaukasus",
+  "place": "aserbajdsjan",
+  "status": "published",
+  "accent": "#9fdcec",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Baku",
+      "sources": [
+        "snl-baku"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "10,2 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "86 600 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Basardüzü, 4466 m",
+      "sources": [
+        "snl-aserbajdsjan"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Råolje",
+      "sources": [
+        "wits-aze"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-aserbajdsjan.webp",
+    "caption": "Området Nakhitsjevan ligger for seg selv, med Armenia imellom.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "aserbajdsjan-1",
+      "title": "Vulkaner av gjørme",
+      "text": "Flest gjørmevulkaner i verden finnes ved Det kaspiske hav i Aserbajdsjan. De spruter leire og gass i stedet for lava. En av dem tok fyr av seg selv og eksploderte i 2001.",
+      "sources": [
+        "snl-slamvulkan"
+      ]
+    },
+    {
+      "id": "aserbajdsjan-2",
+      "title": "Landet med ild i navnet",
+      "text": "Navnet Aserbajdsjan betyr «ildens rike». For 2500 år siden var zoroastrismen den viktigste religionen her. I templene brant det en hellig ild. Under bakken er det dessuten olje og gass.",
+      "sources": [
+        "snl-aserbajdsjan",
+        "snl-aserbajdsjans-historie",
+        "snl-zoroastrisme"
+      ]
+    },
+    {
+      "id": "aserbajdsjan-3",
+      "title": "Halve verdens olje",
+      "text": "Rundt år 1900 kom omtrent halvparten av all olje i verden fra området ved Baku. Det første oljefunnet der ble gjort allerede i 1846.",
+      "sources": [
+        "snl-aserbajdsjan"
+      ]
+    },
+    {
+      "id": "aserbajdsjan-4",
+      "title": "Norske oljefolk i Baku",
+      "text": "Norske Equinor kom til Aserbajdsjan på 1990-tallet og ble med på å hente opp olje fra Det kaspiske hav. Oljen går i rør helt til Middelhavet.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-aserbajdsjan"
+      ]
+    },
+    {
+      "id": "aserbajdsjan-5",
+      "title": "En hovedstad under havnivå",
+      "text": "Det kaspiske hav er egentlig verdens største innsjø. Vannet ligger 28 meter lavere enn havet ellers. Derfor er kysten av Aserbajdsjan under havnivå.",
+      "sources": [
+        "snl-kaspihavet",
+        "snl-aserbajdsjans-geografi"
+      ]
+    },
+    {
+      "id": "aserbajdsjan-6",
+      "title": "Biter som ikke henger sammen",
+      "text": "Nakhitsjevan er en del av Aserbajdsjan, men ligger på den andre siden av Armenia. Det bodde rundt 468 000 mennesker der i 2024.",
+      "sources": [
+        "snl-nakhitsjevan"
+      ]
+    },
+    {
+      "id": "aserbajdsjan-7",
+      "title": "Rybaks arvtakere",
+      "text": "I 2009 vant Alexander Rybak Eurovision for Norge. To år senere var det Aserbajdsjans tur. Duoen Eldar og Nigar vant med «Running Scared».",
+      "sources": [
+        "snl-eurovision-song-contest"
+      ]
+    },
+    {
+      "id": "aserbajdsjan-8",
+      "title": "Yngste verdensmester",
+      "text": "Garri Kasparov ble i 1985 den yngste verdensmesteren i sjakk til da. Familien hans er armensk og jødisk. De måtte forlate Aserbajdsjan i 1990, da armenere ble angrepet i Baku.",
+      "sources": [
+        "snl-garri-kasparov",
+        "snl-aserbajdsjan",
+        "snl-baku"
+      ]
+    },
+    {
+      "id": "aserbajdsjan-9",
+      "title": "Flere i nabolandet",
+      "text": "Det bor flere som snakker aserbajdsjansk i Iran enn i Aserbajdsjan. Grunnen er at Russland og Persia delte området mellom seg i 1828.",
+      "sources": [
+        "snl-aserbajdsjansk",
+        "snl-aserbajdsjan"
+      ]
+    },
+    {
+      "id": "aserbajdsjan-10",
+      "title": "Østens Romeo og Julie",
+      "text": "Den persiske dikteren Nezami bodde i Ganja, som nå er en by i Aserbajdsjan. Han fortalte om Majnun, som ble gal av kjærlighet til Laili. Det er en av Midtøstens store fortellinger.",
+      "sources": [
+        "snl-nezami-ganjavi"
+      ]
+    },
+    {
+      "id": "aserbajdsjan-11",
+      "title": "Far og sønn",
+      "text": "Ilham Alijev har vært president siden 2003. Før ham var faren president i ti år. Folk som er uenige med lederne, kan bli straffet.",
+      "sources": [
+        "snl-aserbajdsjan"
+      ]
+    },
+    {
+      "id": "aserbajdsjan-12",
+      "title": "Fire alfabeter på hundre år",
+      "text": "Aserbajdsjansk ble skrevet med arabiske bokstaver til 1929. Så kom latinske, deretter kyrilliske. Siden 1991 har det igjen vært latinske bokstaver.",
+      "sources": [
+        "snl-aserbajdsjansk"
+      ]
+    },
+    {
+      "id": "aserbajdsjan-13",
+      "title": "Gamlebyen bak muren",
+      "text": "Gamlebyen i Baku har mur rundt seg og et palass fra 1400-tallet. Den står på UNESCOs liste over verdensarven. Utenfor er det bygd mye nytt for pengene fra oljen.",
+      "sources": [
+        "snl-baku",
+        "snl-okonomi-og-naringsliv-i-aserbajdsjan"
+      ]
+    },
+    {
+      "id": "aserbajdsjan-14",
+      "title": "Kaviarens far",
+      "text": "Støren i Det kaspiske hav gir den dyre kaviaren. Den største typen, belugaen, er nå nesten utryddet fordi det er fisket for mye.",
+      "sources": [
+        "snl-kaspihavet"
+      ]
+    },
+    {
+      "id": "aserbajdsjan-15",
+      "title": "Musikk som aldri blir lik",
+      "text": "Mugam er gammel musikk fra Aserbajdsjan. Musikerne bruker klassiske dikt som tekst og finner på mye av melodien underveis, men etter faste regler.",
+      "sources": [
+        "snl-musikk-i-aserbajdsjan"
+      ]
+    },
+    {
+      "id": "aserbajdsjan-16",
+      "title": "Gass til Italia",
+      "text": "I 2023 gikk nesten halvparten av det Aserbajdsjan solgte, til Italia. Aserbajdsjan selger nesten bare olje og gass til andre land.",
+      "sources": [
+        "wits-aze"
+      ]
+    },
+    {
+      "id": "aserbajdsjan-17",
+      "title": "Fjell på tre kanter",
+      "text": "Midt i Aserbajdsjan er det flatt og tørt. Rundt står Kaukasusfjellene, og toppen Basardüzü er 4466 meter høy. I sør er det så varmt og vått at de dyrker te.",
+      "sources": [
+        "snl-aserbajdsjans-geografi",
+        "snl-aserbajdsjan",
+        "snl-okonomi-og-naringsliv-i-aserbajdsjan"
+      ]
+    },
+    {
+      "id": "aserbajdsjan-18",
+      "title": "Hula med gamle redskaper",
+      "text": "I hula Azykh er det funnet redskaper som er minst 700 000 år gamle. De er laget av tidligere slags mennesker, lenge før vår egen art fantes.",
+      "sources": [
+        "snl-aserbajdsjan",
+        "snl-homo-sapiens",
+        "snl-mennesket"
+      ]
+    },
+    {
+      "id": "aserbajdsjan-19",
+      "title": "Filmet i Baku i 1898",
+      "text": "I 1898 begynte en franskmann å filme hverdagen i Baku. Senere ble Rustam Ibragimbekov herfra kjent i filmverdenen. Han var med på å lage «Brent av solen», en russisk film som vant Oscar.",
+      "sources": [
+        "snl-aserbajdsjan",
+        "snl-nikita-mikhalkov"
+      ]
+    },
+    {
+      "id": "aserbajdsjan-20",
+      "title": "Stjernen med åtte tagger",
+      "text": "Flagget er lyseblått, rødt og grønt med en hvit halvmåne og en stjerne. De åtte taggene på stjernen i våpenet står for åtte tyrkiske folk.",
+      "sources": [
+        "snl-aserbajdsjans-flagg-og-vapen"
+      ]
+    }
+  ]
+}
