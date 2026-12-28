@@ -16,6 +16,8 @@ export interface SourceEntry {
   name?: string;
   label?: string;
   place?: string;
+  /** Atlas: stedet landet sammenlignes med. Uten denne er det Norge. */
+  compare?: { place: string; name: string };
   status: 'published' | 'draft';
   accent: string;
   background: string;
@@ -123,7 +125,8 @@ export function validate(c: RawContent): string[] {
       if (!e.name || !e.label) fail('mangler name eller label');
       if (key === 'cosmos' && !PLACES.includes(e.place ?? '')) fail(`place må være ett av stedene på kartet: ${PLACES.join(', ')}`);
       if (key === 'atlas' && !Object.hasOwn(c.countries, e.place ?? '')) fail(`place må være en fil i content/land, men «${e.place}» finnes ikke`);
-      if (key === 'atlas' && e.place === 'norge' && !c.countries['sverige']) fail('Norge sammenlignes med Sverige, og content/land/sverige.json mangler');
+      if (e.compare && !Object.hasOwn(c.countries, e.compare.place)) fail(`compare må være en fil i content/land, men «${e.compare.place}» finnes ikke`);
+      if (key === 'atlas' && (e.compare?.place ?? 'norge') === e.place) fail('et land kan ikke sammenlignes med seg selv, så legg til compare');
     }
     if (e.status === 'draft') continue;
 
@@ -192,7 +195,7 @@ export function buildContent(dir: string): BuiltContent {
   const outlineOf = (e: SourceEntry): Outlined => {
     const country = content.countries[e.place ?? ''];
     if (!country) return {};
-    return e.place === 'norge' ? { country, compare: { name: 'Sverige', country: content.countries['sverige']! } } : { country };
+    return e.compare ? { country, compare: { name: e.compare.name, country: content.countries[e.compare.place]! } } : { country };
   };
   const files = new Map<string, Buffer>();
   const manifestOf = (key: CollectionKey): Manifest => {

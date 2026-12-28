@@ -1,0 +1,237 @@
+{
+  "id": "russland",
+  "order": 17,
+  "name": "Russland",
+  "label": "Verdens største land",
+  "place": "russland",
+  "status": "draft",
+  "accent": "#b9d3f2",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Moskva",
+      "sources": [
+        "snl-russland"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "143,5 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "17,1 millioner km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Elbrus, 5642 m",
+      "sources": [
+        "snl-elbrus"
+      ]
+    },
+    {
+      "label": "Mest eksport (2021)",
+      "value": "Olje",
+      "sources": [
+        "wits-rus"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-russland.webp",
+    "caption": "Kartet viser hvem som styrer. Krim er okkupert, og Norge regner halvøya som ukrainsk.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "russland-1",
+      "title": "Et land med elleve klokkeslett",
+      "text": "Når folk i vest spiser frokost, er det kveld lengst øst. Russland dekker elleve tidssoner og er verdens største land. Det er over 50 ganger så stort som Norge.",
+      "sources": [
+        "snl-russland",
+        "vb-areal"
+      ],
+      "note": "17 125 190 / 323 807 = 52,9"
+    },
+    {
+      "id": "russland-2",
+      "title": "Kaldeste landsby i verden",
+      "text": "I Ojmjakon i Sibir er det rundt 50 minusgrader hver natt i januar. Rekorden er nesten 68 minusgrader. Likevel bor det folk der, og om sommeren kan det bli over 30 varmegrader.",
+      "sources": [
+        "snl-ojmjakon"
+      ],
+      "note": ""
+    },
+    {
+      "id": "russland-3",
+      "title": "Innsjøen med en femdel av ferskvannet",
+      "text": "Bajkalsjøen i Sibir er verdens dypeste innsjø. Den rommer rundt 20 prosent av alt ferskvann på jorda som ikke er frosset. Her lever bajkalselen, en liten sel som ikke finnes noe annet sted.",
+      "sources": [
+        "snl-bajkal",
+        "snl-bajkalsel"
+      ]
+    },
+    {
+      "id": "russland-4",
+      "title": "Første menneske i verdensrommet",
+      "text": "Jurij Gagarin gikk i lære på et støperi før han ble flyger. I april 1961 ble han det første mennesket i rommet. Turen rundt jorda tok under to timer.",
+      "sources": [
+        "snl-jurij-gagarin"
+      ],
+      "note": ""
+    },
+    {
+      "id": "russland-5",
+      "title": "Verdens lange togtur",
+      "text": "Den transsibirske jernbanen går fra Moskva til Vladivostok ved Stillehavet. Den er rundt 9500 kilometer lang. Det er omtrent 25 ganger så langt som Bergensbanen mellom Hønefoss og Bergen.",
+      "sources": [
+        "snl-transsibirske-jernbane",
+        "snl-bergensbanen"
+      ],
+      "note": "9500 / 371 = 25,6"
+    },
+    {
+      "id": "russland-6",
+      "title": "Tetris kom fra Moskva",
+      "text": "Russeren Aleksej Pazjitnov laget Tetris i 1985. Klossene faller ned, og du må stable dem uten hull. Det er blitt en av de mest solgte spillseriene i verden, bare slått av Mario.",
+      "sources": [
+        "snl-tetris"
+      ],
+      "note": ""
+    },
+    {
+      "id": "russland-7",
+      "title": "Tre millioner kunstverk i et palass",
+      "text": "Eremitasjen i St. Petersburg er verdens største museum i areal. Samlingen startet med keiserinne Katarina den store i 1764. Den har over tre millioner gjenstander i over tusen saler.",
+      "sources": [
+        "snl-eremitasjen"
+      ]
+    },
+    {
+      "id": "russland-8",
+      "title": "Byen med navn etter tre herrer",
+      "text": "St. Petersburg ble grunnlagt av tsar Peter den store i 1703. Senere het den Petrograd og så Leningrad etter Lenin. I 1991 fikk den tilbake det gamle navnet.",
+      "sources": [
+        "snl-sankt-petersburg"
+      ],
+      "note": ""
+    },
+    {
+      "id": "russland-9",
+      "title": "Tigre i snøen",
+      "text": "Lengst øst i Russland lever verdens største tigre, amurtigrene. De tåler 40 minusgrader. På 1900-tallet var det bare 20–30 igjen, men så ble de fredet, og nå er det rundt 750.",
+      "sources": [
+        "snl-tiger",
+        "snl-dyreliv-i-russland"
+      ]
+    },
+    {
+      "id": "russland-10",
+      "title": "Smellet i Sibir",
+      "text": "En morgen i juni 1908 eksploderte noe over Sibir. Skog på 2000 kvadratkilometer ble slått flat, over fem ganger så mye som hele Mjøsa. Trolig var det en bit av en komet.",
+      "sources": [
+        "snl-tunguska",
+        "snl-mjosa"
+      ],
+      "note": "Mjøsa 369 km²; 2000 / 369 = 5,4"
+    },
+    {
+      "id": "russland-11",
+      "title": "Mammuter i den frosne jorda",
+      "text": "I Sibir er jorda frossen hele året noen steder, og der er det funnet hele mammuter. De siste levde på en øy nord i Russland for bare 4000 år siden, da pyramidene i Egypt alt var bygget.",
+      "sources": [
+        "snl-mammut"
+      ],
+      "note": ""
+    },
+    {
+      "id": "russland-12",
+      "title": "Europas høyeste fjell ligger i Russland",
+      "text": "Mont Blanc er høyest i Alpene, men Elbrus i Kaukasus er over 800 meter høyere. Fjellet er en utslukt vulkan på 5642 meter. En taubane tar folk nesten opp til 4000 meter.",
+      "sources": [
+        "snl-elbrus"
+      ],
+      "note": "5642 − 4806 = 836"
+    },
+    {
+      "id": "russland-13",
+      "title": "Kirken med løkkupler",
+      "text": "Vasilijkatedralen i Moskva er satt sammen av ti små kirker, hver med sin fargerike kuppel. Ivan den grusomme lot den bygge på 1550-tallet for å feire at han hadde tatt byen Kazan.",
+      "sources": [
+        "snl-vasilijkatedralen"
+      ],
+      "note": ""
+    },
+    {
+      "id": "russland-14",
+      "title": "Naboen i nord",
+      "text": "Norge og Russland har nesten 200 kilometer felles grense i Finnmark. Den ble bestemt i 1826 og har ligget der siden. Før det brukte samer, nordmenn og russere mye av området sammen.",
+      "sources": [
+        "snl-russland",
+        "snl-norges-geografi"
+      ],
+      "note": "198 / 196 km"
+    },
+    {
+      "id": "russland-15",
+      "title": "Mest skog i verden",
+      "text": "Russland har mer skog enn noe annet land. Landet henter også opp mest naturgass og selger mest hvete. Etter angrepet på Ukraina i 2022 går mer av eksporten til Asia.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-russland"
+      ]
+    },
+    {
+      "id": "russland-16",
+      "title": "Halvøya med 120 vulkaner",
+      "text": "Kamtsjatka er en halvøy lengst øst i Russland, 1200 kilometer lang. Den har 120 vulkaner, og nesten 30 av dem er aktive. Den høyeste er dobbelt så høy som Galdhøpiggen.",
+      "sources": [
+        "snl-kamtsjatka",
+        "snl-galdhopiggen"
+      ],
+      "note": "4750 / 2469 = 1,92"
+    },
+    {
+      "id": "russland-17",
+      "title": "De solgte Alaska",
+      "text": "Alaska var russisk til 1867. Da kjøpte USA området for litt over sju millioner dollar, og mange amerikanere syntes det var bortkastet. Senere ble det funnet både gull og olje der.",
+      "sources": [
+        "snl-alaska"
+      ],
+      "note": "7,2 millioner"
+    },
+    {
+      "id": "russland-18",
+      "title": "Grunnstoffene på plass",
+      "text": "Dmitrij Mendelejev satte grunnstoffene i system på 1800-tallet. Han lot det stå hull for stoffer ingen hadde funnet, og gjettet hvordan de var. Flere av gjetningene stemte.",
+      "sources": [
+        "snl-mendelejev",
+        "snl-periodesystemet"
+      ],
+      "note": ""
+    },
+    {
+      "id": "russland-19",
+      "title": "Musikken til Svanesjøen",
+      "text": "Pjotr Tsjajkovskij skrev musikken til ballettene Svanesjøen og Nøtteknekkeren. Melodiene er lette å huske, og de spilles over hele verden. I Russland er han trolig den mest spilte av alle.",
+      "sources": [
+        "snl-pjotr-tsjajkovskij"
+      ],
+      "note": ""
+    },
+    {
+      "id": "russland-20",
+      "title": "Storbyen nord for polarsirkelen",
+      "text": "Murmansk er verdens største by nord for polarsirkelen. Havna er isfri hele vinteren, enda byen ligger så langt nord. Det skyldes varmt vann fra Golfstrømmen, som også varmer Norge.",
+      "sources": [
+        "snl-murmansk"
+      ]
+    }
+  ]
+}

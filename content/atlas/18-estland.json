@@ -1,0 +1,234 @@
+{
+  "id": "estland",
+  "order": 18,
+  "name": "Estland",
+  "label": "Land i Baltikum",
+  "place": "estland",
+  "status": "draft",
+  "accent": "#a6cdf0",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Tallinn",
+      "sources": [
+        "snl-tallinn"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "1,4 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "45 300 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Suur Munamägi, 317 m",
+      "sources": [
+        "snl-estlands-geografi"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Mobilutstyr og strøm",
+      "sources": [
+        "wits-est"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-estland.webp",
+    "caption": "Estland har over 2200 øyer. De to største ligger ute i Østersjøen i vest.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "estland-1",
+      "title": "Danskene ga byen navnet",
+      "text": "Tallinn har trolig fått navnet sitt fra «taani linn», som betyr danskebyen. Danskene tok stedet i 1219. Det var i slaget her at flagget deres skal ha falt ned fra himmelen.",
+      "sources": [
+        "snl-tallinn",
+        "snl-dannebrog"
+      ]
+    },
+    {
+      "id": "estland-2",
+      "title": "De sang seg fri",
+      "text": "I juni 1988 samlet 150 000 mennesker seg i Tallinn for å kreve frihet. Sangen var så viktig at det kalles den syngende revolusjonen. I 1991 ble landet fritt fra Sovjetunionen.",
+      "sources": [
+        "snl-estlands-historie"
+      ],
+      "note": ""
+    },
+    {
+      "id": "estland-3",
+      "title": "Lange Hermann og Tjukke Margareta",
+      "text": "Slik heter to av tårnene i bymuren rundt Tallinn. Et tredje heter «Titt inn i kjøkkenet», for derfra så vaktene rett inn hos folk. Gamlebyen er på verdensarvlista.",
+      "sources": [
+        "snl-tallinn"
+      ],
+      "note": ""
+    },
+    {
+      "id": "estland-4",
+      "title": "Blant verdens minst religiøse",
+      "text": "I 2021 svarte 58 prosent av folk i Estland at de ikke tilhører noen religion. Det er blant de høyeste tallene i verden. Flest kristne er ortodokse, så kommer lutheranerne.",
+      "sources": [
+        "snl-religion-i-estland"
+      ]
+    },
+    {
+      "id": "estland-5",
+      "title": "Krateret på øya",
+      "text": "På øya Saaremaa ligger et rundt krater laget av en meteoritt fra verdensrommet. Det heter Kaali, er 110 meter bredt og 16 meter dypt. Øya ellers er flat, med mye furuskog.",
+      "sources": [
+        "snl-saaremaa"
+      ]
+    },
+    {
+      "id": "estland-6",
+      "title": "Språket ligner på finsk",
+      "text": "Estisk er i nær slekt med finsk, men ikke med latvisk like ved siden av. Rundt en million mennesker snakker det. Der vi har småord, har esterne endelser, og hvert ord kan bøyes i 14 kasus.",
+      "sources": [
+        "snl-estisk"
+      ],
+      "note": ""
+    },
+    {
+      "id": "estland-7",
+      "title": "Over 2200 øyer",
+      "text": "Estland har 2222 øyer og holmer i Østersjøen, men de fleste er bitte små. Bare 318 er større enn et mål ganger ti. De tre største heter Saaremaa, Hiiumaa og Vormsi.",
+      "sources": [
+        "snl-estlands-geografi"
+      ],
+      "note": "Ett hektar er ti mål"
+    },
+    {
+      "id": "estland-8",
+      "title": "Baltikums høyeste topp",
+      "text": "Suur Munamägi er det høyeste stedet i både Estland, Latvia og Litauen, men bare 317 meter. I snitt ligger Estland 61 meter over havet, lavere enn toppen av mange kirketårn.",
+      "sources": [
+        "snl-estlands-geografi"
+      ]
+    },
+    {
+      "id": "estland-9",
+      "title": "Europas eldste apotek",
+      "text": "På torget i Tallinn ligger et apotek som er nevnt allerede tidlig på 1400-tallet, og det regnes som Europas eldste. I nærheten står Olavskirken med et tårn på 124 meter.",
+      "sources": [
+        "snl-tallinn"
+      ],
+      "note": ""
+    },
+    {
+      "id": "estland-10",
+      "title": "Stemmer på nettet",
+      "text": "I 2007 holdt Estland verdens første valg til et parlament der folk kunne stemme på internett. Landet regnes som et av de mest digitale i verden og har mange dataselskaper.",
+      "sources": [
+        "snl-estland"
+      ],
+      "note": ""
+    },
+    {
+      "id": "estland-11",
+      "title": "Stork, bjørn og ringsel",
+      "text": "Rundt 1600 par storker hekker i Estland. Den sjeldne svarte storken er her også. I skogene lever bjørn, ulv og gaupe, og ute i Rigabukta holder ringselen til.",
+      "sources": [
+        "snl-dyreliv-i-estland"
+      ]
+    },
+    {
+      "id": "estland-12",
+      "title": "Blått, svart og hvitt",
+      "text": "Flagget til Estland ble først brukt av studenter i 1881. Under sovjettiden var det forbudt. Da holdt estere i utlandet det i live, også i Oslo fra 1953.",
+      "sources": [
+        "snl-estlands-flagg-og-vapen"
+      ],
+      "note": ""
+    },
+    {
+      "id": "estland-13",
+      "title": "Musikk som små klokker",
+      "text": "Komponisten Arvo Pärt lager stille musikk med få toner. Han har oppkalt stilen etter det latinske ordet for små klokker. Han er en av de mest spilte komponistene i vår tid.",
+      "sources": [
+        "snl-arvo-part"
+      ]
+    },
+    {
+      "id": "estland-14",
+      "title": "Slaget på isen",
+      "text": "Innsjøen Peipus er nesten ti ganger så stor som Mjøsa, og grensen til Russland går midt i den. I 1242 møttes en russisk hær og tyske riddere til slag på isen her. Russerne vant.",
+      "sources": [
+        "snl-peipussjoen",
+        "snl-mjosa"
+      ],
+      "note": "3550 / 369 = 9,6"
+    },
+    {
+      "id": "estland-15",
+      "title": "Olje fra stein",
+      "text": "Den viktigste bergarten i Estland er oljeskifer, en stein som gir olje når den varmes opp. Å bruke den forurenser mye. Nå kommer over halvparten av strømmen fra vind, sol og annen fornybar energi.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-estland",
+        "snl-oljeskifer"
+      ],
+      "note": ""
+    },
+    {
+      "id": "estland-16",
+      "title": "Rikest i Baltikum",
+      "text": "Estland tjente mer per innbygger enn Latvia, Litauen og Polen i 2024. Fra 2014 til 2024 vokste økonomien med 43 prosent. Landet har brukt euro siden 2011.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-estland"
+      ],
+      "note": ""
+    },
+    {
+      "id": "estland-17",
+      "title": "Svenskene startet universitetet",
+      "text": "På 1600-tallet hørte Estland til Sverige. Da fikk byen Tartu et universitet i 1632, nesten 180 år før Norge fikk sitt i Oslo. I 1721 ble hele landet russisk.",
+      "sources": [
+        "snl-estlands-historie",
+        "snl-universitetet-i-oslo"
+      ],
+      "note": "1811 − 1632 = 179"
+    },
+    {
+      "id": "estland-18",
+      "title": "Mange snakker russisk",
+      "text": "Etter andre verdenskrig flyttet mange russere til Estland. I Tallinn er nesten fire av ti russere. Før krigen var nesten ni av ti i landet estere.",
+      "sources": [
+        "snl-tallinn",
+        "snl-estlands-befolkning"
+      ],
+      "note": ""
+    },
+    {
+      "id": "estland-19",
+      "title": "Litt større enn Trøndelag",
+      "text": "Estland er bare sju prosent større enn Trøndelag. Likevel er det et eget land med eget språk og plass i EU. Det bor omtrent en firedel så mange der som i Norge.",
+      "sources": [
+        "snl-estland",
+        "vb-folketall"
+      ],
+      "note": "1,37 / 5,61 = 24 prosent"
+    },
+    {
+      "id": "estland-20",
+      "title": "Hus på flyttefot",
+      "text": "Estland er god på å bygge hus som fraktes ferdige ut i verden. I 2023 solgte landet slike hus for rundt en halv milliard dollar, omtrent like mye som det solgte av strøm.",
+      "sources": [
+        "wits-est"
+      ],
+      "note": "0,5 mrd. USD hver"
+    }
+  ]
+}

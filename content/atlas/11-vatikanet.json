@@ -1,0 +1,235 @@
+{
+  "id": "vatikanet",
+  "order": 11,
+  "name": "Vatikanet",
+  "label": "Verdens minste land",
+  "place": "vatikanet",
+  "compare": {
+    "place": "fotballbane",
+    "name": "Fotballbane"
+  },
+  "status": "draft",
+  "accent": "#f0d9a0",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Statsborgere (2023)",
+      "value": "618",
+      "sources": [
+        "snl-vatikanstaten"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "0,44 km²",
+      "sources": [
+        "snl-vatikanstaten"
+      ]
+    },
+    {
+      "label": "Statsoverhode",
+      "value": "Pave Leo 14.",
+      "sources": [
+        "snl-leo-14"
+      ]
+    },
+    {
+      "label": "Største bygg",
+      "value": "Peterskirken",
+      "sources": [
+        "snl-peterskirken"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-vatikanet.webp",
+    "caption": "Hele landet får plass inne i Roma. Den runde delen til høyre er Petersplassen.",
+    "credit": "atlas-kart-smaa"
+  },
+  "facts": [
+    {
+      "id": "vatikanet-1",
+      "title": "Et land uten innfødte",
+      "text": "Ingen blir statsborger i Vatikanet når de blir født. Du må ha en jobb i kirkens ledelse, eller være i familie med en som har det. I 2023 var det bare 618 statsborgere i hele landet.",
+      "sources": [
+        "snl-vatikanstaten"
+      ],
+      "note": ""
+    },
+    {
+      "id": "vatikanet-2",
+      "title": "Pavens sveitsiske soldater",
+      "text": "Paven voktes av litt over hundre sveitsiske soldater. De må være ugifte menn, katolikker og mellom 19 og 30 år. Garden ble startet i 1506 og har en berømt uniform i rødt, gult og blått.",
+      "sources": [
+        "snl-sveitsergarde"
+      ]
+    },
+    {
+      "id": "vatikanet-3",
+      "title": "Låst inne til de er enige",
+      "text": "Når en pave skal velges, blir kardinalene stengt inne i Vatikanet. Skikken kom i 1274, etter et valg som tok over to år. Da skulle de få stadig mindre mat for å bli fortere ferdige.",
+      "sources": [
+        "snl-konklave"
+      ],
+      "note": ""
+    },
+    {
+      "id": "vatikanet-4",
+      "title": "Taket det tok fire år å male",
+      "text": "Michelangelo malte taket i Det sixtinske kapell fra 1508 til 1512. Over 20 år senere kom han tilbake og malte Dommedag på veggen. Det er her kardinalene stemmer når de velger ny pave.",
+      "sources": [
+        "snl-det-sixtinske-kapell",
+        "snl-konklave"
+      ],
+      "note": ""
+    },
+    {
+      "id": "vatikanet-5",
+      "title": "En kirke bygget på 120 år",
+      "text": "Den første steinen til dagens Peterskirke ble lagt i 1506, og kirken ble innviet i 1626. Rundt 14 arkitekter var med. Den skal stå over graven til Peter, en av Jesu disipler.",
+      "sources": [
+        "snl-peterskirken"
+      ],
+      "note": ""
+    },
+    {
+      "id": "vatikanet-6",
+      "title": "Plass til en hel storby",
+      "text": "Petersplassen har plass til 300 000 mennesker. Den tegnet Bernini på 1600-tallet, med søylerekker som omfavner plassen fra begge sider. I midten står en obelisk fra Egypt.",
+      "sources": [
+        "snl-petersplassen"
+      ],
+      "note": ""
+    },
+    {
+      "id": "vatikanet-7",
+      "title": "Paven som hoppet over ti dager",
+      "text": "Kalenderen gikk feil, så i 1582 bestemte pave Gregor at torsdag 4. oktober skulle følges av fredag 15. oktober. Norge gjorde det samme først i 1700. Vi bruker fortsatt kalenderen hans.",
+      "sources": [
+        "snl-gregoriansk-kalender"
+      ],
+      "note": ""
+    },
+    {
+      "id": "vatikanet-8",
+      "title": "Med på møtene, men ikke medlem",
+      "text": "Vatikanet er et av få land som ikke er medlem av FN, men det får følge med på møtene som observatør. Landet er heller ikke med i EU, men bruker likevel euro.",
+      "sources": [
+        "snl-vatikanstaten"
+      ]
+    },
+    {
+      "id": "vatikanet-9",
+      "title": "Paven fra Amerika",
+      "text": "Leo 14. ble valgt i mai 2025. Han er pave nummer 267 og den første fra USA. Før ham kom Frans fra Argentina, som var den første paven født utenfor Europa på over 1200 år.",
+      "sources": [
+        "snl-leo-14",
+        "snl-pave-frans"
+      ],
+      "note": "2013 − 741 = 1272"
+    },
+    {
+      "id": "vatikanet-10",
+      "title": "De fleste kommer bare på jobb",
+      "text": "Rundt 3000 mennesker arbeider i Vatikanet, men bor utenfor. De går på jobb i ett land og hjem i et annet. Blant dem som bor der, er det få kvinner og nesten ingen barn.",
+      "sources": [
+        "snl-vatikanstaten"
+      ],
+      "note": ""
+    },
+    {
+      "id": "vatikanet-11",
+      "title": "To offisielle språk",
+      "text": "Vatikanet bruker italiensk til hverdags, men kirkens øverste ledelse har fortsatt latin som offisielt språk. Det var språket i Romerriket. Pavens rundskriv skrives nesten alltid på latin.",
+      "sources": [
+        "snl-vatikanstaten",
+        "snl-encyklika"
+      ],
+      "note": ""
+    },
+    {
+      "id": "vatikanet-12",
+      "title": "Biblioteket med 75 000 håndskrifter",
+      "text": "Vatikanbiblioteket åpnet i 1475. Det har rundt 75 000 håndskrifter og over en million trykte bøker. Mange er fra middelalderen, da bøker ble skrevet av for hånd.",
+      "sources": [
+        "snl-vatikanbiblioteket"
+      ],
+      "note": "2005: 75 000 manuskripter, 1,1 millioner trykte bøker"
+    },
+    {
+      "id": "vatikanet-13",
+      "title": "Pavene styrte en gang halve Italia",
+      "text": "I over tusen år hadde pavene et stort rike midt i Italia. I 1870 ble det en del av det nye Italia. Det lille landet vi kjenner i dag, ble til i 1929.",
+      "sources": [
+        "snl-kirkestaten",
+        "snl-vatikanstaten"
+      ],
+      "note": "Fra 750-årene til 1870"
+    },
+    {
+      "id": "vatikanet-14",
+      "title": "Pavens eget observatorium",
+      "text": "Vatikanet har sine egne astronomer. Siden 1936 har de holdt til ved pavens sommerslott utenfor Roma. På 1600-tallet var forholdet dårligere: Da ble Galilei dømt for å si at jorda går rundt sola.",
+      "sources": [
+        "snl-castel-gandolfo",
+        "snl-galileo-galilei"
+      ],
+      "note": "Observatoriet har siden også fått teleskop i USA"
+    },
+    {
+      "id": "vatikanet-15",
+      "title": "Maria med Jesus i fanget",
+      "text": "Rett innenfor døra i Peterskirken står Pietà, skulpturen av Maria med den døde Jesus. Michelangelo hogg den i marmor da han var rundt 25 år. Den er kirkens mest kjente kunstverk.",
+      "sources": [
+        "snl-peterskirken",
+        "snl-michelangelo"
+      ],
+      "note": "Født 1475, laget 1497–1499. SNL har trykkfeilen 1597 i artikkelen om kirken"
+    },
+    {
+      "id": "vatikanet-16",
+      "title": "Bronsetaket høyt som et hus",
+      "text": "Over graven til Peter reiser det seg et tak på fire søyler, tegnet av Bernini. Det er i bronse og nesten 29 meter høyt, som et hus på ni eller ti etasjer. Likevel får det god plass under kuppelen.",
+      "sources": [
+        "snl-peterskirken"
+      ],
+      "note": "28,5 m / 3 m per etasje"
+    },
+    {
+      "id": "vatikanet-17",
+      "title": "Et jubelår hvert 25. år",
+      "text": "Ordet jubelår kommer fra Bibelen. I den katolske kirken feires det hvert 25. år, og da reiser pilegrimer til Roma. Det forrige var i 2025, så det neste ventes i 2050.",
+      "sources": [
+        "snl-jubelar"
+      ],
+      "note": ""
+    },
+    {
+      "id": "vatikanet-18",
+      "title": "Norges ambassadør bor i Sveits",
+      "text": "Norge har ambassade i Roma, men den kan ikke brukes for Vatikanet. Paven godtar ikke at samme ambassadør også dekker Italia. Derfor går kontakten gjennom ambassaden i Bern i Sveits.",
+      "sources": [
+        "snl-vatikanstaten"
+      ],
+      "note": ""
+    },
+    {
+      "id": "vatikanet-19",
+      "title": "Verdens største samling fra antikken",
+      "text": "Vatikanmuseene har verdens største samling av kunst fra det gamle Hellas og Roma. Der henger også bilder av Rafael og Leonardo da Vinci. Turen gjennom museet går til Det sixtinske kapell.",
+      "sources": [
+        "snl-vatikanmuseene"
+      ],
+      "note": ""
+    },
+    {
+      "id": "vatikanet-20",
+      "title": "Kunst i 10 000 kvadratmeter mosaikk",
+      "text": "Bildene inne i Peterskirken ser ut som malerier, men mye er mosaikk, satt sammen av små biter. Mosaikken dekker rundt 10 000 kvadratmeter, mer enn en hel fotballbane.",
+      "sources": [
+        "snl-peterskirken"
+      ],
+      "note": "Fotballbane 105 × 68 = 7140 m²"
+    }
+  ]
+}

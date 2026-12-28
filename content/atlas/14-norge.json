@@ -1,0 +1,240 @@
+{
+  "id": "norge",
+  "order": 14,
+  "name": "Norge",
+  "label": "Landet vi bor i",
+  "place": "norge",
+  "compare": {
+    "place": "sverige",
+    "name": "Sverige"
+  },
+  "status": "draft",
+  "accent": "#f2a7a0",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Oslo",
+      "sources": [
+        "snl-norge"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "5,6 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "323 807 km²",
+      "sources": [
+        "kartverket-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Galdhøpiggen, 2469 m",
+      "sources": [
+        "snl-galdhopiggen"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Olje og naturgass",
+      "sources": [
+        "wits-nor"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-norge.webp",
+    "caption": "Kartet viser Fastlands-Norge. Svalbard ligger enda lenger nord.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "norge-1",
+      "title": "Verdens lengste veitunnel",
+      "text": "Lærdalstunnelen er 24,5 kilometer lang og går mellom Lærdal og Aurland. Det tar rundt 20 minutter å kjøre gjennom den. Derfor er lyset gjort variert, så sjåførene ikke skal bli trøtte.",
+      "sources": [
+        "snl-lardalstunnelen"
+      ]
+    },
+    {
+      "id": "norge-2",
+      "title": "Noahs ark for frø",
+      "text": "Inne i et fjell på Svalbard lagres frø fra over 4000 slags planter fra hele verden. Dør en plante ut et sted, kan den dyrkes på nytt. Hvelvet åpnet i 2008 og har plass til tre millioner frøtyper.",
+      "sources": [
+        "snl-svalbard-globale-frohvelv"
+      ]
+    },
+    {
+      "id": "norge-3",
+      "title": "Først på Sydpolen",
+      "text": "Roald Amundsen og fire andre nådde Sydpolen 14. desember 1911. De kom fem uker før briten Scott. Noen år tidligere var Amundsen den første som seilte gjennom Nordvestpassasjen med ett skip.",
+      "sources": [
+        "snl-roald-amundsen"
+      ]
+    },
+    {
+      "id": "norge-4",
+      "title": "Ostehøvelen er norsk",
+      "text": "Thor Bjørklund tok patent på ostehøvelen i 1925. Meieriene ble redde for at folk skulle spise mindre ost, og laget reklame mot den. Nå er den i de fleste kjøkkenskuffer i landet.",
+      "sources": [
+        "snl-ostehovel"
+      ],
+      "note": ""
+    },
+    {
+      "id": "norge-5",
+      "title": "Verdens lengste åpne fjord",
+      "text": "Sognefjorden er 205 kilometer lang og går langt inn mot Jotunheimen. På det dypeste er den 1303 meter. Der kunne nesten fire Eiffeltårn stått oppå hverandre under vann.",
+      "sources": [
+        "snl-sognefjorden",
+        "snl-eiffeltarnet"
+      ],
+      "note": "1303 / 330 = 3,9"
+    },
+    {
+      "id": "norge-6",
+      "title": "Skipet i gravhaugen",
+      "text": "Osebergskipet ble gravlagt med to kvinner i år 834 og gravd ut ved Tønsberg i 1904. Det er et av verdens best bevarte vikingskip. I graven lå også en vogn med rike utskjæringer.",
+      "sources": [
+        "snl-osebergfunnet"
+      ]
+    },
+    {
+      "id": "norge-7",
+      "title": "Pengene som blir spart",
+      "text": "Oljefondet ble opprettet i 1990, så også barn og barnebarn skal få glede av oljen. Det er verdens største statlige fond og eier over én prosent av alle selskaper på verdens børser.",
+      "sources": [
+        "snl-statens-pensjonsfond-utland"
+      ],
+      "note": "1,43 prosent i snitt (2019)"
+    },
+    {
+      "id": "norge-8",
+      "title": "Landets eldste stavkirke",
+      "text": "Urnes stavkirke ved Sognefjorden ble bygget rundt år 1130. En gang hadde Norge minst 750 stavkirker, og bare 28 står igjen. De er verdens eldste kristne kirker av tre.",
+      "sources": [
+        "snl-urnes-stavkirke",
+        "snl-stavkirke"
+      ],
+      "note": "«kristenhetens eldste bevarte kirker av tre»"
+    },
+    {
+      "id": "norge-9",
+      "title": "Ingen har vunnet mer på ski",
+      "text": "Johannes Høsflot Klæbo vant alle de seks løpene i OL i 2026 og har nå elleve OL-gull. Marit Bjørgen har åtte, men hun er fortsatt den med flest VM-medaljer i langrenn.",
+      "sources": [
+        "snl-marit-bjorgen",
+        "snl-johannes-hosflot-klabo"
+      ],
+      "note": "Bjørgen 3+3+2"
+    },
+    {
+      "id": "norge-10",
+      "title": "Sola som ikke går ned",
+      "text": "På Nordkapp er sola oppe hele døgnet fra 12. mai til 1. august. I Bodø varer det bare i seks uker. Om vinteren er det omvendt, og da er sola borte hele dagen lengst nord.",
+      "sources": [
+        "snl-midnattssol"
+      ],
+      "note": "31. mai–12. juli"
+    },
+    {
+      "id": "norge-11",
+      "title": "Europas største høyfjell",
+      "text": "Hardangervidda er rundt 8000 kvadratkilometer og Europas største høyfjellsplatå. Rundt 10 000 villrein lever der. Den er nesten like stor som hele Kypros.",
+      "sources": [
+        "snl-hardangervidda",
+        "snl-kypros"
+      ],
+      "note": "Kypros 9250 km²"
+    },
+    {
+      "id": "norge-12",
+      "title": "Sjakkgeniet fra Bærum",
+      "text": "Magnus Carlsen ble verdensmester i sjakk i 2013 og har vært best i verden siden 2011. Når hurtigsjakk og lynsjakk telles med, har han vunnet 20 VM-titler. Ingen har hatt høyere rating.",
+      "sources": [
+        "snl-magnus-carlsen"
+      ],
+      "note": "2882"
+    },
+    {
+      "id": "norge-13",
+      "title": "Strøm fra fossefall",
+      "text": "Rundt ni av ti lamper i Norge lyser med strøm fra vann som faller. I resten av verden er andelen under én av seks. Noe strøm kommer nå også fra vindmøller.",
+      "sources": [
+        "snl-vannkraft"
+      ],
+      "note": "89,3 prosent (2020); verden 15,5"
+    },
+    {
+      "id": "norge-14",
+      "title": "Fisken som ble en gullgruve",
+      "text": "Nesten all oppdrettsfisk i Norge er laks. Den starter livet i ferskvann på land og flyttes så ut i merder i sjøen. I 2023 var det bare gass og olje Norge solgte mer av til andre land.",
+      "sources": [
+        "snl-lakseoppdrett",
+        "wits-nor"
+      ],
+      "note": "94 prosent"
+    },
+    {
+      "id": "norge-15",
+      "title": "Maleriet som ble en emoji",
+      "text": "Edvard Munch malte Skrik i 1893, etter en kveld da himmelen ble blodrød. Det finnes i flere utgaver. Figuren er så kjent at den til og med har fått sin egen emoji.",
+      "sources": [
+        "snl-skrik",
+        "snl-emoji"
+      ]
+    },
+    {
+      "id": "norge-16",
+      "title": "Verdens mest ensomme øy",
+      "text": "Bouvetøya tilhører Norge, men ligger langt sør mot Antarktis. Det er 1600 kilometer til nærmeste land. Ingen mennesker bor der, bare pingviner og andre fugler, og det meste er is.",
+      "sources": [
+        "snl-bouvetoya"
+      ],
+      "note": "89 prosent"
+    },
+    {
+      "id": "norge-17",
+      "title": "Over havet på en flåte",
+      "text": "I 1947 seilte Thor Heyerdahl fra Peru til øyene i Polynesia på en flåte av balsatre. Turen over Stillehavet tok 101 dager. Filmen han laget om reisen, fikk Oscar i 1951.",
+      "sources": [
+        "snl-kon-tiki-ekspedisjonen",
+        "snl-thor-heyerdahl"
+      ],
+      "note": ""
+    },
+    {
+      "id": "norge-18",
+      "title": "Elbilene tok over veiene",
+      "text": "I 2010 ble det solgt litt over 300 nye elbiler i Norge. Så fikk elbiler slippe avgifter som andre biler hadde, og på få år ble de vanligst blant nye biler.",
+      "sources": [
+        "snl-elbil"
+      ],
+      "note": "335 i 2010"
+    },
+    {
+      "id": "norge-19",
+      "title": "Postbåten som ble en reise",
+      "text": "Hurtigruta har seilt langs kysten siden 1893. Den gang var den livsviktig for post og varer. I dag er de fleste om bord turister, men skipene stopper fortsatt 34 steder mellom Bergen og Kirkenes.",
+      "sources": [
+        "snl-hurtigruten"
+      ],
+      "note": ""
+    },
+    {
+      "id": "norge-20",
+      "title": "Kyst nok til to turer rundt jorda",
+      "text": "Regner du med alle fjorder og øyer, har Norge over 100 000 kilometer kyst. Det rekker to ganger rundt jorda, med god margin. Bare Canada har lengre kystlinje.",
+      "sources": [
+        "snl-norges-geografi"
+      ],
+      "note": "102 936 / 40 075 = 2,57"
+    }
+  ]
+}

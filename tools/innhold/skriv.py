@@ -1,11 +1,12 @@
 """Lager og utvider oppslag i Atlas fra en kort tekstfil: python tools/innhold/skriv.py <fil.txt> [--sjekk]
 
 «@chile 8» beholder de åtte første faktaene i Chile og fletter inn de nye, så temaene blandes. Fila kan kjøres på nytt.
-Et nytt land trenger linjene med #, = og %.
+Et nytt land trenger linjene med #, = og %. Linja med ~ er stedet landet sammenlignes med, og kan utelates når det er Norge.
 
   @sverige
   # 11 | Sverige | Land i Nord-Europa | #f0b9bd | snl-artikkelen om landet
   = Høyeste punkt | Kebnekaise, 2096 m | Kebnekaise
+  ~ finland | Finland
   % Bildetekst
   Tittel | Tekst på 20-45 ord | Kebnekaise, wits-swe | Regnestykke, kan utelates
 
@@ -20,6 +21,8 @@ shared = {k: v for f in glob.glob(f'{root}/content/sources/*.json') for k, v in 
 by_url = {v['url']: k for k, v in shared.items()}
 TODAY = os.environ.get('DATO') or __import__('datetime').date.today().isoformat()
 errors = []
+# Land med lite=True i tools/images/atlas_land.py er tegnet med andre data.
+SMALL = {'vatikanet', 'monaco', 'andorra', 'san-marino', 'malta', 'liechtenstein'}
 
 
 def source(ref, where):
@@ -62,8 +65,9 @@ for line in open(sys.argv[1], encoding='utf8'):
         id_, *keep = line[1:].split()
         now = blocks.setdefault(id_, {'facts': [], 'properties': [], 'keep': int(keep[0]) if keep else 0}); continue
     if line[0] == '%': now['caption'] = line[1:].strip(); continue
-    cells = [c.strip() for c in line.lstrip('#=').split('|')]
+    cells = [c.strip() for c in line.lstrip('#=~').split('|')]
     if line[0] == '#': now['head'] = cells
+    elif line[0] == '~': now['compare'] = cells
     elif line[0] == '=': now['properties'].append(cells)
     else: now['facts'].append(cells)
 
@@ -74,9 +78,9 @@ for id_, b in blocks.items():
     new = [fact(c, id_) for c in b['facts']]
     if 'head' in b:
         order, name, label, accent, _ = b['head']
-        entry = {'id': id_, 'order': int(order), 'name': name, 'label': label, 'place': id_, 'status': 'draft', 'accent': accent, 'background': '#07121c',
+        entry = {'id': id_, 'order': int(order), 'name': name, 'label': label, 'place': id_, **({'compare': dict(zip(('place', 'name'), b['compare']))} if 'compare' in b else {}), 'status': 'draft', 'accent': accent, 'background': '#07121c',
                  'properties': [{'label': l, 'value': v, 'sources': [source(r, id_) for r in s.split(',')]} for l, v, s in b['properties']],
-                 'image': {'file': f'atlas-{id_}.webp', 'caption': b['caption'], 'credit': 'atlas-kart'},
+                 'image': {'file': f'atlas-{id_}.webp', 'caption': b['caption'], 'credit': 'atlas-kart-smaa' if id_ in SMALL else 'atlas-kart'},
                  'facts': [{'id': f'{id_}-{i + 1}', **f} for i, f in enumerate(new)]}
         if path: entry['status'] = json.load(open(path, encoding='utf8'))['status']
         if len(b['caption']) > 90: errors.append(f'{id_}: bildeteksten har {len(b["caption"])} tegn')

@@ -70,9 +70,12 @@ describe('innhold', () => {
 
   it('godtar bare land som har et omriss', () => {
     expect(broken((c) => { c.entries.atlas[0]!.entry.place = 'atlantis'; })).toContain('content/land');
-    const norway = (c: RawContent) => { c.entries.atlas[0]!.entry.place = 'norge'; };
-    expect(broken((c) => { norway(c); delete c.countries['sverige']; })).toContain('sverige.json mangler');
-    expect(broken((c) => { norway(c); c.countries['sverige'] = c.countries['kenya']!; })).toBe('');
+    const norway = (c: RawContent, compare?: string) => {
+      Object.assign(c.entries.atlas[0]!.entry, { place: 'norge', compare: compare && { place: compare, name: 'Sted' } });
+    };
+    expect(broken((c) => norway(c))).toContain('legg til compare');
+    expect(broken((c) => norway(c, 'atlantis'))).toContain('«atlantis» finnes ikke');
+    expect(broken((c) => norway(c, 'sverige'))).toBe('');
   });
 
   it('lar utkast ligge uten at de stopper bygget', () => {
@@ -169,6 +172,7 @@ describe('kartet i Atlas', () => {
 
   /** Land der det offisielle arealet måler noe annet enn omrisset, med riktig tall i km² og grunnen. */
   const measured: Record<string, number> = {
+    sverige: 447_000, // Verdensbanken regner med havområder. Tallet er fra Natural Earth.
     nederland: 37_400, // Verdensbanken regner med store havområder. Tallet er fra Natural Earth.
   };
   const areaOf = (value: string): number => Number(/[\d ]+(,\d+)?/.exec(value)![0].replace(/ /g, '').replace(',', '.')) * (value.includes('million') ? 1e6 : 1);
