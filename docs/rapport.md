@@ -11,6 +11,8 @@
 - Innholdskontrollen og 292 enhetstester er bestått, og 952 nettlesertester er kjørt. Fire feilet først fordi en tekst om Montenegro var for lang. Den er kortet ned, og testene for Montenegro og Saudi-Arabia er kjørt på nytt etter de siste endringene.
 - Alle 31 oppslagene er sett på som skjermbilder på PC. Kypros, Montenegro og Bahrain er også sett på i Chromium 61. Oppslagene er **ikke prøvd på TV**.
 
+- Codex gikk gjennom pull requesten og fant feil i leksikonet som agentene ikke kunne se, siden de sjekket mot det samme leksikonet. Sidene som retter dem, kunne ikke åpnes herfra, bare søkes opp. Derfor er de usikre tallene tatt ut, ikke byttet.
+
 ### Omstridte grenser
 
 Kartene følger Natural Earth, som viser hvem som styrer. Bildetekstene sier hva som er omstridt: Kosovo, Transnistria, Krim, Kypros, Abkhasia og Sør-Ossetia, Golanhøydene, Vestbredden og Gaza. Arealet til Ukraina (603 550 km²) er med Krim, men kartet er uten.
@@ -29,6 +31,10 @@ Kartene følger Natural Earth, som viser hvem som styrer. Bildetekstene sier hva
 | Romerne tok Petra | År 105 eller 106. Vi bruker 105 |
 | Latinske bokstaver i Aserbajdsjan | 1923 eller 1929. Vi bruker 1929 |
 | Taras dal i Montenegro | Leksikonet sier «dypeste og lengste elvedal i Europa». «Lengste» er ikke brukt |
+| Høyeste punkt i Montenegro | Leksikonet sier «offisielt» Bobotov Kuk, 2522 m. Zla Kolata på grensen mot Albania er oppgitt til 2534 m. Vi viser bare det høyeste i Durmitor |
+| Gravmonumentet på Lovćen | Leksikonet sier toppen på 1749 m. Andre sier en lavere topp ved siden av, rundt 1660 m. Vi skriver «høyt oppe på fjellet» |
+| Jordskjelvet i Albania i 2019 | Leksikonet sier 31 døde, FN 51. Tallet er ikke brukt |
+| Novi Sad som kulturhovedstad | Leksikonet sier 2021 i én artikkel og at 2021 ble avlyst i en annen. Arrangøren sier 2022. Året er ikke brukt |
 | «Brent av solen» | Leksikonet kaller Rustam Ibragimbekov regissør. Det var Nikita Mikhalkov |
 | Valg i Qatar | En artikkel sier at de fleste i rådet velges. En nyere sier at emiren utpeker alle siden 2024. Vi bruker den nyeste |
 | Burj Khalifa | 828 og 829,8 m. Vi bruker 828 |

@@ -30,7 +30,7 @@
       ]
     },
     {
-      "label": "Høyeste punkt",
+      "label": "Høyest i Durmitor",
       "value": "Bobotov Kuk, 2522 m",
       "sources": [
         "snl-durmitor"
@@ -134,8 +134,8 @@
     },
     {
       "id": "montenegro-11",
-      "title": "Dikteren på fjelltoppen",
-      "text": "På toppen av fjellet Lovćen, 1749 meter over havet, ligger et gravmonument. Der hviler Petar Petrović Njegoš, som levde på 1800-tallet og er Montenegros nasjonaldikter.",
+      "title": "Dikteren på fjellet",
+      "text": "Høyt oppe på fjellet Lovćen ligger et gravmonument. Der hviler Petar Petrović Njegoš, som levde på 1800-tallet og er Montenegros nasjonaldikter. Deler av fjellet er nasjonalpark.",
       "sources": [
         "snl-lov-en",
         "snl-montenegros-litteratur"

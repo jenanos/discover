@@ -172,8 +172,10 @@
     {
       "id": "irak-15",
       "title": "En veldig ung befolkning",
-      "text": "Rundt 40 prosent av innbyggerne i Irak er under 15 år. Over 70 prosent bor i byer. De største er Bagdad, Mosul og Basra.",
+      "text": "I 2025 var 36 prosent av innbyggerne i Irak under 15 år. Rundt 70 prosent bodde i byer. De største er Bagdad, Mosul og Basra.",
       "sources": [
+        "vb-under-15",
+        "vb-byer",
         "snl-iraks-befolkning"
       ]
     },

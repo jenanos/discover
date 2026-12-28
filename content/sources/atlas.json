@@ -7945,6 +7945,13 @@
     "year": 2023,
     "checked": "2026-12-26"
   },
+  "vb-byer": {
+    "title": "Urban population (% of total population)",
+    "publisher": "Verdensbanken",
+    "url": "https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS",
+    "year": 2025,
+    "checked": "2026-12-28"
+  },
   "vb-folketall": {
     "title": "Population, total",
     "publisher": "Verdensbanken",
@@ -7957,6 +7964,13 @@
     "publisher": "Verdensbanken",
     "url": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2",
     "year": 2024,
+    "checked": "2026-12-28"
+  },
+  "vb-under-15": {
+    "title": "Population ages 0-14 (% of total population)",
+    "publisher": "Verdensbanken",
+    "url": "https://data.worldbank.org/indicator/SP.POP.0014.TO.ZS",
+    "year": 2025,
     "checked": "2026-12-28"
   },
   "wits-alb": {
