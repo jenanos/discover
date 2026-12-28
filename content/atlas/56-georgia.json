@@ -1,0 +1,224 @@
+{
+  "id": "georgia",
+  "order": 56,
+  "name": "Georgia",
+  "label": "Land i Kaukasus",
+  "place": "georgia",
+  "status": "draft",
+  "accent": "#ffb9b0",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Tbilisi",
+      "sources": [
+        "snl-tbilisi"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "3,94 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "69 700 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Sjkhara, 5203 m",
+      "sources": [
+        "snl-georgia"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Biler",
+      "sources": [
+        "wits-geo"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-georgia.webp",
+    "caption": "Russland styrer Abkhasia og Sør-Ossetia, som regnes som georgiske.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "georgia-1",
+      "title": "Vin i 8000 år",
+      "text": "I Georgia skal folk ha laget vin allerede for 8000 år siden. Druer er fortsatt den vanligste frukten der. Mest vin kommer fra området Kakheti nord for hovedstaden.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-georgia"
+      ]
+    },
+    {
+      "id": "georgia-2",
+      "title": "Ostebrød med egg på toppen",
+      "text": "Khatsjapuri er et nybakt brød fylt med ost. Ved Svartehavet formes det som en båt og serveres med egg og smør oppi. Folk spiser det både på gata og i store selskaper.",
+      "sources": [
+        "snl-khatsjapuri"
+      ]
+    },
+    {
+      "id": "georgia-3",
+      "title": "Egne bokstaver",
+      "text": "Georgisk skrives med et alfabet som ikke ligner på vårt. Det har 33 bokstaver, og hver av dem står for nøyaktig én lyd. Skriften som brukes nå, kom på 1000-tallet.",
+      "sources": [
+        "snl-georgisk",
+        "snl-mkhedruli"
+      ]
+    },
+    {
+      "id": "georgia-4",
+      "title": "Eldgamle hodeskaller",
+      "text": "I landsbyen Dmanisi er det funnet rester av mennesker som levde for 1,77 millioner år siden. De er blant de aller eldste som er funnet utenfor Afrika.",
+      "sources": [
+        "snl-georgias-historie"
+      ]
+    },
+    {
+      "id": "georgia-5",
+      "title": "Jakten på det gylne skinnet",
+      "text": "I et gammelt gresk sagn seiler helten Jason til Kolkhis for å hente skinnet av en gullbukk. Kolkhis lå der Georgia er nå. Kongsdatteren Medea hjalp ham.",
+      "sources": [
+        "snl-det-gylne-skinn",
+        "snl-medea",
+        "snl-kolkhis"
+      ]
+    },
+    {
+      "id": "georgia-6",
+      "title": "Den første kvinnelige stormesteren",
+      "text": "Nona Gaprindasjvili fra Georgia ble verdensmester i sjakk for kvinner i 1962. I 1978 ble hun den første kvinnen som fikk tittelen stormester.",
+      "sources": [
+        "snl-nona-gaprindasjvili"
+      ]
+    },
+    {
+      "id": "georgia-7",
+      "title": "Dronningen som ble kalt konge",
+      "text": "Tamar styrte Georgia fra 1184 til 1213. Da var riket større enn noen gang, fra Svartehavet til Det kaspiske hav. Tittelen hennes, mepe, kan oversettes med konge.",
+      "sources": [
+        "snl-tamar-dronning-av-georgia"
+      ]
+    },
+    {
+      "id": "georgia-8",
+      "title": "Stalin var georgier",
+      "text": "Josef Stalin styrte Sovjetunionen med terror i nesten 30 år. Han var født i byen Gori i Georgia som sønn av en skomaker. Navnet Stalin fant han på selv, etter ordet for stål.",
+      "sources": [
+        "snl-josef-stalin",
+        "snl-gori"
+      ]
+    },
+    {
+      "id": "georgia-9",
+      "title": "Mer regn enn i Bergen",
+      "text": "Byen Batumi ligger ved Svartehavet og har palmer og strender. Men det regner mye, i gjennomsnitt 2435 millimeter i året. Det er litt mer enn i Bergen.",
+      "sources": [
+        "snl-batumi",
+        "snl-georgia"
+      ]
+    },
+    {
+      "id": "georgia-10",
+      "title": "En by bygd på varmt vann",
+      "text": "Tbilisi har navn etter varme kilder. I gamlebyen kan folk fortsatt bade i svovelbad. Like ved ligger kirker, en moské og synagoger tett sammen.",
+      "sources": [
+        "snl-tbilisi"
+      ]
+    },
+    {
+      "id": "georgia-11",
+      "title": "Sankt Georg på flagget",
+      "text": "Flagget er hvitt med ett stort og fire små røde kors. Georgiske konger brukte det allerede på 1300-tallet. I 2004 ble det tatt i bruk igjen.",
+      "sources": [
+        "snl-georgias-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "georgia-12",
+      "title": "Nesten like høyt som Europas tak",
+      "text": "Mange regner Elbrus i Russland som Europas høyeste fjell. Den høyeste toppen i Georgia, Sjkhara, er 5203 meter. Det er mer enn dobbelt så høyt som Galdhøpiggen.",
+      "sources": [
+        "snl-georgia",
+        "snl-europas-hoyeste-fjell",
+        "snl-galdhopiggen"
+      ],
+      "note": "5203 / 2469 = 2,1"
+    },
+    {
+      "id": "georgia-13",
+      "title": "Ned i dypet",
+      "text": "Ei hule i Georgia går mer enn to kilometer rett ned i fjellet. Den heter Krubera og er en av de dypeste hulene i verden.",
+      "sources": [
+        "snl-grotte"
+      ]
+    },
+    {
+      "id": "georgia-14",
+      "title": "To områder som brøt ut",
+      "text": "Abkhasia og Sør-Ossetia erklærte seg selvstendige da Sovjetunionen falt sammen. Russland støtter dem og har soldater der. Nesten alle andre land mener de er en del av Georgia.",
+      "sources": [
+        "snl-abkhasia",
+        "snl-sor-ossetia"
+      ]
+    },
+    {
+      "id": "georgia-15",
+      "title": "Popstjernen fra Batumi",
+      "text": "Sangeren Katie Melua bodde i Batumi til 1993. Så flyttet familien til Nord-Irland. Hun begynte å skrive sanger i 2001 og er blitt veldig populær i Norge.",
+      "sources": [
+        "snl-katie-melua"
+      ]
+    },
+    {
+      "id": "georgia-16",
+      "title": "Biler på gjennomreise",
+      "text": "I 2023 var biler det Georgia tjente mest på å selge til andre land.  Men landet er mest en mellomstasjon. Det kjøper inn enda flere biler enn det selger.",
+      "sources": [
+        "wits-geo"
+      ],
+      "note": "eksport 862 mill. til Aserbajdsjan, 787 til Armenia, 703 til Kasakhstan i alt"
+    },
+    {
+      "id": "georgia-17",
+      "title": "Byer hogd ut i fjellet",
+      "text": "I Vardzia har folk hogd ut boliger i en fjellvegg. Andre steder i Kaukasus ligger små landsbyer med høye steintårn, som ble brukt til forsvar.",
+      "sources": [
+        "snl-kunst-og-arkitektur-i-georgia"
+      ]
+    },
+    {
+      "id": "georgia-18",
+      "title": "Mannen i tigerskinnet",
+      "text": "Georgias mest berømte bok er et langt dikt fra dronning Tamars tid. «Mannen i tigerskinnet» handler om riddere, vennskap og kjærlighet. Dikteren het Sjota Rustaveli.",
+      "sources": [
+        "snl-sjota-rustaveli"
+      ]
+    },
+    {
+      "id": "georgia-19",
+      "title": "Navnet de bruker selv",
+      "text": "Georgierne kaller ikke landet sitt Georgia. De sier Sakartvelo, som betyr kartvelernes land. Navnet Georgia kommer trolig fra et persisk ord.",
+      "sources": [
+        "snl-georgia"
+      ]
+    },
+    {
+      "id": "georgia-20",
+      "title": "Geiter på kanten",
+      "text": "I fjellene lever flere slags ville geiter og steinbukker som bare finnes i Kaukasus. Lammegribben svever over dem. Leoparden er nesten borte.",
+      "sources": [
+        "snl-dyreliv-i-georgia"
+      ]
+    }
+  ]
+}

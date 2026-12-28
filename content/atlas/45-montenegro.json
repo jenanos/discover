@@ -1,0 +1,222 @@
+{
+  "id": "montenegro",
+  "order": 45,
+  "name": "Montenegro",
+  "label": "Land på Balkan",
+  "place": "montenegro",
+  "status": "draft",
+  "accent": "#a8d8c4",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Podgorica",
+      "sources": [
+        "snl-podgorica"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "623 000",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "13 883 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Bobotov Kuk, 2522 m",
+      "sources": [
+        "snl-durmitor"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Strøm",
+      "sources": [
+        "wits-mne"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-montenegro.webp",
+    "caption": "Montenegro betyr «svart fjell». Kotorbukta ser ut som en fjord.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "montenegro-1",
+      "title": "Nordmannen som tok med skiene",
+      "text": "Offiseren Henrik Angell reiste til Montenegro på 1890-tallet og hadde skiene med. Han viste folk der hvordan man går på ski, og skrev bok om turen. Bøkene hans er oversatt og kjent i Montenegro.",
+      "sources": [
+        "snl-montenegro"
+      ]
+    },
+    {
+      "id": "montenegro-2",
+      "title": "Svart fjell",
+      "text": "Montenegro betyr «svart fjell». Folk i landet sier Crna Gora, som betyr det samme. Fjellene er blant de bratteste i Europa, og i snitt ligger landet 900 meter over havet.",
+      "sources": [
+        "snl-montenegro"
+      ]
+    },
+    {
+      "id": "montenegro-3",
+      "title": "Europas svigerfar",
+      "text": "Nikola 1. styrte Montenegro i 58 år og hadde ni døtre. Mange ble gift med konger og fyrster, blant annet i Italia, Russland og Serbia. Derfor ble han kalt «Europas svigerfar».",
+      "sources": [
+        "snl-nikola-1-konge-av-montenegro"
+      ],
+      "note": "1860–1918"
+    },
+    {
+      "id": "montenegro-4",
+      "title": "Den dypeste elvedalen i Europa",
+      "text": "Elva Tara har gravd seg ned i kalksteinen og laget den dypeste og lengste elvedalen i Europa. Den ligger nord i landet og er en av verdens største kløfter.",
+      "sources": [
+        "snl-montenegros-geografi"
+      ]
+    },
+    {
+      "id": "montenegro-5",
+      "title": "Nesten som en norsk fjord",
+      "text": "Bukta ved Kotor er lang og smal med bratte fjell rundt og ligner en fjord. Innerst ligger Kotor, den eldste byen i landet, med ringmur og en katedral fra 1166.",
+      "sources": [
+        "snl-kotor"
+      ]
+    },
+    {
+      "id": "montenegro-6",
+      "title": "Fire og en halv meter regn",
+      "text": "På stedet Crkvice ved Kotorbukta kan det komme 4600 millimeter nedbør på ett år. Vannet ville ha dekket en buss hvis alt ble liggende. Få steder i Europa er våtere.",
+      "sources": [
+        "snl-montenegro"
+      ],
+      "note": "«et av de mest nedbørrike steder i Europa»"
+    },
+    {
+      "id": "montenegro-7",
+      "title": "Et land født ved folkeavstemning",
+      "text": "Montenegro og Serbia var én stat fram til 2006. Da stemte folket over om Montenegro skulle bli et eget land. Flertallet sa ja, og landet ble selvstendig samme år.",
+      "sources": [
+        "snl-montenegro"
+      ]
+    },
+    {
+      "id": "montenegro-8",
+      "title": "To nye bokstaver",
+      "text": "I 2009 fikk Montenegro sin egen rettskrivning. Den la til to bokstaver, ś og ź. Mange var uenige i det. Folk kan skrive språket med både latinske og kyrilliske bokstaver.",
+      "sources": [
+        "snl-montenegro"
+      ]
+    },
+    {
+      "id": "montenegro-9",
+      "title": "Bøker fra en fjellby",
+      "text": "Allerede i 1493 hadde den lille fjellbyen Cetinje et trykkeri. Der laget en munk de første bøkene på Balkan med kyrilliske bokstaver. Så gikk det over 300 år før noen trykte bøker i landet igjen.",
+      "sources": [
+        "snl-montenegros-litteratur"
+      ]
+    },
+    {
+      "id": "montenegro-10",
+      "title": "Den gamle hovedstaden",
+      "text": "Før var det Cetinje som var hovedstad i Montenegro. Byen ligger 670 meter over havet med høye fjell rundt. I dag er det Podgorica som er hovedstad, men Cetinje har mange museer.",
+      "sources": [
+        "snl-cetinje"
+      ]
+    },
+    {
+      "id": "montenegro-11",
+      "title": "Dikteren på fjelltoppen",
+      "text": "På toppen av fjellet Lovćen, 1749 meter over havet, ligger et gravmonument. Der hviler Petar Petrović Njegoš, som levde på 1800-tallet og er Montenegros nasjonaldikter.",
+      "sources": [
+        "snl-lov-en",
+        "snl-montenegros-litteratur"
+      ]
+    },
+    {
+      "id": "montenegro-12",
+      "title": "Kjempefugl med krøller i nakken",
+      "text": "Krøllpelikanen hekker i Montenegro, og det er stedet nærmest Norge der den gjør det. Vingene kan måle nesten 3,5 meter fra spiss til spiss. Den har krøllete fjær i nakken.",
+      "sources": [
+        "snl-krollpelikan"
+      ]
+    },
+    {
+      "id": "montenegro-13",
+      "title": "Fjellet som er verdensarv",
+      "text": "Durmitor er et fjellområde som har vært nasjonalpark siden 1952. Her ligger Bobotov Kuk, som er 2522 meter høyt, litt høyere enn Galdhøpiggen. Parken er på verdensarvlista.",
+      "sources": [
+        "snl-durmitor",
+        "snl-galdhopiggen"
+      ],
+      "note": "Galdhøpiggen 2469 m"
+    },
+    {
+      "id": "montenegro-14",
+      "title": "Kull og elver gir strøm",
+      "text": "Strøm var den største eksportvaren til Montenegro i 2023. Nær halvparten kommer fra vannkraft og mye av resten fra kull. Når det regner lite, må landet kjøpe strøm i stedet.",
+      "sources": [
+        "wits-mne",
+        "snl-okonomi-og-naringsliv-i-montenegro"
+      ]
+    },
+    {
+      "id": "montenegro-15",
+      "title": "Tre ganger flere gjester enn innbyggere",
+      "text": "Rundt 620 000 mennesker bor i Montenegro. I 2022 kom det to millioner turister fra andre land. De fleste skal til kysten, og store cruiseskip legger til i Kotor.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-montenegro",
+        "vb-folketall"
+      ]
+    },
+    {
+      "id": "montenegro-16",
+      "title": "Skog på over halve landet",
+      "text": "Skogen dekker 61,5 prosent av Montenegro. Nederst står trær som tåler varme, og høyere opp kommer barskogen. Rundt 3000 plantearter vokser i det lille landet.",
+      "sources": [
+        "snl-montenegros-geografi"
+      ]
+    },
+    {
+      "id": "montenegro-17",
+      "title": "Norske pasienter i sola",
+      "text": "Hvert år reiser rundt 600 nordmenn til en klinikk ved Kotorbukta. Der får de behandling for hudsykdommen psoriasis og for revmatisme.",
+      "sources": [
+        "snl-montenegro"
+      ]
+    },
+    {
+      "id": "montenegro-18",
+      "title": "Gullkant på flagget",
+      "text": "Flagget til Montenegro er rødt med en kant av gull hele veien rundt. I midten er riksvåpenet, også det i gull. Flagget ble tatt i bruk i 2004.",
+      "sources": [
+        "snl-montenegros-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "montenegro-19",
+      "title": "Kalkstein med hull i",
+      "text": "To tredeler av Montenegro er kalkfjell som vann har gnagd hull i. Elvene har gravd seg ned og laget dype daler. Den eneste store bukta i kysten er den ved Kotor.",
+      "sources": [
+        "snl-montenegros-geografi"
+      ]
+    },
+    {
+      "id": "montenegro-20",
+      "title": "Oliven ved kysten, geiter i fjellet",
+      "text": "Ved kysten er det varmt nok til oliven, sitrusfrukter og druer. Oppe i fjellene holder folk geiter, kyr og sauer. Jordbruket gir bare en liten del av inntektene.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-montenegro"
+      ],
+      "note": "5,5 prosent av BNP"
+    }
+  ]
+}

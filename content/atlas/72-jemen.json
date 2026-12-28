@@ -1,0 +1,223 @@
+{
+  "id": "jemen",
+  "order": 72,
+  "name": "Jemen",
+  "label": "Land på Den arabiske halvøy",
+  "place": "jemen",
+  "status": "draft",
+  "accent": "#f5d08a",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Sana",
+      "sources": [
+        "snl-sana"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "41,8 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "527 970 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "3660 m",
+      "sources": [
+        "snl-jemen"
+      ]
+    },
+    {
+      "label": "Antall øyer",
+      "value": "112",
+      "sources": [
+        "snl-jemen"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-jemen.webp",
+    "caption": "Jemen har høye fjell i vest og ørken i øst. Sokotra ligger langt ute.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "jemen-1",
+      "title": "Byen med 500 tårn",
+      "text": "I byen Shibam står det over 500 tårnhus tett i tett. De har opptil åtte etasjer, og de fleste er fra 1600-tallet. UNESCO hjelper til med å ta vare på dem.",
+      "sources": [
+        "snl-kunst-og-arkitektur-i-jemen"
+      ]
+    },
+    {
+      "id": "jemen-2",
+      "title": "Treet med blodrød saft",
+      "text": "På øya Sokotra vokser drageblodtreet. Det lager en klebrig væske som er rød som blod. Over en tredel av plantene på øya finnes ingen andre steder i verden.",
+      "sources": [
+        "snl-sokotra"
+      ]
+    },
+    {
+      "id": "jemen-3",
+      "title": "Verdens dyreste honning",
+      "text": "I dalen Wadi Duan i Jemen har folk holdt bier i tusen år. Honningen derfra er den dyreste i verden. En kilo kan koste 100 dollar.",
+      "sources": [
+        "snl-honning"
+      ]
+    },
+    {
+      "id": "jemen-4",
+      "title": "Kaffen fra Mokka",
+      "text": "Kaffe ble dyrket rundt havnebyen Mokka i Jemen fra 1300-tallet. Men drikken skal først ha vært brukt i Etiopia. Omkring 1550 åpnet det første kaffehuset i Istanbul.",
+      "sources": [
+        "snl-kaffe"
+      ]
+    },
+    {
+      "id": "jemen-5",
+      "title": "Kameleonen med hjelm",
+      "text": "Jemenkameleonen har en høy hjelm på hodet. Tunga kan være dobbelt så lang som kroppen. Øynene beveger seg hver for seg, så den kan se nesten hele veien rundt.",
+      "sources": [
+        "snl-jemenkameleon"
+      ]
+    },
+    {
+      "id": "jemen-6",
+      "title": "Det lykkelige Arabia",
+      "text": "Romerne kalte Jemen for «det lykkelige Arabia». Landet var et av verdens rikeste i oldtiden fordi det solgte krydder, røkelse og myrra.",
+      "sources": [
+        "snl-jemens-eldre-historie",
+        "snl-jemen"
+      ]
+    },
+    {
+      "id": "jemen-7",
+      "title": "Riket Saba",
+      "text": "Saba var et mektig rike i Jemen fra rundt 950 før vår tidsregning og i over 800 år. I Bibelen reiser dronningen av Saba for å møte kong Salomo.",
+      "sources": [
+        "snl-jemens-eldre-historie",
+        "snl-salomo"
+      ]
+    },
+    {
+      "id": "jemen-8",
+      "title": "Krigen som begynte i 2014",
+      "text": "Houthi-bevegelsen tok makten i hovedstaden Sana i 2014 og 2015. Så ble flere andre land med i krigen. Mange har manglet mat og medisiner.",
+      "sources": [
+        "snl-jemen"
+      ]
+    },
+    {
+      "id": "jemen-9",
+      "title": "Fredspris til Tawakkol",
+      "text": "Tawakkol Karman er journalist og kjempet for ytringsfrihet i Jemen. Hun var en viktig person i opprøret i 2011 og fikk Nobels fredspris samme år.",
+      "sources": [
+        "snl-tawakkol-karman"
+      ]
+    },
+    {
+      "id": "jemen-10",
+      "title": "Fjellbyen Sana",
+      "text": "Hovedstaden Sana ligger 2300 meter over havet, nesten like høyt som Galdhøpiggen. Gamlebyen har over 6000 hus fra før år 1000.",
+      "sources": [
+        "snl-sana",
+        "snl-galdhopiggen"
+      ]
+    },
+    {
+      "id": "jemen-11",
+      "title": "Hus med hvite mønstre",
+      "text": "Husene i Sana er bygd av stein og leire og har ofte fire til ni etasjer. Veggene er pyntet med hvite mønstre. Øverst er det gjerne et stort rom der folk samles.",
+      "sources": [
+        "snl-kunst-og-arkitektur-i-jemen",
+        "snl-sana"
+      ]
+    },
+    {
+      "id": "jemen-12",
+      "title": "By i en vulkan",
+      "text": "Havnebyen Aden er bygd på en utdødd vulkan. En av bydelene heter Crater, som betyr krater. Før stoppet mange norske skip her på vei gjennom Suezkanalen.",
+      "sources": [
+        "snl-aden-by-i-jemen",
+        "snl-jemen"
+      ]
+    },
+    {
+      "id": "jemen-13",
+      "title": "To land ble ett",
+      "text": "I 1990 slo Nord-Jemen og Sør-Jemen seg sammen. Sør-Jemen hadde hatt nære bånd til Sovjetunionen. Fire år senere var det krig mellom nord og sør.",
+      "sources": [
+        "snl-jemen"
+      ]
+    },
+    {
+      "id": "jemen-14",
+      "title": "Høyest i Arabia",
+      "text": "Det høyeste fjellet på Den arabiske halvøy ligger i Jemen og er 3660 meter høyt. Om vinteren kan det komme snø og bli frost i fjellene.",
+      "sources": [
+        "snl-jemen",
+        "snl-jemens-geografi"
+      ]
+    },
+    {
+      "id": "jemen-15",
+      "title": "Ung befolkning",
+      "text": "Rundt 40 prosent av folk i Jemen er under 15 år. I 2025 bodde det flere mennesker her enn i noe annet land på Den arabiske halvøy, selv om Saudi-Arabia er fire ganger så stort.",
+      "sources": [
+        "snl-jemen",
+        "vb-folketall",
+        "vb-areal"
+      ]
+    },
+    {
+      "id": "jemen-16",
+      "title": "Navnet kan bety til høyre",
+      "text": "Ingen vet helt hva navnet Jemen betyr. Det kan være «rikdom», eller «til høyre». Står du i Mekka og ser mot øst, ligger Jemen til høyre.",
+      "sources": [
+        "snl-jemen"
+      ]
+    },
+    {
+      "id": "jemen-17",
+      "title": "Øya nærmere Afrika",
+      "text": "Øya Sokotra hører til Jemen, men ligger nærmere Afrika. Der er 90 prosent av krypdyrene og 95 prosent av landsneglene arter som bare finnes der.",
+      "sources": [
+        "snl-sokotra"
+      ]
+    },
+    {
+      "id": "jemen-18",
+      "title": "Musikk på konkylie",
+      "text": "I gammel musikk fra Jemen brukes sekkepipe, trommer og et horn laget av en konkylie. Mange klapper og danser til sangene.",
+      "sources": [
+        "snl-musikk-i-jemen"
+      ]
+    },
+    {
+      "id": "jemen-19",
+      "title": "Norsk olje i Jemen",
+      "text": "Det norske oljeselskapet DNO begynte å pumpe opp olje i Jemen i 1998. Likevel er landet et av de fattigste i den arabiske verden, og de fleste lever av jordbruk.",
+      "sources": [
+        "snl-jemen",
+        "snl-okonomi-og-naringsliv-i-jemen"
+      ]
+    },
+    {
+      "id": "jemen-20",
+      "title": "Nordmenn holdt vakt",
+      "text": "På 1960-tallet var det borgerkrig i Nord-Jemen. Egypt og Saudi-Arabia blandet seg inn. FN sendte en fredsstyrke, og Norge var med i den.",
+      "sources": [
+        "snl-jemen"
+      ]
+    }
+  ]
+}

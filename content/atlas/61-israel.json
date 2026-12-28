@@ -1,0 +1,226 @@
+{
+  "id": "israel",
+  "order": 61,
+  "name": "Israel",
+  "label": "Land i Midtøsten",
+  "place": "israel",
+  "status": "draft",
+  "accent": "#a8c8ff",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Jerusalem (omstridt)",
+      "sources": [
+        "snl-jerusalem"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "10,1 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "22 070 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Meron, 1208 m",
+      "sources": [
+        "snl-israels-geografi"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Diamanter",
+      "sources": [
+        "wits-isr"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-israel.webp",
+    "caption": "Kartet viser Golanhøydene som israelske. De ble tatt fra Syria i 1967.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "israel-1",
+      "title": "Sjøen der ingen synker",
+      "text": "Dødehavet er nesten ti ganger saltere enn vanlig hav. Derfor flyter alle som bader der, og du kan ligge på ryggen og lese avisen. Fisk kan ikke leve i vannet.",
+      "sources": [
+        "snl-dodehavet"
+      ],
+      "note": "34 / 3,5 = 9,7"
+    },
+    {
+      "id": "israel-2",
+      "title": "Jordas laveste sted",
+      "text": "Kysten av Dødehavet ligger 430 meter under havet. Det er det laveste stedet på land i hele verden. Sjøen synker enda en meter i året, for elva Jordan får med seg mindre vann.",
+      "sources": [
+        "snl-dodehavet"
+      ]
+    },
+    {
+      "id": "israel-3",
+      "title": "Hellig for tre religioner",
+      "text": "Jerusalem er viktig for både jøder, kristne og muslimer. I gamlebyen ligger Vestmuren, Gravkirken og Klippedomen bare et kort stykke fra hverandre.",
+      "sources": [
+        "snl-jerusalem",
+        "snl-klagemuren",
+        "snl-klippedomen",
+        "snl-den-hellige-gravs-kirke"
+      ]
+    },
+    {
+      "id": "israel-4",
+      "title": "Brev i muren",
+      "text": "Vestmuren i Jerusalem er en rest av muren rundt det jødiske tempelet, som romerne ødela i år 70. Folk stikker små lapper med ønsker til Gud inn i sprekkene.",
+      "sources": [
+        "snl-klagemuren"
+      ]
+    },
+    {
+      "id": "israel-5",
+      "title": "Språket som våknet igjen",
+      "text": "I nesten 2000 år ble hebraisk mest brukt i bønn og bøker. Så begynte Eliezer Ben-Yehuda og andre å snakke det til hverdags. Nå er det hverdagsspråket i Israel.",
+      "sources": [
+        "snl-eliezer-ben-yehuda",
+        "snl-hebraisk"
+      ]
+    },
+    {
+      "id": "israel-6",
+      "title": "Alt var felles",
+      "text": "I en kibbutz eide folk alt sammen. De jobbet på gården og spiste i samme sal, og barna sov i egne sovesaler. I 2021 var det rundt 260 kibbutzer, men de fleste er nå private.",
+      "sources": [
+        "snl-kibbutz"
+      ]
+    },
+    {
+      "id": "israel-7",
+      "title": "Bokruller i ei hule",
+      "text": "I 1947 ble det funnet gamle bokruller i huler ved Dødehavet. De var rundt 2000 år gamle. Blant dem er de eldste kopiene vi har av tekster i Bibelen.",
+      "sources": [
+        "snl-dodehavsrullene"
+      ]
+    },
+    {
+      "id": "israel-8",
+      "title": "Festningen på klippen",
+      "text": "Masada er en flat fjelltopp med stupbratte sider ved Dødehavet. For nesten 2000 år siden forskanset jødiske opprørere seg der mot romerne.",
+      "sources": [
+        "snl-masada"
+      ]
+    },
+    {
+      "id": "israel-9",
+      "title": "Hjemland for jøder",
+      "text": "Israel ble opprettet i 1948, tre år etter at nazistene hadde drept seks millioner jøder. Millioner har flyttet dit siden. Under krigen måtte rundt 750 000 palestinere flykte fra hjemmene sine.",
+      "sources": [
+        "snl-israel",
+        "snl-yad-vashem",
+        "snl-palestinakrigen-i-1948-1949"
+      ]
+    },
+    {
+      "id": "israel-10",
+      "title": "En av fem er arabere",
+      "text": "Rundt 20 prosent av innbyggerne i Israel er palestinske arabere. Blant dem er det både muslimer, kristne og drusere. Både hebraisk og arabisk har lenge vært i bruk i landet.",
+      "sources": [
+        "snl-israel",
+        "snl-israels-befolkning"
+      ]
+    },
+    {
+      "id": "israel-11",
+      "title": "Oslo-avtalen",
+      "text": "I 1993 møttes israelere og palestinere i hemmelighet i Norge. De ble enige om en avtale, og lederne fikk Nobels fredspris året etter. Freden kom likevel ikke.",
+      "sources": [
+        "snl-oslo-avtalen",
+        "snl-oslo-kanalen"
+      ]
+    },
+    {
+      "id": "israel-12",
+      "title": "Angrepet og krigen",
+      "text": "Den 7. oktober 2023 drepte Hamas rundt 1200 mennesker i Israel og tok 251 gisler. Israel gikk til krig i Gaza, der titusener er drept. Høsten 2025 ble det våpenhvile.",
+      "sources": [
+        "snl-gaza-krigen-2023"
+      ]
+    },
+    {
+      "id": "israel-13",
+      "title": "Slipt i Israel",
+      "text": "Israel kjøper inn diamanter fra andre land, sliper dem og selger dem videre for nesten dobbelt så mye. I 2023 var diamanter det landet solgte mest av til utlandet.",
+      "sources": [
+        "wits-isr"
+      ]
+    },
+    {
+      "id": "israel-14",
+      "title": "Mange nye bedrifter",
+      "text": "Israel har flere nye teknologibedrifter for hver innbygger enn noe annet land. Mange av dem holder til i og rundt Tel Aviv, der 4,5 millioner mennesker bor.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-israel",
+        "snl-tel-aviv"
+      ]
+    },
+    {
+      "id": "israel-15",
+      "title": "Den hvite byen",
+      "text": "Tel Aviv ble grunnlagt i 1909. Midt i byen ligger mange lyse, enkle hus fra 1930-årene, tegnet i den tidens nyeste stil. De står på verdensarvlisten.",
+      "sources": [
+        "snl-tel-aviv"
+      ]
+    },
+    {
+      "id": "israel-16",
+      "title": "Fuglenes motorvei",
+      "text": "Hver vår og høst flyr enorme flokker mellom Europa, Asia og Afrika over Israel. Mer enn 540 fuglearter er sett i det lille landet.",
+      "sources": [
+        "snl-israel"
+      ]
+    },
+    {
+      "id": "israel-17",
+      "title": "Med i Eurovision",
+      "text": "Israel ligger i Asia, men får være med i Eurovision fordi tv-kanalen der er med i samarbeidet. Landet har vunnet fire ganger, første gang i 1978.",
+      "sources": [
+        "snl-eurovision-song-contest"
+      ]
+    },
+    {
+      "id": "israel-18",
+      "title": "Innsjøen med navn fra Bibelen",
+      "text": "Genesaretsjøen ligger 209 meter under havet. Mye av drikkevannet i Israel har kommet derfra. Den er 21 kilometer lang og full av fisk.",
+      "sources": [
+        "snl-genesaretsjoen"
+      ]
+    },
+    {
+      "id": "israel-19",
+      "title": "Hviledag fra fredag kveld",
+      "text": "Jødenes hviledag heter sabbat og varer fra fredag ettermiddag til lørdag kveld. Da skal mennesker og dyr hvile. Dagen begynner med at noen tenner to lys.",
+      "sources": [
+        "snl-sabbat"
+      ]
+    },
+    {
+      "id": "israel-20",
+      "title": "Mer enn halvparten er ørken",
+      "text": "Negev-ørkenen dekker over halve Israel. Helt i sør ligger badebyen Eilat ved Rødehavet. Langs kysten i vest ligger det derimot flate og fruktbare jorder.",
+      "sources": [
+        "snl-negev",
+        "snl-eilat",
+        "snl-israels-geografi"
+      ]
+    }
+  ]
+}

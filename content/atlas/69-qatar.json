@@ -1,0 +1,225 @@
+{
+  "id": "qatar",
+  "order": 69,
+  "name": "Qatar",
+  "label": "Land ved Persiabukta",
+  "place": "qatar",
+  "status": "draft",
+  "accent": "#e6b8d6",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Doha",
+      "sources": [
+        "snl-doha"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "2,87 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "11 637 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "103 m",
+      "sources": [
+        "snl-qatar"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Flytende gass",
+      "sources": [
+        "wits-qat"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-qatar.webp",
+    "caption": "Qatar er en flat halvøy av sand og stein som stikker ut i Persiabukta.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "qatar-1",
+      "title": "Fotball-VM rett før jul",
+      "text": "VM i fotball for menn i 2022 ble spilt i Qatar. Det varte fra 20. november til 18. desember. Argentina slo Frankrike på straffer i finalen og vant for tredje gang.",
+      "sources": [
+        "snl-fotball-vm-i-2022-menn"
+      ]
+    },
+    {
+      "id": "qatar-2",
+      "title": "Hvem bygde stadionene?",
+      "text": "Qatar bygde sju nye stadioner til fotball-VM. Arbeidet ble gjort av folk fra andre land, og mange hadde det svært dårlig. Organisasjoner som jobber for menneskerettigheter, kalte forholdene slavelignende.",
+      "sources": [
+        "snl-fotball-vm-i-2022-menn"
+      ]
+    },
+    {
+      "id": "qatar-3",
+      "title": "Bare én av ti er qatarer",
+      "text": "Rundt 11 prosent av innbyggerne er statsborgere i Qatar. Resten har kommet for å jobbe, blant annet fra India, Nepal og Filippinene. Det bor langt flere menn enn kvinner i landet.",
+      "sources": [
+        "snl-qatars-befolkning",
+        "snl-qatar"
+      ]
+    },
+    {
+      "id": "qatar-4",
+      "title": "Fra fattig til rik på få tiår",
+      "text": "Før det ble funnet olje, var Qatar blant de fattigste stedene på Den arabiske halvøy, med under 50 000 mennesker. Nå er landet et av verdens rikeste, målt per innbygger.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-qatar"
+      ]
+    },
+    {
+      "id": "qatar-5",
+      "title": "TV-kanalen fra Doha",
+      "text": "Al Jazeera startet i Qatar i 1996 og ble snart kjent i hele verden. I 2017 krevde blant andre Saudi-Arabia og Jordan at kanalen skulle stenges. Den sender fortsatt og har kontorer i 95 land (2024).",
+      "sources": [
+        "snl-al-jazeera"
+      ]
+    },
+    {
+      "id": "qatar-6",
+      "title": "Oryxen er nasjonaldyret",
+      "text": "Den hvite antilopen arabiaoryx har lange, tynne horn og er nasjonaldyret i Qatar. Den ble nesten utryddet, og landet har egne tiltak for å ta vare på den.",
+      "sources": [
+        "snl-qatar",
+        "snl-oryxantiloper"
+      ]
+    },
+    {
+      "id": "qatar-7",
+      "title": "Norsk aluminium i ørkenen",
+      "text": "Norsk Hydro eier halvparten av et stort aluminiumsverk i Qatar sammen med et selskap fra landet. Verket heter Qatalum og åpnet i 2010. Det er bygd for å lage 585 000 tonn i året.",
+      "sources": [
+        "snl-qatar",
+        "snl-okonomi-og-naringsliv-i-qatar"
+      ]
+    },
+    {
+      "id": "qatar-8",
+      "title": "Kunstgjødsel med norsk hjelp",
+      "text": "Norsk Hydro var med på å starte en gjødselfabrikk i Qatar i 1969. Den ble verdens største anlegg for urea, som får planter til å vokse. Nordmennene solgte seg ut i 2020.",
+      "sources": [
+        "snl-qatar"
+      ]
+    },
+    {
+      "id": "qatar-9",
+      "title": "Flatt som en pannekake",
+      "text": "Det høyeste punktet i Qatar er bare 103 meter over havet. Resten er flat ørken med sand og stein. Halvøya er 160 kilometer lang og under 90 kilometer bred, og nesten hele kanten er kyst.",
+      "sources": [
+        "snl-qatar"
+      ]
+    },
+    {
+      "id": "qatar-10",
+      "title": "Et flagg som er veldig langt",
+      "text": "Qatars flagg er mer enn dobbelt så langt som det er høyt. Det er hvitt og brunlilla, med en kant som ser ut som tenner. Et lignende flagg var i bruk allerede i 1860.",
+      "sources": [
+        "snl-qatars-flagg-og-vapen"
+      ],
+      "note": "28:11 = 2,5"
+    },
+    {
+      "id": "qatar-11",
+      "title": "Lilla farge fra snegler",
+      "text": "I oldtiden var Qatar kjent for perler og for et lilla fargestoff til klær. Fargen ble laget av snegler og byttet mot varer fra land i øst.",
+      "sources": [
+        "snl-qatars-historie"
+      ]
+    },
+    {
+      "id": "qatar-12",
+      "title": "Perlene som ble utkonkurrert",
+      "text": "Mange i Qatar levde av å dykke etter perler. Så lærte japanerne å dyrke fram perler i skjell, og de var mye billigere. Før andre verdenskrig var det nesten slutt.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-qatar"
+      ]
+    },
+    {
+      "id": "qatar-13",
+      "title": "Gass på flaske til verden",
+      "text": "Qatar har verdens tredje største lagre av naturgass, etter Russland og Iran. Gassen kjøles ned til den blir flytende og fraktes med skip. I 2023 var det over halvparten av eksporten.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-qatar",
+        "wits-qat"
+      ],
+      "note": "59,2 / 97,8 = 61 prosent"
+    },
+    {
+      "id": "qatar-14",
+      "title": "Fly fra et lite land",
+      "text": "Qatar Airways begynte å fly i 1994. I 2022 hadde selskapet 257 fly og fraktet 18,5 millioner passasjerer. Det er over seks ganger så mange som bor i hele landet.",
+      "sources": [
+        "snl-qatar-airways"
+      ]
+    },
+    {
+      "id": "qatar-15",
+      "title": "Havnebyen som vokste",
+      "text": "Doha ble grunnlagt i 1825 og var lenge en liten havn for fiskere og perledykkere. I 2018 bodde det 2,4 millioner mennesker der, nesten alle som bor i landet.",
+      "sources": [
+        "snl-doha"
+      ]
+    },
+    {
+      "id": "qatar-16",
+      "title": "Sandstorm om våren",
+      "text": "Det blåser ofte opp til sandstorm i Qatar, særlig om våren. Om sommeren kan det bli 50 grader, og lufta er fuktig fra havet. En vanlig vinterdag er det rundt 20 grader.",
+      "sources": [
+        "snl-qatar"
+      ]
+    },
+    {
+      "id": "qatar-17",
+      "title": "Krise med naboene",
+      "text": "Saudi-Arabia er det eneste landet Qatar grenser til på land. I 2017 kom det til krise mellom Qatar og flere naboland, og de innførte handelsblokade.",
+      "sources": [
+        "snl-qatar",
+        "snl-qatars-geografi",
+        "snl-al-jazeera"
+      ]
+    },
+    {
+      "id": "qatar-18",
+      "title": "En familie med mye makt",
+      "text": "Familien Al Thani har styrt i Qatar siden midten av 1800-tallet. Lederen kalles emir. Folket velger de fleste av dem som gir emiren råd, men politiske partier er ikke lov.",
+      "sources": [
+        "snl-qatars-historie",
+        "snl-qatar",
+        "snl-qatars-politiske-system"
+      ]
+    },
+    {
+      "id": "qatar-19",
+      "title": "Kameler, hester og perler",
+      "text": "I middelalderen var Qatar kjent for å avle kameler og hester. Handelsskip på vei mellom Mesopotamia og India passerte like utenfor, og perlene herfra var ettertraktet.",
+      "sources": [
+        "snl-qatars-historie"
+      ]
+    },
+    {
+      "id": "qatar-20",
+      "title": "Drikkevann av sjøvann",
+      "text": "Det finnes nesten ikke ferskvann i Qatar. Derfor tar de saltet ut av sjøvannet, og det krever mye energi. Skal noe vokse på jordene, må det vannes.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-qatar",
+        "snl-qatar"
+      ]
+    }
+  ]
+}

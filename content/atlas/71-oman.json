@@ -1,0 +1,228 @@
+{
+  "id": "oman",
+  "order": 71,
+  "name": "Oman",
+  "label": "Land på Den arabiske halvøy",
+  "place": "oman",
+  "status": "draft",
+  "accent": "#ffb59c",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Muscat",
+      "sources": [
+        "snl-muscat"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "5,49 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "309 500 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Jabal Shams, 3035 m",
+      "sources": [
+        "snl-omans-geografi"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Råolje",
+      "sources": [
+        "wits-omn"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-oman.webp",
+    "caption": "Oman har fjell i nord og ørken innenfor. Kysten er omtrent 2000 km lang.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "oman-1",
+      "title": "Fisketorget er tegnet av nordmenn",
+      "text": "I hovedstaden Muscat ligger et nytt fiskemarked som er tegnet av Snøhetta. Det er det norske arkitektkontoret som også tegnet Operaen i Oslo.",
+      "sources": [
+        "snl-muscat",
+        "snl-oman",
+        "snl-snohetta-arkitektkontor"
+      ]
+    },
+    {
+      "id": "oman-2",
+      "title": "Herskeren flyttet til Afrika",
+      "text": "Oman hadde en gang makt flere steder rundt Det indiske hav. Øya Zanzibar i Øst-Afrika ble til og med stedet der sultanen bodde.",
+      "sources": [
+        "snl-oman",
+        "snl-omans-historie",
+        "snl-zanzibar"
+      ]
+    },
+    {
+      "id": "oman-3",
+      "title": "Lukket land til 1970",
+      "text": "Fram til 1970 var Oman nesten stengt for resten av verden. Så tok sønnen Qaboos makten fra faren sin. Han bygde ut landet med oljepenger og styrte i 50 år.",
+      "sources": [
+        "snl-oman",
+        "snl-omans-historie"
+      ]
+    },
+    {
+      "id": "oman-4",
+      "title": "Omtrent så stort som Norge",
+      "text": "Oman er litt mindre enn Fastlands-Norge, og det bodde 5,5 millioner mennesker der i 2025. Bare en tusendel av jorda i Oman kan dyrkes. Resten er mest fjell og ørken.",
+      "sources": [
+        "vb-areal",
+        "vb-folketall",
+        "snl-okonomi-og-naringsliv-i-oman"
+      ]
+    },
+    {
+      "id": "oman-5",
+      "title": "Fire slags skilpadder",
+      "text": "Fire arter av havskilpadder kommer opp på strendene i Oman for å legge egg. Er sanden over 30 grader, blir de fleste ungene hos den grønne havskilpadden hunner.",
+      "sources": [
+        "snl-dyreliv-i-oman",
+        "snl-gronn-havskilpadde"
+      ]
+    },
+    {
+      "id": "oman-6",
+      "title": "Antilopen kom tilbake",
+      "text": "Den hvite antilopen arabiaoryx ble nesten borte fordi folk jaktet på den. Nå er den satt ut igjen i Oman.",
+      "sources": [
+        "snl-dyreliv-i-oman",
+        "snl-oryxantiloper"
+      ]
+    },
+    {
+      "id": "oman-7",
+      "title": "Sindbad og de sju reisene",
+      "text": "Sjømannen Sindbad er med i «Tusen og én natt». Historiene bygger på gamle skipperskrøner fra tida da arabiske seilskip krysset Det indiske hav.",
+      "sources": [
+        "snl-sindbad-sjofareren",
+        "snl-oman"
+      ]
+    },
+    {
+      "id": "oman-8",
+      "title": "Båter med trekantet seil",
+      "text": "En dhow er en smal seilbåt med skrått seil. Slike båter har vært brukt i Rødehavet og Det indiske hav i rundt 2000 år, både til fiske og til å frakte varer.",
+      "sources": [
+        "snl-dhow"
+      ]
+    },
+    {
+      "id": "oman-9",
+      "title": "Et stykke land for seg selv",
+      "text": "Helt nord i Oman ligger Musandam, en halvøy med bratte fjell. Den er skilt fra resten av landet av Emiratene. Fjellet Jabal al-Harim er 2087 meter høyt.",
+      "sources": [
+        "snl-musandam"
+      ]
+    },
+    {
+      "id": "oman-10",
+      "title": "Skipene passerer her",
+      "text": "Nord for Oman ligger Hormuzstredet. Det er den eneste veien ut av Persiabukta for skip. Iran har flere ganger truet med å stenge det, og da ville mange land ha merket det.",
+      "sources": [
+        "snl-hormuzstredet"
+      ]
+    },
+    {
+      "id": "oman-11",
+      "title": "Geitedyret i fjellet",
+      "text": "Arabiatharen ligner en geit og lever i fjellene i nord. Det finnes ikke mange igjen. Den lever bare i dette området.",
+      "sources": [
+        "snl-dyreliv-i-oman"
+      ]
+    },
+    {
+      "id": "oman-12",
+      "title": "Et flagg med riksvåpen",
+      "text": "Flagget til Oman er rødt, hvitt og grønt og har riksvåpenet øverst i hjørnet. Det ble innført i 1970, samme år som Qaboos tok over. Marinen har et eget blått flagg.",
+      "sources": [
+        "snl-omans-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "oman-13",
+      "title": "Rasteplass for fugler",
+      "text": "Over 470 fuglearter er sett i Oman. Enorme mengder stopper her vår og høst når de er på trekk. Helt i sør finnes det fugler som ellers hører hjemme i Afrika.",
+      "sources": [
+        "snl-dyreliv-i-oman"
+      ]
+    },
+    {
+      "id": "oman-14",
+      "title": "Portugisiske fort",
+      "text": "Portugal hadde makten i deler av Oman fra begynnelsen av 1500-tallet til 1650. I Muscat står det fortsatt to gamle portugisiske fort.",
+      "sources": [
+        "snl-oman",
+        "snl-muscat"
+      ]
+    },
+    {
+      "id": "oman-15",
+      "title": "Røkelse på Den arabiske halvøy",
+      "text": "De eldste sporene etter røkelse i verden er funnet på Den arabiske halvøy og er nesten 7000 år gamle. Røkelse ble solgt til både Europa og Egypt.",
+      "sources": [
+        "snl-rokelse"
+      ]
+    },
+    {
+      "id": "oman-16",
+      "title": "Kameler og dadler",
+      "text": "I oasene i Oman dyrkes det mest dadler. Mange holder også kameler, og landet er blant dem som lager mest kjøtt på Den arabiske halvøy. Likevel må de kjøpe mye mat fra andre land.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-oman"
+      ]
+    },
+    {
+      "id": "oman-17",
+      "title": "En by mellom fjellene",
+      "text": "Muscat ligger som en smal stripe mellom havet og nakne fjell. I 2018 bodde det cirka 1,45 millioner mennesker der. Byen har solgt fisk og dadler til andre land i lang tid.",
+      "sources": [
+        "snl-muscat"
+      ]
+    },
+    {
+      "id": "oman-18",
+      "title": "Slanger i havet",
+      "text": "Det er kjent ni slags havslanger ved kysten av Oman. Noen av dem er svært giftige. På land lever det 19 andre slangearter.",
+      "sources": [
+        "snl-dyreliv-i-oman"
+      ]
+    },
+    {
+      "id": "oman-19",
+      "title": "Sultanen bestemmer",
+      "text": "Oman styres av en sultan, og politiske partier er forbudt. Den nåværende, Haitham bin Tariq, tok over etter fetteren sin i 2020.",
+      "sources": [
+        "snl-omans-politiske-system",
+        "snl-oman"
+      ]
+    },
+    {
+      "id": "oman-20",
+      "title": "Litt mindre olje enn naboene",
+      "text": "Oman har mindre olje enn de andre landene i området. Men i 2023 var råolje likevel nesten halvparten av det landet solgte til utlandet.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-oman",
+        "wits-omn"
+      ],
+      "note": "25,6 / 59,0 = 43 prosent"
+    }
+  ]
+}

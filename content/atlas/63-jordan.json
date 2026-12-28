@@ -1,0 +1,219 @@
+{
+  "id": "jordan",
+  "order": 63,
+  "name": "Jordan",
+  "label": "Land i Midtøsten",
+  "place": "jordan",
+  "status": "draft",
+  "accent": "#f3c3a0",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Amman",
+      "sources": [
+        "snl-amman"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "11,5 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "89 318 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "1823 m",
+      "sources": [
+        "snl-jordans-geografi"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Klær",
+      "sources": [
+        "wits-jor"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-jordan.webp",
+    "caption": "Jordan har bare 26 kilometer kyst, ved byen Akaba helt i sør.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "jordan-1",
+      "title": "Byen hogd ut av fjellet",
+      "text": "Petra er en over 2000 år gammel by som er hogd inn i bratte klipper av sandstein. For å komme dit må du gå gjennom ei to kilometer lang og trang kløft.",
+      "sources": [
+        "snl-petra-ruinby"
+      ]
+    },
+    {
+      "id": "jordan-2",
+      "title": "Skattkammeret",
+      "text": "Det første du ser når du kommer inn i Petra, er en høy fasade med søyler. Den kalles skattkammeret. Ruinene var ukjente for resten av verden til 1812.",
+      "sources": [
+        "snl-petra-ruinby"
+      ]
+    },
+    {
+      "id": "jordan-3",
+      "title": "Folket som eide veiene",
+      "text": "Nabateerne levde av karavaner. De styrte handelen gjennom ørkenen fra Petra, der det kan ha bodd 40 000 mennesker. I år 105 tok romerne over.",
+      "sources": [
+        "snl-nabateere",
+        "snl-petra-ruinby"
+      ]
+    },
+    {
+      "id": "jordan-4",
+      "title": "Lawrence av Arabia",
+      "text": "Den britiske offiseren Lawrence kjempet sammen med arabere mot Det osmanske riket fra 1916 til 1918. Filmen «Lawrence of Arabia» handler om ham.",
+      "sources": [
+        "snl-thomas-edward-lawrence"
+      ]
+    },
+    {
+      "id": "jordan-5",
+      "title": "Oppkalt etter ei elv",
+      "text": "Landet Jordan har navn etter elva på grensen mot vest. Her ble Jesus døpt, forteller Bibelen. Elva er 350 kilometer lang og ender i Dødehavet.",
+      "sources": [
+        "snl-jordan",
+        "snl-jordan-elv"
+      ]
+    },
+    {
+      "id": "jordan-6",
+      "title": "Husly til naboene",
+      "text": "Jordan har tatt imot flyktninger i mange omganger. Fra krigen i Syria kom det over 600 000. Mange innbyggere har også familie fra Palestina.",
+      "sources": [
+        "snl-jordan"
+      ]
+    },
+    {
+      "id": "jordan-7",
+      "title": "Det eldste kartet",
+      "text": "I en gammel kirke i Madaba ble det i 1896 funnet et kart laget av små steiner. Det er det eldste kartet vi kjenner over landene rundt Jerusalem.",
+      "sources": [
+        "snl-madaba"
+      ]
+    },
+    {
+      "id": "jordan-8",
+      "title": "Korallrev i ørkenlandet",
+      "text": "Jordan er nesten bare ørken, men helt i sør har landet en liten bit av Rødehavet. I korallrevene der lever det over 1000 slags fisk.",
+      "sources": [
+        "snl-jordan"
+      ]
+    },
+    {
+      "id": "jordan-9",
+      "title": "Kongen som var soldat",
+      "text": "Kong Abdullah har styrt Jordan siden 1999. Før det var han sjef for landets spesialstyrker. Han gikk på skole i både Storbritannia og USA.",
+      "sources": [
+        "snl-abdullah-2-bin-hussein"
+      ]
+    },
+    {
+      "id": "jordan-10",
+      "title": "Løver og strutser er borte",
+      "text": "For litt over hundre år siden levde det løver, geparder og strutser i Jordan. Nå finnes ulv, gaseller, steinbukk og noen få leoparder.",
+      "sources": [
+        "snl-jordan"
+      ]
+    },
+    {
+      "id": "jordan-11",
+      "title": "Norge rydder miner",
+      "text": "Norsk Folkehjelp har hjulpet til med å fjerne landminer i Jordan. Slike miner kan ligge skjult i jorda i mange år. Norge har hatt ambassade i Amman siden 1994.",
+      "sources": [
+        "snl-jordan"
+      ]
+    },
+    {
+      "id": "jordan-12",
+      "title": "Gjødsel fra ørkenen",
+      "text": "Under ørkenen ligger det store mengder fosfat, og fra Dødehavet hentes kalium. Begge deler blir gjødsel. Jordan er blant de landene som selger mest fosfat.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-jordan"
+      ]
+    },
+    {
+      "id": "jordan-13",
+      "title": "Klær til Amerika",
+      "text": "I 2023 var klær det Jordan solgte mest av til utlandet. USA er den største kunden. Jordan har nesten ikke olje, i motsetning til naboene.",
+      "sources": [
+        "wits-jor",
+        "snl-okonomi-og-naringsliv-i-jordan"
+      ]
+    },
+    {
+      "id": "jordan-14",
+      "title": "Lite vann",
+      "text": "Vannmangel er et stort problem i Jordan. Elvevann brukes til å vanne jordene i Jordandalen. Bare litt over én prosent av landet er dekket av skog.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-jordan",
+        "snl-jordan"
+      ]
+    },
+    {
+      "id": "jordan-15",
+      "title": "Teateret i storbyen",
+      "text": "Amman er en moderne storby, men har også et stort romersk amfiteater. Folk har bodd på stedet i mer enn 9000 år, lenge før romerne kom.",
+      "sources": [
+        "snl-amman"
+      ]
+    },
+    {
+      "id": "jordan-16",
+      "title": "Stjernen med sju tagger",
+      "text": "Flagget ligner på det palestinske, men har en hvit stjerne i den røde trekanten. Stjernen har sju tagger. Flagget er fra 1928.",
+      "sources": [
+        "snl-jordans-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "jordan-17",
+      "title": "Folk som flytter med dyrene",
+      "text": "Beduinene har levd i ørkenen med kameler, sauer og geiter i mange hundre år. Noen få i Jordan flytter fortsatt etter vann og beite.",
+      "sources": [
+        "snl-beduiner",
+        "snl-jordan"
+      ]
+    },
+    {
+      "id": "jordan-18",
+      "title": "Fred etter 46 år",
+      "text": "Jordan og Israel var i krig i 1948 og 1967. I 1994 skrev de under på en fredsavtale. Den gjelder fortsatt, og de to landene deler både Dødehavet og kysten mot Rødehavet.",
+      "sources": [
+        "snl-jordan"
+      ]
+    },
+    {
+      "id": "jordan-19",
+      "title": "Romerby i godt stand",
+      "text": "Jerash ligger 48 kilometer nord for Amman. Byen er kjent for ruinene av Gerasa, som var en by i oldtiden. I 2015 bodde det rundt 50 000 mennesker i den nye byen ved siden av.",
+      "sources": [
+        "snl-jerash"
+      ]
+    },
+    {
+      "id": "jordan-20",
+      "title": "Vokste med millioner",
+      "text": "I 2010 bodde det 7,2 millioner mennesker i Jordan. Åtte år senere var de nesten ti millioner. Det meste skyldes kriger i nabolandene.",
+      "sources": [
+        "snl-jordans-befolkning"
+      ]
+    }
+  ]
+}

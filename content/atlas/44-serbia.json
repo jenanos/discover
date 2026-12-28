@@ -1,0 +1,220 @@
+{
+  "id": "serbia",
+  "order": 44,
+  "name": "Serbia",
+  "label": "Land på Balkan",
+  "place": "serbia",
+  "status": "draft",
+  "accent": "#f2b0a8",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Beograd",
+      "sources": [
+        "snl-beograd"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "6,55 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "77 474 km²",
+      "sources": [
+        "snl-serbia"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Midžor, 2169 m",
+      "sources": [
+        "snl-serbias-geografi"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Kabler til biler",
+      "sources": [
+        "wits-srb"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-serbia.webp",
+    "caption": "Kosovo er tegnet som et eget land, men Serbia regner det som sitt.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "serbia-1",
+      "title": "Flest store seirer i tennis",
+      "text": "Novak Djokovic fra Serbia har vunnet 24 av de største turneringene i tennis, flere enn noen annen mann. Han har også OL-gull og har tjent over 200 millioner dollar i premier.",
+      "sources": [
+        "snl-novak-djokovic"
+      ]
+    },
+    {
+      "id": "serbia-2",
+      "title": "Seks timer uten å røre seg",
+      "text": "I 1974 stilte kunstneren Marina Abramović seg foran publikum i seks timer. På et bord lå 72 ting, blant annet en rose, en fjær og en revolver. De kunne gjøre hva de ville med henne.",
+      "sources": [
+        "snl-marina-abramovic"
+      ]
+    },
+    {
+      "id": "serbia-3",
+      "title": "Donaus trange port",
+      "text": "På grensen til Romania presser Donau seg gjennom fjellene. Stedet heter Jernporten, og på det smaleste er kløften bare 150 meter bred. Nå ligger det en demning og to kraftverk der.",
+      "sources": [
+        "snl-jernporten"
+      ]
+    },
+    {
+      "id": "serbia-4",
+      "title": "Mannen som regnet ut istidene",
+      "text": "Milutin Milanković var professor i Beograd. Han fant ut at små endringer i jordas bane rundt sola får klimaet til å skifte. Det forklarer mye av hvorfor istidene kom og gikk.",
+      "sources": [
+        "snl-milutin-milankovi"
+      ]
+    },
+    {
+      "id": "serbia-5",
+      "title": "Folk ved Donau for 8000 år siden",
+      "text": "Ved Donau i Serbia ligger Lepenski Vir. Der bodde det folk for rundt 8000 år siden, mens Norge ennå var i steinalderen. Det er den eldste bosetningen man kjenner i landet.",
+      "sources": [
+        "snl-serbias-historie"
+      ],
+      "note": "«eldste kjente bosetting»"
+    },
+    {
+      "id": "serbia-6",
+      "title": "Leser to alfabeter",
+      "text": "Serberne skriver både med kyrilliske bokstaver og med de samme som vi bruker. Kyrillisk er tradisjonen, og det er blitt mer brukt igjen siden 1990-tallet.",
+      "sources": [
+        "snl-serbisk"
+      ]
+    },
+    {
+      "id": "serbia-7",
+      "title": "Skriv som du snakker",
+      "text": "På 1800-tallet laget Vuk Karadžić et nytt skriftspråk for serberne. Han bygde på språket til vanlige folk, og ordene skulle skrives slik de ble sagt. Han samlet også eventyr og viser.",
+      "sources": [
+        "snl-vuk-karad-i",
+        "snl-serbia"
+      ]
+    },
+    {
+      "id": "serbia-8",
+      "title": "Slaget som aldri blir glemt",
+      "text": "I 1389 tapte serberne et stort slag mot osmanene på Kosovosletta. Landet kom under osmansk styre i nesten 500 år. Mange av de gamle folkesangene handler om slaget.",
+      "sources": [
+        "snl-serbias-historie",
+        "snl-serbia"
+      ]
+    },
+    {
+      "id": "serbia-9",
+      "title": "Keiseren fra Niš",
+      "text": "Konstantin den store ble født i byen Niš. Han ble keiser i Romerriket i 306 og gjorde riket kristent. Den nye hovedstaden hans fikk navnet Konstantinopel, og nå heter den Istanbul.",
+      "sources": [
+        "snl-ni",
+        "snl-konstantin-den-store"
+      ]
+    },
+    {
+      "id": "serbia-10",
+      "title": "Festningen der elvene møtes",
+      "text": "Beograd ligger der elva Sava renner ut i Donau. På en klippe over elvene står festningen Kalemegdan fra 1700-tallet. Nå er den museum.",
+      "sources": [
+        "snl-beograd"
+      ]
+    },
+    {
+      "id": "serbia-11",
+      "title": "Museet som var stengt i 15 år",
+      "text": "Serbias nasjonalmuseum har over 400 000 gjenstander. Det stengte i 2003 for å pusses opp, og folk måtte vente helt til 2018 før det åpnet igjen.",
+      "sources": [
+        "snl-beograd"
+      ]
+    },
+    {
+      "id": "serbia-12",
+      "title": "Ledninger til hele Europa",
+      "text": "Den største eksportvaren til Serbia i 2023 var ferdige kabelsett til biler. De ble solgt for 1,8 milliarder dollar. Kobbermalm kom på andreplass. Tyskland kjøper mest fra landet.",
+      "sources": [
+        "wits-srb"
+      ]
+    },
+    {
+      "id": "serbia-13",
+      "title": "Lappeteppet Vojvodina",
+      "text": "Vojvodina i nord er flatt som en pannekake og har mye av landets korn. Der bor det serbere, ungarere, slovaker, rumenere og kroater. Området har sin egen regjering.",
+      "sources": [
+        "snl-vojvodina",
+        "snl-okonomi-og-naringsliv-i-serbia"
+      ]
+    },
+    {
+      "id": "serbia-14",
+      "title": "Kulturhovedstad ved Donau",
+      "text": "Novi Sad er Serbias nest største by, med rundt 260 000 innbyggere i 2022. Det var blant de europeiske kulturhovedstedene i 2021. Tre av broene over Donau ble ødelagt av NATO-fly i 1999.",
+      "sources": [
+        "snl-novi-sad"
+      ]
+    },
+    {
+      "id": "serbia-15",
+      "title": "En fjerdedel døde",
+      "text": "I første verdenskrig mistet Serbia en fjerdedel av befolkningen. Etterpå ble det en del av et nytt rike som siden fikk navnet Jugoslavia.",
+      "sources": [
+        "snl-serbia"
+      ]
+    },
+    {
+      "id": "serbia-16",
+      "title": "Lederen som holdt Jugoslavia samlet",
+      "text": "Josip Broz Tito styrte Jugoslavia fra Beograd i 35 år. Han var kommunist, men brøt med Stalin og Sovjetunionen. Han døde i 1980, og rundt ti år senere falt landet fra hverandre.",
+      "sources": [
+        "snl-josip-broz-tito"
+      ]
+    },
+    {
+      "id": "serbia-17",
+      "title": "Dobbel ørn",
+      "text": "I riksvåpenet til Serbia er det en hvit ørn med to hoder og krone. Flagget har de samme fargene som det russiske, men i motsatt rekkefølge.",
+      "sources": [
+        "snl-serbias-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "serbia-18",
+      "title": "Alle bilene fra Kragujevac",
+      "text": "Byen Kragujevac er kjent for industri. Der lages det blant annet biler, verktøymaskiner og hermetikk. Biler er blant de viktigste varene Serbia selger til utlandet.",
+      "sources": [
+        "snl-kragujevac",
+        "snl-serbia"
+      ]
+    },
+    {
+      "id": "serbia-19",
+      "title": "Snø i 160 dager",
+      "text": "Kopaonik er det største fjellmassivet i Serbia, 80 kilometer langt og 40 kilometer bredt. Snøen ligger rundt 160 dager i året, så folk kommer hit for å gå på ski.",
+      "sources": [
+        "snl-kopaonik"
+      ]
+    },
+    {
+      "id": "serbia-20",
+      "title": "Norske fly over Serbia",
+      "text": "I 1999 bombet NATO mål i Serbia for å stoppe krigen i Kosovo. Norske kampfly var med. I dag har Norge ambassade i Beograd, og den dekker også Montenegro og Nord-Makedonia.",
+      "sources": [
+        "snl-serbia"
+      ]
+    }
+  ]
+}

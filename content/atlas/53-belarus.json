@@ -1,0 +1,221 @@
+{
+  "id": "belarus",
+  "order": 53,
+  "name": "Belarus",
+  "label": "Land i Øst-Europa",
+  "place": "belarus",
+  "status": "draft",
+  "accent": "#a8dcae",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Minsk",
+      "sources": [
+        "snl-minsk"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "9,08 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "207 629 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Skog",
+      "value": "En tredel av landet",
+      "sources": [
+        "snl-belarus"
+      ]
+    },
+    {
+      "label": "Mest eksport (2021)",
+      "value": "Ost",
+      "sources": [
+        "wits-blr"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-belarus.webp",
+    "caption": "Belarus er flatt og har ingen kyst. Isen lagde haugene midt i landet.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "belarus-1",
+      "title": "Fiolinisten som vant for Norge",
+      "text": "Alexander Rybak ble født i Belarus og kom til Norge som liten. Han lærte å spille fele av faren. I 2009 vant han Eurovision for Norge med sangen «Fairytale».",
+      "sources": [
+        "snl-alexander-rybak"
+      ]
+    },
+    {
+      "id": "belarus-2",
+      "title": "Gift med Ole Einar Bjørndalen",
+      "text": "Darja Domratsjeva fra Belarus har vunnet fire OL-gull i skiskyting. I 2016 giftet hun seg med nordmannen Ole Einar Bjørndalen, og samme år fikk de en datter.",
+      "sources": [
+        "snl-darja-domratsjeva"
+      ]
+    },
+    {
+      "id": "belarus-3",
+      "title": "Skiftet navn på norsk",
+      "text": "Til 2022 sa vi Hviterussland på norsk. Nå heter landet Belarus, som er det navnet folk der bruker selv. Navnet er fra middelalderen, og ingen vet sikkert hva det kommer av.",
+      "sources": [
+        "snl-belarus"
+      ]
+    },
+    {
+      "id": "belarus-4",
+      "title": "Kuer som svever",
+      "text": "Maleren Marc Chagall ble født i byen Vitebsk. I bildene hans svever mennesker og husdyr over hustakene. Han flyttet til Paris og ble verdensberømt.",
+      "sources": [
+        "snl-marc-chagall"
+      ]
+    },
+    {
+      "id": "belarus-5",
+      "title": "Baklengs salto på en planke",
+      "text": "Olga Korbut var den første som tok baklengs salto på bom. Hun kom fra Belarus, men turnet for Sovjetunionen. I OL i 1972 vant hun tre gull.",
+      "sources": [
+        "snl-olga-korbut"
+      ]
+    },
+    {
+      "id": "belarus-6",
+      "title": "Broderi på flagget",
+      "text": "Langs kanten av flagget går et rødt og hvitt mønster. Det er hentet fra gamle, broderte duker som ble brukt ved høytider.",
+      "sources": [
+        "snl-belarus-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "belarus-7",
+      "title": "Et forbudt flagg",
+      "text": "Før 1995 hadde Belarus et flagg i hvitt og rødt. Så byttet president Lukasjenka det ut. Nå bruker de som er imot ham, det gamle flagget når de protesterer.",
+      "sources": [
+        "snl-belarus-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "belarus-8",
+      "title": "Samme president siden 1994",
+      "text": "Aljaksandr Lukasjenka har vært president siden 1994. Andre land mener valgene er jukset med, og folk som protesterer, blir fengslet. Noen kaller ham Europas siste diktator.",
+      "sources": [
+        "snl-aljaksandr-lukasjenka",
+        "snl-belarus"
+      ]
+    },
+    {
+      "id": "belarus-9",
+      "title": "Fredsprisvinner i fengsel",
+      "text": "Ales Bjaljatski har kjempet for menneskerettigheter i Belarus i mange år og er blitt fengslet for det. I 2022 fikk han Nobels fredspris mens han satt i fengsel.",
+      "sources": [
+        "snl-ales-bjaljatski"
+      ]
+    },
+    {
+      "id": "belarus-10",
+      "title": "Nobelpris for stemmene til vanlige folk",
+      "text": "Svetlana Aleksijevitsj intervjuer folk om krig og ulykker og gjør svarene til bøker. Den mest kjente handler om Tsjernobyl. Hun fikk Nobelprisen i litteratur i 2015.",
+      "sources": [
+        "snl-svetlana-aleksijevitsj"
+      ]
+    },
+    {
+      "id": "belarus-11",
+      "title": "Størst uten kyst",
+      "text": "Belarus er det største landet i Europa som ikke har kyst. Det er like stort som to tredeler av Fastlands-Norge, men nesten helt flatt.",
+      "sources": [
+        "snl-belarus"
+      ],
+      "note": "207 629 / 323 807 = 0,64"
+    },
+    {
+      "id": "belarus-12",
+      "title": "Haugene fra istiden",
+      "text": "Under siste istid stoppet isen midt i Belarus. Der la den igjen lange rygger av stein og grus. Nord for dem ligger det tusenvis av små sjøer og myrer.",
+      "sources": [
+        "snl-belarus-geografi"
+      ]
+    },
+    {
+      "id": "belarus-13",
+      "title": "Storken er landets fugl",
+      "text": "Den hvite storken trives godt på jordene i Belarus og er et gammelt symbol på landet. I skogene lever orrfugl og storfugl, akkurat som i Norge.",
+      "sources": [
+        "snl-belarus",
+        "snl-dyreliv-i-belarus"
+      ]
+    },
+    {
+      "id": "belarus-14",
+      "title": "Skogen på grensen",
+      "text": "Belarus deler en av de største urskogene i Europa med Polen. Her lever visenten, den europeiske bisonen. Før var det bare konger og tsarer som fikk jakte her.",
+      "sources": [
+        "snl-belarus",
+        "snl-bia-owieska-skogen"
+      ]
+    },
+    {
+      "id": "belarus-15",
+      "title": "Biblioteket med kafé i 22. etasje",
+      "text": "Nasjonalbiblioteket i Minsk åpnet i 2006 og har rundt 14 millioner bøker. Der er det også treningssenter, teater og en kafé i 22. etasje med god utsikt.",
+      "sources": [
+        "snl-minsk"
+      ]
+    },
+    {
+      "id": "belarus-16",
+      "title": "To språk, men ett tar over",
+      "text": "Belarusisk og russisk er begge offisielle språk. Færre og færre sier at belarusisk er morsmålet deres. I 2024 var det litt over halvparten.",
+      "sources": [
+        "snl-belarus"
+      ],
+      "note": "54 prosent"
+    },
+    {
+      "id": "belarus-17",
+      "title": "Nedfall over grensen",
+      "text": "Tsjernobyl ligger i Ukraina, bare to mil fra grensen til Belarus. Da reaktoren eksploderte i 1986, falt mye radioaktivt støv over Belarus, og tusener måtte flytte.",
+      "sources": [
+        "snl-tsjernobyl"
+      ]
+    },
+    {
+      "id": "belarus-18",
+      "title": "Gjødsel fra dypet",
+      "text": "I 2018 kom nesten hvert femte tonn kalium i verden fra Belarus. Kalium graves ut av gruver og brukes i gjødsel, så korn og poteter vokser bedre.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-belarus",
+        "snl-kaliumgjodsel"
+      ],
+      "note": "17,7 prosent"
+    },
+    {
+      "id": "belarus-19",
+      "title": "Ost til Russland",
+      "text": "Ost ga mest penger av alt Belarus solgte til utlandet i 2021. Russland er den største kunden. Landet selger også mye trelast og sponplater.",
+      "sources": [
+        "wits-blr"
+      ]
+    },
+    {
+      "id": "belarus-20",
+      "title": "Gummi av løvetann",
+      "text": "Jorda i Belarus er ikke særlig god, men bøndene dyrker poteter, rug og lin. De har også en egen løvetann som inneholder gummi.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-belarus"
+      ]
+    }
+  ]
+}

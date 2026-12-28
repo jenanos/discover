@@ -1,0 +1,223 @@
+{
+  "id": "kuwait",
+  "order": 66,
+  "name": "Kuwait",
+  "label": "Land ved Persiabukta",
+  "place": "kuwait",
+  "status": "draft",
+  "accent": "#a5e3d0",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Kuwait by",
+      "sources": [
+        "snl-kuwait"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "4,87 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "17 820 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "306 m",
+      "sources": [
+        "snl-kuwaits-geografi"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Råolje",
+      "sources": [
+        "wits-kwt"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-kuwait.webp",
+    "caption": "Kuwait ligger innerst i Persiabukta. Hele landet er flat ørken.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "kuwait-1",
+      "title": "700 brennende brønner",
+      "text": "Da Irak måtte trekke seg ut av Kuwait i 1991, satte soldatene fyr på over 700 oljebrønner. Røyken og oljen gjorde stor skade på naturen.",
+      "sources": [
+        "snl-kuwait"
+      ]
+    },
+    {
+      "id": "kuwait-2",
+      "title": "Norge hjalp til i 1991",
+      "text": "Irak tok hele Kuwait i 1990. Året etter ble landet befridd av soldater fra mange land. Norge sendte et skip fra Kystvakten og et sanitetskompani som kunne hjelpe skadde.",
+      "sources": [
+        "snl-kuwait"
+      ]
+    },
+    {
+      "id": "kuwait-3",
+      "title": "Femti grader i skyggen",
+      "text": "Om sommeren blir det ofte opptil 50 grader i Kuwait. Om vinteren kan det gå ned mot null. Landet er et av de tørreste i verden.",
+      "sources": [
+        "snl-kuwait"
+      ]
+    },
+    {
+      "id": "kuwait-4",
+      "title": "Perler før olje",
+      "text": "Fram til 1920-årene var perler det viktigste Kuwait solgte. Så begynte Japan å dyrke fram perler i skjell, og handelen stupte. I 1938 ble det funnet olje i stedet.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-kuwait",
+        "snl-kuwaits-historie"
+      ]
+    },
+    {
+      "id": "kuwait-5",
+      "title": "Sangene til perledykkerne",
+      "text": "Mennene som dykket etter perler, hadde egne sanger til hver oppgave på båten. Beduinene i ørkenen hadde sine egne sanger og danser med trommer.",
+      "sources": [
+        "snl-musikk-i-kuwait"
+      ]
+    },
+    {
+      "id": "kuwait-6",
+      "title": "Flest er fra andre land",
+      "text": "Bare rundt tre av ti som bor i Kuwait, er kuwaitere. Resten har kommet for å jobbe, de fleste fra andre land i Asia og Midtøsten.",
+      "sources": [
+        "snl-kuwaits-befolkning",
+        "snl-kuwait"
+      ]
+    },
+    {
+      "id": "kuwait-7",
+      "title": "Lite land, mye olje",
+      "text": "Kuwait er bare litt over en tjuendedel av Fastlands-Norge. Likevel har landet omtrent seks prosent av all kjent olje i verden.",
+      "sources": [
+        "vb-areal",
+        "snl-okonomi-og-naringsliv-i-kuwait"
+      ],
+      "note": "17 820 / 323 807 = 5,5 prosent"
+    },
+    {
+      "id": "kuwait-8",
+      "title": "Oljen renner av seg selv",
+      "text": "Oljefeltet Burgan ligger høyere enn havnene. Derfor kan oljen renne ned til kysten av seg selv. Burgan er det største oljefeltet utenfor Saudi-Arabia.",
+      "sources": [
+        "snl-kuwaits-geografi",
+        "snl-okonomi-og-naringsliv-i-kuwait"
+      ]
+    },
+    {
+      "id": "kuwait-9",
+      "title": "Et fort ble til et land",
+      "text": "Navnet Kuwait kommer av et ord som betyr fort. Folk fra ørkenen slo seg ned her på 1700-tallet. Den samme familien har styrt siden 1756.",
+      "sources": [
+        "snl-kuwait"
+      ]
+    },
+    {
+      "id": "kuwait-10",
+      "title": "Kvinner fikk stemme i 2005",
+      "text": "I Kuwait fikk kvinner stemmerett først i 2005. Fire år senere ble de første kvinnene valgt inn i nasjonalforsamlingen. Mange kvinner tar høyere utdanning i Kuwait.",
+      "sources": [
+        "snl-kuwait"
+      ]
+    },
+    {
+      "id": "kuwait-11",
+      "title": "Sjøkuer i bukta",
+      "text": "I havet utenfor Kuwait lever noen få dugonger. Det er store, rolige sjøkuer som beiter på sjøgress. De kan bli fire meter lange og veie 400 kilo. Arten er truet av jakt.",
+      "sources": [
+        "snl-dyreliv-i-kuwait",
+        "snl-dugong"
+      ]
+    },
+    {
+      "id": "kuwait-12",
+      "title": "Dyr som graver seg ned",
+      "text": "I ørkenen i Kuwait graver mange dyr ganger i sanden for å slippe varmen. Det gjør både springmus, øgler og den giftige hornslangen.",
+      "sources": [
+        "snl-dyreliv-i-kuwait"
+      ]
+    },
+    {
+      "id": "kuwait-13",
+      "title": "Fugler på gjennomreise",
+      "text": "Mer enn 360 fuglearter er sett i Kuwait, men bare 35 av dem hekker der. Resten er på vei et annet sted eller blir over vinteren.",
+      "sources": [
+        "snl-dyreliv-i-kuwait"
+      ]
+    },
+    {
+      "id": "kuwait-14",
+      "title": "Drikkevann fra havet",
+      "text": "Kuwait har ingen elver som renner hele året. Mye av vannet lages av sjøvann. Det krever mye strøm. Derfor er Kuwait blant de landene som bruker mest strøm for hver innbygger.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-kuwait",
+        "snl-kuwaits-geografi"
+      ]
+    },
+    {
+      "id": "kuwait-15",
+      "title": "Nesten all mat er kjøpt",
+      "text": "Svært lite av jorda i Kuwait kan dyrkes. Nesten all mat må kjøpes fra andre land. Til gjengjeld har havet over 200 slags fisk.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-kuwait",
+        "snl-dyreliv-i-kuwait"
+      ]
+    },
+    {
+      "id": "kuwait-16",
+      "title": "Sparegrisen reddet landet",
+      "text": "Kuwait sparte oljepenger til dem som kommer senere, litt som i det norske oljefondet. Etter krigen i 1991 måtte omtrent halvparten brukes til å bygge opp landet igjen.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-kuwait"
+      ]
+    },
+    {
+      "id": "kuwait-17",
+      "title": "Ørkenen kan blomstre",
+      "text": "Etter regn kan ørkenen i Kuwait plutselig få blomster. Plantene lever bare i ett år og bare en kort stund. Resten av tiden er det nesten ikke noe grønt å se i landet.",
+      "sources": [
+        "snl-kuwait"
+      ]
+    },
+    {
+      "id": "kuwait-18",
+      "title": "Bare én øy med folk",
+      "text": "Kuwait har ni øyer, men det bor bare folk på én av dem, Faylakah. Den største, Bubiyan, ligger i nord. Kysten har en stor bukt som gir en trygg havn for skip.",
+      "sources": [
+        "snl-kuwaits-geografi"
+      ]
+    },
+    {
+      "id": "kuwait-19",
+      "title": "En seilbåt i våpenet",
+      "text": "Riksvåpenet viser en dhow, en arabisk seilbåt, på blått hav. Før oljen kom, levde folk her av fiske og av handel med India og Afrika.",
+      "sources": [
+        "snl-kuwaits-flagg-og-vapen",
+        "snl-okonomi-og-naringsliv-i-kuwait"
+      ]
+    },
+    {
+      "id": "kuwait-20",
+      "title": "Gratis skole for kuwaitere",
+      "text": "Alle kuwaitiske barn får gratis skole. Staten gir også stipend til dem som vil studere i andre land. Pengene kommer nesten bare fra oljen.",
+      "sources": [
+        "snl-kuwait"
+      ]
+    }
+  ]
+}

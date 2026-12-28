@@ -35,7 +35,8 @@ def get(slug, search=True):
     try: body = text(fetch('https://snl.no/' + urllib.parse.quote(slug)))
     except urllib.error.HTTPError as e:
         if e.code != 404 or not search: return slug, None, e.code
-        hits = json.loads(fetch('https://snl.no/api/v1/search?limit=1&query=' + urllib.parse.quote(slug.replace('_', ' '))))
+        try: hits = json.loads(fetch('https://snl.no/api/v1/search?limit=1&query=' + urllib.parse.quote(slug.replace('_', ' '))))
+        except Exception as x: return slug, None, repr(x)[:80]
         return get(urllib.parse.unquote(hits[0]['permalink']), False) if hits else (slug, None, 404)
     except Exception as e: return slug, None, repr(e)[:80]
     open(path, 'w').write(body)

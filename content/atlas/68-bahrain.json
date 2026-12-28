@@ -1,0 +1,228 @@
+{
+  "id": "bahrain",
+  "order": 68,
+  "name": "Bahrain",
+  "label": "Land ved Persiabukta",
+  "place": "bahrain",
+  "compare": {
+    "place": "hitra",
+    "name": "Hitra"
+  },
+  "status": "draft",
+  "accent": "#ffb0ba",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Manama",
+      "sources": [
+        "snl-manama"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "1,60 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "800 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Dukhan, 135 m",
+      "sources": [
+        "snl-bahrains-geografi"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Aluminium",
+      "sources": [
+        "wits-bhr"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-bahrain.webp",
+    "caption": "Bahrain er en gruppe små øyer. Ei lang bru går over til Saudi-Arabia.",
+    "credit": "atlas-kart-smaa"
+  },
+  "facts": [
+    {
+      "id": "bahrain-1",
+      "title": "Navnet betyr to hav",
+      "text": "Bahrain er arabisk og betyr «to hav». Landet består av 33 små øyer i Persiabukta. De fleste bor på den største, som også heter Bahrain.",
+      "sources": [
+        "snl-bahrain"
+      ]
+    },
+    {
+      "id": "bahrain-2",
+      "title": "Tett i tett på øyene",
+      "text": "Alle øyene i Bahrain er til sammen bare litt større enn Hitra i Trøndelag. Likevel bodde det 1,6 millioner mennesker der i 2025. Det er 2000 for hver kvadratkilometer.",
+      "sources": [
+        "vb-areal",
+        "vb-folketall",
+        "snl-hitra"
+      ]
+    },
+    {
+      "id": "bahrain-3",
+      "title": "Perlene som romerne ville ha",
+      "text": "Folk har dykket etter perler ved Bahrain i mer enn 2000 år. Den romerske forfatteren Plinius skrøt av dem. I 1930-årene tok det nesten slutt.",
+      "sources": [
+        "snl-bahrains-historie",
+        "snl-okonomi-og-naringsliv-i-bahrain"
+      ]
+    },
+    {
+      "id": "bahrain-4",
+      "title": "Riket Dilmun",
+      "text": "For mer enn 4000 år siden lå Bahrain trolig midt i handelsriket Dilmun. Skipene derfra seilte mellom Mesopotamia og India med varer.",
+      "sources": [
+        "snl-bahrains-historie"
+      ]
+    },
+    {
+      "id": "bahrain-5",
+      "title": "Bru på 24 kilometer",
+      "text": "Siden 1986 har det gått ei bru fra Bahrain til Saudi-Arabia. Den er 24 kilometer lang og er oppkalt etter kong Fahd.",
+      "sources": [
+        "snl-bahrain"
+      ]
+    },
+    {
+      "id": "bahrain-6",
+      "title": "Racerbiler i ørkenen",
+      "text": "Bahrain arrangerer løp i Formel 1, der verdens raskeste racerbiler kjører om kapp. Ellers er fotball og hestesport de mest populære idrettene i landet.",
+      "sources": [
+        "snl-bahrain"
+      ]
+    },
+    {
+      "id": "bahrain-7",
+      "title": "Aluminium i stedet for olje",
+      "text": "Bahrain var først i området med å selge olje, i 1932. Men landet hadde ikke så mye. Fra 1969 satset de på aluminium, som også Norge lager mye av.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-bahrain",
+        "wits-bhr"
+      ]
+    },
+    {
+      "id": "bahrain-8",
+      "title": "Sagtenner på flagget",
+      "text": "Flagget er hvitt og rødt med fem hvite tagger. De står for de fem søylene i islam. Tidligere var det 28 tagger.",
+      "sources": [
+        "snl-bahrains-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "bahrain-9",
+      "title": "Fire av fem kommer utenfra",
+      "text": "Rundt 80 prosent av dem som jobber i Bahrain, er fra andre land. De fleste kommer fra Asia. Under halvparten av innbyggerne er bahrainere.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-bahrain",
+        "snl-bahrains-befolkning"
+      ]
+    },
+    {
+      "id": "bahrain-10",
+      "title": "Femti grader og fuktig",
+      "text": "I Bahrain kan det bli 50 grader om sommeren. Havet rundt gjør at lufta er veldig fuktig også. Det regner under 100 millimeter i året.",
+      "sources": [
+        "snl-bahrain"
+      ]
+    },
+    {
+      "id": "bahrain-11",
+      "title": "Fra kilder til sjøvann",
+      "text": "Før hadde Bahrain store kilder med ferskvann. Nå er de nesten tomme. Det meste av drikkevannet lages av vann fra havet.",
+      "sources": [
+        "snl-bahrain"
+      ]
+    },
+    {
+      "id": "bahrain-12",
+      "title": "En topp på 135 meter",
+      "text": "Det høyeste punktet i Bahrain heter Jabal Dukhan og ligger midt på hovedøya. Det er bare 135 meter over havet, så Galdhøpiggen er 18 ganger så høy.",
+      "sources": [
+        "snl-bahrains-geografi",
+        "snl-galdhopiggen"
+      ],
+      "note": "2469 / 135 = 18,3"
+    },
+    {
+      "id": "bahrain-13",
+      "title": "Portugisere i bukta",
+      "text": "Portugal styrte Bahrain i 80 år, fra 1521 til 1602. Så tok perserne over. Den kongefamilien som styrer nå, kom i 1783.",
+      "sources": [
+        "snl-bahrains-historie",
+        "snl-bahrain"
+      ]
+    },
+    {
+      "id": "bahrain-14",
+      "title": "Opprøret i 2011",
+      "text": "I 2011 gikk mange ut i gatene i Bahrain for å kreve demokrati. Opprøret ble slått ned med hjelp av soldater fra Saudi-Arabia. Norge protesterte mot volden.",
+      "sources": [
+        "snl-bahrain"
+      ]
+    },
+    {
+      "id": "bahrain-15",
+      "title": "Selvstendig siden 1971",
+      "text": "Bahrain sto under britisk beskyttelse i lang tid. I 1971 ble landet selvstendig. Først i 2002 begynte lederen å kalle seg konge.",
+      "sources": [
+        "snl-bahrain",
+        "snl-bahrains-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "bahrain-16",
+      "title": "Skattefri lønn",
+      "text": "Folk i Bahrain betaler ikke skatt av det de tjener. Fra 2019 må de betale litt ekstra når de handler, slik vi gjør med moms i Norge.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-bahrain"
+      ]
+    },
+    {
+      "id": "bahrain-17",
+      "title": "Korallrev rundt øya",
+      "text": "Rundt hovedøya ligger det korallrev. De er blitt mye mindre de siste årene. I nord er det grønt, og der dyrkes det dadler.",
+      "sources": [
+        "snl-bahrains-geografi"
+      ]
+    },
+    {
+      "id": "bahrain-18",
+      "title": "En liten hovedstad",
+      "text": "Hovedstaden Manama hadde bare 157 000 innbyggere i 2019. Den har likevel mange banker, en stor havn og et nasjonalmuseum. Den største moskeen i landet, al-Fateh, ligger også der.",
+      "sources": [
+        "snl-manama"
+      ]
+    },
+    {
+      "id": "bahrain-19",
+      "title": "Gjester fra nabolandene",
+      "text": "Mange turister i Bahrain kommer fra nabolandene, særlig fra Saudi-Arabia og Kuwait. Etter at brua kom, kan de fra Saudi-Arabia kjøre bil hele veien i stedet for å ta båt.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-bahrain",
+        "snl-bahrain"
+      ]
+    },
+    {
+      "id": "bahrain-20",
+      "title": "Ost på eksportlisten",
+      "text": "Bahrain selger mest metall til andre land. Men i 2023 var smelteost også en av de viktigste varene, for over 400 millioner dollar.",
+      "sources": [
+        "wits-bhr"
+      ]
+    }
+  ]
+}

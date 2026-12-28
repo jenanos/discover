@@ -1,0 +1,223 @@
+{
+  "id": "tyrkia",
+  "order": 54,
+  "name": "Tyrkia",
+  "label": "Land i Asia og Europa",
+  "place": "tyrkia",
+  "status": "draft",
+  "accent": "#ffb3a3",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Ankara",
+      "sources": [
+        "snl-ankara"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "85,9 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "785 350 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Ararat, 5137 m",
+      "sources": [
+        "snl-ararat"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Oljeprodukter",
+      "sources": [
+        "wits-tur"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-tyrkia.webp",
+    "caption": "Bare en liten del i nordvest ligger i Europa. Resten av Tyrkia er i Asia.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "tyrkia-1",
+      "title": "Julenissen kom herfra",
+      "text": "Julenissen bygger på biskopen Nikolaus, som levde på 300-tallet i det som nå er Tyrkia. Legendene sier at han ga gaver til fattige i hemmelighet.",
+      "sources": [
+        "snl-nikolaus-den-hellige"
+      ]
+    },
+    {
+      "id": "tyrkia-2",
+      "title": "Én by i to verdensdeler",
+      "text": "Istanbul ligger både i Europa og i Asia. Mellom delene går et smalt sund, Bosporos. Tre store hengebroer og mange bilferjer binder byen sammen.",
+      "sources": [
+        "snl-istanbul",
+        "snl-bosporos"
+      ]
+    },
+    {
+      "id": "tyrkia-3",
+      "title": "Byer under jorda",
+      "text": "I Kappadokia har folk hogd ut hus, kirker og hele byer i den myke vulkansteinen. Noen av byene ligger under bakken. Der kunne folk gjemme seg når fiender kom.",
+      "sources": [
+        "snl-kappadokia"
+      ]
+    },
+    {
+      "id": "tyrkia-4",
+      "title": "Brytere dekket av olje",
+      "text": "I tyrkisk oljebryting smører bryterne seg inn med olivenolje før kampen, så det er vanskelig å få tak. De har bare på seg en bukse av lær.",
+      "sources": [
+        "snl-kirkpinar"
+      ]
+    },
+    {
+      "id": "tyrkia-5",
+      "title": "Tulipanen kommer fra Tyrkia",
+      "text": "De fleste tenker på Nederland når de ser en tulipan. Men blomsten ble tatt med fra Tyrkia til resten av Europa på 1550-tallet. I Norge er den kjent fra 1597.",
+      "sources": [
+        "snl-tulipan"
+      ]
+    },
+    {
+      "id": "tyrkia-6",
+      "title": "Kirke, moské, museum og moské igjen",
+      "text": "Hagia Sofia i Istanbul ble bygd som kirke på fem år og sto ferdig i 537. Siden har den vært moské, museum og fra 2020 moské igjen.",
+      "sources": [
+        "snl-hagia-sofia"
+      ]
+    },
+    {
+      "id": "tyrkia-7",
+      "title": "Hvite bassenger av kalk",
+      "text": "I Pamukkale renner vann på 35 grader ned en fjellside. Kalken i vannet stivner til hvite trapper av bassenger. I tusenvis av år har folk trodd at vannet gjør dem friske.",
+      "sources": [
+        "snl-pamukkale"
+      ]
+    },
+    {
+      "id": "tyrkia-8",
+      "title": "Trehesten i Troja",
+      "text": "Sagnet sier at grekerne kom seg inn i Troja ved å gjemme soldater i en trehest. Ruinene av byen ligger i Tyrkia, og arkeologer har funnet mange byer oppå hverandre.",
+      "sources": [
+        "snl-troja",
+        "snl-trojanerkrigen"
+      ]
+    },
+    {
+      "id": "tyrkia-9",
+      "title": "Verdens eldste tempel?",
+      "text": "Göbekli Tepe sørøst i Tyrkia er rundt 11 000 år gammelt. Det ble altså bygd av folk i steinalderen, lenge før de første byene. Siden 2018 har ruinene vært verdensarv.",
+      "sources": [
+        "snl-sanl-urfa"
+      ],
+      "note": "9600–8200 fvt."
+    },
+    {
+      "id": "tyrkia-10",
+      "title": "Huset med inngang på taket",
+      "text": "I Çatal Hüyük bodde folk for over 8000 år siden i hus som sto vegg i vegg. Det var ingen dører. De måtte klatre opp på taket og gå ned gjennom et hull.",
+      "sources": [
+        "snl-atal-huyuk"
+      ]
+    },
+    {
+      "id": "tyrkia-11",
+      "title": "Fjellet til Noas ark",
+      "text": "Ararat er 5137 meter høyt og en gammel vulkan med snø på toppen. Bibelen forteller at Noas ark strandet på Ararat-fjellene. Det er også et viktig symbol i Armenia.",
+      "sources": [
+        "snl-ararat"
+      ]
+    },
+    {
+      "id": "tyrkia-12",
+      "title": "To av sju underverker",
+      "text": "To av oldtidens sju underverker sto i det som nå er Tyrkia: Artemis-tempelet i Efesos og gravmonumentet i Halikarnassos. Ordet mausoleum kommer fra kong Mausollos, som lå i det siste.",
+      "sources": [
+        "snl-artemis-templet-i-efesos",
+        "snl-mausoleet-i-halikarnassos"
+      ]
+    },
+    {
+      "id": "tyrkia-13",
+      "title": "Mannen som byttet ut bokstavene",
+      "text": "Kemal Atatürk grunnla det moderne Tyrkia i 1923. Han lot folk bytte fra arabiske til latinske bokstaver i 1928, og kvinnene fikk stemmerett.",
+      "sources": [
+        "snl-mustafa-kemal-ataturk",
+        "snl-tyrkisk"
+      ]
+    },
+    {
+      "id": "tyrkia-14",
+      "title": "Geiter med myk ull",
+      "text": "Mohair kommer fra angorageita, som har navn etter hovedstaden Ankara. Geita klippes to ganger i året og kan gi seks kilo ull.",
+      "sources": [
+        "snl-angorageit"
+      ]
+    },
+    {
+      "id": "tyrkia-15",
+      "title": "Alt han rørte, ble til gull",
+      "text": "Kong Midas styrte i det som nå er Tyrkia. Et sagn sier at alt han tok på, ble til gull. Det var ikke så lurt, for han kunne ikke spise mat av gull.",
+      "sources": [
+        "snl-midas"
+      ]
+    },
+    {
+      "id": "tyrkia-16",
+      "title": "Basaren med tusenvis av butikker",
+      "text": "Den store basaren i Istanbul er som en labyrint med tusenvis av små butikker og verksteder. I samme by åpnet det første kjente kaffehuset rundt 1550.",
+      "sources": [
+        "snl-istanbul",
+        "snl-kaffe"
+      ]
+    },
+    {
+      "id": "tyrkia-17",
+      "title": "Femti millioner gjester",
+      "text": "I 2024 kom det 52,6 millioner turister til Tyrkia. Nordmenn drar gjerne til kysten ved Alanya og Antalya. Norge har konsulater begge steder.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-tyrkia",
+        "snl-tyrkia"
+      ]
+    },
+    {
+      "id": "tyrkia-18",
+      "title": "Smykker, biler og boraks",
+      "text": "Tyrkia selger mye smykker og biler til utlandet. Landet graver ut mer boraks enn noe annet land. Lignende stoffer brukes i vaskepulver.",
+      "sources": [
+        "wits-tur",
+        "snl-okonomi-og-naringsliv-i-tyrkia"
+      ]
+    },
+    {
+      "id": "tyrkia-19",
+      "title": "Kebab på spyd",
+      "text": "Kebab er kjøtt som grilles, ofte på spyd. I retten iskender kebab legges tynne skiver oppå brød med yoghurt. Ordet er opprinnelig arabisk og betyr stekt kjøtt.",
+      "sources": [
+        "snl-kebab"
+      ]
+    },
+    {
+      "id": "tyrkia-20",
+      "title": "Skjelver under føttene",
+      "text": "Tyrkia blir ofte rammet av kraftige jordskjelv. Kuppelen på Hagia Sofia falt ned i et skjelv allerede i år 558 og måtte bygges på nytt.",
+      "sources": [
+        "snl-tyrkias-geografi",
+        "snl-hagia-sofia"
+      ]
+    }
+  ]
+}

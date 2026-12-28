@@ -1,0 +1,223 @@
+{
+  "id": "libanon",
+  "order": 60,
+  "name": "Libanon",
+  "label": "Land i Midtøsten",
+  "place": "libanon",
+  "status": "draft",
+  "accent": "#ffaaa2",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Beirut",
+      "sources": [
+        "snl-beirut"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "5,85 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "10 452 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "3088 m",
+      "sources": [
+        "snl-libanons-geografi"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Oljeprodukter",
+      "sources": [
+        "wits-lbn"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-libanon.webp",
+    "caption": "To fjellrekker går langs hele landet. Mellom dem ligger Bekaadalen.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "libanon-1",
+      "title": "17. mai i Libanon",
+      "text": "Fra 1978 til 1998 var mer enn 23 000 nordmenn FN-soldater i Libanon. I landsbyen Ebel es-Saqi feirer folk fortsatt 17. mai, og der er det også et museum om nordmennene.",
+      "sources": [
+        "snl-libanon"
+      ]
+    },
+    {
+      "id": "libanon-2",
+      "title": "Treet på flagget",
+      "text": "Midt på flagget står et grønt sedertre. I oldtiden kjøpte faraoene i Egypt sedertre herfra. Nå er bare en liten rest av skogene igjen, og de eldste trærne kan være 2500 år gamle.",
+      "sources": [
+        "snl-libanons-flagg-og-vapen",
+        "snl-libanonseder",
+        "snl-libanons-historie"
+      ]
+    },
+    {
+      "id": "libanon-3",
+      "title": "Bokstavene våre begynte her",
+      "text": "For over 3000 år siden bodde fønikerne ved kysten av Libanon. Grekerne lærte alfabetet av dem og endret det litt. Derfra kom bokstavene du leser nå.",
+      "sources": [
+        "snl-fonikia",
+        "snl-alfabet"
+      ]
+    },
+    {
+      "id": "libanon-4",
+      "title": "Byen som ga oss ordet bibel",
+      "text": "Fra byen Byblos ble det sendt papyrus til Hellas. Derfor kalte grekerne en bok for biblion. Av det ordet har vi fått ordet bibel.",
+      "sources": [
+        "snl-byblos"
+      ]
+    },
+    {
+      "id": "libanon-5",
+      "title": "Lilla av snegler",
+      "text": "Fønikerne farget stoff med purpur, som de laget av snegler. Det var så dyrt at fargen ble et tegn på rikdom og makt. Tykke lag med sneglehus ligger fortsatt igjen.",
+      "sources": [
+        "snl-fonikia",
+        "snl-purpur"
+      ]
+    },
+    {
+      "id": "libanon-6",
+      "title": "Søyler høye som hus på seks etasjer",
+      "text": "I Baalbek bygde romerne et enormt tempel. Det hadde 54 søyler, hver på 20 meter. Seks av dem står ennå.",
+      "sources": [
+        "snl-baalbek"
+      ]
+    },
+    {
+      "id": "libanon-7",
+      "title": "Kikerter på to måter",
+      "text": "Hummus er en krem av kikerter og sesam. Falafel er friterte boller av kikerter og krydder. Rettene er vanlige i Midtøsten, og hummus serveres gjerne med brød til.",
+      "sources": [
+        "snl-hummus",
+        "snl-falafel"
+      ]
+    },
+    {
+      "id": "libanon-8",
+      "title": "Eksplosjonen i havna",
+      "text": "Den 4. august 2020 tok et lager i havna i Beirut fyr og eksploderte. Over 200 mennesker døde. Smellet ble merket på Kypros, nesten 250 kilometer unna.",
+      "sources": [
+        "snl-beirut"
+      ]
+    },
+    {
+      "id": "libanon-9",
+      "title": "18 religiøse grupper",
+      "text": "I Libanon bor det kristne og muslimer av mange slag. Staten har godkjent 18 religiøse grupper, og makten i politikken deles mellom dem.",
+      "sources": [
+        "snl-libanon"
+      ]
+    },
+    {
+      "id": "libanon-10",
+      "title": "Shakiras farsslekt",
+      "text": "Popstjernen Shakira er fra Colombia, men har slekt fra Libanon. Magedansen hun er kjent for på scenen, har røtter i Midtøsten.",
+      "sources": [
+        "snl-shakira"
+      ]
+    },
+    {
+      "id": "libanon-11",
+      "title": "Stemmen fra Libanon",
+      "text": "Fairuz har sunget siden 1950-årene og er elsket over hele den arabiske verden. Hun synger gamle arabiske dikt, sanger om landsbylivet og sanger fra borgerkrigen.",
+      "sources": [
+        "snl-fairuz"
+      ]
+    },
+    {
+      "id": "libanon-12",
+      "title": "Profeten",
+      "text": "Khalil Gibran fra Libanon flyttet til USA og skrev boka «Profeten» i 1923. Den består av 26 korte tekster om livet og ble svært populær i Vesten.",
+      "sources": [
+        "snl-khalil-gibran"
+      ]
+    },
+    {
+      "id": "libanon-13",
+      "title": "Flest i utlandet",
+      "text": "Bølger av krig og nød har fått mange til å flytte fra Libanon. Bare under borgerkrigen fra 1975 til 1990 reiste rundt 900 000 mennesker.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-libanon"
+      ]
+    },
+    {
+      "id": "libanon-14",
+      "title": "Ingen har talt siden 1932",
+      "text": "Den siste folketellingen i Libanon var i 1932. Ingen vet derfor helt sikkert hvor mange som bor i Beirut. Et anslag er 1,7 millioner.",
+      "sources": [
+        "snl-beirut"
+      ]
+    },
+    {
+      "id": "libanon-15",
+      "title": "Hvitt land",
+      "text": "Navnet Libanon betyr hvit. Det kommer trolig av snøen på fjellene, som ligger fra desember til mai. Den høyeste toppen er 3088 meter.",
+      "sources": [
+        "snl-libanon",
+        "snl-libanons-geografi"
+      ]
+    },
+    {
+      "id": "libanon-16",
+      "title": "Hjelp til naboene",
+      "text": "I 2017 bodde det rundt 1,5 millioner syriske flyktninger i Libanon. Det var omtrent én av fire mennesker i det lille landet.",
+      "sources": [
+        "snl-libanon"
+      ]
+    },
+    {
+      "id": "libanon-17",
+      "title": "Først i Det franske akademi",
+      "text": "Forfatteren Amin Maalouf har arabisk som morsmål, men skriver på fransk. I 2011 ble han valgt inn i Det franske akademi, som den første fra Midtøsten.",
+      "sources": [
+        "snl-amin-maalouf"
+      ]
+    },
+    {
+      "id": "libanon-18",
+      "title": "Vin fra Bekaa",
+      "text": "Bekaadalen ligger 900 meter over havet mellom to fjellrekker. Der dyrkes det meste av maten i Libanon, og druer til vin.",
+      "sources": [
+        "snl-libanons-geografi",
+        "snl-okonomi-og-naringsliv-i-libanon"
+      ]
+    },
+    {
+      "id": "libanon-19",
+      "title": "Prinsessen Europa",
+      "text": "Verdensdelen vår har navn etter en prinsesse fra Fønikia, forteller et gresk sagn. Guden Zevs bortførte Europa, og broren Kadmos lette etter henne.",
+      "sources": [
+        "snl-kadmos",
+        "snl-europa-gresk-mytologi"
+      ]
+    },
+    {
+      "id": "libanon-20",
+      "title": "Penger som mistet verdi",
+      "text": "I 2020 falt de libanesiske pengene kraftig i verdi, så alt ble mye dyrere. Tidligere var Beirut et senter for banker i hele Midtøsten.",
+      "sources": [
+        "snl-beirut",
+        "snl-okonomi-og-naringsliv-i-libanon"
+      ]
+    }
+  ]
+}

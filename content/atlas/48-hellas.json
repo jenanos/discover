@@ -1,0 +1,220 @@
+{
+  "id": "hellas",
+  "order": 48,
+  "name": "Hellas",
+  "label": "Land i Sør-Europa",
+  "place": "hellas",
+  "status": "draft",
+  "accent": "#9fd0ff",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Athen",
+      "sources": [
+        "snl-athen"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "10,4 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "131 960 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Olympos, 2917 m",
+      "sources": [
+        "snl-olympos"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Oljeprodukter",
+      "sources": [
+        "wits-grc"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-hellas.webp",
+    "caption": "Hellas har over 2000 øyer. Den største, Kreta, ligger lengst i sør.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "hellas-1",
+      "title": "En datamaskin fra oldtiden",
+      "text": "I et skipsvrak ved en gresk øy ble det i 1900 funnet en gjenstand av bronse med tannhjul. Den er over 2000 år gammel og ble brukt til å regne ut når det ble sol- og måneformørkelse.",
+      "sources": [
+        "snl-antikythiramekanismen"
+      ]
+    },
+    {
+      "id": "hellas-2",
+      "title": "OL i nesten 1200 år",
+      "text": "Grekerne holdt olympiske leker i Olympia hvert fjerde år. Den eldste vinneren vi kjenner til, er fra 776 før Kristus. I 393 forbød en romersk keiser lekene, og det første moderne OL kom i Athen i 1896.",
+      "sources": [
+        "snl-olympiske-leker"
+      ]
+    },
+    {
+      "id": "hellas-3",
+      "title": "Budbringeren fra Marathon",
+      "text": "Et gammelt sagn forteller at Feidippides løp fra Marathon til Athen for å melde om seier i krig. Så falt han død om. Maraton var med i OL i 1896, og grekeren Spiridon Louis vant.",
+      "sources": [
+        "snl-maraton"
+      ]
+    },
+    {
+      "id": "hellas-4",
+      "title": "Over 2000 øyer",
+      "text": "Hellas har over 2000 øyer, men det bor bare folk på rundt 200 av dem. Mange ligger helt inntil Tyrkia. Den største er Kreta, som er 250 kilometer lang.",
+      "sources": [
+        "snl-hellas",
+        "snl-kreta"
+      ]
+    },
+    {
+      "id": "hellas-5",
+      "title": "Gudenes fjell",
+      "text": "Olympos er det høyeste fjellet i Hellas, 2917 meter over havet. I gamle dager trodde grekerne at gudene bodde der oppe, med Zevs på tronen. Fjellet har 52 topper.",
+      "sources": [
+        "snl-olympos"
+      ]
+    },
+    {
+      "id": "hellas-6",
+      "title": "Tempelet på høyden",
+      "text": "På en høyde midt i Athen står Parthenon. Tempelet ble bygd på 15 år, fra 447 til 432 før Kristus, til gudinnen Athene. Det står oppå restene av et enda eldre tempel.",
+      "sources": [
+        "snl-parthenon",
+        "snl-akropolis"
+      ]
+    },
+    {
+      "id": "hellas-7",
+      "title": "Øya som eksploderte",
+      "text": "Santorini er kanten av en enorm vulkan. Et utbrudd for rundt 3500 år siden ødela den gamle øya. Noen tror det ga opphav til myten om Atlantis.",
+      "sources": [
+        "snl-santorini"
+      ]
+    },
+    {
+      "id": "hellas-8",
+      "title": "Klostre på toppen av steinsøyler",
+      "text": "På Meteora ligger klostre høyt oppe på bratte klipper som ligner søyler. En gang var det 23 klostre her. Nå bor det folk i bare fire av dem.",
+      "sources": [
+        "snl-meteora"
+      ]
+    },
+    {
+      "id": "hellas-9",
+      "title": "Munkenes egen republikk",
+      "text": "Halvøya Athos styrer seg selv. Der ligger 20 klostre, og i 2021 bodde det 1779 mennesker der. Et råd med én munk fra hvert kloster bestemmer.",
+      "sources": [
+        "snl-athos-munkerepublikk"
+      ]
+    },
+    {
+      "id": "hellas-10",
+      "title": "Kanalen med stupbratte vegger",
+      "text": "Korintkanalen er 6,3 kilometer lang og bare 21 meter bred. Veggene er opptil 79 meter høye. Keiser Nero begynte å grave i år 66, men kanalen sto ikke ferdig før i 1893.",
+      "sources": [
+        "snl-korintkanalen"
+      ]
+    },
+    {
+      "id": "hellas-11",
+      "title": "Labyrinten på Kreta",
+      "text": "I Knossos på Kreta lå et enormt palass for nesten 4000 år siden. Sagnet sier at kong Minos bodde her, og at Minotauros krevde sju unge menn og sju kvinner fra Athen hvert år.",
+      "sources": [
+        "snl-knossos",
+        "snl-minos"
+      ]
+    },
+    {
+      "id": "hellas-12",
+      "title": "Alfa og beta",
+      "text": "Ordet alfabet kommer fra de to første greske bokstavene, alfa og beta. Grekerne lånte bokstavene fra fønikerne og la til vokaler. Våre egne bokstaver stammer fra de greske.",
+      "sources": [
+        "snl-gresk-alfabet"
+      ]
+    },
+    {
+      "id": "hellas-13",
+      "title": "Språk med 3400 år på papiret",
+      "text": "De eldste greske tekstene er fra rundt 1400 før Kristus. Ingen andre språk i samme familie som norsk har så lang skriftlig historie. Over 13 millioner har gresk som morsmål.",
+      "sources": [
+        "snl-gresk"
+      ]
+    },
+    {
+      "id": "hellas-14",
+      "title": "Bare rundt 400 seler igjen",
+      "text": "Middelhavsmunkeselen er svært sjelden. Det finnes rundt 400 av dem i hele verden, og halvparten lever i Hellas. Den er en av få seler som bor i varme strøk.",
+      "sources": [
+        "snl-dyreliv-i-hellas",
+        "snl-munkeseler"
+      ]
+    },
+    {
+      "id": "hellas-15",
+      "title": "Teater under åpen himmel",
+      "text": "Teateret i Epidauros er bygd rundt 350 før Kristus og har plass til 14 000. Om sommeren spiller skuespillere fortsatt de gamle greske stykkene der.",
+      "sources": [
+        "snl-epidauros"
+      ]
+    },
+    {
+      "id": "hellas-16",
+      "title": "Vakter i skjørt",
+      "text": "Euzonene er greske soldater som er kjent for å marsjere i skjørt. Drakten er gammel, men før var de vanlige soldater. Nå stiller de opp ved høytidelige anledninger.",
+      "sources": [
+        "snl-euzoner"
+      ]
+    },
+    {
+      "id": "hellas-17",
+      "title": "Kjempen fra Athen",
+      "text": "Giannis Antetokounmpo er en av verdens beste basketballspillere. Han har vunnet NBA én gang og er to ganger kåret til ligaens beste spiller. I USA kaller de ham «Greek Freak».",
+      "sources": [
+        "snl-giannis-antetokounmpo"
+      ]
+    },
+    {
+      "id": "hellas-18",
+      "title": "Ekte feta er gresk",
+      "text": "Feta er hvit ost som ligger i saltlake. Siden 2002 er det bare ost fra bestemte steder i Hellas som får hete feta i EU. Den lages av sauemelk, ofte med litt geitemelk i.",
+      "sources": [
+        "snl-fetaost"
+      ]
+    },
+    {
+      "id": "hellas-19",
+      "title": "Europamester mot alle odds",
+      "text": "I 2004 vant Hellas EM i fotball for menn. De slo vertslandet Portugal 1–0 i finalen. Samme sommer var det OL i Athen.",
+      "sources": [
+        "snl-em-i-fotball-menn",
+        "snl-okonomi-og-naringsliv-i-hellas"
+      ]
+    },
+    {
+      "id": "hellas-20",
+      "title": "Oliven og skip",
+      "text": "Hellas solgte olivenolje for over en milliard dollar i 2023. Landet dyrker også mest bomull og pistasjnøtter i EU. Greske rederier eier mange av skipene på havet.",
+      "sources": [
+        "wits-grc",
+        "snl-okonomi-og-naringsliv-i-hellas"
+      ]
+    }
+  ]
+}

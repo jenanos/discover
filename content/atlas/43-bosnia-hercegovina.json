@@ -1,0 +1,224 @@
+{
+  "id": "bosnia-hercegovina",
+  "order": 43,
+  "name": "Bosnia",
+  "label": "Bosnia-Hercegovina, land på Balkan",
+  "place": "bosnia-hercegovina",
+  "status": "draft",
+  "accent": "#b5d8a0",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Sarajevo",
+      "sources": [
+        "snl-sarajevo"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "3,14 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "51 210 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Maglić, 2386 m",
+      "sources": [
+        "snl-bosnia-hercegovinas-geografi"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Strøm",
+      "sources": [
+        "wits-bih"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-bosnia-hercegovina.webp",
+    "caption": "Nesten hele landet er fjell. Kysten i sør er bare rundt to mil lang.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "bosnia-hercegovina-1",
+      "title": "Et feil sving og en verdenskrig",
+      "text": "I 1914 kjørte sjåføren til erkehertug Franz Ferdinand feil i Sarajevo. Der sto tilfeldigvis attentatmannen Gavrilo Princip, og han skjøt. Drapet utløste første verdenskrig.",
+      "sources": [
+        "snl-skuddene-i-sarajevo"
+      ]
+    },
+    {
+      "id": "bosnia-hercegovina-2",
+      "title": "To mil med kyst",
+      "text": "Bosnia-Hercegovina har en liten bit av kysten mot Adriaterhavet, bare rundt 20 kilometer. Den deler kysten til Kroatia i to. Der ligger byen Neum, men landet har ingen havn.",
+      "sources": [
+        "snl-bosnia-hercegovinas-geografi",
+        "snl-bosnia-hercegovina"
+      ]
+    },
+    {
+      "id": "bosnia-hercegovina-3",
+      "title": "Norske gull i Sarajevo",
+      "text": "Sarajevo hadde vinter-OL i 1984. Norge vant tre gull: Tom Sandberg i kombinert, Eirik Kvalfoss i skiskyting og kvinnene på langrennsstafetten.",
+      "sources": [
+        "snl-vinter-ol-1984"
+      ]
+    },
+    {
+      "id": "bosnia-hercegovina-4",
+      "title": "Broen som ble bygd to ganger",
+      "text": "I byen Mostar går en gammel steinbro over elva Neretva. Den sto i over 400 år, men ble ødelagt i krigen i 1993. I 2004 var den bygd opp igjen, og nå er den verdensarv.",
+      "sources": [
+        "snl-mostar"
+      ],
+      "note": "1566–1993"
+    },
+    {
+      "id": "bosnia-hercegovina-5",
+      "title": "Tre presidenter på en gang",
+      "text": "Landet har ikke én president, men tre: en bosnjak, en serber og en kroat. De bytter på å lede, åtte måneder om gangen. Slik skal alle de tre folkegruppene være med og bestemme.",
+      "sources": [
+        "snl-bosnia-hercegovina",
+        "snl-bosnia-hercegovinas-politiske-system"
+      ]
+    },
+    {
+      "id": "bosnia-hercegovina-6",
+      "title": "Tre språk som ligner",
+      "text": "Bosnisk, serbisk og kroatisk er alle offisielle språk i Bosnia-Hercegovina. De ligner så mye at de regnes som varianter av det samme språket.",
+      "sources": [
+        "snl-bosnia-hercegovina"
+      ]
+    },
+    {
+      "id": "bosnia-hercegovina-7",
+      "title": "Små pølser i brød",
+      "text": "Ćevapčići er nesten en nasjonalrett. Det er små pølser av kvernet kjøtt som grilles og spises med flatt brød og rå løk. Du bestiller gjerne fem, ti eller femten.",
+      "sources": [
+        "snl-evap-i-i"
+      ]
+    },
+    {
+      "id": "bosnia-hercegovina-8",
+      "title": "Navnet er i slekt med kebab",
+      "text": "Ordet ćevapčići kommer fra persisk «kabâb», stekt kjøtt. Retten kom med osmanene, som styrte Bosnia i over 400 år. I Bosnia er pølsene fem centimeter, i Serbia ti.",
+      "sources": [
+        "snl-evap-i-i",
+        "snl-bosnia-hercegovinas-historie"
+      ],
+      "note": "1463–1878"
+    },
+    {
+      "id": "bosnia-hercegovina-9",
+      "title": "Nasjonalsang uten tekst",
+      "text": "Nasjonalsangen har bare melodi. Den heter «Intermeco», som betyr mellomspill. Også flagget måtte være et kompromiss: FNs utsending valgte det i 1998 fordi partene ikke ble enige.",
+      "sources": [
+        "snl-bosnia-hercegovina",
+        "snl-bosnia-hercegovinas-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "bosnia-hercegovina-10",
+      "title": "70 000 gamle gravsteiner",
+      "text": "I middelalderen satte folk opp store gravsteiner som kalles stećci. Rundt 70 000 av dem er funnet, og de fleste står i Bosnia-Hercegovina. Noen har innskrifter.",
+      "sources": [
+        "snl-ste-ci"
+      ]
+    },
+    {
+      "id": "bosnia-hercegovina-11",
+      "title": "En foss midt i byen",
+      "text": "I Jajce møtes to elver, og der faller vannet 22 meter ned i en foss. Over gamlebyen ligger en borg fra 1200-tallet. Der holdt de bosniske kongene til.",
+      "sources": [
+        "snl-jajce"
+      ]
+    },
+    {
+      "id": "bosnia-hercegovina-12",
+      "title": "Nobelpris for en bro",
+      "text": "Forfatteren Ivo Andrić vokste opp i Višegrad ved elva Drina. Han skrev en berømt roman om broen der og menneskene rundt den. I 1961 fikk han Nobelprisen i litteratur.",
+      "sources": [
+        "snl-ivo-andri",
+        "snl-drina"
+      ]
+    },
+    {
+      "id": "bosnia-hercegovina-13",
+      "title": "Sanger om kjærlighet og lengsel",
+      "text": "Sevdalinke er gamle bosniske sanger. De er vemodige og poetiske. Bandet Mostar Sevdah Reunion spiller dem på en ny måte og er blitt kjent i utlandet.",
+      "sources": [
+        "snl-bosnia-hercegovina"
+      ]
+    },
+    {
+      "id": "bosnia-hercegovina-14",
+      "title": "Landsbyen med millioner av gjester",
+      "text": "I 1981 sa seks barn i landsbyen Medjugorje at de hadde sett jomfru Maria. Siden har stedet blitt et mål for katolikker, med én til to millioner besøkende i året.",
+      "sources": [
+        "snl-medjugorje"
+      ]
+    },
+    {
+      "id": "bosnia-hercegovina-15",
+      "title": "Elver under jorda",
+      "text": "Store deler av fjellene i vest er av kalkstein, som vannet har gnagd hull i. Derfor renner noen av elvene et stykke under jorda før de dukker opp igjen.",
+      "sources": [
+        "snl-bosnia-hercegovina",
+        "snl-bosnia-hercegovinas-geografi"
+      ]
+    },
+    {
+      "id": "bosnia-hercegovina-16",
+      "title": "Krigen på 1990-tallet",
+      "text": "Fra 1992 til 1995 var det krig mellom serbere, kroater og bosnjaker. Sarajevo ble hardt skadet. Nå har byen et eget museum om krigen.",
+      "sources": [
+        "snl-sarajevo",
+        "snl-bosnia-hercegovinas-historie"
+      ]
+    },
+    {
+      "id": "bosnia-hercegovina-17",
+      "title": "Srebrenica",
+      "text": "I 1995 drepte bosnisk-serbiske soldater rundt 8000 bosnjakiske gutter og menn i byen Srebrenica. FN hadde sagt at byen var en trygg sone. Det regnes som en av de verste krigsforbrytelsene i Europa etter 1945.",
+      "sources": [
+        "snl-srebrenica"
+      ]
+    },
+    {
+      "id": "bosnia-hercegovina-18",
+      "title": "Selger strøm til naboene",
+      "text": "Bosnia-Hercegovina lager mer strøm enn landet bruker, og det var den største eksportvaren i 2023. Mye av energien i landet kommer fra kull, særlig brunkull fra egne gruver.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-bosnia-hercegovina",
+        "wits-bih"
+      ]
+    },
+    {
+      "id": "bosnia-hercegovina-19",
+      "title": "Plommer og fjellskog",
+      "text": "Over 40 prosent av landet er skog, og den gir tre til møbler og papir. På jordene dyrkes mais, poteter og mye frukt, særlig plommer.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-bosnia-hercegovina"
+      ]
+    },
+    {
+      "id": "bosnia-hercegovina-20",
+      "title": "Flyktningen som ble stjerneforfatter",
+      "text": "Saša Stanišić flyktet fra krigen i Bosnia til Tyskland i 1992. Der lærte han tysk og ble en av landets beste forfattere. Den første boka hans handler om krigen, sett av et barn.",
+      "sources": [
+        "snl-sa-a-stani-i"
+      ]
+    }
+  ]
+}

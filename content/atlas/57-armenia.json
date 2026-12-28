@@ -1,0 +1,223 @@
+{
+  "id": "armenia",
+  "order": 57,
+  "name": "Armenia",
+  "label": "Land i Kaukasus",
+  "place": "armenia",
+  "status": "draft",
+  "accent": "#ffc48c",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Jerevan",
+      "sources": [
+        "snl-jerevan"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "3,09 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "29 740 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Aragats, 4090 m",
+      "sources": [
+        "snl-aragats"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Gull",
+      "sources": [
+        "wits-arm"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-armenia.webp",
+    "caption": "Halve Armenia ligger over 2000 meter. Den store innsjøen heter Sevan.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "armenia-1",
+      "title": "Det første kristne landet",
+      "text": "Armenia regnes som det første landet der kristendommen ble statsreligion. Det skjedde i år 301. I 2022 hørte 95 av 100 innbyggere fortsatt til den armenske kirken.",
+      "sources": [
+        "snl-den-armensk-ortodokse-kirke",
+        "snl-armenia"
+      ]
+    },
+    {
+      "id": "armenia-2",
+      "title": "Nansen er en helt her",
+      "text": "Fridtjof Nansen reiste til Armenia i 1925 for å hjelpe armenske flyktninger. Han skrev bok om reisen og ba verden om penger. Fortsatt er han en helt i landet.",
+      "sources": [
+        "snl-fridtjof-nansen"
+      ]
+    },
+    {
+      "id": "armenia-3",
+      "title": "Sykepleieren fra Kragerø",
+      "text": "Bodil Biørn var sykepleier blant armenere da folkemordet skjedde i 1915. Hun tok bilder av det hun så. Senere startet hun et barnehjem i Armenia med penger fra Norge.",
+      "sources": [
+        "snl-bodil-biorn"
+      ]
+    },
+    {
+      "id": "armenia-4",
+      "title": "Folkemordet i 1915",
+      "text": "Under første verdenskrig jagde og drepte Det osmanske riket armenerne som bodde der. Minst 600 000 mistet livet. Hvert år, 24. april, minnes armenere dem som døde.",
+      "sources": [
+        "snl-det-armenske-folkemordet"
+      ]
+    },
+    {
+      "id": "armenia-5",
+      "title": "Fjellet på feil side av grensen",
+      "text": "Ararat er Armenias viktigste symbol og ruver over hovedstaden. Men fjellet ligger i Tyrkia. På riksvåpenet er det tegnet med Noas ark på toppen.",
+      "sources": [
+        "snl-armenias-flagg-og-vapen",
+        "snl-jerevan"
+      ]
+    },
+    {
+      "id": "armenia-6",
+      "title": "Et alfabet fra 400-tallet",
+      "text": "Armensk har sine egne bokstaver. Biskopen Mesrop skal ha laget dem på 400-tallet med det greske alfabetet som forbilde. Han var også med på å oversette Bibelen til armensk.",
+      "sources": [
+        "snl-armensk-alfabet",
+        "snl-den-armensk-ortodokse-kirke"
+      ]
+    },
+    {
+      "id": "armenia-7",
+      "title": "Små, men best i sjakk",
+      "text": "Armenia har bare tre millioner innbyggere, men og Ukraina vant alle de fem sjakk-OL-ene etter 2002. På 1960-tallet var armenske Tigran Petrosjan verdensmester.",
+      "sources": [
+        "snl-sjakk-ol",
+        "snl-tigran-vartanovitsj-petrosjan",
+        "vb-folketall"
+      ]
+    },
+    {
+      "id": "armenia-8",
+      "title": "Innsjøen i himmelen",
+      "text": "Sevan ligger 1905 meter over havet, høyere enn de fleste norske fjell. Den er mer enn tre ganger så stor som Mjøsa. På ei øy i sjøen ligger det et armensk kloster.",
+      "sources": [
+        "snl-sevan",
+        "snl-mjosa"
+      ],
+      "note": "1360 / 369 = 3,7"
+    },
+    {
+      "id": "armenia-9",
+      "title": "Eldre enn Roma",
+      "text": "Jerevan begynte som festningen Erebuni i 782 før vår tidsregning. Ifølge sagnet ble Roma grunnlagt nesten 30 år senere. Nå bor det over en million mennesker i byen (2020).",
+      "sources": [
+        "snl-jerevan"
+      ]
+    },
+    {
+      "id": "armenia-10",
+      "title": "Rockebandet med armenske røtter",
+      "text": "Alle de fire i det amerikanske bandet System Of A Down har armensk bakgrunn. De blander metal med armensk folkemusikk og ble verdenskjente i 2001.",
+      "sources": [
+        "snl-system-of-a-down"
+      ]
+    },
+    {
+      "id": "armenia-11",
+      "title": "Sabeldansen",
+      "text": "«Sabeldans» fra 1941 er et kjent stykke fra en ballett. Det er skrevet av Aram Khatsjaturjan, som hadde armensk familie. Han brukte ofte toner fra folkemusikken.",
+      "sources": [
+        "snl-aram-khatsjaturjan"
+      ]
+    },
+    {
+      "id": "armenia-12",
+      "title": "Jordskjelvet i 1988",
+      "text": "I 1988 ble Armenia rammet av et kraftig jordskjelv. Omtrent 25 000 mennesker døde, og en halv million mistet hjemmet sitt. Landet var den gang en del av Sovjetunionen.",
+      "sources": [
+        "snl-armenia"
+      ]
+    },
+    {
+      "id": "armenia-13",
+      "title": "Etterkommere av Noa",
+      "text": "Armenerne kaller landet sitt Hajastan. Navnet kommer fra Hajk, stamfaren i sagnene. Han skal ha vært en etterkommer av Noa, han som bygde arken.",
+      "sources": [
+        "snl-armenia"
+      ]
+    },
+    {
+      "id": "armenia-14",
+      "title": "Over 1300 sanger",
+      "text": "Den franske sangeren Charles Aznavour hadde armenske foreldre. Han skrev mer enn 1300 sangtekster og ble en av Frankrikes mest folkekjære artister.",
+      "sources": [
+        "snl-charles-aznavour"
+      ]
+    },
+    {
+      "id": "armenia-15",
+      "title": "Byen med 1001 kirker",
+      "text": "Ani var en rik armensk by for 1000 år siden og ble kalt «De 1001 kirkers by». Den ble ødelagt av mongolene i 1239 og siden av et jordskjelv. Nå ligger ruinene i Tyrkia.",
+      "sources": [
+        "snl-ani"
+      ]
+    },
+    {
+      "id": "armenia-16",
+      "title": "Gull på vei videre",
+      "text": "I 2023 solgte Armenia mye gull og smykker til utlandet. Mest gikk til Russland og Emiratene. Landet har også gruver med kobber.",
+      "sources": [
+        "wits-arm",
+        "snl-okonomi-og-naringsliv-i-armenia"
+      ]
+    },
+    {
+      "id": "armenia-17",
+      "title": "Aprikoser og granatepler",
+      "text": "I Armenia dyrkes aprikoser, granatepler, fiken og druer. Aprikosen kommer opprinnelig fra Vest- og Sentral-Asia. Av druene lages det brennevin som selges til utlandet.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-armenia",
+        "snl-aprikos"
+      ]
+    },
+    {
+      "id": "armenia-18",
+      "title": "Gamle bøker i kjelleren",
+      "text": "Museet Matenadaran i Jerevan har rundt 10 000 håndskrevne bøker og skrifter. De eldste er fra 400-tallet, da det armenske alfabetet var nytt.",
+      "sources": [
+        "snl-jerevan"
+      ]
+    },
+    {
+      "id": "armenia-19",
+      "title": "Musikk på et dobbelt rørblad",
+      "text": "Armenske musikanter spiller duduk, et blåseinstrument med dobbelt rørblad, som på en obo. Andre instrumenter er sekkepipe, fløyte og tromme. Fløyter av fugleben fra oldtiden er også funnet.",
+      "sources": [
+        "snl-musikk-i-armenia"
+      ]
+    },
+    {
+      "id": "armenia-20",
+      "title": "Hundre tusen på flukt",
+      "text": "I september 2023 tok Aserbajdsjan kontroll over Nagorno-Karabakh, der det bodde mange armenere. Over 100 000 av dem flyktet til Armenia.",
+      "sources": [
+        "snl-nagorno-karabakh"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,221 @@
+{
+  "id": "romania",
+  "order": 50,
+  "name": "Romania",
+  "label": "Land i Øst-Europa",
+  "place": "romania",
+  "status": "draft",
+  "accent": "#f7d774",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Bukarest",
+      "sources": [
+        "snl-bucure-ti"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "19,0 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "238 397 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Moldoveanu, 2544 m",
+      "sources": [
+        "snl-f-g-ra-fjellene"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Biler",
+      "sources": [
+        "wits-rou"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-romania.webp",
+    "caption": "Karpatene svinger seg gjennom landet som en krok. Donau er grense i sør.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "romania-1",
+      "title": "Den perfekte tieren",
+      "text": "Nadia Comăneci var 14 år da hun turnet i OL i 1976. Som den første i OL fikk hun 10, den høyeste karakteren som fantes. Året før hadde hun vunnet EM-gull i Skien.",
+      "sources": [
+        "snl-nadia-com-neci"
+      ]
+    },
+    {
+      "id": "romania-2",
+      "title": "Greven som aldri fantes",
+      "text": "Dracula er en vampyr fra Transilvania i en bok fra 1897, skrevet av en ire. Ideen kom fra den virkelige fyrsten Vlad Țepeș, som styrte i nærheten på 1400-tallet.",
+      "sources": [
+        "snl-dracula"
+      ]
+    },
+    {
+      "id": "romania-3",
+      "title": "Flagget med hull i",
+      "text": "Da rumenerne gjorde opprør i 1989, klippet de diktatorens merke ut av flagget. Folk demonstrerte med flagg som hadde et stort hull i midten.",
+      "sources": [
+        "snl-romanias-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "romania-4",
+      "title": "Latin i øst",
+      "text": "Rumensk er i slekt med italiensk og spansk, ikke med språkene til naboene rundt. Det stammer fra latin, for romerne styrte her i oldtiden. Selve navnet minner om Roma.",
+      "sources": [
+        "snl-rumensk",
+        "snl-romania"
+      ]
+    },
+    {
+      "id": "romania-5",
+      "title": "Bjørnenes land",
+      "text": "I skogene i Karpatene lever fortsatt mange bjørner. Der er det også ulv, gaupe og villkatt. I alt er det funnet 84 arter av pattedyr i Romania.",
+      "sources": [
+        "snl-dyreliv-i-romania",
+        "snl-romania"
+      ]
+    },
+    {
+      "id": "romania-6",
+      "title": "Der Donau møter havet",
+      "text": "Donau renner 1075 kilometer i eller langs Romania før den deler seg i et stort delta ved Svartehavet. Det er en av de største våtmarkene i Europa, full av fugler.",
+      "sources": [
+        "snl-romania"
+      ]
+    },
+    {
+      "id": "romania-7",
+      "title": "Tarzan ble født her",
+      "text": "Johnny Weissmuller ble født nær byen Timișoara. Han var den første som svømte 100 meter på under ett minutt, i 1922. Senere spilte han Tarzan på film.",
+      "sources": [
+        "snl-johnny-weissmuller"
+      ]
+    },
+    {
+      "id": "romania-8",
+      "title": "Karpatenes Maradona",
+      "text": "Gheorghe Hagi er den beste fotballspilleren Romania har hatt. Han hadde en fantastisk venstrefot og spilte for både Barcelona og Real Madrid.",
+      "sources": [
+        "snl-gheorghe-hagi"
+      ]
+    },
+    {
+      "id": "romania-9",
+      "title": "Diktatoren som falt i jula",
+      "text": "Nicolae Ceaușescu styrte Romania strengt i 24 år. I desember 1989 gjorde folket opprør. Han flyktet, men ble tatt og henrettet 1. juledag.",
+      "sources": [
+        "snl-nicolae-ceau-escu"
+      ],
+      "note": "1965–1989"
+    },
+    {
+      "id": "romania-10",
+      "title": "Grøt av mais",
+      "text": "Mămăligă er en fast grøt av maismel, vann og salt. Rumenerne koker den gjerne i ei jernpanne. Flere naboland har den samme grøten, men med andre navn.",
+      "sources": [
+        "snl-m-m-lig"
+      ]
+    },
+    {
+      "id": "romania-11",
+      "title": "Balkans Paris",
+      "text": "På 1800-tallet fikk Bukarest brede gater, gatelys og staselige hus. Folk kalte byen «Balkans Paris». Rett bak de fine husene bodde de fattige i trange kvarterer.",
+      "sources": [
+        "snl-bucure-ti"
+      ]
+    },
+    {
+      "id": "romania-12",
+      "title": "Komponerte som femåring",
+      "text": "Georges Enescu begynte å spille klaver da han var fire år og skrev sin første musikk som femåring. Han ble den mest kjente komponisten og fiolinisten i Romania.",
+      "sources": [
+        "snl-georges-enescu"
+      ]
+    },
+    {
+      "id": "romania-13",
+      "title": "Landsbyen i storbyen",
+      "text": "I Bukarest ligger et friluftsmuseum som heter Landsbymuseet. Dit har de flyttet gamle bondehus fra hele landet. Det minner om Norsk Folkemuseum på Bygdøy.",
+      "sources": [
+        "snl-bucure-ti"
+      ]
+    },
+    {
+      "id": "romania-14",
+      "title": "Tyskerne i fjellet",
+      "text": "På 1100-tallet inviterte ungarske konger tyske familier til å slå seg ned i Transilvania. Etterkommerne bodde der i hundrevis av år og satte preg på byer som Sibiu.",
+      "sources": [
+        "snl-romanias-historie",
+        "snl-sibiu"
+      ]
+    },
+    {
+      "id": "romania-15",
+      "title": "Oljeby før oljealderen",
+      "text": "Allerede i 1857 fikk Romania et av verdens første moderne oljeraffinerier. Før første verdenskrig hentet bare USA, Russland og Mexico opp mer olje. Nå må landet kjøpe olje.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-romania"
+      ]
+    },
+    {
+      "id": "romania-16",
+      "title": "Biler fra Pitești",
+      "text": "Bilmerket Dacia har navn etter det gamle romerske navnet på landet. I 2022 ble det solgt over en halv million Dacia-biler. Biler er den viktigste varen Romania selger.",
+      "sources": [
+        "snl-dacia",
+        "wits-rou",
+        "snl-romanias-historie"
+      ]
+    },
+    {
+      "id": "romania-17",
+      "title": "Hester fikk sko fra Norge",
+      "text": "Mellom de to verdenskrigene hadde den norske familiebedriften Mustad fabrikk i byen Galați. Der laget de spiker til hestesko. Det var den største norske bedriften i landet.",
+      "sources": [
+        "snl-romania"
+      ]
+    },
+    {
+      "id": "romania-18",
+      "title": "Rumenere i Norge",
+      "text": "Etter at Romania ble med i EU i 2007, har mange flyttet til Norge for å jobbe. I 2021 bodde det rundt 15 600 rumenere her.",
+      "sources": [
+        "snl-romania"
+      ]
+    },
+    {
+      "id": "romania-19",
+      "title": "Nobelpris for bøker på tysk",
+      "text": "Herta Müller vokste opp i en tysktalende familie i Romania og lærte først rumensk da hun var 15 år. Hun skriver på tysk og fikk Nobelprisen i litteratur i 2009.",
+      "sources": [
+        "snl-herta-muller"
+      ]
+    },
+    {
+      "id": "romania-20",
+      "title": "Stor på korn",
+      "text": "Sør og øst i Romania er det flatt og fruktbart. Landet er blant de ti som selger mest korn til resten av verden, både hvete og mais.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-romania",
+        "snl-romania"
+      ]
+    }
+  ]
+}
