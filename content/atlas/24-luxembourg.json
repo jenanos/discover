@@ -1,0 +1,227 @@
+{
+  "id": "luxembourg",
+  "order": 24,
+  "name": "Luxembourg",
+  "label": "Land i Vest-Europa",
+  "place": "luxembourg",
+  "status": "draft",
+  "accent": "#a9d8ee",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Luxembourg",
+      "sources": [
+        "snl-luxembourg-by"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "686 000",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "2590 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Kneiff, 560 m",
+      "sources": [
+        "snl-luxembourgs-geografi"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Stålbjelker og dekk",
+      "sources": [
+        "wits-lux"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-luxembourg.webp",
+    "caption": "Et lite land mellom Belgia, Tyskland og Frankrike, uten kyst.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "luxembourg-1",
+      "title": "Landet med en storhertug",
+      "text": "Mange land har hatt en storhertug, men bare Luxembourg har det fortsatt. Tittelen er finere enn hertug, men ikke så fin som konge. Landet er altså verdens eneste storhertugdømme.",
+      "sources": [
+        "snl-luxembourg",
+        "snl-storhertug"
+      ]
+    },
+    {
+      "id": "luxembourg-2",
+      "title": "Rikest i verden per innbygger",
+      "text": "I 2023 hadde Luxembourg verdens høyeste bruttonasjonalprodukt per innbygger. Det er alt et land skaper av verdier på et år, delt på alle som bor der. Hovedstaden er et stort senter for banker.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-luxembourg",
+        "snl-luxembourg-by"
+      ]
+    },
+    {
+      "id": "luxembourg-3",
+      "title": "Landsbyen som åpnet grensene",
+      "text": "I 1985 ble fem land enige om å slutte å sjekke pass på grensene. Det skjedde i den lille byen Schengen i Luxembourg. Nå er nesten hele EU med, og også Norge.",
+      "sources": [
+        "snl-schengen-avtalen"
+      ]
+    },
+    {
+      "id": "luxembourg-4",
+      "title": "Tre språk til hverdags",
+      "text": "Luxembourg har tre offisielle språk: luxembourgsk, fransk og tysk. Mange som har vokst opp der, kan alle tre, og engelsk i tillegg. Luxembourgsk ble offisielt først i 1984.",
+      "sources": [
+        "snl-luxembourgs-litteratur"
+      ]
+    },
+    {
+      "id": "luxembourg-5",
+      "title": "Nesten halvparten er fra andre land",
+      "text": "Bare litt over halvparten av folk i Luxembourg er statsborgere der. Den største gruppa utlendinger er fra Portugal. De var over 14 prosent av befolkningen i 2022.",
+      "sources": [
+        "snl-luxembourgs-befolkning"
+      ]
+    },
+    {
+      "id": "luxembourg-6",
+      "title": "Fem seire i Eurovision",
+      "text": "Luxembourg har vunnet Eurovision Song Contest fem ganger, i 1961, 1965, 1972, 1973 og 1983. Det er to flere enn Norge, enda det bor åtte ganger så mange her.",
+      "sources": [
+        "snl-eurovision-song-contest"
+      ],
+      "note": "5,61 / 0,686 = 8,2"
+    },
+    {
+      "id": "luxembourg-7",
+      "title": "Radioen hele Europa hørte på",
+      "text": "Fra 1931 sendte Radio Luxembourg musikk til store deler av Europa. I mange land var det bare staten som drev radio, så dette var noe helt nytt. Stasjonen ble lagt ned i 1992.",
+      "sources": [
+        "snl-radio-luxembourg",
+        "snl-musikk-i-luxembourg"
+      ]
+    },
+    {
+      "id": "luxembourg-8",
+      "title": "Hovedstaden på kanten av et juv",
+      "text": "Byen Luxembourg ligger dels på et høyt platå og dels nede i en dyp kløft. Store broer binder bydelene sammen. En av dem, Pont Adolphe, er fra 1903.",
+      "sources": [
+        "snl-luxembourg-by"
+      ]
+    },
+    {
+      "id": "luxembourg-9",
+      "title": "Festningen i fjellsiden",
+      "text": "Luxembourg vokste fram rundt en borg fra 963. De gamle festningsverkene i fjellsiden er blitt park. Sammen med gamlebyen kom de på verdensarvlista i 1994.",
+      "sources": [
+        "snl-luxembourg-by",
+        "snl-luxembourgs-historie"
+      ]
+    },
+    {
+      "id": "luxembourg-10",
+      "title": "Domstolen for hele EU",
+      "text": "EU-domstolen holder til i Luxembourg. Der sitter det én dommer fra hvert av de 27 medlemslandene. De avgjør hva EUs lover egentlig betyr når noen er uenige.",
+      "sources": [
+        "snl-eu-domstolen"
+      ]
+    },
+    {
+      "id": "luxembourg-11",
+      "title": "Flagget som ligner på naboens",
+      "text": "Flagget til Luxembourg er rødt, hvitt og blått, akkurat som flagget til Nederland. Bare blåfargen er lysere. Likheten er tilfeldig, for de to flaggene har hver sin historie.",
+      "sources": [
+        "snl-luxembourgs-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "luxembourg-12",
+      "title": "Alpinisten som byttet land",
+      "text": "Marc Girardelli var fra Østerrike, men kjørte for Luxembourg. Han vant verdenscupen sammenlagt fem ganger mellom 1985 og 1993. Det var rekord for menn helt til 2017.",
+      "sources": [
+        "snl-marc-girardelli"
+      ]
+    },
+    {
+      "id": "luxembourg-13",
+      "title": "Bildene ni millioner så",
+      "text": "Fotografen Edward Steichen ble født i Luxembourg og ble berømt i USA. Han samlet 503 bilder av mennesker fra 68 land i en utstilling som reiste rundt i verden. Over ni millioner så den.",
+      "sources": [
+        "snl-edward-steichen"
+      ]
+    },
+    {
+      "id": "luxembourg-14",
+      "title": "Mannen bak ordet science fiction",
+      "text": "Hugo Gernsback fra Luxembourg reiste til USA som 20-åring. Der ga han ut blader med historier om framtida og gjorde «science fiction» kjent. En stor bokpris, Hugo-prisen, har navn etter ham.",
+      "sources": [
+        "snl-hugo-gernsback"
+      ]
+    },
+    {
+      "id": "luxembourg-15",
+      "title": "Stål som bærer hus",
+      "text": "Jern og stål gjorde Luxembourg rikt på 1800-tallet. Fortsatt er stålbjelker det landet selger mest av til utlandet. I 2023 kjøpte andre land slike for nesten 900 millioner dollar.",
+      "sources": [
+        "wits-lux",
+        "snl-okonomi-og-naringsliv-i-luxembourg"
+      ],
+      "note": "895,7 mill."
+    },
+    {
+      "id": "luxembourg-16",
+      "title": "Fjelltoppen som tapte med en meter",
+      "text": "Lenge trodde folk at Buurgplaatz på 559 meter var det høyeste punktet i Luxembourg. Så viste det seg at Kneiff er én meter høyere. Begge ligger på et platå helt i nord.",
+      "sources": [
+        "snl-luxembourgs-geografi"
+      ]
+    },
+    {
+      "id": "luxembourg-17",
+      "title": "Mistet halve landet",
+      "text": "I 1839 ble Luxembourg delt, og over halvparten av landet gikk til Belgia. Derfor har Belgia også en provins som heter Luxembourg. Den hørte en gang sammen med landet.",
+      "sources": [
+        "snl-luxembourgs-historie",
+        "snl-belgias-geografi"
+      ]
+    },
+    {
+      "id": "luxembourg-18",
+      "title": "Fra nøytral til NATO",
+      "text": "Luxembourg skulle være nøytralt i krig, men ble okkupert av Tyskland i begge verdenskrigene. Etterpå gikk landet inn for samarbeid i stedet, og var med på å starte både FN, NATO og EU.",
+      "sources": [
+        "snl-luxembourgs-historie"
+      ]
+    },
+    {
+      "id": "luxembourg-19",
+      "title": "Mindre enn et norsk fylke",
+      "text": "Luxembourg er 82 kilometer langt og 57 kilometer bredt. Det får plass 125 ganger på fastlandet i Norge. Likevel er det mye større enn de aller minste landene i Europa.",
+      "sources": [
+        "snl-luxembourgs-geografi",
+        "vb-areal",
+        "kartverket-areal"
+      ],
+      "note": "323 807 / 2590 = 125"
+    },
+    {
+      "id": "luxembourg-20",
+      "title": "Druer langs elva",
+      "text": "Elva Mosel danner grensen mot Tyskland i sørøst. I bakkene langs elva dyrker bøndene druer til vin. Det er det lavest liggende området i hele landet.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-luxembourg",
+        "snl-luxembourgs-geografi",
+        "snl-mosel"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,233 @@
+{
+  "id": "san-marino",
+  "order": 33,
+  "name": "San Marino",
+  "label": "Land i Sør-Europa",
+  "place": "san-marino",
+  "compare": {
+    "place": "karmoy",
+    "name": "Karmøy"
+  },
+  "status": "draft",
+  "accent": "#a5d4f7",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "San Marino",
+      "sources": [
+        "snl-san-marino-by"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "34 100",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "61 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Monte Titano, 739 m",
+      "sources": [
+        "snl-san-marinos-geografi"
+      ]
+    },
+    {
+      "label": "Språk",
+      "value": "Italiensk",
+      "sources": [
+        "snl-san-marino"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-san-marino.webp",
+    "caption": "Hele landet ligger inne i Italia, på og rundt fjellet Monte Titano.",
+    "credit": "atlas-kart-smaa"
+  },
+  "facts": [
+    {
+      "id": "san-marino-1",
+      "title": "Verdens eldste republikk",
+      "text": "Et sagn sier at San Marino ble grunnlagt 3. september år 301. Landet regnes som verdens eldste republikk. Det betyr at det aldri har hatt konge.",
+      "sources": [
+        "snl-san-marinos-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "san-marino-2",
+      "title": "To sjefer i et halvt år",
+      "text": "San Marino har to ledere på én gang. De kalles kapteinsregenter og styrer bare i seks måneder. Så blir to nye valgt, og de gamle må vente i tre år før de kan prøve igjen.",
+      "sources": [
+        "snl-san-marinos-politiske-system"
+      ]
+    },
+    {
+      "id": "san-marino-3",
+      "title": "Steinhuggeren på fjellet",
+      "text": "Landet er oppkalt etter steinhuggeren Marinus. Sagnet sier at han kom fra en øy i Kroatia og flyktet opp på fjellet, fordi han var kristen og ble forfulgt.",
+      "sources": [
+        "snl-san-marinos-historie"
+      ]
+    },
+    {
+      "id": "san-marino-4",
+      "title": "Landet inne i landet",
+      "text": "San Marino har Italia på alle kanter. Bare to andre selvstendige land i verden ligger helt inne i ett annet: Vatikanet i Italia og Lesotho i Sør-Afrika.",
+      "sources": [
+        "snl-san-marino",
+        "snl-enklave"
+      ]
+    },
+    {
+      "id": "san-marino-5",
+      "title": "Tre tårn på tre topper",
+      "text": "Fjellet Monte Titano har tre topper, og på hver av dem står det et tårn. Alle tre er med i riksvåpenet. Der har de strutsefjær på taket.",
+      "sources": [
+        "snl-san-marinos-geografi",
+        "snl-san-marinos-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "san-marino-6",
+      "title": "Krone uten konge",
+      "text": "Riksvåpenet har en krone, selv om landet aldri har hatt konge. Den betyr at det er folket som bestemmer. Under står det «Libertas», som betyr frihet.",
+      "sources": [
+        "snl-san-marinos-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "san-marino-7",
+      "title": "Eneste som sa nei",
+      "text": "I 1861 gikk de små landene på den italienske halvøya sammen til Italia. San Marino var det eneste som valgte å stå utenfor. Året etter lovet de to hverandre vennskap.",
+      "sources": [
+        "snl-san-marinos-politiske-system",
+        "snl-san-marinos-historie"
+      ]
+    },
+    {
+      "id": "san-marino-8",
+      "title": "Napoleon lot dem være",
+      "text": "Napoleon erobret store deler av Europa. San Marino fikk være i fred. I 1797 godtok han den lille republikken på vegne av Frankrike. Flagget ble tatt i bruk samme år.",
+      "sources": [
+        "snl-san-marinos-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "san-marino-9",
+      "title": "En tredel av Karmøy",
+      "text": "San Marino er bare 61 kvadratkilometer stort. Karmøy i Rogaland er nesten tre ganger så stor. I Europa er bare Vatikanet og Monaco mindre.",
+      "sources": [
+        "vb-areal",
+        "snl-san-marino",
+        "snl-karmoy"
+      ],
+      "note": "177 / 61,2 = 2,9"
+    },
+    {
+      "id": "san-marino-10",
+      "title": "Loddrett på den ene siden",
+      "text": "På den ene siden stuper fjellet Monte Titano nesten rett ned. På den andre skråner det rolig mot havet, som ligger under to mil unna.",
+      "sources": [
+        "snl-san-marinos-geografi"
+      ]
+    },
+    {
+      "id": "san-marino-11",
+      "title": "Fler ute enn du tror",
+      "text": "Rundt 34 000 mennesker bor i San Marino. Rundt 17 000 sanmarinere bor i andre land, og de fleste av dem holder til i Italia.",
+      "sources": [
+        "snl-san-marino",
+        "vb-folketall"
+      ]
+    },
+    {
+      "id": "san-marino-12",
+      "title": "Fem ganger så mange",
+      "text": "I 1864 ble folk i San Marino talt for første gang. Da var det 7080. I dag er det nesten fem ganger så mange. Mye av veksten kom etter andre verdenskrig.",
+      "sources": [
+        "snl-san-marino",
+        "vb-folketall"
+      ],
+      "note": "34 109 / 7080 = 4,8"
+    },
+    {
+      "id": "san-marino-13",
+      "title": "Grunnlov fra 1599",
+      "text": "Grunnloven i San Marino er fra 1599. Den norske er fra 1814, altså over to hundre år yngre. Reglene er endret flere ganger siden.",
+      "sources": [
+        "snl-san-marinos-politiske-system",
+        "snl-san-marinos-historie",
+        "snl-grunnloven"
+      ],
+      "note": "1814 − 1599 = 215"
+    },
+    {
+      "id": "san-marino-14",
+      "title": "Dommere fra Italia",
+      "text": "Av dommerne i San Marino er det bare fredsdommeren som er fra landet. I et så lite land kjenner mange hverandre. Resten av rettsvesenet er i praksis italiensk.",
+      "sources": [
+        "snl-san-marinos-politiske-system"
+      ]
+    },
+    {
+      "id": "san-marino-15",
+      "title": "Euro uten EU",
+      "text": "San Marino er ikke med i EU, men betaler likevel med euro. Det gjør også Andorra, Monaco og Vatikanet. I Norge har vi sagt nei til både EU og euro.",
+      "sources": [
+        "snl-san-marino",
+        "snl-euro"
+      ]
+    },
+    {
+      "id": "san-marino-16",
+      "title": "Alle kan bli kalt inn",
+      "text": "San Marino har ikke verneplikt. Men blir det nødvendig, kan alle mellom 16 og 60 år bli bedt om å forsvare landet. Til daglig går gardister i flotte uniformer.",
+      "sources": [
+        "snl-san-marinos-forsvar"
+      ]
+    },
+    {
+      "id": "san-marino-17",
+      "title": "Kvinner måtte vente",
+      "text": "Kvinnene i San Marino fikk stemmerett i 1958 og kunne bruke den for første gang i 1964. I Norge fikk alle kvinner stemme allerede i 1913.",
+      "sources": [
+        "snl-san-marinos-historie",
+        "snl-stemmerettens-historie-i-norge"
+      ]
+    },
+    {
+      "id": "san-marino-18",
+      "title": "Valgte kommunister",
+      "text": "San Marino er det eneste landet i Vest-Europa som har hatt en regjering ledet av et kommunistparti som folk selv valgte. De styrte sammen med sosialistene fra 1945 til 1957.",
+      "sources": [
+        "snl-san-marinos-historie"
+      ]
+    },
+    {
+      "id": "san-marino-19",
+      "title": "Ni små slott",
+      "text": "Landet er delt i ni kommuner som kalles «castelli», det italienske ordet for slott. Hver av dem har en egen kaptein som er leder i to år.",
+      "sources": [
+        "snl-san-marino",
+        "snl-san-marinos-politiske-system"
+      ]
+    },
+    {
+      "id": "san-marino-20",
+      "title": "Lite land med egen TV",
+      "text": "San Marino har hatt sitt eget radio- og TV-selskap siden 1991. Det har også et universitet, som er fra 1985. Mange unge tar likevel utdanningen i Italia.",
+      "sources": [
+        "snl-san-marino"
+      ]
+    }
+  ]
+}

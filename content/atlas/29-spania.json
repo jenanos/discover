@@ -1,0 +1,224 @@
+{
+  "id": "spania",
+  "order": 29,
+  "name": "Spania",
+  "label": "Land i Sør-Europa",
+  "place": "spania",
+  "status": "draft",
+  "accent": "#f3c98a",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Madrid",
+      "sources": [
+        "snl-madrid"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "49,4 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "506 000 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Teide, 3718 m",
+      "sources": [
+        "snl-teide"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Biler og oljeprodukter",
+      "sources": [
+        "wits-esp"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-spania.webp",
+    "caption": "Kartet viser fastlandet. Kanariøyene ligger langt sørvest, utenfor Afrika.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "spania-1",
+      "title": "Kirken som aldri ble ferdig",
+      "text": "Byggingen av Sagrada Família i Barcelona begynte i 1882. Arkitekten Antoni Gaudí døde i 1926. Først i 2026 kom den siste delen av det høyeste tårnet på plass.",
+      "sources": [
+        "snl-sagrada-familia"
+      ]
+    },
+    {
+      "id": "spania-2",
+      "title": "94 millioner gjester",
+      "text": "I 2025 kom det nesten 94 millioner turister til Spania. Det er nesten to for hver innbygger. Nordmenn reiste dit 1,4 millioner ganger, og bare Sverige er mer populært.",
+      "sources": [
+        "snl-turisme-i-spania",
+        "vb-folketall"
+      ],
+      "note": "94 / 49,4 = 1,9"
+    },
+    {
+      "id": "spania-3",
+      "title": "Vulkanen er høyest",
+      "text": "Det høyeste fjellet i Spania ligger ikke på fastlandet, men på Tenerife. Vulkanen Teide er 3718 meter høy. Den hadde utbrudd sist i 1909. En taubane går nesten helt til topps.",
+      "sources": [
+        "snl-teide"
+      ]
+    },
+    {
+      "id": "spania-4",
+      "title": "Gaupa som kom tilbake",
+      "text": "Pantergaupa lever i fjellene sør i Spania. Den er litt mindre enn den norske gaupa og spiser mest kaniner. Fram til 2015 var den nær ved å dø ut, men nå går det bedre.",
+      "sources": [
+        "snl-pantergaupe",
+        "snl-dyreliv-i-spania"
+      ]
+    },
+    {
+      "id": "spania-5",
+      "title": "Språket uten slektninger",
+      "text": "Baskisk snakkes av over 600 000 mennesker i Spania. Forskerne har aldri funnet noe annet språk i verden som er i slekt med det. Ingen vet hvor det kommer fra.",
+      "sources": [
+        "snl-baskisk"
+      ]
+    },
+    {
+      "id": "spania-6",
+      "title": "Spanias eget olivenland",
+      "text": "Spania selger mer olivenolje til utlandet enn noe annet land. I 2022 var det også størst på svinekjøtt, agurker, appelsiner og andre sitrusfrukter.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-spania"
+      ]
+    },
+    {
+      "id": "spania-7",
+      "title": "Verdens dyreste krydder",
+      "text": "Safran kommer fra en liten lilla blomst og blir dyrket i Spania. Til ett kilo trengs det minst 100 000 små arr, som må plukkes for hånd. Det gir gul farge til retten paella.",
+      "sources": [
+        "snl-safran",
+        "snl-paella"
+      ]
+    },
+    {
+      "id": "spania-8",
+      "title": "Dans fra sør",
+      "text": "Flamenco er både sang, gitar og dans. Den vokste fram i Andalucía på 1700-tallet, særlig blant romfolk. Ofte finner danserne på bevegelsene mens de danser.",
+      "sources": [
+        "snl-flamenco"
+      ]
+    },
+    {
+      "id": "spania-9",
+      "title": "Grusens konge",
+      "text": "Tennisspilleren Rafael Nadal vant French Open 14 ganger. Så mange ganger har ingen andre vunnet den turneringen. I alt vant han 22 av de aller største turneringene i verden.",
+      "sources": [
+        "snl-rafael-nadal"
+      ]
+    },
+    {
+      "id": "spania-10",
+      "title": "Okser fra steinalderen",
+      "text": "I hulen Altamira er taket dekket av malerier av bisoner og hjorter. De er fra steinalderen og ble oppdaget i 1879. Et steinras hadde stengt hulen og tatt vare på dem.",
+      "sources": [
+        "snl-altamira"
+      ]
+    },
+    {
+      "id": "spania-11",
+      "title": "Slottet til maurerne",
+      "text": "Muslimer fra Afrika styrte deler av Spania i nesten 800 år. De bygde palasset Alhambra i Granada, med fontener og fliser. I 1492 tapte de sin siste by.",
+      "sources": [
+        "snl-alhambra",
+        "snl-spanias-historie"
+      ],
+      "note": "711–1492"
+    },
+    {
+      "id": "spania-12",
+      "title": "Columbus seilte for Spania",
+      "text": "I 1492 betalte kongen og dronningen i Spania for reisen til Kristoffer Columbus. Han lette etter en vei til India, men kom til Amerika. Han reiste over fire ganger.",
+      "sources": [
+        "snl-christofer-columbus"
+      ]
+    },
+    {
+      "id": "spania-13",
+      "title": "Maleriet mot krigen",
+      "text": "I 1937 malte Pablo Picasso «Guernica», et enormt bilde i protest mot krig og fascisme. Han tegnet også folk sett fra to sider på én gang, og ble en av de viktigste malerne på 1900-tallet.",
+      "sources": [
+        "snl-pablo-picasso"
+      ]
+    },
+    {
+      "id": "spania-14",
+      "title": "Klokker som smelter",
+      "text": "Maleren Salvador Dalí malte merkelige drømmer nesten like nøyaktig som et foto. Et kjent bilde fra 1931 viser klokker som smelter. De står for tida som alltid jager oss.",
+      "sources": [
+        "snl-salvador-dale"
+      ]
+    },
+    {
+      "id": "spania-15",
+      "title": "En krig mellom naboer",
+      "text": "Fra 1936 til 1939 var det borgerkrig i Spania. General Franco vant og var diktator til han døde i 1975. Først da kunne landet bli et demokrati.",
+      "sources": [
+        "snl-den-spanske-borgerkrig",
+        "snl-francisco-franco"
+      ]
+    },
+    {
+      "id": "spania-16",
+      "title": "En bit av Spania i Afrika",
+      "text": "Byen Ceuta ligger på kysten av Afrika, men hører til Spania. Rundt den går det et seks meter høyt gjerde, fordi den er en av yttergrensene til EU.",
+      "sources": [
+        "snl-ceuta"
+      ]
+    },
+    {
+      "id": "spania-17",
+      "title": "Bilene fra Spania",
+      "text": "Bare Tyskland lager flere biler i Europa enn Spania. I 2019 kom det 2,8 millioner fra fabrikkene. I 2023 solgte Spania biler til utlandet for rundt 25 milliarder dollar.",
+      "sources": [
+        "wits-esp",
+        "snl-okonomi-og-naringsliv-i-spania"
+      ],
+      "note": "12,6 + 12,2 = 24,8"
+    },
+    {
+      "id": "spania-18",
+      "title": "Til fots til Santiago",
+      "text": "Jakobsveien leder til byen Santiago de Compostela nordvest i Spania. Pilegrimer har gått dit siden 900-tallet. Norge har også slike veier, og de går til Nidarosdomen i Trondheim.",
+      "sources": [
+        "snl-jakobsveien",
+        "snl-pilegrimsleden"
+      ]
+    },
+    {
+      "id": "spania-19",
+      "title": "Vikinger i Sevilla",
+      "text": "Norske vikinger kom så langt som til Spania. I år 844 herjet de i Sevilla. Fire hundre år senere kom det fredeligere besøk: Prinsesse Kristina giftet seg med broren til kongen.",
+      "sources": [
+        "snl-nordmenn-i-spania"
+      ]
+    },
+    {
+      "id": "spania-20",
+      "title": "Lengre enn verdens ende",
+      "text": "I riksvåpenet står det «Plus ultra», som betyr «lenger ut». Før trodde folk at verden sluttet ved Gibraltar. Etter reisene til Amerika visste de bedre.",
+      "sources": [
+        "snl-spanias-flagg-og-vapen"
+      ]
+    }
+  ]
+}

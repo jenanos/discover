@@ -1,0 +1,223 @@
+{
+  "id": "monaco",
+  "order": 26,
+  "name": "Monaco",
+  "label": "Land i Sør-Europa",
+  "place": "monaco",
+  "compare": {
+    "place": "vatikanet",
+    "name": "Vatikanet"
+  },
+  "status": "draft",
+  "accent": "#f2b2b8",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Styres av",
+      "value": "Fyrst Albert 2.",
+      "sources": [
+        "snl-albert-2-fyrste-av-monaco"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "38 300",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "2,08 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Chemin des Révoires",
+      "sources": [
+        "snl-monaco"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-monaco.webp",
+    "caption": "Ett smalt stykke by mellom fjellene og Middelhavet, med Frankrike på tre kanter.",
+    "credit": "atlas-kart-smaa"
+  },
+  "facts": [
+    {
+      "id": "monaco-1",
+      "title": "Du kan gå tvers gjennom landet",
+      "text": "Monaco er det nest minste landet i verden, etter Vatikanstaten. På det smaleste er det bare 349 meter bredt. Du går altså tvers gjennom landet på fem minutter.",
+      "sources": [
+        "snl-monaco"
+      ],
+      "note": "349 m / 5 km/t = 4,2 min"
+    },
+    {
+      "id": "monaco-2",
+      "title": "Tettest i verden",
+      "text": "Ikke noe land er så tett befolket som Monaco. Over 38 000 mennesker bor på to kvadratkilometer. Det er mer enn tusen ganger så tett som på fastlandet i Norge.",
+      "sources": [
+        "snl-monaco",
+        "vb-folketall",
+        "vb-areal",
+        "kartverket-areal"
+      ],
+      "note": "38 341 / 2,08 = 18 433 mot 17"
+    },
+    {
+      "id": "monaco-3",
+      "title": "Racerløp mellom husene",
+      "text": "Hvert år blir gatene i Monaco til racerbane. En runde er litt over 3300 meter, og det er den korteste banen i Formel 1. Løpet ble kjørt for første gang i 1929.",
+      "sources": [
+        "snl-monaco-grand-prix"
+      ]
+    },
+    {
+      "id": "monaco-4",
+      "title": "Filmstjernen som ble fyrstinne",
+      "text": "Grace Kelly var en av de største filmstjernene i Hollywood og vant en Oscar. I 1956 giftet hun seg med fyrst Rainier av Monaco. Da sluttet hun som skuespiller og ble fyrstinne.",
+      "sources": [
+        "snl-grace-kelly",
+        "snl-rainier-3"
+      ]
+    },
+    {
+      "id": "monaco-5",
+      "title": "Ingen skatt på lønna",
+      "text": "Folk som bor i Monaco, betaler ikke skatt på inntekt eller formue. Det sluttet landet med i 1865, fordi kasinoet i Monte Carlo ga så mye penger.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-monaco",
+        "snl-monacos-historie"
+      ]
+    },
+    {
+      "id": "monaco-6",
+      "title": "De fleste er fra et annet sted",
+      "text": "Under en firedel av dem som bor i Monaco, er statsborgere der. De største gruppene ellers er fra Frankrike, Italia og Storbritannia. I alt bodde det folk fra over 150 land der i 2023.",
+      "sources": [
+        "snl-monaco"
+      ]
+    },
+    {
+      "id": "monaco-7",
+      "title": "Flere på jobb enn det bor",
+      "text": "I 2021 jobbet 58 000 mennesker i Monaco. Det er mange flere enn det bor der. Over 36 000 kommer reisende på jobb hver dag, og de fleste er fra Frankrike.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-monaco"
+      ]
+    },
+    {
+      "id": "monaco-8",
+      "title": "Samme familie i 700 år",
+      "text": "Slekten Grimaldi har styrt Monaco siden 1297. Nå heter fyrsten Albert 2., og han er sønn av Grace Kelly. Familien kom opprinnelig fra Genova i Italia.",
+      "sources": [
+        "snl-monaco",
+        "snl-albert-2-fyrste-av-monaco",
+        "snl-rainier-3"
+      ]
+    },
+    {
+      "id": "monaco-9",
+      "title": "Fyrsten på Lillehammer",
+      "text": "Fyrst Albert har konkurrert i OL, blant annet på Lillehammer i 1994. Der suste han ned isbanen. Siden 1985 har han vært medlem av Den internasjonale olympiske komité.",
+      "sources": [
+        "snl-albert-2-fyrste-av-monaco",
+        "snl-ol-pa-lillehammer-1994"
+      ]
+    },
+    {
+      "id": "monaco-10",
+      "title": "Tvillingen i Asia",
+      "text": "Flagget til Monaco er rødt og hvitt, helt likt flagget til Indonesia. Den eneste forskjellen er at flagget til Monaco er litt kortere. Det har vært i bruk siden 1881.",
+      "sources": [
+        "snl-monacos-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "monaco-11",
+      "title": "Munker med sverd",
+      "text": "På våpenskjoldet til Monaco står det to munker som svinger hvert sitt sverd. Under dem står familiens motto på latin: «Med Guds hjelp».",
+      "sources": [
+        "snl-monacos-flagg-og-vapen",
+        "snl-monacos-historie"
+      ]
+    },
+    {
+      "id": "monaco-12",
+      "title": "En av verdens minste hærer",
+      "text": "Monaco har 255 soldater. De passer på fyrsten og slottet hans. Landet har verken fly eller krigsskip. Til gjengjeld har det svært mange politifolk i forhold til hvor få som bor der.",
+      "sources": [
+        "snl-monaco"
+      ]
+    },
+    {
+      "id": "monaco-13",
+      "title": "Bydelen som var hav",
+      "text": "Monaco kan ikke vokse innover, for der ligger Frankrike. Derfor har landet fylt ut havet. Hele bydelen Fontvieille, med hus, fabrikker og havn, står på land som mennesker har laget.",
+      "sources": [
+        "snl-monaco"
+      ]
+    },
+    {
+      "id": "monaco-14",
+      "title": "Fra Stavanger til Monte Carlo",
+      "text": "I billøpet Monte Carlo Rally startet deltakerne før fra ulike byer i Europa. Stavanger var en av dem fra 1931. I 1955 vant nordmennene Per Malling og Gunnar Fadum.",
+      "sources": [
+        "snl-monte-carlo-rally"
+      ]
+    },
+    {
+      "id": "monaco-15",
+      "title": "Havforskeren i Monaco",
+      "text": "Jacques-Yves Cousteau var med på å finne opp dykkerutstyret vi bruker i dag. Han laget filmer fra havbunnen og var sjef for havmuseet i Monaco fra 1957 til 1988.",
+      "sources": [
+        "snl-jacques-yves-cousteau"
+      ]
+    },
+    {
+      "id": "monaco-16",
+      "title": "Et kasino som betalte alt",
+      "text": "Kasinoet i Monte Carlo åpnet i 1863. Staten er den største eieren av selskapet bak. Det samme selskapet driver også hoteller, restauranter og operaen.",
+      "sources": [
+        "snl-monte-carlo",
+        "snl-okonomi-og-naringsliv-i-monaco"
+      ]
+    },
+    {
+      "id": "monaco-17",
+      "title": "Fotball i nabolandets liga",
+      "text": "Monaco har ikke sin egen liga, så AS Monaco spiller i den franske. Der ble de mestere i 2017 med den 18 år gamle Kylian Mbappé på laget. Også John Arne Riise har spilt her.",
+      "sources": [
+        "snl-as-monaco"
+      ]
+    },
+    {
+      "id": "monaco-18",
+      "title": "Racerføreren fra Monaco",
+      "text": "Charles Leclerc er fra Monaco og kjører for Ferrari i Formel 1. I 2022 vant han tre løp og ble nummer to i verdensmesterskapet, bak Max Verstappen.",
+      "sources": [
+        "snl-charles-leclerc"
+      ]
+    },
+    {
+      "id": "monaco-19",
+      "title": "Hvaler rett utenfor byen",
+      "text": "Selv om Monaco nesten bare er by, finnes det ville dyr. Pinnsvin, rev og rådyr lever på land. I sjøen utenfor kan folk få se delfiner og finnhval.",
+      "sources": [
+        "snl-monaco"
+      ]
+    },
+    {
+      "id": "monaco-20",
+      "title": "Folk i hula",
+      "text": "I en hule i Monaco er det funnet spor etter mennesker som levde der for rundt 300 000 år siden. Mye senere brukte både fønikere, grekere og romere stedet som havn.",
+      "sources": [
+        "snl-monacos-historie"
+      ]
+    }
+  ]
+}

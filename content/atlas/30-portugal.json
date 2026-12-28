@@ -1,0 +1,218 @@
+{
+  "id": "portugal",
+  "order": 30,
+  "name": "Portugal",
+  "label": "Land i Sør-Europa",
+  "place": "portugal",
+  "status": "draft",
+  "accent": "#9fdcc0",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Lisboa",
+      "sources": [
+        "snl-lisboa"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "11,4 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "92 200 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Pico, 2351 m",
+      "sources": [
+        "snl-asorene"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Oljeprodukter og biler",
+      "sources": [
+        "wits-prt"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-portugal.webp",
+    "caption": "Kartet viser fastlandet. Asorene og Madeira ligger ute i Atlanterhavet.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "portugal-1",
+      "title": "Revolusjonen med blomster",
+      "text": "I 1974 tok soldater makten fra diktaturet i Portugal. En kvinne ga en soldat en nellik, og han satte den i geværet. Snart hadde mange blomster i våpnene.",
+      "sources": [
+        "snl-nellikrevolusjonen"
+      ]
+    },
+    {
+      "id": "portugal-2",
+      "title": "Halvparten av all kork",
+      "text": "Rundt halvparten av all korken i verden kommer fra skogene sør i Portugal. Korken er barken på korkeika, et tre som er grønt hele året.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-portugal",
+        "snl-korkeik"
+      ]
+    },
+    {
+      "id": "portugal-3",
+      "title": "Dagen Lisboa raste",
+      "text": "I 1755 kom det et kraftig jordskjelv. Etterpå trakk havet seg tilbake, og så skyllet enorme bølger inn over byen. To tredjedeler av Lisboa ble ødelagt.",
+      "sources": [
+        "snl-jordskjelvet-i-lisboa-i-1755"
+      ]
+    },
+    {
+      "id": "portugal-4",
+      "title": "365 måter å lage torsk på",
+      "text": "I Portugal heter det at en kvinne må kunne lage torsk på 365 ulike måter før hun kan gifte seg. Torsk heter «bacalhau». Av det ordet kommer retten bacalao, som vi også spiser i Norge.",
+      "sources": [
+        "snl-klippfisk"
+      ]
+    },
+    {
+      "id": "portugal-5",
+      "title": "Lenger vest går det ikke",
+      "text": "Neset Cabo da Roca er det vestligste punktet på fastlandet i Europa. Det ligger bare noen mil fra Lisboa. Utenfor ligger det store Atlanterhavet.",
+      "sources": [
+        "snl-cabo-da-roca"
+      ]
+    },
+    {
+      "id": "portugal-6",
+      "title": "Språket er størst i Brasil",
+      "text": "Over 178 millioner mennesker har portugisisk som morsmål. Bare rundt 10 millioner av dem bor i Portugal. Over 163 millioner bor i Brasil, som var en portugisisk koloni.",
+      "sources": [
+        "snl-portugisisk"
+      ]
+    },
+    {
+      "id": "portugal-7",
+      "title": "Sjøveien til India",
+      "text": "Vasco da Gama var den første fra Europa som seilte til India rundt Afrika. Han dro fra Lisboa i 1497. Det tok over to år før han var hjemme igjen.",
+      "sources": [
+        "snl-vasco-da-gama"
+      ]
+    },
+    {
+      "id": "portugal-8",
+      "title": "Første tur rundt jorda",
+      "text": "Portugiseren Ferdinand Magellan la ut med fem skip i 1519. Han ble drept på Filippinene, men ett av skipene kom hjem. Det var det første som hadde seilt jorda rundt.",
+      "sources": [
+        "snl-ferdinand-magellan"
+      ]
+    },
+    {
+      "id": "portugal-9",
+      "title": "Sang om lengsel",
+      "text": "Fado er sørgelig sang om kjærlighet og savn, med gitar til. Den oppsto i Lisboa rundt 1830. Navnet kommer av det latinske ordet for skjebne.",
+      "sources": [
+        "snl-fado"
+      ]
+    },
+    {
+      "id": "portugal-10",
+      "title": "Mannen med mest landslagsmål",
+      "text": "Cristiano Ronaldo har scoret flere mål for landslaget sitt enn noen annen mann i verden. Han har vunnet Mesterligaen fem ganger og ble europamester med Portugal.",
+      "sources": [
+        "snl-cristiano-ronaldo"
+      ]
+    },
+    {
+      "id": "portugal-11",
+      "title": "En vulkan er høyest",
+      "text": "Det høyeste fjellet i Portugal står midt ute i Atlanterhavet. Det heter Pico, er 2351 meter høyt og ligger på Asorene, rundt 1500 kilometer vest for resten av landet.",
+      "sources": [
+        "snl-asorene"
+      ]
+    },
+    {
+      "id": "portugal-12",
+      "title": "Fliser på veggene",
+      "text": "Mange hus i Portugal er dekket av malte fliser, og blått er den vanligste fargen. Skikken kommer fra maurerne, som styrte her i middelalderen.",
+      "sources": [
+        "snl-azulejos",
+        "snl-portugals-historie"
+      ]
+    },
+    {
+      "id": "portugal-13",
+      "title": "Nabolandet er alltid det samme",
+      "text": "Portugal grenser bare til ett land, og det er Spania. Grensen har ligget nesten på samme sted siden 1100-tallet. Da fikk landet sin første konge, og det het allerede Portugal.",
+      "sources": [
+        "snl-portugal"
+      ]
+    },
+    {
+      "id": "portugal-14",
+      "title": "En by ga landet navn",
+      "text": "I romertiden het byen Porto «Portus Cale». Derfra kommer navnet Portugal. Også portvin er oppkalt etter byen, som er den nest største i landet.",
+      "sources": [
+        "snl-porto-by",
+        "snl-portvin"
+      ]
+    },
+    {
+      "id": "portugal-15",
+      "title": "Vin fra bare føtter",
+      "text": "Før tråkket folk på druene med bare føtter for å lage portvin. Foten er myk nok til at steinene i druene ikke går i stykker. I dag gjør maskiner det meste.",
+      "sources": [
+        "snl-portvin"
+      ]
+    },
+    {
+      "id": "portugal-16",
+      "title": "Delte verden i to",
+      "text": "I 1494 delte Portugal og Spania de nye områdene i verden mellom seg med en strek på kartet. Ingen spurte dem som allerede bodde der.",
+      "sources": [
+        "snl-portugals-historie"
+      ]
+    },
+    {
+      "id": "portugal-17",
+      "title": "Ble sju ganger større",
+      "text": "Portugal ble med i EU i 1986. Fram til 2008 ble økonomien nesten sju ganger så stor. Etterpå gikk det saktere. I 2022 var den bare seks prosent større enn i 2009.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-portugal"
+      ]
+    },
+    {
+      "id": "portugal-18",
+      "title": "Spania kjøper mest",
+      "text": "Spania kjøper over en firedel av alt Portugal selger til utlandet. I 2023 var bensin og andre oljeprodukter, biler, bildeler og dekk blant de viktigste varene.",
+      "sources": [
+        "wits-prt"
+      ],
+      "note": "25,8 prosent"
+    },
+    {
+      "id": "portugal-19",
+      "title": "Kanaler gjennom fjellene",
+      "text": "På Madeira regner det mest i nord. Derfor har folk laget kanaler som fører vannet til den tørre sørsiden. De heter levadas. Øya er kjent for bananer, druer og blomster.",
+      "sources": [
+        "snl-madeira"
+      ]
+    },
+    {
+      "id": "portugal-20",
+      "title": "Forfatteren med 130 navn",
+      "text": "Fernando Pessoa skrev under over 130 ulike navn. Flere av dem fikk sin egen livshistorie, sin egen stil og til og med horoskop.",
+      "sources": [
+        "snl-fernando-pessoa"
+      ]
+    }
+  ]
+}

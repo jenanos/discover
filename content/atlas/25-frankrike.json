@@ -1,0 +1,219 @@
+{
+  "id": "frankrike",
+  "order": 25,
+  "name": "Frankrike",
+  "label": "Land i Vest-Europa",
+  "place": "frankrike",
+  "status": "draft",
+  "accent": "#a8c4f0",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Paris",
+      "sources": [
+        "snl-paris"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "69,0 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal i Europa",
+      "value": "606 400 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Mont Blanc, 4809 m",
+      "sources": [
+        "snl-mont-blanc"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Fly og medisiner",
+      "sources": [
+        "wits-fra"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-frankrike.webp",
+    "caption": "Kyst både mot Atlanterhavet og Middelhavet. Øya Korsika hører også til.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "frankrike-1",
+      "title": "Tårnet som skulle rives",
+      "text": "Eiffeltårnet ble bygget til en utstilling i 1889 og skulle bare stå en stund. Mange likte det ikke. Nå er det symbolet på Paris. Med antennen er det 330 meter høyt.",
+      "sources": [
+        "snl-eiffeltarnet"
+      ]
+    },
+    {
+      "id": "frankrike-2",
+      "title": "Tyveriet som gjorde henne berømt",
+      "text": "I 1911 ble «Mona Lisa» stjålet fra museet Louvre. Tyven hadde jobbet der og gjemte bildet i to år. Først etter det ble maleriet kjent over hele verden.",
+      "sources": [
+        "snl-mona-lisa"
+      ]
+    },
+    {
+      "id": "frankrike-3",
+      "title": "Bokstaver for fingrene",
+      "text": "Louis Braille skadet øyet som treåring og var helt blind da han var fem. Likevel fant han opp punktskriften, der blinde leser små prikker med fingertuppene. Den brukes fortsatt.",
+      "sources": [
+        "snl-louis-braille"
+      ]
+    },
+    {
+      "id": "frankrike-4",
+      "title": "Sau, and og hane i lufta",
+      "text": "I 1783 sendte brødrene Montgolfier opp en varmluftsballong med en sau, en and og en hane. To måneder senere var det mennesker om bord. Brødrene drev egentlig med papir.",
+      "sources": [
+        "snl-joseph-michel-de-montgolfier"
+      ]
+    },
+    {
+      "id": "frankrike-5",
+      "title": "Verdens tøffeste sykkelløp",
+      "text": "Tour de France har 21 etapper og ble syklet for første gang i 1903. Lederen har gul trøye. Tre nordmenn har fått kjøre i den: Thor Hushovd, Alexander Kristoff og Torstein Træen.",
+      "sources": [
+        "snl-tour-de-france-frankrike-rundt"
+      ]
+    },
+    {
+      "id": "frankrike-6",
+      "title": "Fengselet som ble stormet",
+      "text": "14. juli 1789 stormet folk i Paris fengselet Bastillen. Det ble starten på den franske revolusjonen. Tre år senere var kongen avsatt, og i 1793 ble han henrettet.",
+      "sources": [
+        "snl-den-franske-revolusjon"
+      ]
+    },
+    {
+      "id": "frankrike-7",
+      "title": "Vikingen som fikk Normandie",
+      "text": "Vikinghøvdingen Rollo slo seg ned nord i Frankrike og fikk kongens godkjenning i 911. Området ble Normandie. Ingen vet sikkert om han var norsk eller dansk. Etterkommerne hans ble konger i England.",
+      "sources": [
+        "snl-rollo"
+      ]
+    },
+    {
+      "id": "frankrike-8",
+      "title": "Regnskog i Frankrike",
+      "text": "Fransk Guyana i Sør-Amerika er en del av Frankrike, og dermed av EU. Nesten alt er regnskog. Derfra skyter Europa opp raketter til verdensrommet.",
+      "sources": [
+        "snl-fransk-guyana"
+      ]
+    },
+    {
+      "id": "frankrike-9",
+      "title": "Jenta som ledet en hær",
+      "text": "Bondejenta Jeanne d'Arc fikk lede soldater i krigen mot England på 1400-tallet, og hun vant. Så ble hun tatt til fange og brent på bålet i 1431. I 1920 ble hun helgen.",
+      "sources": [
+        "snl-jeanne-d-arc"
+      ]
+    },
+    {
+      "id": "frankrike-10",
+      "title": "Dagen da kinoen ble født",
+      "text": "28. desember 1895 viste brødrene Lumière levende bilder på et lerret for publikum. Den dagen regnes som starten på kinoen. Apparatet kalte de kinematograf. Det er der ordet «kino» kommer fra.",
+      "sources": [
+        "snl-brodrene-lumi-re",
+        "snl-kino"
+      ]
+    },
+    {
+      "id": "frankrike-11",
+      "title": "Maleren som ville se snø",
+      "text": "I 1895 reiste maleren Claude Monet til Norge for å male snø. Han bodde ved Sandvika og malte Kolsåstoppen, som han syntes lignet på fjellet Fuji i Japan.",
+      "sources": [
+        "snl-claude-monet"
+      ]
+    },
+    {
+      "id": "frankrike-12",
+      "title": "Toget som slo rekorden",
+      "text": "De raske togene i Frankrike heter TGV og har kjørt siden 1981. Vanligvis går de i opptil 300 kilometer i timen. I 2007 satte et av dem rekord med 574,8.",
+      "sources": [
+        "snl-tgv"
+      ]
+    },
+    {
+      "id": "frankrike-13",
+      "title": "Katedralen med en skog i taket",
+      "text": "Taket i Notre-Dame i Paris var laget av så mange eiketrær at det ble kalt «skogen». I 2019 brant det ned. Etter fem års arbeid åpnet katedralen igjen i desember 2024.",
+      "sources": [
+        "snl-notre-dame-katedral-i-paris"
+      ]
+    },
+    {
+      "id": "frankrike-14",
+      "title": "Gaven med norsk kobber",
+      "text": "Frihetsgudinnen i New York er en gave fra Frankrike. Gustave Eiffel sto for konstruksjonen. Kobberet kom blant annet fra gruva i Vigsnes på Karmøy.",
+      "sources": [
+        "snl-frihetsgudinnen"
+      ]
+    },
+    {
+      "id": "frankrike-15",
+      "title": "Dyr på veggen i en hule",
+      "text": "I 1940 ble det funnet rundt 800 malerier i hulen Lascaux. De viser hester, okser og hjorter, og ble malt i steinalderen. De er over 13 000 år gamle.",
+      "sources": [
+        "snl-lascaux-hulen"
+      ],
+      "note": "11 500 fvt. + 2026"
+    },
+    {
+      "id": "frankrike-16",
+      "title": "Landsbyen som aldri gir opp",
+      "text": "Tegneserien om galleren Asterix kom i 1959. Den er oversatt til 124 språk og dialekter, og det er solgt rundt 400 millioner album. Alle finnes også på norsk.",
+      "sources": [
+        "snl-asterix"
+      ]
+    },
+    {
+      "id": "frankrike-17",
+      "title": "Fly fra Toulouse",
+      "text": "Frankrike selger mer fly enn noe annet til utlandet, for over 25 milliarder dollar i 2023. Airbus har hovedkontor i Toulouse. Sammen med Boeing er det verdens største flyprodusent.",
+      "sources": [
+        "wits-fra",
+        "snl-airbus"
+      ],
+      "note": "25,36 mrd."
+    },
+    {
+      "id": "frankrike-18",
+      "title": "Verdens største på vin",
+      "text": "Frankrike er landet som selger mest vin til andre land. Bare fra området Champagne kom det nesten 300 millioner flasker champagne i 2023.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-frankrike",
+        "snl-champagne"
+      ]
+    },
+    {
+      "id": "frankrike-19",
+      "title": "Rosa fugler i sør",
+      "text": "Der elva Rhône renner ut i Middelhavet, lever det flamingoer. Ellers i landet finnes både bjørn, steinbukk og muflon, som er en vill sau på Korsika.",
+      "sources": [
+        "snl-dyreliv-i-frankrike"
+      ]
+    },
+    {
+      "id": "frankrike-20",
+      "title": "Meteren er fransk",
+      "text": "I 1799 laget franskmennene en stav av platina som var nøyaktig én meter. Lengden var regnet ut fra jordas størrelse. Senere fikk landene hver sin kopi, og Norge fikk nummer 3.",
+      "sources": [
+        "snl-meter"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "id": "irland",
+  "order": 28,
+  "name": "Irland",
+  "label": "Øystat i Vest-Europa",
+  "place": "irland",
+  "status": "draft",
+  "accent": "#a9e0b4",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Dublin",
+      "sources": [
+        "snl-dublin"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "5,48 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "70 300 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Carrauntoohil, 1038 m",
+      "sources": [
+        "snl-killarneysjoene"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Medisiner",
+      "sources": [
+        "wits-irl"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-irland.webp",
+    "caption": "Landet dekker det meste av øya. Nord-Irland hører til Storbritannia.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "irland-1",
+      "title": "Øya uten slanger",
+      "text": "Det finnes ingen ville slanger i Irland. Sagnet sier at helgenen St. Patrick jaget dem ut. Den egentlige grunnen er trolig at øya lå under is, og at de ikke kom over havet etterpå.",
+      "sources": [
+        "snl-st-patrick",
+        "snl-dyreliv-i-irland"
+      ]
+    },
+    {
+      "id": "irland-2",
+      "title": "Her begynte halloween",
+      "text": "På 1500-tallet gikk folk i Irland utkledd fra hus til hus for å få mat. Folk fra Irland tok skikken med til USA på 1800-tallet. Derfra kom den til resten av verden som halloween.",
+      "sources": [
+        "snl-halloween"
+      ]
+    },
+    {
+      "id": "irland-3",
+      "title": "Sulten som tømte landet",
+      "text": "På 1840-tallet slo potetene feil i Irland. Rundt én million mennesker sultet i hjel. Svært mange andre reiste til USA for å overleve.",
+      "sources": [
+        "snl-hungersnoden-i-irland"
+      ]
+    },
+    {
+      "id": "irland-4",
+      "title": "Verdens høyeste hund",
+      "text": "Irsk ulvehund er den høyeste hunderasen som finnes. En hannhund skal være minst 79 centimeter over skulderen. I Njåls saga får Gunnar en slik hund i gave rundt år 1000.",
+      "sources": [
+        "snl-irsk-ulvehund"
+      ]
+    },
+    {
+      "id": "irland-5",
+      "title": "Sju seire i Eurovision",
+      "text": "Irland har vunnet Eurovision Song Contest sju ganger. Fra 1992 til 1994 vant de tre år på rad. I 1995 var det Norge som brøt rekka, med Secret Garden.",
+      "sources": [
+        "snl-eurovision-song-contest"
+      ]
+    },
+    {
+      "id": "irland-6",
+      "title": "Dansen fra pausen",
+      "text": "Da Dublin arrangerte Eurovision i 1994, trengte de noe å vise i pausen. Det ble dansen «Riverdance». Den ble så populær at det ble laget en hel forestilling som reiser verden rundt.",
+      "sources": [
+        "snl-riverdance"
+      ]
+    },
+    {
+      "id": "irland-7",
+      "title": "Nordmenn grunnla Dublin",
+      "text": "Hovedstaden i Irland ble grunnlagt av norske vikinger på 840-tallet. De bygde en borg der elva Liffey renner ut i havet, og laget sitt eget kongerike rundt den.",
+      "sources": [
+        "snl-dublin"
+      ]
+    },
+    {
+      "id": "irland-8",
+      "title": "Steinen du må kysse",
+      "text": "I slottet Blarney sitter det en berømt stein. Sagnet sier at den som kysser den, blir flink til å snakke for seg. Slottet er fra rundt 1446.",
+      "sources": [
+        "snl-blarney"
+      ]
+    },
+    {
+      "id": "irland-9",
+      "title": "Mannen bak Dracula",
+      "text": "Vampyren Dracula ble funnet på av Bram Stoker fra Dublin. Boka kom i 1897. Greven bor i Transilvania, som er et område i Romania.",
+      "sources": [
+        "snl-bram-stoker",
+        "snl-transilvania"
+      ]
+    },
+    {
+      "id": "irland-10",
+      "title": "Medisin til hele verden",
+      "text": "I 2023 solgte Irland medisiner og biologiske legemidler til utlandet for over 53 milliarder dollar. Mange store selskaper har fabrikker her. Over en firedel av all eksport går til USA.",
+      "sources": [
+        "wits-irl"
+      ],
+      "note": "33,1 + 20,4 = 53,5; 27,6 prosent"
+    },
+    {
+      "id": "irland-11",
+      "title": "Rekordboka kom fra et bryggeri",
+      "text": "Ølet Guinness er blitt laget i Dublin siden 1759. I 1955 ble folk på bryggeriet uenige om hvilken rovfugl som var raskest. Da laget de en bok som kunne gi svaret: Guinness rekordbok.",
+      "sources": [
+        "snl-guinness"
+      ]
+    },
+    {
+      "id": "irland-12",
+      "title": "En harpe i våpenet",
+      "text": "Irland har et musikkinstrument i riksvåpenet, en harpe av gull med strenger av sølv. Den er tegnet etter en ekte harpe fra 1400-tallet, som står i Dublin.",
+      "sources": [
+        "snl-irlands-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "irland-13",
+      "title": "Flagget som ønsker fred",
+      "text": "Flagget til Irland er grønt, hvitt og oransje. Grønt står for den gamle irske kulturen, og oransje for protestantene. Det hvite i midten er et håp om fred mellom dem.",
+      "sources": [
+        "snl-irlands-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "irland-14",
+      "title": "Språket som nesten forsvant",
+      "text": "Irsk er det første offisielle språket, men nesten alle snakker engelsk. I 2016 sa én av ti at de brukte irsk hver dag eller hver uke. Alle barn lærer det på skolen.",
+      "sources": [
+        "snl-irsk"
+      ]
+    },
+    {
+      "id": "irland-15",
+      "title": "Raskt spill med kølle",
+      "text": "I hurling slår spillerne ballen med en kølle på en bane som er 137 meter lang. De kan både slå, bære og sparke. I Irland er det rundt 100 000 som spiller, og 50 000 kvinner har sin egen variant.",
+      "sources": [
+        "snl-hurling"
+      ]
+    },
+    {
+      "id": "irland-16",
+      "title": "Leste Ibsen på dansk",
+      "text": "Forfatteren James Joyce fra Dublin var så glad i Henrik Ibsen at han lærte seg dansk for å lese ham. Senere hadde han også flere norske privatlærere.",
+      "sources": [
+        "snl-james-joyce"
+      ]
+    },
+    {
+      "id": "irland-17",
+      "title": "Lave priser i lufta",
+      "text": "Flyselskapet Ryanair startet i 1985 med ruter mellom Irland og Storbritannia. Nå er det et av de største i Europa. På ett år, fram til våren 2023, fløy det 169 millioner passasjerer.",
+      "sources": [
+        "snl-ryanair"
+      ]
+    },
+    {
+      "id": "irland-18",
+      "title": "Uten muldvarp og hakkespett",
+      "text": "Irland var isdekket i istiden, og havet kom i veien for mange dyr etterpå. Derfor er det bare 24 ville arter av pattedyr fra naturens side. Muldvarp og hakkespett finnes ikke.",
+      "sources": [
+        "snl-dyreliv-i-irland"
+      ]
+    },
+    {
+      "id": "irland-19",
+      "title": "Grønt over alt",
+      "text": "17. mars er nasjonaldagen i Irland. Da går folk i tog med grønne klær og trekløver på hatten. Men å farge elver grønne begynte ikke her. Det var det irer i USA som fant på.",
+      "sources": [
+        "snl-st-patrick-s-day"
+      ]
+    },
+    {
+      "id": "irland-20",
+      "title": "Mest te i Europa",
+      "text": "Irland og Storbritannia er de landene i Europa som drikker mest te. Der er te hverdagskost. I Norge gikk det bare med rundt 200 gram teblader per person i året da det ble målt for tjue år siden.",
+      "sources": [
+        "snl-te"
+      ]
+    }
+  ]
+}

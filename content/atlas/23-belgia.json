@@ -1,0 +1,226 @@
+{
+  "id": "belgia",
+  "order": 23,
+  "name": "Belgia",
+  "label": "Land i Vest-Europa",
+  "place": "belgia",
+  "status": "draft",
+  "accent": "#f3cf8c",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Brussel",
+      "sources": [
+        "snl-brussel"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "11,9 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "30 700 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Botrange, 694 m",
+      "sources": [
+        "snl-ardennene"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Oljeprodukter og medisin",
+      "sources": [
+        "wits-bel"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-belgia.webp",
+    "caption": "Lavt og flatt ved kysten, skogkledd og kupert i sørøst. Der ligger Ardennene.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "belgia-1",
+      "title": "Tintin er belgisk",
+      "text": "Tegneren Georges Remi kalte seg Hergé. Den første historien hans om Tintin sto i barnesidene til en avis i 1929. Det ble 23 album. På fransk heter hunden Terry egentlig Milou.",
+      "sources": [
+        "snl-tintin",
+        "snl-hergi"
+      ]
+    },
+    {
+      "id": "belgia-2",
+      "title": "Mannen bak saksofonen",
+      "text": "Adolphe Sax var belgier og fant opp saksofonen tidlig på 1840-tallet. Den har fått navnet etter ham. Den er laget av messing, men regnes likevel som et treblåseinstrument.",
+      "sources": [
+        "snl-saksofon",
+        "snl-adolphe-sax"
+      ],
+      "note": ""
+    },
+    {
+      "id": "belgia-3",
+      "title": "Gutten som tisser",
+      "text": "En av de mest kjente statuene i Brussel er en liten naken gutt som tisser i en fontene. Den ble laget i 1619. Han har fått hundrevis av drakter, og blir kledd opp på spesielle dager.",
+      "sources": [
+        "snl-manneken-pis"
+      ],
+      "note": ""
+    },
+    {
+      "id": "belgia-4",
+      "title": "Napoleons siste slag",
+      "text": "Den franske keiseren Napoleon tapte sitt siste slag ved Waterloo sør for Brussel i 1815. Han hadde rømt fra en øy tidligere samme år. Nå ble han sendt til en som lå mye lenger unna, Sankt Helena.",
+      "sources": [
+        "snl-slaget-ved-waterloo"
+      ]
+    },
+    {
+      "id": "belgia-5",
+      "title": "Presten og det store smellet",
+      "text": "Georges Lemaître var både prest og astronom. I 1931 la han fram en modell der universet startet med et stort smell og siden har utvidet seg. Han kalles Big Bang-teoriens far.",
+      "sources": [
+        "snl-georges-lema-tre"
+      ]
+    },
+    {
+      "id": "belgia-6",
+      "title": "Tre språk i ett land",
+      "text": "I nord snakker belgierne nederlandsk, i sør fransk. Hovedstaden Brussel er offisielt tospråklig. Helt i øst bor det også noen som har tysk som morsmål, under én prosent av folket.",
+      "sources": [
+        "snl-belgias-befolkning",
+        "snl-brussel"
+      ]
+    },
+    {
+      "id": "belgia-7",
+      "title": "Verdens beste syklist",
+      "text": "Eddy Merckx vant 445 sykkelritt fra 1965 til 1978. Han vant Tour de France fem ganger og ble kalt «Kannibalen», fordi han ville vinne alt. Mange mener at ingen har vært bedre.",
+      "sources": [
+        "snl-eddy-merckx"
+      ],
+      "note": ""
+    },
+    {
+      "id": "belgia-8",
+      "title": "Diamantbyen",
+      "text": "Antwerpen er et av verdens viktigste steder for handel med diamanter. Der blir steinene også slipt. Byen har dessuten en av de største havnene i verden, enda den ligger 88 kilometer fra havet.",
+      "sources": [
+        "snl-antwerpen"
+      ]
+    },
+    {
+      "id": "belgia-9",
+      "title": "Hovedkontoret for Europa",
+      "text": "Både EU og forsvarsalliansen NATO har hovedkontor i Brussel. Norge var med på å stifte NATO i 1949, men er ikke med i EU. I dag har alliansen 32 medlemsland.",
+      "sources": [
+        "snl-brussel",
+        "snl-nato"
+      ]
+    },
+    {
+      "id": "belgia-10",
+      "title": "Cowboyen fra Belgia",
+      "text": "Lucky Luke er en amerikansk cowboy, men ble funnet på av belgieren Morris i 1946. Den dumme hunden Rattata ble så populær at den fikk sin egen tegneserie.",
+      "sources": [
+        "snl-lucky-luke"
+      ]
+    },
+    {
+      "id": "belgia-11",
+      "title": "Øl laget av munker",
+      "text": "Noen klostre i Belgia brygger sitt eget øl. Det kalles trappistøl, og bare munker fra trappistordenen kan stå bak. De aller fleste slike bryggerier i verden ligger i Belgia.",
+      "sources": [
+        "snl-trappistol"
+      ]
+    },
+    {
+      "id": "belgia-12",
+      "title": "Byen som ble lagt i grus",
+      "text": "Under første verdenskrig kjempet hærene tre blodige slag ved byen Ieper. Der ble gass brukt som våpen i krig for første gang, i 1915. Byen ble helt ødelagt og måtte bygges på nytt.",
+      "sources": [
+        "snl-ieper"
+      ]
+    },
+    {
+      "id": "belgia-13",
+      "title": "Kattene som ble kastet",
+      "text": "Fra middelalderen og helt til 1800-tallet kastet folk i Ieper katter ned fra et tårn. Nå har byen et katteopptog i stedet, og det er bare lekekatter som blir kastet.",
+      "sources": [
+        "snl-ieper"
+      ]
+    },
+    {
+      "id": "belgia-14",
+      "title": "Byen som havet forlot",
+      "text": "Brugge var en stor havneby i middelalderen. Så ble fjorden fylt av sand, og det ble stille i flere hundre år. Derfor er den gamle byen godt bevart, og nå står den på verdensarvlista.",
+      "sources": [
+        "snl-brugge"
+      ]
+    },
+    {
+      "id": "belgia-15",
+      "title": "Maleren som lurte øyet",
+      "text": "René Magritte jobbet i en tapetfabrikk og tegnet reklame før han ble kjent. Han var surrealist. Bildene hans viser vanlige ting, men satt sammen på måter som ikke kan være sanne.",
+      "sources": [
+        "snl-reni-magritte"
+      ]
+    },
+    {
+      "id": "belgia-16",
+      "title": "Kongen som eide et land",
+      "text": "Kong Leopold 2. eide Kongo i Afrika selv, som privat koloni. Folk ble tvunget til å skaffe gummi, og forskere tror at folketallet ble halvert. I 1908 måtte han gi området til staten.",
+      "sources": [
+        "snl-leopold-2-konge-av-belgia"
+      ]
+    },
+    {
+      "id": "belgia-17",
+      "title": "Tett i tett",
+      "text": "Belgia er mindre enn Trøndelag, men har mer enn dobbelt så mange innbyggere som Norge. Det bor nesten 390 mennesker per kvadratkilometer, mot 17 på fastlandet i Norge.",
+      "sources": [
+        "vb-areal",
+        "vb-folketall",
+        "kartverket-areal"
+      ],
+      "note": "11,92 mill. / 30 689 = 388. 5,61 mill. / 323 807 = 17. Trøndelag 42 000 km²"
+    },
+    {
+      "id": "belgia-18",
+      "title": "Landet uten regjering",
+      "text": "En gang klarte ikke partiene i Belgia å bli enige om en ny regjering på 541 dager etter et valg. Det er nesten halvannet år.",
+      "sources": [
+        "snl-belgia"
+      ],
+      "note": "541 / 365 = 1,48"
+    },
+    {
+      "id": "belgia-19",
+      "title": "Vaksiner til hele verden",
+      "text": "Belgia er stort på medisiner. I 2023 solgte landet vaksiner for 18 milliarder dollar og andre medisiner for 25 milliarder. Bare drivstoff og andre oljeprodukter ga mer.",
+      "sources": [
+        "wits-bel"
+      ],
+      "note": "18,3 og 25,1 mrd.; oljeprodukter 29,2"
+    },
+    {
+      "id": "belgia-20",
+      "title": "Audrey Hepburn var herfra",
+      "text": "Skuespilleren Audrey Hepburn ble født i Belgia og vokste opp i tre land. Hun er en av få som har vunnet alle de fire store prisene i USA: Oscar, Emmy, Grammy og Tony.",
+      "sources": [
+        "snl-audrey-hepburn"
+      ]
+    }
+  ]
+}

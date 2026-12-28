@@ -1,0 +1,219 @@
+{
+  "id": "italia",
+  "order": 32,
+  "name": "Italia",
+  "label": "Land i Sør-Europa",
+  "place": "italia",
+  "status": "draft",
+  "accent": "#b8e08a",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Roma",
+      "sources": [
+        "snl-roma"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "58,9 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "302 000 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste vulkan",
+      "value": "Etna, 3329 m",
+      "sources": [
+        "snl-etna-vulkan-i-italia"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Medisiner",
+      "sources": [
+        "wits-ita"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-italia.webp",
+    "caption": "To små land ligger inne i Italia: San Marino og Vatikanet.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "italia-1",
+      "title": "Byen under asken",
+      "text": "I år 79 begravde vulkanen Vesuv byen Pompeii i stein og aske. Rundt 2000 mennesker døde. Byen lå skjult til 1748, og du kan fortsatt gå i gatene der.",
+      "sources": [
+        "snl-pompeii"
+      ]
+    },
+    {
+      "id": "italia-2",
+      "title": "Mannen i isen",
+      "text": "I 1991 fant to turister en død mann i en isbre i Alpene. Han hadde ligget der i over 5000 år. Han kalles Ötzi og ble trolig drept, for det satt en pilspiss i skulderen.",
+      "sources": [
+        "snl-ismannen-otzi"
+      ]
+    },
+    {
+      "id": "italia-3",
+      "title": "Skjevt fra starten",
+      "text": "Tårnet i Pisa begynte å helle mens det ble bygd, fordi grunnen var for svak. Nå heller det rundt fem meter. Det er 55 meter høyt og har 296 trappetrinn.",
+      "sources": [
+        "snl-det-skjeve-tarn-i-pisa"
+      ]
+    },
+    {
+      "id": "italia-4",
+      "title": "Pizzaen med flaggets farger",
+      "text": "Pizza kommer fra Napoli og var mat for fattige. I 1889 fikk dronning Margherita en med basilikum, ost og tomat. Fargene er de samme som i flagget, og pizzaen fikk navnet hennes.",
+      "sources": [
+        "snl-pizza"
+      ]
+    },
+    {
+      "id": "italia-5",
+      "title": "Sjøslag på stadion",
+      "text": "Colosseum i Roma hadde plass til rundt 50 000 tilskuere. Gladiatorer og ville dyr sloss der. I de første årene kunne arenaen fylles med vann, så folk fikk se sjøslag.",
+      "sources": [
+        "snl-colosseum"
+      ]
+    },
+    {
+      "id": "italia-6",
+      "title": "Byen på 118 øyer",
+      "text": "Midten av Venezia er bygd på 118 små øyer og står på trepæler. Mer enn 400 broer binder byen sammen. I gatene er det ingen biler, bare folk til fots.",
+      "sources": [
+        "snl-venezia"
+      ]
+    },
+    {
+      "id": "italia-7",
+      "title": "Verdens mest aktive vulkan",
+      "text": "Etna på Sicilia er 3329 meter høy og regnes som den mest aktive vulkanen i verden. Den er høyere enn alle fjell i Norge. Likevel bor det mange nederst i skråningene.",
+      "sources": [
+        "snl-etna-vulkan-i-italia",
+        "snl-galdhopiggen"
+      ]
+    },
+    {
+      "id": "italia-8",
+      "title": "350 slags pasta",
+      "text": "Det finnes over 350 typer pasta i Italia. Deigen er ganske lik, men formen er forskjellig. Noen er lange tråder, andre er plater, rør eller små puter med fyll.",
+      "sources": [
+        "snl-pasta"
+      ]
+    },
+    {
+      "id": "italia-9",
+      "title": "Skrev alt speilvendt",
+      "text": "Leonardo da Vinci malte «Mona Lisa». Han fylte også tusenvis av sider med tegninger av blant annet fly og fallskjermer. Han var venstrehendt og skrev speilvendt, fra høyre mot venstre.",
+      "sources": [
+        "snl-leonardo-da-vinci"
+      ]
+    },
+    {
+      "id": "italia-10",
+      "title": "Flest på verdensarvlista",
+      "text": "Italia har flere steder på verdensarvlista enn noe annet land. Roma, Firenze og Venezia er blant de byene i verden som får besøk av flest turister.",
+      "sources": [
+        "snl-italia"
+      ]
+    },
+    {
+      "id": "italia-11",
+      "title": "Steinbukken som ble reddet",
+      "text": "Etter andre verdenskrig var det bare 416 alpesteinbukker igjen i verden. Alle bodde i én park i Italia. Nå er det 4000 bare der.",
+      "sources": [
+        "snl-dyreliv-i-italia"
+      ]
+    },
+    {
+      "id": "italia-12",
+      "title": "Medisiner foran mote",
+      "text": "Mange tenker på mat og klær, men det Italia solgte mest av til utlandet i 2023, var medisiner. De var verdt 28 milliarder dollar. Smykker ga ti milliarder.",
+      "sources": [
+        "wits-ita"
+      ],
+      "note": "28,1 og 10"
+    },
+    {
+      "id": "italia-13",
+      "title": "Ost på over 30 kilo",
+      "text": "En hel parmesan veier minst 30 kilo og skal ligge i kjelleren i minst ett år. Den har navn etter byen Parma. Bare melk fra kyr blir brukt.",
+      "sources": [
+        "snl-parmesan"
+      ]
+    },
+    {
+      "id": "italia-14",
+      "title": "Hesten på bilen",
+      "text": "Ferrari ble startet av Enzo Ferrari i 1947 og har en steilende hest som merke. I 2019 laget fabrikken bare rundt 10 000 biler. Femten år før var det bare 4000.",
+      "sources": [
+        "snl-ferrari"
+      ]
+    },
+    {
+      "id": "italia-15",
+      "title": "Tallene på klokka",
+      "text": "Romerne skrev tall med bokstaver, som X for ti og V for fem. De hadde ikke noe tegn for null. Vi bruker fortsatt romertall på klokker og bak navnet på konger.",
+      "sources": [
+        "snl-romertall"
+      ]
+    },
+    {
+      "id": "italia-16",
+      "title": "Fiolinene ingen slår",
+      "text": "Antonio Stradivari bygde fioliner i byen Cremona for 300 år siden. Rundt 650 av instrumentene hans blir fortsatt brukt. Mange regner dem som de beste som er laget.",
+      "sources": [
+        "snl-stradivari"
+      ]
+    },
+    {
+      "id": "italia-17",
+      "title": "Batteriet er italiensk",
+      "text": "Alessandro Volta laget det første batteriet i verden. Ordet volt kommer fra navnet hans. Guglielmo Marconi, som også var italiensk, sendte radiosignaler over Atlanterhavet i 1901.",
+      "sources": [
+        "snl-alessandro-volta",
+        "snl-guglielmo-marconi"
+      ]
+    },
+    {
+      "id": "italia-18",
+      "title": "Fyrtårnet av ild",
+      "text": "Vulkanen på øya Stromboli har et lite utbrudd omtrent hvert tiende minutt. I gamle dager brukte sjøfolk lyset til å finne veien om natta. Rundt 400 mennesker bor på øya.",
+      "sources": [
+        "snl-stromboli"
+      ]
+    },
+    {
+      "id": "italia-19",
+      "title": "Ungt land med gammel by",
+      "text": "Roma er flere tusen år gammel, men landet Italia ble samlet først i 1861. Da er det yngre enn den norske Grunnloven. Byen Torino var den første hovedstaden.",
+      "sources": [
+        "snl-italias-historie",
+        "snl-roma",
+        "snl-grunnloven"
+      ]
+    },
+    {
+      "id": "italia-20",
+      "title": "Så månene til Jupiter",
+      "text": "I 1610 rettet Galileo Galilei kikkerten mot planeten Jupiter og fant fire måner. Han mente at jorda går rundt sola. Det likte ikke paven, og Galilei fikk store problemer.",
+      "sources": [
+        "snl-galileo-galilei"
+      ]
+    }
+  ]
+}
