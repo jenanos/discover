@@ -2,7 +2,7 @@
 
 En illustrert faktabok for TV. Den viser ett tema i ti minutter, med et stort motiv, noen nøkkeltall og korte faktatekster som byttes av seg selv. Så kommer det neste. Siden er laget for å åpnes på en Chromecast fra Homey og trenger verken klikk, lyd eller innlogging.
 
-Den har tre samlinger, med minst åtte faktatekster per oppslag. De tyngste grunnstoffene har minst fem:
+Den har tre samlinger, med minst åtte faktatekster per oppslag og minst 20 per land. De tyngste grunnstoffene har minst fem:
 
 - **Elements**: alle de 118 grunnstoffene, med hele periodesystemet.
 - **Cosmos**: en reise fra sola til det eldste lyset i universet, med et kart som viser hvor vi er.

@@ -62,6 +62,14 @@
       "note": "323 807 / 41 540 = 7,8. 18,09 / 5,61 = 3,2."
     },
     {
+      "id": "nederland-9",
+      "title": "Dagboka fra skjulestedet",
+      "text": "Den jødiske jenta Anne Frank gjemte seg i et bakhus i Amsterdam under andre verdenskrig. Der skrev hun dagbok i to år. Hun døde i en leir i 1945, men faren overlevde og ga ut dagboka.",
+      "sources": [
+        "snl-anne-frank"
+      ]
+    },
+    {
       "id": "nederland-2",
       "title": "Under havet",
       "text": "Omtrent en firedel av Nederland ligger lavere enn havet. Diker, sanddyner og store demninger holder vannet ute. Det høyeste punktet i landet er bare 322 meter.",
@@ -71,11 +79,35 @@
       ]
     },
     {
+      "id": "nederland-10",
+      "title": "Han fant Svalbard",
+      "text": "Nederlenderen Willem Barentsz lette etter en sjøvei til Asia nord for Russland. På reisen i 1596 ble Svalbard oppdaget. Barentshavet og Barentsburg er oppkalt etter ham.",
+      "sources": [
+        "snl-willem-barentsz"
+      ]
+    },
+    {
+      "id": "nederland-11",
+      "title": "Berømt etter sin død",
+      "text": "Vincent van Gogh malte solsikker og sitt eget ansikt med avskåret øre. Mens han levde, var det få som brydde seg om bildene. Etter hvert ble de solgt for enorme summer.",
+      "sources": [
+        "snl-vincent-van-gogh"
+      ]
+    },
+    {
       "id": "nederland-3",
       "title": "Folk bor på havbunnen",
       "text": "Fylket Flevoland var vann for hundre år siden. Så ble det bygget diker og pumpet tørt, bit for bit fram til 1968. Nå bor det over 400 000 mennesker der.",
       "sources": [
         "snl-flevoland"
+      ]
+    },
+    {
+      "id": "nederland-12",
+      "title": "Nesten 200 kilometer på skøyter",
+      "text": "Når isen på kanalene er tykkere enn 15 centimeter hele veien, arrangeres skøyteløpet Elfstedentocht. Løypa er nesten 200 kilometer lang. Blir vinteren for mild, blir det ikke noe løp det året.",
+      "sources": [
+        "snl-turskoyting"
       ]
     },
     {
@@ -88,11 +120,35 @@
       ]
     },
     {
+      "id": "nederland-13",
+      "title": "Julenissens nederlandske slektning",
+      "text": "I Nederland får barna besøk av Sinterklaas. Da skikken kom til USA, ble navnet til Santa Claus. Derfra kom julenissen med reinsdyr og slede til Norden på slutten av 1800-tallet.",
+      "sources": [
+        "snl-julenissen"
+      ]
+    },
+    {
+      "id": "nederland-14",
+      "title": "Den første som så bakterier",
+      "text": "På 1600-tallet tok forskere mikroskopet i bruk. Nederlenderen Antonie van Leeuwenhoek ble den første som så bakterier, små levende vesener som ingen visste om.",
+      "sources": [
+        "snl-mikroskop"
+      ]
+    },
+    {
       "id": "nederland-5",
       "title": "En løk dyrere enn en gård",
       "text": "På 1600-tallet ble nederlendere ville etter tulipaner. Til slutt kunne én løk koste mer enn en stor gård. Så sprakk boblen. Landet er fortsatt kjent for tulipanløk.",
       "sources": [
         "snl-tulipan"
+      ]
+    },
+    {
+      "id": "nederland-15",
+      "title": "Nattevakten marsjerer om dagen",
+      "text": "Rembrandts mest kjente bilde viser et skytterlag og er fem meter bredt. Lagene med lakk ble så mørke at folk trodde det var natt. Da bildet ble vasket i 1947, kom dagslyset fram.",
+      "sources": [
+        "snl-nattevakten"
       ]
     },
     {
@@ -104,6 +160,25 @@
       ]
     },
     {
+      "id": "nederland-16",
+      "title": "Mannen bak pendeluret",
+      "text": "Christiaan Huygens fant opp pendeluret på 1600-tallet og oppdaget Titan, Saturns største måne. I 2005 landet en romsonde på Titan. Den hadde fått navnet Huygens.",
+      "sources": [
+        "snl-christiaan-huygens",
+        "nasa-titan"
+      ],
+      "note": "Største måne: se oppslaget om Titan"
+    },
+    {
+      "id": "nederland-17",
+      "title": "Nederlender eller hollender?",
+      "text": "Holland er bare den vestlige delen av landet, så en ekte hollender kommer derfra. Hele landet heter Nederland, altså lavlandet. Navnet passer godt, for det meste er flatt og ligger lavt.",
+      "sources": [
+        "snl-hollender",
+        "snl-nederland"
+      ]
+    },
+    {
       "id": "nederland-7",
       "title": "De fant opp kassetten",
       "text": "Philips begynte med lyspærer i Eindhoven i 1891. I 1963 kom de med verdens første lydkassett. CD-platen laget de sammen med japanske Sony i 1983.",
@@ -112,11 +187,36 @@
       ]
     },
     {
+      "id": "nederland-18",
+      "title": "Hovedstaden uten regjering",
+      "text": "Amsterdam er hovedstaden i Nederland, men regjeringen, parlamentet og kongens residens ligger i Haag. Der holder også FNs internasjonale domstol til, som dømmer mellom land.",
+      "sources": [
+        "snl-haag",
+        "snl-nederland"
+      ]
+    },
+    {
       "id": "nederland-8",
       "title": "Ost, blomster og grønnsaker",
       "text": "Nederland er lite og fullt av folk, men lager likevel mer mat enn det trenger. I 2019 kom nesten 16 prosent av eksportinntektene fra landbruket.",
       "sources": [
         "snl-nederland-okonomi"
+      ]
+    },
+    {
+      "id": "nederland-19",
+      "title": "Fotballen som forandret Barcelona",
+      "text": "Johan Cruyff vant Mesterligaen med Ajax tre år på rad og ble tre ganger kåret til Europas beste spiller. Senere var han trener i Barcelona, der klubben fortsatt bygger på ideene hans.",
+      "sources": [
+        "snl-johan-cruyff"
+      ]
+    },
+    {
+      "id": "nederland-20",
+      "title": "Ballspillet der alle må være med",
+      "text": "Korfball kommer fra Nederland. Et lag har fire kvinner og fire menn, og ballen skal i en kurv som henger 3,5 meter over bakken. Det er ikke lov å dytte eller holde.",
+      "sources": [
+        "snl-korfball"
       ]
     }
   ]

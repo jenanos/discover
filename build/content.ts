@@ -45,7 +45,7 @@ export interface RawContent {
   imageSize(file: string): number | null;
 }
 
-export const RULES = { facts: 8, factsSuperheavy: 5, minWords: 20, maxWords: 45, maxTextLength: 265, maxTitleLength: 44, maxCaption: 90, maxImageBytes: 300_000 };
+export const RULES = { facts: 8, factsSuperheavy: 5, factsAtlas: 20, minWords: 20, maxWords: 45, maxTextLength: 265, maxTitleLength: 44, maxCaption: 90, maxImageBytes: 300_000 };
 
 const read = (path: string): unknown => JSON.parse(readFileSync(path, 'utf8'));
 const jsonIn = (dir: string): string[] => readdirSync(dir).filter((f) => f.endsWith('.json')).sort();
@@ -145,7 +145,8 @@ export function validate(c: RawContent): string[] {
     if (!e.image.caption || e.image.caption.length > RULES.maxCaption) fail(`bildeteksten må ha 1–${RULES.maxCaption} tegn`);
 
     // Grunnstoffene fra 104 finnes bare i laboratorier, noen få atomer om gangen. Heller få fakta enn fyll.
-    const least = (e.number ?? 0) >= 104 ? RULES.factsSuperheavy : RULES.facts;
+    // Et land står i ti minutter med ny tekst hvert halve minutt, så 20 fakta gir ingen gjentakelser.
+    const least = key === 'atlas' ? RULES.factsAtlas : (e.number ?? 0) >= 104 ? RULES.factsSuperheavy : RULES.facts;
     if (e.facts.length < least) fail(`har ${e.facts.length} faktatekster, trenger minst ${least}`);
     for (const f of e.facts) {
       const words = f.text.split(/\s+/).length;

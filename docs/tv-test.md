@@ -1,6 +1,6 @@
 # Prøving på Chromecast
 
-Dette er ikke gjort ennå. Alt som er testet så langt, er testet i nettleser på PC. Sett av rundt ti minutter.
+Eieren så på Atlas på TV 28. desember 2026 og syntes det så veldig bra ut. Resten av punktene under er ikke meldt tilbake. Sett av rundt ti minutter.
 
 1. La Homey caste `https://jenanos.github.io/discover/elements/`. Siden skal komme opp av seg selv og fylle hele skjermen, uten kanter eller rullefelt.
 2. Sett deg der dere spiser. Kan du lese faktateksten uten å anstrenge deg? Ser du hvilken rute som lyser i periodesystemet?

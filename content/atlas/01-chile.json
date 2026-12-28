@@ -60,6 +60,14 @@
       ]
     },
     {
+      "id": "chile-9",
+      "title": "Ørkenen der det nesten aldri regner",
+      "text": "Atacama nord i Chile regnes gjerne som verdens tørreste ørken. De innerste delene har trolig vært svært tørre i 15 millioner år. Noen steder er det så tørt at ingenting lever der.",
+      "sources": [
+        "snl-atacama-orken-i-chile"
+      ]
+    },
+    {
       "id": "chile-2",
       "title": "Kobberlandet",
       "text": "Nesten en firedel av verdens kobber kom fra gruver i Chile i 2025. Kobber er landets viktigste vare og gir omtrent halvparten av inntektene fra eksport.",
@@ -70,12 +78,37 @@
       "note": "5,3 av 23 millioner tonn er 23 prosent."
     },
     {
+      "id": "chile-10",
+      "title": "Her er det lettest å få se en puma",
+      "text": "Sør i Chile ligger nasjonalparken Torres del Paine. Trolig er det ikke lettere å få øye på en vill puma noe annet sted i verden. Noen bønder tjener mer på pumaturister enn på husdyr.",
+      "sources": [
+        "snl-dyreliv-i-chile"
+      ]
+    },
+    {
+      "id": "chile-11",
+      "title": "To diktere med nobelpris",
+      "text": "Gabriela Mistral vokste opp i fattigdom og ble lærer. I 1945 fikk hun Nobelprisen i litteratur, som første forfatter fra Sør-Amerika. I 1971 fikk landsmannen Pablo Neruda den samme prisen.",
+      "sources": [
+        "snl-gabriela-mistral",
+        "snl-pablo-neruda"
+      ]
+    },
+    {
       "id": "chile-3",
       "title": "Et dagbrudd høyere enn Galdhøpiggen",
       "text": "Chuquicamata nord i Chile er verdens største dagbrudd for kobber, målt i hvor mye som er gravd ut. Gruven ligger 2850 meter over havet. Galdhøpiggen er 2469 meter.",
       "sources": [
         "snl-chuquicamata",
         "snl-galdhopiggen"
+      ]
+    },
+    {
+      "id": "chile-12",
+      "title": "Hjorten som når deg til knærne",
+      "text": "I regnskogen sør i Chile lever puduen, en av verdens minste hjorter. Den er bare 35 til 45 centimeter høy over skuldrene og veier vanligvis mellom fem og åtte kilo.",
+      "sources": [
+        "snl-puduer"
       ]
     },
     {
@@ -88,6 +121,24 @@
       "note": "56 000 av 290 000 tonn er 19 prosent. Batterier bruker 88 prosent."
     },
     {
+      "id": "chile-13",
+      "title": "Tre meter mellom vingespissene",
+      "text": "Andeskondoren er verdens tyngste rovfugl. Den kan veie tolv kilo og ha tre meter mellom vingespissene. På jakt etter døde dyr kan den sveve 200 kilometer på én dag.",
+      "sources": [
+        "snl-andeskondor",
+        "snl-dyreliv-i-chile"
+      ]
+    },
+    {
+      "id": "chile-14",
+      "title": "Folket som ikke lot seg erobre",
+      "text": "Spanske erobrere kom på 1500-tallet, men klarte aldri å slå mapuchene. Folket styrte seg selv helt til Chile tok landet deres i 1883. I dag lever det rundt 1,7 millioner mapucher i Chile.",
+      "sources": [
+        "snl-mapuche"
+      ],
+      "note": "1,745 millioner i 2017"
+    },
+    {
       "id": "chile-5",
       "title": "Det kraftigste jordskjelvet",
       "text": "Det kraftigste jordskjelvet som er målt, rammet Chile i 1960. Styrken var 9,5. Flodbølgen krysset Stillehavet og nådde Japan nesten et døgn senere.",
@@ -96,11 +147,37 @@
       ]
     },
     {
+      "id": "chile-15",
+      "title": "Verdens høyeste aktive vulkan",
+      "text": "Ojos del Salado ligger på grensen mot Argentina og er 6863 meter høyt. Det er nesten tre ganger så høyt som Galdhøpiggen. Ingen kjenner til noe utbrudd, men det siver ut gass.",
+      "sources": [
+        "snl-ojos",
+        "snl-galdhopiggen"
+      ],
+      "note": "6863 / 2469 = 2,78. SNL oppgir også 6887 m"
+    },
+    {
       "id": "chile-6",
       "title": "Statuene på Påskeøya",
       "text": "Påskeøya tilhører Chile, men ligger 3512 kilometer ute i Stillehavet. Øya er kjent for 887 store steinstatuer, som kalles moai. Rundt 5800 mennesker bodde der i 2012.",
       "sources": [
         "snl-paskeoya"
+      ]
+    },
+    {
+      "id": "chile-16",
+      "title": "Kabelbaner opp til husene",
+      "text": "Havnebyen Valparaíso er bygget oppover åsene rundt en liten bukt, som et amfiteater. Folk kan ta en av de mange gamle kabelbanene opp bakkene. Gamlebyen står på UNESCOs verdensarvliste.",
+      "sources": [
+        "snl-valparaeso"
+      ]
+    },
+    {
+      "id": "chile-17",
+      "title": "Snarveien før Panamakanalen",
+      "text": "Magellanstredet er et trangt sund på rundt 600 kilometer helt sør i Chile. Før Panamakanalen åpnet i 1914, seilte mange skip her mellom Atlanterhavet og Stillehavet, tross tåke og uvær.",
+      "sources": [
+        "snl-magellanstredet"
       ]
     },
     {
@@ -112,11 +189,36 @@
       ]
     },
     {
+      "id": "chile-18",
+      "title": "Storbyen lengst sør i verden",
+      "text": "Ingen annen by med over 100 000 innbyggere ligger så langt sør som Punta Arenas. Selv midt på sommeren blir det sjelden varmere enn ti grader. På 1800-tallet var byen en straffekoloni.",
+      "sources": [
+        "snl-punta-arenas",
+        "snl-dyreliv-i-chile"
+      ]
+    },
+    {
       "id": "chile-8",
       "title": "Friske kirsebær til Kina",
       "text": "I 2023 solgte Chile friske kirsebær til utlandet for over to milliarder dollar. Kina er landets største kunde og kjøper nesten 40 prosent av alt Chile eksporterer.",
       "sources": [
         "wits-chl"
+      ]
+    },
+    {
+      "id": "chile-19",
+      "title": "Odden mot Antarktis",
+      "text": "Kapp Horn ligger på en liten, bratt øy helt sør i Chile. Nederlandske sjøfolk seilte rundt den i 1616 og ga den navn etter byen Hoorn. På andre siden av havstykket ligger Antarktis.",
+      "sources": [
+        "snl-kapp-horn"
+      ]
+    },
+    {
+      "id": "chile-20",
+      "title": "Tre slags flamingoer i saltet",
+      "text": "I Atacama ligger Chiles største saltslette. I en sjø midt på den lever tre ulike arter av flamingoer. De siler små krepsdyr ut av vannet med nebbet, litt på samme måte som store hvaler.",
+      "sources": [
+        "snl-dyreliv-i-chile"
       ]
     }
   ]

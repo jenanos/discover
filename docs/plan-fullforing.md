@@ -10,7 +10,7 @@ Les [`AGENTS.md`](../AGENTS.md) først. Den har reglene og erfaringene. Denne fi
 | Cosmos | 40 | 40 | 0 |
 | Atlas | 10 | 196 | 186 |
 
-Planen begynte med 324 nye oppslag og rundt 2600 faktatekster, fordelt på elleve puljer med omtrent 30 oppslag i hver. Etter pulje 1–5 gjenstår 186.
+Planen begynte med 324 nye oppslag og rundt 2600 faktatekster, fordelt på elleve puljer med omtrent 30 oppslag i hver. Etter pulje 1–5 gjenstår 186. Etter TV-prøven er kravet til Atlas økt fra 8 til 20 fakta per land, se under. Da er det rundt 3700 nye faktatekster igjen.
 
 ## Valg som ligger til grunn
 
@@ -20,7 +20,9 @@ Eieren godkjente disse 26. desember 2026.
 - **Grunnstoff 104–118 kan ha fem fakta.** De andre skal ha minst åtte. Kontrollen er satt opp slik.
 - **De 50 amerikanske delstatene venter.** De blir eventuelt en egen samling etterpå.
 - **Ferdige puljer publiseres rett til `main`.**
-- **Atlas venter på TV-prøven.** Pulje 6–11 skal ikke startes før eieren har sett på kartene på TV-en og sagt at skriften er stor nok. Cosmos og Elements, pulje 1–5, kan gjøres nå.
+- **Atlas er godkjent på TV.** Eieren så på kartene 28. desember 2026 og syntes de var veldig bra. Skriften på kartene endres ikke, og pulje 6–11 kan gjøres.
+- **Atlas skal ha minst 20 fakta per land** (ønske fra eieren 28. desember 2026). Et oppslag står i ti minutter og en tekst i 30 sekunder, så 20 tekster gir ingen gjentakelser. Med 8 begynte de på nytt etter fire minutter.
+- **Økonomi er fortsatt bra, men skal ikke dominere.** Velg det mest interessante om landet, se «Hva faktaene skal handle om».
 
 ## Fase 0: grunnarbeid (ferdig 26. desember 2026)
 
@@ -30,7 +32,7 @@ Eieren godkjente disse 26. desember 2026.
 - [x] Kilder og krediteringer er delt per samling. Bildelista i `KREDITERING.md` lages med `npm run kreditering`.
 - [x] Testene regner ut rekkefølgen selv og tåler at samlingene vokser. `OPPSLAG=10,japan npm run test:e2e` tester bare noen oppslag.
 - [x] Kontrollen godtar tresifret `order` og fem fakta for 104–118. Norge kan være et oppslag og sammenlignes da med Sverige.
-- [ ] **TV-prøve, gjøres av eieren:** se på Japan, Saturn og gull fra spiseplassen. Må skriften på kartene i Atlas bli større, endres den i `tools/images/atlas.py`, og de ti første kartene tegnes på nytt før pulje 6.
+- [x] **TV-prøve av Atlas, gjort av eieren** 28. desember 2026: «ser veldig bra ut». De ti første kartene trenger ikke tegnes på nytt.
 
 Nettlesertestene er ikke delt opp i GitHub Actions. De tok 20 sekunder for 30 oppslag, så 354 oppslag bør ta rundt fire minutter. Grensen er 15.
 
@@ -49,20 +51,31 @@ Hver pulje begynner med de vanskeligste oppslagene. Da kommer problemene fram f�
 - [x] **5. Elements 92–118**, 27 nye (ferdig 26. desember 2026).
   - Mange av disse finnes det ikke foto av. Vis noe ekte som hører til, for eksempel laboratoriet, en partikkelakselerator eller personen stoffet er oppkalt etter.
 
-**Stopp her til TV-prøven i fase 0 er krysset av.**
+- [x] **5b. Atlas: minst 20 fakta til hvert av de ti første landene** (ferdig 28. desember 2026). Kravet står i `build/content.ts`.
+- [ ] **6. Atlas: Norden og resten av Europa, del 1** (31). Vatikanet, Kosovo, Russland, Sverige, Norge, Danmark, Finland, Estland, Latvia, Litauen, Polen, Tyskland, Belgia, Luxembourg, Frankrike, Monaco, Storbritannia, Irland, Spania, Portugal, Andorra, Italia, San Marino, Malta, Sveits, Liechtenstein, Østerrike, Tsjekkia, Slovakia, Ungarn og Slovenia.
+- [ ] **7. Atlas: Europa del 2 og Vest-Asia** (31). Kroatia, Bosnia-Hercegovina, Serbia, Montenegro, Nord-Makedonia, Albania, Hellas, Bulgaria, Romania, Moldova, Ukraina, Belarus, Tyrkia, Kypros, Georgia, Armenia, Aserbajdsjan, Syria, Libanon, Israel, Palestina, Jordan, Irak, Iran, Kuwait, Saudi-Arabia, Bahrain, Qatar, De forente arabiske emirater, Oman og Jemen.
+- [ ] **8. Atlas: resten av Asia** (27). Nord-Korea, Maldivene, Kasakhstan, Usbekistan, Turkmenistan, Kirgisistan, Tadsjikistan, Afghanistan, Pakistan, Nepal, Bhutan, Bangladesh, Sri Lanka, Kina, Mongolia, Sør-Korea, Myanmar, Thailand, Laos, Kambodsja, Vietnam, Malaysia, Singapore, Brunei, Indonesia, Filippinene og Øst-Timor.
+- [ ] **9. Atlas: Afrika, del 1** (26). Lesotho, Seychellene, Sør-Afrika, Eswatini, Namibia, Botswana, Zimbabwe, Mosambik, Madagaskar, Mauritius, Komorene, Malawi, Zambia, Angola, Tanzania, Uganda, Rwanda, Burundi, Etiopia, Eritrea, Djibouti, Somalia, Sudan, Sør-Sudan, Kongo (Kinshasa) og Kongo (Brazzaville).
+- [ ] **10. Atlas: Afrika, del 2** (26). Marokko, Algerie, Tunisia, Libya, Mauritania, Mali, Niger, Tsjad, Den sentralafrikanske republikk, Kamerun, Gabon, Ekvatorial-Guinea, São Tomé og Príncipe, Nigeria, Benin, Togo, Ghana, Elfenbenskysten, Burkina Faso, Liberia, Sierra Leone, Guinea, Guinea-Bissau, Senegal, Gambia og Kapp Verde.
+- [ ] **11. Atlas: Amerika og Oseania** (45). Fiji, Kiribati, Nauru, USA, Canada, Guatemala, Belize, Honduras, El Salvador, Nicaragua, Costa Rica, Panama, Cuba, Jamaica, Haiti, Den dominikanske republikk, Bahamas, Antigua og Barbuda, Barbados, Dominica, Grenada, Saint Kitts og Nevis, Saint Lucia, Saint Vincent og Grenadinene, Trinidad og Tobago, Colombia, Venezuela, Guyana, Surinam, Ecuador, Peru, Bolivia, Paraguay, Uruguay, Argentina, Australia, Papua Ny-Guinea, Salomonøyene, Vanuatu, Samoa, Tonga, Tuvalu, Marshalløyene, Mikronesiaføderasjonen og Palau. Fiji og Kiribati ligger over datolinja.
 
-- [ ] **6. Atlas: Norden og resten av Europa, del 1.** Begynn med Sverige og Norge, så Vatikanet, Kosovo og Russland.
-- [ ] **7. Atlas: Europa del 2 og Vest-Asia.**
-- [ ] **8. Atlas: resten av Asia.** Begynn med Nord-Korea og Maldivene.
-- [ ] **9. Atlas: Afrika, del 1.** Begynn med Lesotho og Seychellene.
-- [ ] **10. Atlas: Afrika, del 2.**
-- [ ] **11. Atlas: Amerika og Oseania.** Begynn med Fiji, Kiribati, Nauru og USA. Fiji og Kiribati ligger over datolinja.
+Lista er de 193 medlemmene av FN, Vatikanet, Palestina og Kosovo. Sammen med de ti ferdige blir det 196. Navnene følger Store norske leksikon. Regjeringen.no slipper ikke inn automatiske oppslag, så lista der er ikke brukt.
 
-Lista over land er de 193 medlemmene av FN, Vatikanet, Palestina og Kosovo. Kontroller den mot regjeringen.no, og skriv fordelingen på puljene inn her før pulje 6 starter.
+### Hva faktaene skal handle om
+
+De 20 tekstene om et land skal gi et bilde av hele landet. Dette er en rettesnor, ikke en kvote:
+
+- **Høyst sju om økonomi:** hva landet lever av, kjente selskaper, eksport og strøm.
+- **Minst ti om annet,** fra minst fem av disse: natur og dyr, historie, folk og språk, mat, kunst og musikk, sport, vitenskap og oppfinnelser, byer og byggverk, tro og skikker, rekorder og rariteter.
+- Minst én tekst knytter landet til Norge når det finnes noe ekte å si.
+- Spør om hver tekst: Ville noen ved bordet sagt «visste du at …»? Hvis ikke, finn noe annet.
+- Bland rekkefølgen, så to tekster om samme tema ikke kommer etter hverandre. Den første skal fange interessen, for den ser alle.
+- To tekster om samme land skal ikke gjenta det samme tallet eller poenget.
+- Finnes det ikke 20 gode fakta om et svært lite land, skriv færre og før opp unntaket i kontrollen med en grunn. Heller det enn fyll.
 
 ### Slik gjøres en pulje
 
-1. Finn og les kilder. Skriv oppslagene i en arbeidsfil, og lag filene med `tools/innhold/lag.ts`. Ta rundt ti om gangen, og commit dem med `"status": "draft"`, så ikke noe går tapt om økten stopper.
+1. Finn og les kilder. Skriv oppslagene i en arbeidsfil, og lag filene med `tools/innhold/lag.ts`. Ta rundt fem land om gangen, og commit dem med `"status": "draft"`, så ikke noe går tapt om økten stopper.
 2. Lag bilder og kart. Se på alle med `tools/sjekk/bilder.mjs`.
 3. La en agent uten forhistorie sjekke hvert faktum mot kilden. Rett det som ikke stemmer.
 4. Sett `"status": "published"`. Kjør `npm run kreditering`, `npm run check` og alle nettlesertestene.

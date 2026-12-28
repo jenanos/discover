@@ -8,7 +8,7 @@ import { chromium } from '@playwright/test';
 const libs = resolve('.data/libs/usr/lib/x86_64-linux-gnu');
 export const env = existsSync(libs) ? { ...process.env, LD_LIBRARY_PATH: libs } : process.env;
 
-export const launch = () => chromium.launch({ env });
+export const launch = () => chromium.launch({ env, executablePath: process.env.CHROMIUM });
 
 /** Serverer dist/ mens `work` kjører, og stopper etterpå. */
 export async function withServer(port, work) {

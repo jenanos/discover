@@ -55,6 +55,10 @@ describe('innhold', () => {
     expect(cut(103)).toContain('trenger minst 8');
   });
 
+  it('krever 20 fakta om et land', () => {
+    expect(broken((c) => { c.entries.atlas[0]!.entry.facts.length = 19; })).toContain('trenger minst 20');
+  });
+
   it('oppdager feil i Cosmos', () => {
     const mercury = (c: RawContent) => c.entries.cosmos[0]!.entry;
     expect(broken((c) => { mercury(c).place = 'vulkan'; })).toContain('stedene på kartet');

@@ -62,11 +62,35 @@
       "note": "1 957 194 / 323 807 = 6,04. 131,9 / 5,61 = 23,5."
     },
     {
+      "id": "mexico-9",
+      "title": "En glad fest for de døde",
+      "text": "Rundt 1. november feirer meksikanerne de dødes dag. De pynter små altere med bilder, blomster og gaver, så de døde kan komme på besøk. Det er ingen trist dag, men full av farger og humor.",
+      "sources": [
+        "snl-de-dodes-dag"
+      ]
+    },
+    {
       "id": "mexico-2",
       "title": "Fire av fem varer går til USA",
       "text": "I 2023 gikk 80 prosent av det Mexico solgte til utlandet, til nabolandet USA. Biler, råolje, lastebiler og datamaskiner var blant varene som ga mest penger.",
       "sources": [
         "wits-mex"
+      ]
+    },
+    {
+      "id": "mexico-10",
+      "title": "Salamanderen som ikke blir voksen",
+      "text": "Axolotlen beholder gjellene og lever som larve hele livet. Mister den et bein, kan det vokse ut igjen. Ville axolotler finnes bare i restene av noen innsjøer ved Mexico by.",
+      "sources": [
+        "snl-axolotl"
+      ]
+    },
+    {
+      "id": "mexico-11",
+      "title": "Vulkanen i maisåkeren",
+      "text": "I februar 1943 sprakk jorda opp mens en maisåker ble pløyd. Ut kom vulkanen Paricutín. Etter en uke var den 150 meter høy. Da den stoppet i 1952, var den blitt 424 meter.",
+      "sources": [
+        "snl-paricuten"
       ]
     },
     {
@@ -79,11 +103,36 @@
       "note": "6300 av 26 000 tonn er 24 prosent. Peru: 3600 tonn."
     },
     {
+      "id": "mexico-12",
+      "title": "Hun malte seg selv",
+      "text": "Frida Kahlo ble hardt skadet i en bussulykke i 1925 og begynte å male for alvor. Rundt 65 av bildene er portretter av henne selv, ofte med dyr og figurer fra meksikanske eventyr.",
+      "sources": [
+        "snl-frida-kahlo"
+      ]
+    },
+    {
       "id": "mexico-4",
       "title": "8000 år med avokado",
       "text": "Funn i en grotte i Mexico tyder på at folk har dyrket avokado der i over 8000 år. Delstaten Michoacán er i dag det viktigste området for avokado i verden.",
       "sources": [
         "snl-avokado"
+      ]
+    },
+    {
+      "id": "mexico-13",
+      "title": "Byen der gudene ble født",
+      "text": "For rundt 1700 år siden bodde det over 100 000 mennesker i Teotihuacán. Den største pyramiden er 63 meter høy. Aztekerne kom senere og trodde at sola ble til akkurat her.",
+      "sources": [
+        "snl-teotihuacan"
+      ],
+      "note": "Storhetstid 100–550 evt., 125 000–200 000 innbyggere"
+    },
+    {
+      "id": "mexico-14",
+      "title": "Slangen langs trappa",
+      "text": "I mayabyen Chichén Itzá står en 30 meter høy pyramide for slangeguden Kukulkan. Rekkverkene ender i store slangehoder. Noen uker om sommeren får soloppgangen dem til å ligne levende slanger.",
+      "sources": [
+        "snl-chichin-itza"
       ]
     },
     {
@@ -96,11 +145,37 @@
       ]
     },
     {
+      "id": "mexico-15",
+      "title": "Verdens minste hund",
+      "text": "Chihuahuaen har navn etter Mexico og stammer fra en hund aztekerne holdt. Den er verdens minste hunderase. De fleste veier mellom én og to kilo, men noen veier bare en halv.",
+      "sources": [
+        "snl-chihuahua"
+      ]
+    },
+    {
       "id": "mexico-6",
       "title": "Spor etter dinosaurenes slutt",
       "text": "Under Yucatán i sørøst ligger et krater som er 180 kilometer bredt. Det kan være merket etter nedslaget som tok livet av dinosaurene for 66 millioner år siden.",
       "sources": [
         "snl-chicxulub"
+      ]
+    },
+    {
+      "id": "mexico-16",
+      "title": "Maisen begynte her",
+      "text": "Folk i Mexico og nabolandene begynte å dyrke mais for rundt 10 000 år siden. Den ble den viktigste maten for både mayaer og aztekere. Mais er egentlig et gress som kan bli fire meter høyt.",
+      "sources": [
+        "snl-mais",
+        "snl-maya"
+      ],
+      "note": "9000–8000 fvt."
+    },
+    {
+      "id": "mexico-17",
+      "title": "Ørnen, slangen og kaktusen",
+      "text": "Midt på flagget sitter en ørn på en kaktus med en slange i nebbet. Slik er aztekernes legende om hvor de skulle bygge byen sin. Stedet er det som nå heter Mexico by.",
+      "sources": [
+        "snl-mexicos-flagg-og-vapen"
       ]
     },
     {
@@ -112,11 +187,35 @@
       ]
     },
     {
+      "id": "mexico-18",
+      "title": "Eneste land med vanilje",
+      "text": "Helt til midten av 1800-tallet kom all vanilje i handelen fra Mexico. Bare der fantes insektene som bestøver blomsten. Så lærte folk å gjøre det for hånd, og vaniljen kunne dyrkes andre steder.",
+      "sources": [
+        "snl-vanilje"
+      ]
+    },
+    {
       "id": "mexico-8",
       "title": "Sommerfuglenes lange tur",
       "text": "Hver høst flyr millioner av monarksommerfugler fra Canada til skogene midt i Mexico. Turen er på over 4000 kilometer. Der blir de til våren kommer.",
       "sources": [
         "iucn-monark"
+      ]
+    },
+    {
+      "id": "mexico-19",
+      "title": "Juleblomsten fra varmen",
+      "text": "Julestjernen vokser vill i Mellom-Amerika og kan bli fem meter høy. På 1820-tallet sendte USAs utsending i Mexico planter hjem. Nå selges det rundt seks millioner i Norge før hver jul.",
+      "sources": [
+        "snl-julestjerne"
+      ]
+    },
+    {
+      "id": "mexico-20",
+      "title": "Krutt fra en vulkan",
+      "text": "I 1521 klatret spanske soldater opp på Popocatépetl for å hente svovel til krutt. Høyere hadde ingen europeere vært før. Vulkanen er 5465 meter høy og har våknet igjen etter 1994.",
+      "sources": [
+        "snl-popocatipetl"
       ]
     }
   ]

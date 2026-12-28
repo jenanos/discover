@@ -14,6 +14,7 @@ Discover er en illustrert faktabok for TV. Homey caster nettsiden til en Chromec
 ## Tekst
 
 - Faktatekst: 20–45 ord og høyst 265 tegn. Tittel: høyst 44 tegn. Bildetekst: høyst 90, og helst én linje.
+- Et land i Atlas skal ha minst 20 fakta, så ingenting gjentas i de ti minuttene det står. Høyst sju handler om økonomi. Resten er natur, historie, folk, mat, kultur, sport og annet folk vil fortelle videre. Se [planen](docs/plan-fullforing.md).
 - `id` og titler på fakta må være unike på tvers av samlingene.
 - Et navn på over 17 tegn får ikke plass. Bruk et kortere, og skriv det fulle navnet i `label`. Navnet på en egenskap bør ha høyst 19 tegn, ellers går det inn i tallet.
 - Bruk desimalkomma. En rekordtid som 2.01.09 stoppes av kontrollen, så skriv «2 timer, 1 minutt og 9 sekunder».
@@ -55,7 +56,7 @@ Discover er en illustrert faktabok for TV. Homey caster nettsiden til en Chromec
 - Se alltid på skjermbildene også. Testene har oversett ting som var lett å se, for eksempel at gammelt bilde lå bak ny tekst midt i et bytte. Bruk `tools/sjekk/overgang.mjs` når visningen endres.
 - Hver sjekk i `tools/sjekk/` tar under et minutt. Kjør dem gjerne samtidig.
 - En avbrutt testkjøring kan etterlate serveren på port 4173. Stopp den bare hvis du startet den selv.
-- Skill alltid mellom det som er testet på PC, og det som er prøvd på TV. Per 26. desember 2026 er bare Elements prøvd på TV, så vidt vi vet.
+- Skill alltid mellom det som er testet på PC, og det som er prøvd på TV. Per 28. desember 2026 er Elements og Atlas prøvd på TV, så vidt vi vet.
 
 ## Git og publisering
 

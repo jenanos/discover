@@ -62,6 +62,14 @@
       "note": "8 510 420 / 323 807 = 26,3."
     },
     {
+      "id": "brasil-10",
+      "title": "Han lærte fotball med en sokk",
+      "text": "Familien til Pelé hadde ikke råd til fotball, så han fylte sokker med avispapir. Som 15-åring fikk han kontrakt med storklubben Santos. Han vant VM tre ganger, i 1958, 1962 og 1970.",
+      "sources": [
+        "snl-peli"
+      ]
+    },
+    {
       "id": "brasil-2",
       "title": "Bønnene som gir mest penger",
       "text": "Soya er den varen Brasil tjener mest på å selge til utlandet. I 2023 ga den 53 milliarder dollar. Kina er største kunde og kjøper nesten en tredel av Brasils eksport.",
@@ -70,11 +78,37 @@
       ]
     },
     {
+      "id": "brasil-11",
+      "title": "Et helt år med øving",
+      "text": "Det mest berømte karnevalet i verden holdes i Rio de Janeiro. Opptogene lages av sambaskoler med store orkestre og dansegrupper, som øver store deler av året. Slik har det vært siden 1930-tallet.",
+      "sources": [
+        "snl-karneval",
+        "snl-samba"
+      ]
+    },
+    {
       "id": "brasil-3",
       "title": "Kaffelandet",
       "text": "Det dyrkes mer kaffe i Brasil enn i noe annet land. På de neste plassene kommer Vietnam og Colombia. Kaffetreet vokser vilt i Afrika og har hvite blomster som lukter godt.",
       "sources": [
         "snl-kaffe"
+      ]
+    },
+    {
+      "id": "brasil-12",
+      "title": "Kampsporten som lignet en dans",
+      "text": "Det fortelles at slaver i Brasil øvde på å slåss mens eierne trodde at de lekte og danset. Slik skal capoeira ha blitt til. I dag er det en kampsport med musikk, spark og akrobatikk.",
+      "sources": [
+        "snl-capoeira"
+      ]
+    },
+    {
+      "id": "brasil-13",
+      "title": "Verdens største gnager",
+      "text": "Flodsvinet er i slekt med marsvinet, men kan veie opptil 80 kilo. Det svømmer godt, også under vann. Det er lurt, for både jaguarer, kaimaner og anakondaer jakter på det.",
+      "sources": [
+        "snl-kapybara",
+        "snl-dyreliv-i-brasil"
       ]
     },
     {
@@ -87,11 +121,27 @@
       ]
     },
     {
+      "id": "brasil-14",
+      "title": "Himmelen midt på flagget",
+      "text": "De 27 stjernene på flagget står for hovedstaden og de 26 delstatene. De viser stjernene over Rio den 15. november 1889, dagen da Brasil ble republikk. Båndet sier «orden og framskritt».",
+      "sources": [
+        "snl-brasils-flagg-og-vapen"
+      ]
+    },
+    {
       "id": "brasil-5",
       "title": "Halve landet er Amazonas",
       "text": "Amazonas dekker omtrent halvparten av Brasil. Der ligger det en enorm regnskog. Brasil er trolig det landet i verden som har flest ulike arter av dyr og planter.",
       "sources": [
         "snl-brasil"
+      ]
+    },
+    {
+      "id": "brasil-15",
+      "title": "Verdens tyngste slange",
+      "text": "Den grønne anakondaen lever i sumper og elver og kan bli over fem meter lang. Hunnene er størst. På land er den treg, men i vannet svømmer den godt og kan ta både kaimaner og hjorter.",
+      "sources": [
+        "snl-anakonda"
       ]
     },
     {
@@ -104,11 +154,36 @@
       ]
     },
     {
+      "id": "brasil-16",
+      "title": "250 fosser på rad",
+      "text": "På grensen mellom Brasil og Argentina deler elva seg i rundt 250 fosser. De høyeste er 80 meter. Stedet heter Iguaçu, som betyr «stort vann» på språket guaraní.",
+      "sources": [
+        "snl-iguazufallene"
+      ]
+    },
+    {
       "id": "brasil-7",
       "title": "Hovedstaden fra 1960",
       "text": "Brasília ble bygget fra bunnen av på slutten av 1950-tallet. Det fantes ingen veier dit da arbeidet startet. I 1960 tok byen over som hovedstad etter Rio de Janeiro.",
       "sources": [
         "snl-brasilia"
+      ]
+    },
+    {
+      "id": "brasil-17",
+      "title": "Landet er oppkalt etter et tre",
+      "text": "Portugiserne hentet rødt fargestoff fra et tre de kalte «pau brasil». Slik fikk landet navnet sitt. Portugisisk er fortsatt språket, og langt flere snakker det i Brasil enn i Portugal.",
+      "sources": [
+        "snl-brasil",
+        "snl-portugisisk"
+      ]
+    },
+    {
+      "id": "brasil-18",
+      "title": "Statuen over Rio",
+      "text": "Kristusstatuen står på en fjelltopp 704 meter over havet. Med sokkelen er den 38 meter høy, og det er 23 meter mellom fingertuppene. Hele statuen veier rundt 1000 tonn.",
+      "sources": [
+        "snl-corcovado"
       ]
     },
     {
@@ -120,12 +195,30 @@
       ]
     },
     {
+      "id": "brasil-19",
+      "title": "Nøtter som faller som steiner",
+      "text": "Paranøtter vokser i harde kapsler øverst i trær som kan bli 50 meter høye. En kapsel kan veie over to kilo. Den sprekker ikke når den treffer bakken, så det er farlig å stå under.",
+      "sources": [
+        "snl-paranotter"
+      ]
+    },
+    {
       "id": "brasil-9",
       "title": "Norsk olje i Brasil",
       "text": "Norske Equinor satser på olje og gass i Brasil. Innen 2030 regner selskapet med å ha investert 25 milliarder dollar i landet.",
       "sources": [
         "equinor-brasil"
       ]
+    },
+    {
+      "id": "brasil-20",
+      "title": "Verdens største våtmark",
+      "text": "I regntiden står to tredeler av Pantanal under vann. På det meste er området nesten to tredeler så stort som Fastlands-Norge. Her lever jaguarer, kjempeotere og flodsvin.",
+      "sources": [
+        "snl-pantanal",
+        "kartverket-areal"
+      ],
+      "note": "210 000 / 323 807 = 0,65. Mindre deler ligger i Bolivia og Paraguay"
     }
   ]
 }

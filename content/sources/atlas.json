@@ -119,11 +119,35 @@
     "year": 2025,
     "checked": "2026-12-26"
   },
+  "snl-abu-simbel": {
+    "title": "Abu Simbel",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Abu_Simbel",
+    "checked": "2026-12-28"
+  },
   "snl-alltinget": {
     "title": "Alltinget",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Alltinget",
     "checked": "2026-12-26"
+  },
+  "snl-anakonda": {
+    "title": "grønn anakonda",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/anakonda",
+    "checked": "2026-12-28"
+  },
+  "snl-andeskondor": {
+    "title": "andeskondor",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/andeskondor",
+    "checked": "2026-12-28"
+  },
+  "snl-anne-frank": {
+    "title": "Anne Frank",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Anne_Frank",
+    "checked": "2026-12-28"
   },
   "snl-aswan": {
     "title": "Aswandemningene",
@@ -131,11 +155,47 @@
     "url": "https://snl.no/Aswandemningene",
     "checked": "2026-12-26"
   },
+  "snl-atacama-orken-i-chile": {
+    "title": "Atacama (ørken i Chile)",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Atacama_-_%C3%B8rken_i_Chile",
+    "checked": "2026-12-28"
+  },
   "snl-avokado": {
     "title": "avokado",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/avokado",
     "checked": "2026-12-26"
+  },
+  "snl-axolotl": {
+    "title": "axolotl",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/axolotl",
+    "checked": "2026-12-28"
+  },
+  "snl-barack-obama": {
+    "title": "Barack Obama",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Barack_Obama",
+    "checked": "2026-12-28"
+  },
+  "snl-bjork": {
+    "title": "Björk",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Bj%C3%B6rk",
+    "checked": "2026-12-28"
+  },
+  "snl-bobby-fischer": {
+    "title": "Bobby Fischer",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Bobby_Fischer",
+    "checked": "2026-12-28"
+  },
+  "snl-bollywood": {
+    "title": "Bollywood",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Bollywood",
+    "checked": "2026-12-28"
   },
   "snl-brasil": {
     "title": "Brasil",
@@ -155,17 +215,47 @@
     "url": "https://snl.no/Bras%C3%ADlia",
     "checked": "2026-12-26"
   },
+  "snl-brasils-flagg-og-vapen": {
+    "title": "Brasils flagg og våpen",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Brasils_flagg_og_v%C3%A5pen",
+    "checked": "2026-12-28"
+  },
+  "snl-capoeira": {
+    "title": "capoeira",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/capoeira",
+    "checked": "2026-12-28"
+  },
   "snl-chandrayaan": {
     "title": "Chandrayaan",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Chandrayaan",
     "checked": "2026-12-26"
   },
+  "snl-cherrapunji": {
+    "title": "Cherrapunji",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Cherrapunji",
+    "checked": "2026-12-28"
+  },
+  "snl-chichin-itza": {
+    "title": "Chichén Itzá",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Chich%C3%A9n_Itz%C3%A1",
+    "checked": "2026-12-28"
+  },
   "snl-chicxulub": {
     "title": "Chicxulub-krateret",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Chicxulub-krateret",
     "checked": "2026-12-26"
+  },
+  "snl-chihuahua": {
+    "title": "chihuahua",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/chihuahua",
+    "checked": "2026-12-28"
   },
   "snl-chile": {
     "title": "Chile",
@@ -179,11 +269,95 @@
     "url": "https://snl.no/%C3%98konomi_og_n%C3%A6ringsliv_i_Chile",
     "checked": "2026-12-26"
   },
+  "snl-christchurch": {
+    "title": "Christchurch",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Christchurch",
+    "checked": "2026-12-28"
+  },
+  "snl-christiaan-huygens": {
+    "title": "Christiaan Huygens",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Christiaan_Huygens",
+    "checked": "2026-12-28"
+  },
   "snl-chuquicamata": {
     "title": "Chuquicamata",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Chuquicamata",
     "checked": "2026-12-26"
+  },
+  "snl-corcovado": {
+    "title": "Corcovado",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Corcovado",
+    "checked": "2026-12-28"
+  },
+  "snl-david-rudisha": {
+    "title": "David Rudisha",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/David_Rudisha",
+    "checked": "2026-12-28"
+  },
+  "snl-de-dodes-dag": {
+    "title": "de dødes dag",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/de_d%C3%B8des_dag",
+    "checked": "2026-12-28"
+  },
+  "snl-dinornithiformes": {
+    "title": "Dinornithiformes",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Dinornithiformes",
+    "checked": "2026-12-28"
+  },
+  "snl-dvergpingvin": {
+    "title": "dvergpingvin",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/dvergpingvin",
+    "checked": "2026-12-28"
+  },
+  "snl-dyreliv-i-brasil": {
+    "title": "Dyreliv i Brasil",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Dyreliv_i_Brasil",
+    "checked": "2026-12-28"
+  },
+  "snl-dyreliv-i-chile": {
+    "title": "Dyreliv i Chile",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Dyreliv_i_Chile",
+    "checked": "2026-12-28"
+  },
+  "snl-dyreliv-i-india": {
+    "title": "Dyreliv i India",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Dyreliv_i_India",
+    "checked": "2026-12-28"
+  },
+  "snl-dyreliv-i-japan": {
+    "title": "Dyreliv i Japan",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Dyreliv_i_Japan",
+    "checked": "2026-12-28"
+  },
+  "snl-dyreliv-i-kenya": {
+    "title": "Dyreliv i Kenya",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Dyreliv_i_Kenya",
+    "checked": "2026-12-28"
+  },
+  "snl-dyreliv-pa-island": {
+    "title": "Dyreliv på Island",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Dyreliv_p%C3%A5_Island",
+    "checked": "2026-12-28"
+  },
+  "snl-dyreliv-pa-new-zealand": {
+    "title": "Dyreliv på New Zealand",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Dyreliv_p%C3%A5_New_Zealand",
+    "checked": "2026-12-28"
   },
   "snl-egypt": {
     "title": "Egypt",
@@ -197,11 +371,47 @@
     "url": "https://snl.no/%C3%98konomi_og_n%C3%A6ringsliv_i_Egypt",
     "checked": "2026-12-26"
   },
+  "snl-elefanter": {
+    "title": "elefanter",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/elefanter",
+    "checked": "2026-12-28"
+  },
   "snl-embraer": {
     "title": "Embraer",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Embraer",
     "checked": "2026-12-26"
+  },
+  "snl-emoji": {
+    "title": "emoji",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/emoji",
+    "checked": "2026-12-28"
+  },
+  "snl-eratosthenes": {
+    "title": "Eratosthenes",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Eratosthenes",
+    "checked": "2026-12-28"
+  },
+  "snl-eyjafjallajokull": {
+    "title": "Eyjafjallajökull",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Eyjafjallaj%C3%B6kull",
+    "checked": "2026-12-28"
+  },
+  "snl-fjellrev": {
+    "title": "fjellrev",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/fjellrev",
+    "checked": "2026-12-28"
+  },
+  "snl-flamingoer": {
+    "title": "flamingoer",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/flamingoer",
+    "checked": "2026-12-28"
   },
   "snl-flevoland": {
     "title": "Flevoland",
@@ -209,11 +419,23 @@
     "url": "https://snl.no/Flevoland",
     "checked": "2026-12-26"
   },
+  "snl-frida-kahlo": {
+    "title": "Frida Kahlo",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Frida_Kahlo",
+    "checked": "2026-12-28"
+  },
   "snl-fuji": {
     "title": "Fuji-san",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Fuji-san",
     "checked": "2026-12-26"
+  },
+  "snl-gabriela-mistral": {
+    "title": "Gabriela Mistral",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Gabriela_Mistral",
+    "checked": "2026-12-28"
   },
   "snl-galdhopiggen": {
     "title": "Galdhøpiggen",
@@ -221,11 +443,77 @@
     "url": "https://snl.no/Galdh%C3%B8piggen",
     "checked": "2026-12-26"
   },
+  "snl-ganges": {
+    "title": "Ganges",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Ganges",
+    "checked": "2026-12-28"
+  },
+  "snl-graving": {
+    "title": "graving",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/graving",
+    "checked": "2026-12-28"
+  },
+  "snl-haag": {
+    "title": "Haag",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Haag",
+    "checked": "2026-12-28"
+  },
+  "snl-haiku": {
+    "title": "haiku",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/haiku",
+    "checked": "2026-12-28"
+  },
+  "snl-hakjerring": {
+    "title": "håkjerring",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/h%C3%A5kjerring",
+    "checked": "2026-12-28"
+  },
+  "snl-hatshepsut": {
+    "title": "Hatshepsut",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Hatshepsut",
+    "checked": "2026-12-28"
+  },
+  "snl-hayao-miyazaki": {
+    "title": "Hayao Miyazaki",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Hayao_Miyazaki",
+    "checked": "2026-12-28"
+  },
+  "snl-hieroglyfer": {
+    "title": "hieroglyfer",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/hieroglyfer",
+    "checked": "2026-12-28"
+  },
   "snl-hillary": {
     "title": "Edmund Hillary",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Edmund_Hillary",
     "checked": "2026-12-26"
+  },
+  "snl-holi": {
+    "title": "Holi",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Holi",
+    "checked": "2026-12-28"
+  },
+  "snl-hollender": {
+    "title": "hollender",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/hollender",
+    "checked": "2026-12-28"
+  },
+  "snl-iguazufallene": {
+    "title": "Iguassúfallene",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Iguazufallene",
+    "checked": "2026-12-28"
   },
   "snl-india": {
     "title": "India",
@@ -238,6 +526,18 @@
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Island",
     "checked": "2026-12-26"
+  },
+  "snl-islands-historie": {
+    "title": "Islands historie",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Islands_historie",
+    "checked": "2026-12-28"
+  },
+  "snl-islandshest": {
+    "title": "islandshest",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/islandshest",
+    "checked": "2026-12-28"
   },
   "snl-itaipu": {
     "title": "Itaipu",
@@ -257,6 +557,30 @@
     "url": "https://snl.no/%C3%98konomi_og_n%C3%A6ringsliv_i_Japan",
     "checked": "2026-12-26"
   },
+  "snl-johan-cruyff": {
+    "title": "Johan Cruyff",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Johan_Cruyff",
+    "checked": "2026-12-28"
+  },
+  "snl-joy-adamson": {
+    "title": "Joy Adamson",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Joy_Adamson",
+    "checked": "2026-12-28"
+  },
+  "snl-julenissen": {
+    "title": "julenissen",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/julenissen",
+    "checked": "2026-12-28"
+  },
+  "snl-julestjerne": {
+    "title": "julestjerne",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/julestjerne",
+    "checked": "2026-12-28"
+  },
   "snl-kaffe": {
     "title": "kaffe",
     "publisher": "Store norske leksikon",
@@ -274,6 +598,48 @@
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Kanchenjunga",
     "checked": "2026-12-26"
+  },
+  "snl-kapp-horn": {
+    "title": "Kapp Horn",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Kapp_Horn",
+    "checked": "2026-12-28"
+  },
+  "snl-kapybara": {
+    "title": "flodsvin",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/kapybara",
+    "checked": "2026-12-28"
+  },
+  "snl-karaoke": {
+    "title": "karaoke",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/karaoke",
+    "checked": "2026-12-28"
+  },
+  "snl-karen-blixen": {
+    "title": "Karen Blixen",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Karen_Blixen",
+    "checked": "2026-12-28"
+  },
+  "snl-karneval": {
+    "title": "karneval",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/karneval",
+    "checked": "2026-12-28"
+  },
+  "snl-katt": {
+    "title": "katt",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/katt",
+    "checked": "2026-12-28"
+  },
+  "snl-kea": {
+    "title": "kea",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/kea",
+    "checked": "2026-12-28"
   },
   "snl-kenya": {
     "title": "Kenya",
@@ -299,17 +665,113 @@
     "url": "https://snl.no/Eliud_Kipchoge",
     "checked": "2026-12-26"
   },
+  "snl-kivier": {
+    "title": "kivier",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/kivier",
+    "checked": "2026-12-28"
+  },
   "snl-kiwi": {
     "title": "kiwi",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/kiwi",
     "checked": "2026-12-26"
   },
+  "snl-kleopatra": {
+    "title": "Kleopatra",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Kleopatra",
+    "checked": "2026-12-28"
+  },
+  "snl-korfball": {
+    "title": "korfball",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/korfball",
+    "checked": "2026-12-28"
+  },
+  "snl-kumbh-mela": {
+    "title": "Kumbh Mela",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Kumbh_Mela",
+    "checked": "2026-12-28"
+  },
+  "snl-laki": {
+    "title": "Laki",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Laki",
+    "checked": "2026-12-28"
+  },
+  "snl-lamu": {
+    "title": "Lamu",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Lamu",
+    "checked": "2026-12-28"
+  },
+  "snl-leiv-eiriksson": {
+    "title": "Leiv Eiriksson",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Leiv_Eiriksson",
+    "checked": "2026-12-28"
+  },
   "snl-maasai-mara": {
     "title": "Maasai Mara",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Masai_Mara",
     "checked": "2026-12-26"
+  },
+  "snl-magellanstredet": {
+    "title": "Magellanstredet",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Magellanstredet",
+    "checked": "2026-12-28"
+  },
+  "snl-mahatma-gandhi": {
+    "title": "Mahatma Gandhi",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Mahatma_Gandhi",
+    "checked": "2026-12-28"
+  },
+  "snl-mais": {
+    "title": "mais",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/mais",
+    "checked": "2026-12-28"
+  },
+  "snl-manga": {
+    "title": "manga",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/manga",
+    "checked": "2026-12-28"
+  },
+  "snl-maori": {
+    "title": "maori",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/maori",
+    "checked": "2026-12-28"
+  },
+  "snl-mapuche": {
+    "title": "mapuche",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/mapuche",
+    "checked": "2026-12-28"
+  },
+  "snl-masai": {
+    "title": "masai",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/masai",
+    "checked": "2026-12-28"
+  },
+  "snl-mau-mau": {
+    "title": "Mau Mau-opprøret",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Mau_Mau",
+    "checked": "2026-12-28"
+  },
+  "snl-maya": {
+    "title": "maya",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/maya",
+    "checked": "2026-12-28"
   },
   "snl-mexico": {
     "title": "Mexico",
@@ -323,6 +785,30 @@
     "url": "https://snl.no/Mexico_by",
     "checked": "2026-12-26"
   },
+  "snl-mexicos-flagg-og-vapen": {
+    "title": "Mexicos flagg og våpen",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Mexicos_flagg_og_v%C3%A5pen",
+    "checked": "2026-12-28"
+  },
+  "snl-mikroskop": {
+    "title": "mikroskop",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/mikroskop",
+    "checked": "2026-12-28"
+  },
+  "snl-milford-sound": {
+    "title": "Milford Sound",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Milford_Sound",
+    "checked": "2026-12-28"
+  },
+  "snl-mohamed-salah": {
+    "title": "Mohamed Salah",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Mohamed_Salah",
+    "checked": "2026-12-28"
+  },
   "snl-mount-cook": {
     "title": "Aoraki / Mount Cook",
     "publisher": "Store norske leksikon",
@@ -334,6 +820,30 @@
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Mount_Kenya",
     "checked": "2026-12-26"
+  },
+  "snl-mumie": {
+    "title": "mumie",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/mumie",
+    "checked": "2026-12-28"
+  },
+  "snl-nairobi": {
+    "title": "Nairobi",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Nairobi",
+    "checked": "2026-12-28"
+  },
+  "snl-nakuru": {
+    "title": "Nakuru",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Nakuru",
+    "checked": "2026-12-28"
+  },
+  "snl-nattevakten": {
+    "title": "Nattevakten",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Nattevakten",
+    "checked": "2026-12-28"
   },
   "snl-nederland": {
     "title": "Nederland",
@@ -377,11 +887,23 @@
     "url": "https://snl.no/Norge",
     "checked": "2026-12-26"
   },
+  "snl-null": {
+    "title": "null",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/null",
+    "checked": "2026-12-28"
+  },
   "snl-ojos": {
     "title": "Ojos del Salado",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Ojos_del_Salado",
     "checked": "2026-12-26"
+  },
+  "snl-origami": {
+    "title": "origami",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/origami",
+    "checked": "2026-12-28"
   },
   "snl-orizaba": {
     "title": "Pico de Orizaba",
@@ -389,11 +911,35 @@
     "url": "https://snl.no/Pico_de_Orizaba",
     "checked": "2026-12-26"
   },
+  "snl-pablo-neruda": {
+    "title": "Pablo Neruda",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Pablo_Neruda",
+    "checked": "2026-12-28"
+  },
+  "snl-pantanal": {
+    "title": "Pantanal",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Pantanal",
+    "checked": "2026-12-28"
+  },
   "snl-papyrus": {
     "title": "papyrus",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/papyrus",
     "checked": "2026-12-26"
+  },
+  "snl-paranotter": {
+    "title": "paranøtter",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/paran%C3%B8tter",
+    "checked": "2026-12-28"
+  },
+  "snl-paricuten": {
+    "title": "Paricutín",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Paricut%C3%ADn",
+    "checked": "2026-12-28"
   },
   "snl-paskeoya": {
     "title": "Påskeøya",
@@ -401,17 +947,89 @@
     "url": "https://snl.no/P%C3%A5ske%C3%B8ya",
     "checked": "2026-12-26"
   },
+  "snl-peli": {
+    "title": "Pelé",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Pel%C3%A9",
+    "checked": "2026-12-28"
+  },
+  "snl-peter-jackson": {
+    "title": "Peter Jackson",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Peter_Jackson",
+    "checked": "2026-12-28"
+  },
   "snl-philips": {
     "title": "Philips",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Philips",
     "checked": "2026-12-26"
   },
+  "snl-pokimon": {
+    "title": "Pokémon",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Pok%C3%A9mon",
+    "checked": "2026-12-28"
+  },
+  "snl-popocatipetl": {
+    "title": "Popocatépetl",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Popocat%C3%A9petl",
+    "checked": "2026-12-28"
+  },
+  "snl-portugisisk": {
+    "title": "portugisisk",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/portugisisk",
+    "checked": "2026-12-28"
+  },
+  "snl-puduer": {
+    "title": "puduer",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/puduer",
+    "checked": "2026-12-28"
+  },
+  "snl-punta-arenas": {
+    "title": "Punta Arenas",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Punta_Arenas",
+    "checked": "2026-12-28"
+  },
+  "snl-rosettasteinen": {
+    "title": "Rosettasteinen",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Rosettasteinen",
+    "checked": "2026-12-28"
+  },
   "snl-rotterdam": {
     "title": "Rotterdam",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Rotterdam",
     "checked": "2026-12-26"
+  },
+  "snl-samba": {
+    "title": "samba",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/samba",
+    "checked": "2026-12-28"
+  },
+  "snl-samurai": {
+    "title": "samurai",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/samurai",
+    "checked": "2026-12-28"
+  },
+  "snl-sari": {
+    "title": "sari",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/sari",
+    "checked": "2026-12-28"
+  },
+  "snl-seikantunnelen": {
+    "title": "Seikantunnelen",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Seikantunnelen",
+    "checked": "2026-12-28"
   },
   "snl-shinkansen": {
     "title": "Shinkansen",
@@ -425,11 +1043,41 @@
     "url": "https://snl.no/Sinai",
     "checked": "2026-12-26"
   },
+  "snl-skarabi": {
+    "title": "skarabé",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/skarab%C3%A9",
+    "checked": "2026-12-28"
+  },
+  "snl-snorre-sturlason": {
+    "title": "Snorre Sturlason",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Snorre_Sturlason",
+    "checked": "2026-12-28"
+  },
   "snl-sony": {
     "title": "Sony",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Sony",
     "checked": "2026-12-26"
+  },
+  "snl-sprak-i-india": {
+    "title": "Språk i India",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Spr%C3%A5k_i_India",
+    "checked": "2026-12-28"
+  },
+  "snl-srinivasa-aiyangar-ramanujan": {
+    "title": "Srinivasa Aiyangar Ramanujan",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Srinivasa_Aiyangar_Ramanujan",
+    "checked": "2026-12-28"
+  },
+  "snl-statsoverhoder-i-japan": {
+    "title": "Statsoverhoder i Japan",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Statsoverhoder_i_Japan",
+    "checked": "2026-12-28"
   },
   "snl-stemmerett": {
     "title": "stemmerett",
@@ -437,11 +1085,23 @@
     "url": "https://snl.no/stemmerett",
     "checked": "2026-12-26"
   },
+  "snl-studio-ghibli": {
+    "title": "Studio Ghibli",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Studio_Ghibli",
+    "checked": "2026-12-28"
+  },
   "snl-suezkanalen": {
     "title": "Suezkanalen",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Suezkanalen",
     "checked": "2026-12-26"
+  },
+  "snl-sumo": {
+    "title": "sumo",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/sumo",
+    "checked": "2026-12-28"
   },
   "snl-surtsey": {
     "title": "Surtsey",
@@ -449,17 +1109,35 @@
     "url": "https://snl.no/Surtsey",
     "checked": "2026-12-26"
   },
+  "snl-swahili": {
+    "title": "swahili (folkegruppe)",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/swahili",
+    "checked": "2026-12-28"
+  },
   "snl-taj-mahal": {
     "title": "Taj Mahal",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Taj_Mahal",
     "checked": "2026-12-26"
   },
+  "snl-tallsystem": {
+    "title": "tallsystem",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/tallsystem",
+    "checked": "2026-12-28"
+  },
   "snl-tata": {
     "title": "Tata Group",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Tata_Group",
     "checked": "2026-12-26"
+  },
+  "snl-teotihuacan": {
+    "title": "Teotihuacán",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Teotihuac%C3%A1n",
+    "checked": "2026-12-28"
   },
   "snl-tokyo": {
     "title": "Tokyo",
@@ -473,6 +1151,12 @@
     "url": "https://snl.no/Toyota",
     "checked": "2026-12-26"
   },
+  "snl-tuatara": {
+    "title": "broøgle",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/tuatara",
+    "checked": "2026-12-28"
+  },
   "snl-tulipan": {
     "title": "tulipan",
     "publisher": "Store norske leksikon",
@@ -484,6 +1168,30 @@
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Turkanasj%C3%B8en",
     "checked": "2026-12-26"
+  },
+  "snl-turskoyting": {
+    "title": "turskøyting",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/tursk%C3%B8yting",
+    "checked": "2026-12-28"
+  },
+  "snl-tutankhamon": {
+    "title": "Tutankhamon",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Tutankhamon",
+    "checked": "2026-12-28"
+  },
+  "snl-umm-kulthum": {
+    "title": "Umm Kulthum",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Umm_Kulthum",
+    "checked": "2026-12-28"
+  },
+  "snl-valparaeso": {
+    "title": "Valparaíso",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Valpara%C3%ADso",
+    "checked": "2026-12-28"
   },
   "snl-vanilje": {
     "title": "vanilje",
@@ -497,17 +1205,47 @@
     "url": "https://snl.no/Vatnaj%C3%B6kull",
     "checked": "2026-12-26"
   },
+  "snl-vigdes-finnbogadottir": {
+    "title": "Vigdís Finnbogadóttir",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Vigd%C3%ADs_Finnbogad%C3%B3ttir",
+    "checked": "2026-12-28"
+  },
+  "snl-vincent-van-gogh": {
+    "title": "Vincent van Gogh",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Vincent_van_Gogh",
+    "checked": "2026-12-28"
+  },
   "snl-vipps": {
     "title": "Vipps",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Vipps",
     "checked": "2026-12-26"
   },
+  "snl-wangari-maathai": {
+    "title": "Wangari Maathai",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Wangari_Maathai",
+    "checked": "2026-12-28"
+  },
+  "snl-wellington": {
+    "title": "Wellington",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Wellington",
+    "checked": "2026-12-28"
+  },
   "snl-wideroe": {
     "title": "Widerøe",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Wider%C3%B8e",
     "checked": "2026-12-26"
+  },
+  "snl-willem-barentsz": {
+    "title": "Willem Barentsz",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Willem_Barentsz",
+    "checked": "2026-12-28"
   },
   "star-mpesa": {
     "title": "M-Pesa hits 40 million users on 19th birthday",
