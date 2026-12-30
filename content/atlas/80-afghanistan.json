@@ -4,7 +4,7 @@
   "name": "Afghanistan",
   "label": "Land i Asia",
   "place": "afghanistan",
-  "status": "draft",
+  "status": "published",
   "accent": "#e8c9a0",
   "background": "#07121c",
   "properties": [
@@ -46,7 +46,7 @@
   ],
   "image": {
     "file": "atlas-afghanistan.webp",
-    "caption": "Fjellkjeden Hindu Kush går tvers gjennom landet. Afghanistan har ingen kyst.",
+    "caption": "Fjellkjeden Hindu Kush går tvers gjennom landet, som ikke har kyst.",
     "credit": "atlas-kart"
   },
   "facts": [

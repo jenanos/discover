@@ -4,6 +4,7 @@ import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import type { CollectionKey, Country, Entry, Manifest, Outlined, TableElement, World } from '../src/collections/types.ts';
 import { PLACES } from '../src/cosmos/map.ts';
+import { aroundTheWorld, centreOf } from './order.ts';
 
 export const COLLECTIONS: readonly CollectionKey[] = ['elements', 'cosmos', 'atlas'];
 
@@ -11,7 +12,7 @@ export interface SourceEntry {
   id: string;
   /** Elements: atomnummeret. Navn og symbol hentes fra periodesystemet. */
   number?: number;
-  /** Cosmos og Atlas: plassen i rekkefølgen, navnet, linja under navnet og stedet på kartet. */
+  /** Cosmos og Atlas: plassen i rekkefølgen (i Atlas bare et løpenummer, se order.ts), navnet, linja under navnet og stedet på kartet. */
   order?: number;
   name?: string;
   label?: string;
@@ -199,8 +200,10 @@ export function buildContent(dir: string): BuiltContent {
   };
   const files = new Map<string, Buffer>();
   const manifestOf = (key: CollectionKey): Manifest => {
-    const items = content.entries[key].filter((e) => e.entry.status === 'published')
-      .sort((a, b) => (a.entry.number ?? a.entry.order ?? 0) - (b.entry.number ?? b.entry.order ?? 0))
+    const numbered = content.entries[key].filter((e) => e.entry.status === 'published')
+      .sort((a, b) => (a.entry.number ?? a.entry.order ?? 0) - (b.entry.number ?? b.entry.order ?? 0));
+    // Landene er nummerert region for region. På skjermen skal de hoppe rundt i verden.
+    const items = (key === 'atlas' ? aroundTheWorld(numbered, (e) => centreOf(content.countries[e.entry.place!]!)) : numbered)
       .map(({ file, entry: e }) => {
         const element = content.table.find((t) => t.number === e.number);
         const identity = element

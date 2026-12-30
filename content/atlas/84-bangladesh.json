@@ -4,7 +4,7 @@
   "name": "Bangladesh",
   "label": "Land i Sør-Asia",
   "place": "bangladesh",
-  "status": "draft",
+  "status": "published",
   "accent": "#9be3bd",
   "background": "#07121c",
   "properties": [
@@ -46,7 +46,7 @@
   ],
   "image": {
     "file": "atlas-bangladesh.webp",
-    "caption": "Store elver renner sammen her. Det meste av landet er under ti meter over havet.",
+    "caption": "Store elver møtes her. Det meste av landet er flatt og lavt.",
     "credit": "atlas-kart"
   },
   "facts": [

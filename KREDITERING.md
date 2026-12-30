@@ -6,7 +6,7 @@ Samme opplysninger følger med nettstedet i `kreditering.txt`. Kilden er `conten
 
 ### Kartene i Atlas
 
-- Fil: 65 filer, `content/images/atlas-*.webp`
+- Fil: 91 filer, `content/images/atlas-*.webp`
 - Tittel: ETOPO 2022 (høyder og havdyp) og Natural Earth 1:10m (grenser, kyst og innsjøer)
 - Opphav: NOAA National Centers for Environmental Information og Natural Earth
 - Lisens: Fri bruk (public domain)
@@ -15,7 +15,7 @@ Samme opplysninger følger med nettstedet i `kreditering.txt`. Kilden er `conten
 
 ### Kartene over de minste landene i Atlas
 
-- Fil: 7 filer, `content/images/atlas-*.webp`
+- Fil: 8 filer, `content/images/atlas-*.webp`
 - Tittel: Copernicus DEM GLO-30 (høyder), OpenStreetMap (grenser og kyst) og ETOPO 2022 (havdyp)
 - Opphav: © DLR e.V. 2010–2014 og © Airbus Defence and Space GmbH 2014–2018, levert under Copernicus av EU og ESA, alle rettigheter reservert. © OpenStreetMaps bidragsytere. NOAA National Centers for Environmental Information
 - Lisens: [Copernicus DEM: fri bruk med kreditering. OpenStreetMap: ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/)
