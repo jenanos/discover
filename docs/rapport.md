@@ -37,12 +37,15 @@ Kartene følger Natural Earth, som viser hvem som styrer. Bildetekstene sier at 
 | Kristne land i Sørøst-Asia | Leksikonet sier bare Filippinene, men Øst-Timor er også kristent. Vi nevner begge |
 | Øyer i Filippinene | 7107 er et gammelt tall. Vi skriver «over 7000» |
 | Øyer på Maldivene | 1192 eller rundt 1800, etter hva som telles |
+| T-banen i Tasjkent | Leksikonet sier 1976, operatøren skal oppgi 1977 (vi fikk ikke åpnet siden). Vi skriver «på 1970-tallet» |
+| Vulkaner i Indonesia | Leksikonet sier 220 aktive, landets geologiske etat skal oppgi 127 (vi fikk ikke åpnet siden). Antallet er ikke brukt |
 | Mindorobøffelen | Leksikonet sier 100–200, nyere tellinger over 400. Vi skriver «noen hundre» |
 | Ville kameler | 400 i Mongolia, 950 i verden. Vi bruker 950 |
 
 ### Verdt å vite
 
 - **Areal:** Verdensbanken regner ikke med Kashmir i arealet til Pakistan. Omrisset av Maldivene viser atollene med det grunne havet, for øyene er for små til å synes. Begge har unntak i omrisstesten.
+- **Tall uten årstall:** Der leksikonet ikke sier hvilket år et tall om økonomi eller folk gjelder, skriver vi «nesten alt», «mange» eller lignende i stedet for tallet.
 - **Eksport** er for 2023, unntatt Nepal og Mongolia (2022) og Bangladesh (2015). «Mest eksport» gjelder én varegruppe. I Pakistan er ris størst, men tekstiler er større til sammen.
 - Noen tekster kan bli foreldet fort: styret i Myanmar og Afghanistan, Rogun-demningen og oljen i Øst-Timor.
 
