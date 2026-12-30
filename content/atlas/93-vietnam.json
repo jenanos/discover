@@ -1,0 +1,227 @@
+{
+  "id": "vietnam",
+  "order": 93,
+  "name": "Vietnam",
+  "label": "Land i Sørøst-Asia",
+  "place": "vietnam",
+  "status": "published",
+  "accent": "#ffd166",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Hanoi",
+      "sources": [
+        "snl-hanoi"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "101,6 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "331 338 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "3143 m",
+      "sources": [
+        "snl-vietnams-geografi"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Telefoner",
+      "sources": [
+        "wits-vnm"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-vietnam.webp",
+    "caption": "Vietnam er langt og smalt, med en stor elveslette i hver ende.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "vietnam-1",
+      "title": "Ha Long, bukta med 1133 øyer",
+      "text": "I Ha Long-bukta i Vietnam stikker 1133 øyer og søyler av kalkstein opp av havet. Bukta har stått på Unescos verdensarvliste siden 1994.",
+      "sources": [
+        "snl-ha-long-bukta"
+      ]
+    },
+    {
+      "id": "vietnam-2",
+      "title": "Langt og smalt som Norge",
+      "text": "Vietnam er rundt 2000 kilometer langt. På det smaleste er det bare 60 kilometer fra kyst til grense. Landet er litt større enn Fastlands-Norge.",
+      "sources": [
+        "snl-vietnams-geografi",
+        "vb-areal"
+      ],
+      "note": "331338/323807 = 1,02"
+    },
+    {
+      "id": "vietnam-3",
+      "title": "Han som sa nei til fredsprisen",
+      "text": "I 1973 ble Le Duc Tho fra Vietnam tildelt Nobels fredspris sammen med amerikaneren Henry Kissinger. Han takket nei. Fredsavtalen ble ikke fulgt, sa han.",
+      "sources": [
+        "snl-le-duc-tho"
+      ]
+    },
+    {
+      "id": "vietnam-4",
+      "title": "Nest størst på kaffe",
+      "text": "Bare Brasil dyrker og selger mer kaffe enn Vietnam. Landet er også en av de største i verden på å selge ris og kasjunøtter.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-vietnam",
+        "snl-vietnam"
+      ]
+    },
+    {
+      "id": "vietnam-5",
+      "title": "Rett bak Norge på sjømat",
+      "text": "I 2025 var Vietnam den tredje største eksportøren av sjømat i verden. Bare Kina og Norge solgte mer. Etter ris er fisk den viktigste maten i landet.",
+      "sources": [
+        "snl-vietnam",
+        "snl-okonomi-og-naringsliv-i-vietnam"
+      ]
+    },
+    {
+      "id": "vietnam-6",
+      "title": "Et ukjent dyr i jungelen",
+      "text": "Så sent som i 1990-årene ble to store dyr oppdaget i skogene mot Laos: saolaen, som er i slekt med okser, og kjempemuntjaken, som er et hjortedyr.",
+      "sources": [
+        "snl-dyreliv-i-vietnam",
+        "snl-saola"
+      ]
+    },
+    {
+      "id": "vietnam-7",
+      "title": "Bokstaver, ikke tegn",
+      "text": "Vietnamesisk skrives med latinske bokstaver, som norsk, men med mange flere tegn over og under. I Hanoi kan samme stavelse uttales med seks ulike toner.",
+      "sources": [
+        "snl-vietnamesisk"
+      ]
+    },
+    {
+      "id": "vietnam-8",
+      "title": "Viet i sør",
+      "text": "Navnet Vietnam betyr «Viet i sør». Den nordlige delen av landet var under kinesisk styre i over tusen år, fram til år 939.",
+      "sources": [
+        "snl-vietnam",
+        "snl-vietnams-historie"
+      ]
+    },
+    {
+      "id": "vietnam-9",
+      "title": "Krigen som delte landet",
+      "text": "Fra 1957 til 1975 var det krig mellom nord og sør i Vietnam. USA kjempet på sørsiden. Rundt to millioner vietnamesere og over 58 000 amerikanere ble drept.",
+      "sources": [
+        "snl-vietnamkrigen",
+        "snl-vietnam"
+      ]
+    },
+    {
+      "id": "vietnam-10",
+      "title": "Byen som skiftet navn",
+      "text": "Den største byen i Vietnam het Saigon til 1976. Så fikk den navnet Ho Chi Minh-byen, etter lederen fra nord. I 2023 bodde det over 10 millioner mennesker der.",
+      "sources": [
+        "snl-ho-chi-minh-byen"
+      ]
+    },
+    {
+      "id": "vietnam-11",
+      "title": "Instrument med én streng",
+      "text": "Dan bau er et vietnamesisk instrument med bare én streng. Spilleren lager ulike toner ved å stramme og slakke strengen mens den klinger.",
+      "sources": [
+        "snl-musikk-i-vietnam"
+      ]
+    },
+    {
+      "id": "vietnam-12",
+      "title": "Hovedstad fra år 1010",
+      "text": "Hanoi ble hovedstad allerede i 1010 og var det i nesten 800 år. Nå er den hovedstad igjen. Der ligger Litteraturens tempel fra 1070, bygd til ære for den kinesiske tenkeren Konfucius.",
+      "sources": [
+        "snl-hanoi"
+      ]
+    },
+    {
+      "id": "vietnam-13",
+      "title": "En stjerne for fem grupper",
+      "text": "Flagget til Vietnam er rødt med en gul stjerne. De fem taggene står for fem grupper i folket. Rødfargen står for revolusjon og blod.",
+      "sources": [
+        "snl-vietnams-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "vietnam-14",
+      "title": "Rismarkene ved Mekong",
+      "text": "På det meste av åkerjorda i Vietnam dyrkes det ris. Mye av den kommer fra det flate landet i sør, der elva Mekong renner ut i havet.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-vietnam"
+      ]
+    },
+    {
+      "id": "vietnam-15",
+      "title": "Mer enn hundre millioner",
+      "text": "I 2025 hadde Vietnam 101,6 millioner innbyggere. Det er 18 ganger så mange som i Norge, på omtrent like stor plass.",
+      "sources": [
+        "vb-folketall",
+        "vb-areal"
+      ],
+      "note": "101,6/5,6 = 18"
+    },
+    {
+      "id": "vietnam-16",
+      "title": "Bare ett parti",
+      "text": "Vietnam styres av kommunistpartiet, og ingen andre partier er lov. Samtidig har landet private bedrifter og selger varer til hele verden.",
+      "sources": [
+        "snl-vietnam",
+        "snl-okonomi-og-naringsliv-i-vietnam"
+      ]
+    },
+    {
+      "id": "vietnam-17",
+      "title": "Fjell over 3000 meter",
+      "text": "Fansipan er det høyeste fjellet i Vietnam. Det er 3143 meter høyt og ligger langt nord, nær Kina. Galdhøpiggen er nesten 700 meter lavere.",
+      "sources": [
+        "snl-vietnams-geografi",
+        "snl-galdhopiggen"
+      ],
+      "note": "3143-2469 = 674"
+    },
+    {
+      "id": "vietnam-18",
+      "title": "Over 750 slags fugler",
+      "text": "I Vietnam er det sett mer enn 750 fuglearter. Åtte av dem finnes ikke noe annet sted. I skogene lever også kobraer, pytonslanger og noen ville elefanter.",
+      "sources": [
+        "snl-dyreliv-i-vietnam"
+      ]
+    },
+    {
+      "id": "vietnam-19",
+      "title": "Keiserbyen Hue",
+      "text": "I 1802 flyttet keiserne i Vietnam hovedstaden fra Hanoi til byen Hue. Der styrte den siste keiserfamilien helt fram til 1945. Elva gjennom byen kalles også Parfymeelva.",
+      "sources": [
+        "snl-hanoi",
+        "snl-hue"
+      ]
+    },
+    {
+      "id": "vietnam-20",
+      "title": "Da Frankrike bestemte",
+      "text": "Vietnam var fransk koloni fra slutten av 1800-tallet. Etter åtte år med frigjøringskrig måtte franskmennene gi opp i 1954. Da ble landet delt i to.",
+      "sources": [
+        "snl-vietnams-historie"
+      ]
+    }
+  ]
+}

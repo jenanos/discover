@@ -1,0 +1,221 @@
+{
+  "id": "kasakhstan",
+  "order": 75,
+  "name": "Kasakhstan",
+  "label": "Land i Sentral-Asia",
+  "place": "kasakhstan",
+  "status": "published",
+  "accent": "#f3dc8c",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Astana",
+      "sources": [
+        "snl-astana"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "20,8 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "2,72 millioner km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Khan Tengri, 6995 m",
+      "sources": [
+        "snl-kasakhstans-geografi"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Råolje",
+      "sources": [
+        "wits-kaz"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-kasakhstan.webp",
+    "caption": "Kasakhstan er størst av alle land uten havkyst. I vest ligger Det kaspiske hav.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "kasakhstan-1",
+      "title": "Her startet romferdene",
+      "text": "Fra Bajkonur i Kasakhstan ble verdens første satellitt, Sputnik, skutt opp i 1957. I 1961 reiste Jurij Gagarin herfra som det første mennesket i rommet.",
+      "sources": [
+        "snl-bajkonur",
+        "snl-jurij-gagarin"
+      ]
+    },
+    {
+      "id": "kasakhstan-2",
+      "title": "Størst uten hav",
+      "text": "Kasakhstan er verdens niende største land og det største uten kyst til noe verdenshav. Fastlands-Norge får plass åtte ganger der.",
+      "sources": [
+        "snl-kasakhstans-geografi",
+        "vb-areal"
+      ],
+      "note": "2 724 902 / 323 807 = 8,4"
+    },
+    {
+      "id": "kasakhstan-3",
+      "title": "Antilopen med den rare nesa",
+      "text": "Saigaen er en antilope med stor, bøyelig nese. Den lever i flokk på tørre stepper. Etter 1991 økte den ulovlige jakten så mye at arten en tid sto i fare for å forsvinne.",
+      "sources": [
+        "snl-saiga",
+        "snl-dyreliv-i-kasakhstan"
+      ]
+    },
+    {
+      "id": "kasakhstan-4",
+      "title": "En sjø som kom tilbake",
+      "text": "Aralsjøen krympet kraftig fordi elvene ble ledet bort til åkrer. I 2005 bygde Kasakhstan en demning i nord. Der steg vannet, og fiskerne fikk noen av jobbene sine tilbake.",
+      "sources": [
+        "snl-aralsjoen"
+      ]
+    },
+    {
+      "id": "kasakhstan-5",
+      "title": "Skøytebanen på fjellet",
+      "text": "Medeo-banen ligger 1691 meter over havet. I den tynne lufta går skøytene fort. Nordmannen Sten Stensen satte verdensrekord på 10 000 meter her i 1976.",
+      "sources": [
+        "snl-medeo-banen"
+      ]
+    },
+    {
+      "id": "kasakhstan-6",
+      "title": "Hjemmet kan pakkes sammen",
+      "text": "Før bodde mange kasakhere i jurter. Det er runde telt med en ramme av kvister og tykke filtmatter utenpå. Når dyrene trengte nytt gress, tok folk med seg huset.",
+      "sources": [
+        "snl-kasakhere",
+        "snl-jurt"
+      ]
+    },
+    {
+      "id": "kasakhstan-7",
+      "title": "Byen med mange navn",
+      "text": "Astana betyr hovedstad på kasakhisk. Byen har også hett Akmolinsk, Tselinograd, Akmola og Nur-Sultan. I 2022 fikk den tilbake navnet Astana.",
+      "sources": [
+        "snl-astana"
+      ]
+    },
+    {
+      "id": "kasakhstan-8",
+      "title": "Gjæret melk fra hest",
+      "text": "Kumys er en kald, litt sur drikk av gjæret hestemelk. Den minner om kefir og har under to prosent alkohol. Nomadene på steppene i Sentral-Asia og Mongolia fant på den.",
+      "sources": [
+        "snl-kumys"
+      ]
+    },
+    {
+      "id": "kasakhstan-9",
+      "title": "Mest uran i verden",
+      "text": "I 2024 kom 40 prosent av alt uranet i verden fra Kasakhstan. Uran brukes i kjernekraftverk. Ingen andre land selger så mye av det.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-kasakhstan"
+      ]
+    },
+    {
+      "id": "kasakhstan-10",
+      "title": "Kirken uten spiker",
+      "text": "Katedralen i byen Almaty er bygd av tre uten en eneste spiker. Den er fra 1904. Da Sovjetunionen styrte, var den museum og konserthall.",
+      "sources": [
+        "snl-almaty"
+      ]
+    },
+    {
+      "id": "kasakhstan-11",
+      "title": "Verdens største tørre steppe",
+      "text": "En tredel av Kasakhstan er steppe, en tørr slette med gress og nesten ingen trær. Den er 800 000 kvadratkilometer og den største av sitt slag i verden.",
+      "sources": [
+        "snl-kasakhstans-geografi"
+      ]
+    },
+    {
+      "id": "kasakhstan-12",
+      "title": "Selen i en innsjø",
+      "text": "Kaspiselen lever bare i Det kaspiske hav, langt fra alle andre seler. Den føder ungene på isen om vinteren og kan trolig bli minst 50 år gammel.",
+      "sources": [
+        "snl-kaspisel",
+        "snl-dyreliv-i-kasakhstan"
+      ]
+    },
+    {
+      "id": "kasakhstan-13",
+      "title": "Under havets nivå",
+      "text": "Vest i Kasakhstan er det en grop i landskapet som ligger 131 meter lavere enn havet. Likevel er det tørt land der. Toppen av et hus på 40 etasjer ville så vidt nådd opp til havnivå.",
+      "sources": [
+        "snl-kasakhstans-geografi"
+      ]
+    },
+    {
+      "id": "kasakhstan-14",
+      "title": "Hestene på steppen",
+      "text": "Mennesker temmet hesten for trolig rundt 6500 år siden. Det skjedde flere steder på steppene mellom Ukraina og Mongolia. Kasakherne har holdt hester i uminnelige tider.",
+      "sources": [
+        "snl-hest",
+        "snl-kasakhere"
+      ]
+    },
+    {
+      "id": "kasakhstan-15",
+      "title": "Ørnen på flagget",
+      "text": "På flagget til Kasakhstan flyr en ørn under en gyllen sol. Solstrålene er formet som korn og står for velstand. Ørnen er et gammelt tegn på frihet.",
+      "sources": [
+        "snl-kasakhstans-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "kasakhstan-16",
+      "title": "Gull på sykkel",
+      "text": "Syklisten Alexandre Vinokourov fra Kasakhstan vant landeveisrittet i OL i London i 2012. Fem år før var han blitt tatt for doping og utestengt. Etter OL la han opp.",
+      "sources": [
+        "snl-aleksandr-vinokurov"
+      ]
+    },
+    {
+      "id": "kasakhstan-17",
+      "title": "Prøvesprengninger på steppen",
+      "text": "Nær byen Semej testet Sovjetunionen atomvåpen i mange år. Området er fortsatt forurenset. Byen startet som en russisk festning i 1718 og het Semipalatinsk til 2007.",
+      "sources": [
+        "snl-semej"
+      ]
+    },
+    {
+      "id": "kasakhstan-18",
+      "title": "Dyret som er alene i familien",
+      "text": "Kasakhsyvsoveren er en liten gnager som finnes ved Balkhasjsjøen. Den er den eneste arten i hele sin familie. I landet lever også nesten 180 slags pattedyr.",
+      "sources": [
+        "snl-dyreliv-i-kasakhstan"
+      ]
+    },
+    {
+      "id": "kasakhstan-19",
+      "title": "Et instrument med to strenger",
+      "text": "Dömbraen er kasakhernes eget strengeinstrument. Den har bare to strenger, men i vest spiller de to melodier samtidig på den. Mange sanger finner folk på mens de synger.",
+      "sources": [
+        "snl-musikk-i-kasakhstan"
+      ]
+    },
+    {
+      "id": "kasakhstan-20",
+      "title": "Flest kasakhere igjen",
+      "text": "I 1989 var bare 40 prosent av innbyggerne kasakhere, nesten like mange som russerne. Så flyttet mange russere og tyskere. I 2019 var 68 prosent kasakhere.",
+      "sources": [
+        "snl-kasakhstans-befolkning"
+      ]
+    }
+  ]
+}

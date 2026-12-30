@@ -10,6 +10,7 @@ Discover er en illustrert faktabok for TV. Homey caster nettsiden til en Chromec
 - Ingen rammeverk. JavaScript bygges til ES2015, og CSS må virke i Chrome 60: ikke bruk `inset`, `gap` i flexbox, `clamp()` eller `aspect-ratio`.
 - Alt måles i `rem`, som er 1/80 av bredden. Teksten skal være minst 24 px i 720p, med 5 % marg rundt.
 - Innhold legges i oppslagets egen fil, aldri i skriptet.
+- Atlas hopper rundt i verden. Rekka regnes ut i `build/order.ts`, så `order` på et nytt land er bare neste ledige nummer.
 
 ## Tekst
 
@@ -18,6 +19,7 @@ Discover er en illustrert faktabok for TV. Homey caster nettsiden til en Chromec
 - `id` og titler på fakta må være unike på tvers av samlingene.
 - Et navn på over 17 tegn får ikke plass. Bruk et kortere, og skriv det fulle navnet i `label`. Navnet på en egenskap bør ha høyst 19 tegn, ellers går det inn i tallet.
 - Bruk desimalkomma. En rekordtid som 2.01.09 stoppes av kontrollen, så skriv «2 timer, 1 minutt og 9 sekunder».
+- Skriv bare det kilden sier. Små tillegg som «og er kjent for det» eller «mange nordmenn har vært der» er lette å dikte opp for å nå 20 ord.
 - Skriv for barn og voksne sammen: konkret, og gjerne sammenlignet med noe norsk. Unngå fyll.
 - To land kan ikke begge være «rikest i verden». Søk gjennom de andre oppslagene når du skriver en rekord.
 - Folketall og økonomi skal ha årstall. Det gjelder også tall for byer og folkegrupper i faktateksten, og andeler som «20 prosent av innbyggerne». `note` vises ikke, så et årstall der er ikke nok. Sammenligninger med Norges areal bruker Fastlands-Norge, 323 807 km².
@@ -34,7 +36,7 @@ Discover er en illustrert faktabok for TV. Homey caster nettsiden til en Chromec
 - Halveringstider for de tyngste grunnstoffene bygger på få atomer og endres ofte. Skriv «rundt», og før uenighet i rapporten. Nominasjoner til Nobelprisen sjekkes i arkivet på nobelprize.org: SNL oppga 12 for Lise Meitner, arkivet har 49.
 - Send aldri navn, e-post eller prosjektnavn til tjenestene du henter fra. Bruk en nøytral User-Agent.
 
-- WITS bruker gamle landkoder: Serbia er SER, Romania ROM og Montenegro MNT. Mye av eksporten kan stå som «Unspecified», så største vare kan være misvisende. Sjekk andelen.
+- WITS bruker gamle landkoder: Serbia er SER, Romania ROM, Montenegro MNT og Øst-Timor TMP. Mye av eksporten kan stå som «Unspecified», så største vare kan være misvisende. Sjekk andelen.
 - Unescos verdensarvsider svarer 403 på automatiske oppslag.
 - Søket i `snl.py` kan gi feil artikkel med samme navn (`Petra` er et jentenavn, ruinbyen er `Petra_-_ruinby`). Sjekk tittelen som skrives ut.
 - La agenter uten forhistorie sjekke faktaene, rundt ti land hver. I pulje 7 fant de omtrent 25 feil den som skrev, hadde oversett.

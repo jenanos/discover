@@ -32,6 +32,18 @@ def path(g, k, dx, dy, least, digits=0):
     return ''.join(parts)
 
 fine, coarse, mid = read('ne_10m_admin_0_countries'), read('ne_110m_admin_0_countries'), read('ne_50m_admin_0_countries')
+def reefs(c, key, crs):
+    """Atollene i et øyrike: havet som er grunnere enn c['atoll'] meter, i kilometer."""
+    from netCDF4 import Dataset
+    from rasterio.features import shapes
+    from rasterio.transform import Affine
+    d = Dataset(f'{data}/dem/{key}.nc'); la, lo, z = d['latitude'][:], d['longitude'][:], d['z'][:].filled(-9999)
+    a, b, x, y = c['box']; j, i = (la > b - .1) & (la < y + .1), (lo > a) & (lo < x)
+    la, lo, z = la[j], lo[i], z[j][:, i]; dx, dy = float(lo[1] - lo[0]), float(la[1] - la[0])
+    shallow = (z > -c['atoll']).astype('u1')
+    parts = [shape(g) for g, v in shapes(shallow, mask=shallow > 0, transform=Affine(dx, 0, float(lo[0]) - dx / 2, 0, dy, float(la[0]) - dy / 2))]
+    return transform(Transformer.from_crs('EPSG:4326', crs, always_xy=True).transform, unary_union(parts))
+
 # Verdenskartet: Natural Earth-projeksjonen, uten Antarktis, 1000 enheter bredt.
 world = Transformer.from_crs('EPSG:4326', CRS.from_proj4('+proj=natearth +lon_0=11'), always_xy=True)
 cut = -169  # kutter ved 169° V, som er kanten av kartet når midten er 11° Ø
@@ -57,6 +69,7 @@ for key, c in LAND.items():
     own = exact.intersection(box(a, b, min(d, 180), e))
     if d > 180: own = unary_union([own, exact.intersection(box(-180, b, d - 360, e))])  # over datolinja
     part = transform(Transformer.from_crs('EPSG:4326', crs, always_xy=True).transform, own)
+    if c.get('atoll'): part = reefs(c, key, crs)
     l, bt, r, t = part.bounds; w, h = r - l, t - bt; tol = max(w, h) / 420
     # Små land trenger flere desimaler, og de får være med på verdenskartet selv om de er mindre enn grensen.
     size = max(w, h); digits = 0 if size > 700 else 1 if size > 70 else 2 if size > 7 else 3

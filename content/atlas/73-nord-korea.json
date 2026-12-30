@@ -1,0 +1,220 @@
+{
+  "id": "nord-korea",
+  "order": 73,
+  "name": "Nord-Korea",
+  "label": "Land i Øst-Asia",
+  "place": "nord-korea",
+  "status": "published",
+  "accent": "#f0b7b0",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Pyongyang",
+      "sources": [
+        "snl-pyongyang"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "26,6 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "120 540 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Paektu, 2744 m",
+      "sources": [
+        "snl-nord-korea"
+      ]
+    },
+    {
+      "label": "Andel fjell",
+      "value": "80 prosent",
+      "sources": [
+        "snl-nord-korea"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-nord-korea.webp",
+    "caption": "Fire femdeler av Nord-Korea er fjell. Lavlandet ligger mest i vest.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "nord-korea-1",
+      "title": "T-bane og bomberom",
+      "text": "T-banen i Pyongyang går 110 meter under gata og regnes som den dypeste i verden. Stasjonene ligger så dypt at de også kan brukes som bomberom hvis det blir krig.",
+      "sources": [
+        "snl-pyongyang"
+      ]
+    },
+    {
+      "id": "nord-korea-2",
+      "title": "Vulkanen med innsjø på toppen",
+      "text": "Vulkanen Paektu er 2744 meter høy og ligger på grensen til Kina. Øverst er det et krater, og nede i krateret ligger det en innsjø 2194 meter over havet.",
+      "sources": [
+        "snl-nord-korea",
+        "snl-changbai-shan"
+      ]
+    },
+    {
+      "id": "nord-korea-3",
+      "title": "President til evig tid",
+      "text": "Kim Il Sung ledet Nord-Korea fra 1948 til han døde i 1994. Etterpå ble han utnevnt til president «til evig tid». Siden har sønnen og så sønnesønnen styrt landet.",
+      "sources": [
+        "snl-kim-il-sung",
+        "snl-kim-jong-un"
+      ]
+    },
+    {
+      "id": "nord-korea-4",
+      "title": "Fugler vi kjenner igjen",
+      "text": "I skogene i Nord-Korea lever mange av de samme fuglene som i Norge, blant annet flaggspett, spettmeis og jerpe. Mer enn 300 fuglearter er sett i landet.",
+      "sources": [
+        "snl-dyreliv-i-nord-korea"
+      ]
+    },
+    {
+      "id": "nord-korea-5",
+      "title": "Bare én setning",
+      "text": "Kim Jong Il styrte Nord-Korea fra 1994 til 2011, men talte nesten aldri offentlig. Den eneste gangen, i 1992, ropte han én setning i en mikrofon under en militærparade.",
+      "sources": [
+        "snl-kim-jong-il"
+      ]
+    },
+    {
+      "id": "nord-korea-6",
+      "title": "Kål i krukker under jorda",
+      "text": "Kimchi er syltede og gjærede grønnsaker, ofte kinakål med chili. Før ble krukkene gravd ned i jorda, så maten holdt passe temperatur. Slik hadde folk grønnsaker hele vinteren.",
+      "sources": [
+        "snl-kimchi"
+      ]
+    },
+    {
+      "id": "nord-korea-7",
+      "title": "Krigen uten fredsavtale",
+      "text": "Koreakrigen varte fra 1950 til 1953 og kostet mellom tre og fire millioner mennesker livet. Den endte med våpenhvile. En fredsavtale manglet fortsatt i 2021, nesten 70 år senere.",
+      "sources": [
+        "snl-koreakrigen"
+      ],
+      "note": "2021 - 1953 = 68"
+    },
+    {
+      "id": "nord-korea-8",
+      "title": "Mange år i uniform",
+      "text": "I Nord-Korea kan førstegangstjenesten i hæren vare fra fem til tolv år. Etterpå må man øve på deltid til man fyller 40 år. Landet har et av verdens største forsvar.",
+      "sources": [
+        "snl-nord-koreas-forsvar"
+      ]
+    },
+    {
+      "id": "nord-korea-9",
+      "title": "Skoleår i Sveits",
+      "text": "Som gutt gikk lederen Kim Jong Un på en internasjonal skole i Bern i Sveits. Der bodde han noen år sammen med moren og en eldre bror.",
+      "sources": [
+        "snl-kim-jong-un"
+      ]
+    },
+    {
+      "id": "nord-korea-10",
+      "title": "Bokstaver som viser munnen",
+      "text": "Det koreanske alfabetet er smart laget. Formen på konsonantene viser hvordan munnen og tunga står når man sier lyden. Da blir det lettere å lære seg å lese.",
+      "sources": [
+        "snl-koreansk",
+        "snl-hangul-koreansk-skrift"
+      ]
+    },
+    {
+      "id": "nord-korea-11",
+      "title": "En by som slapp unna bombene",
+      "text": "Pyongyang ble helt ødelagt under Koreakrigen, så nesten alt der er bygd etterpå. I byen Kaesong står det derimot fortsatt gamle, tradisjonelle hus.",
+      "sources": [
+        "snl-pyongyang"
+      ]
+    },
+    {
+      "id": "nord-korea-12",
+      "title": "Delt på et kart",
+      "text": "Korea ble delt i to i 1945, langs den 38. breddegraden. Sovjetunionen styrte i nord og USA i sør. Det skulle bare være for en kort tid, men landet er fortsatt delt.",
+      "sources": [
+        "snl-koreakrigen"
+      ]
+    },
+    {
+      "id": "nord-korea-13",
+      "title": "Rota som ligner et menneske",
+      "text": "Ginseng vokser vilt i skyggefulle skoger i Korea og landene rundt. Rota er delt nederst, så den kan se ut som et menneske med to bein. Folk har brukt den som medisin i flere tusen år.",
+      "sources": [
+        "snl-ginseng"
+      ]
+    },
+    {
+      "id": "nord-korea-14",
+      "title": "Hopp, spark og høye rop",
+      "text": "Kampsporten taekwondo kommer fra Korea og er kjent for høye spark. Utøverne roper når de sparker. De bukker for motstanderen før kampen, og siden 2000 har sporten vært med i OL.",
+      "sources": [
+        "snl-taekwondo"
+      ]
+    },
+    {
+      "id": "nord-korea-15",
+      "title": "Tigre i fjellet",
+      "text": "Langt inne i fjellene i Nord-Korea skal det fortsatt leve noen få tigre og leoparder. De holder til på steder der det er vanskelig for mennesker å komme fram.",
+      "sources": [
+        "snl-dyreliv-i-nord-korea"
+      ]
+    },
+    {
+      "id": "nord-korea-16",
+      "title": "Stjernen på flagget",
+      "text": "Flagget til Nord-Korea har en rød stjerne i en hvit sirkel. Stjernen står for kommunismen, som landet ble bygd på. I 2026 ble formen på flagget endret litt.",
+      "sources": [
+        "snl-nord-koreas-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "nord-korea-17",
+      "title": "Lede seg selv",
+      "text": "Landets idé heter juche og går ut på at folket skal klare seg selv. Kim Il Sung fant på den. Likevel trengte landet mat fra andre da mange sultet på 1990-tallet.",
+      "sources": [
+        "snl-juche",
+        "snl-nord-korea"
+      ]
+    },
+    {
+      "id": "nord-korea-18",
+      "title": "Norge og Nord-Korea",
+      "text": "Norge har ingen ambassade i Nord-Korea. Den norske ambassaden i Sør-Korea tar seg av begge landene. I 2007 ga Norge rundt 27 millioner kroner i hjelp, men i 2020-årene har det nesten ikke kommet noe.",
+      "sources": [
+        "snl-nord-korea"
+      ]
+    },
+    {
+      "id": "nord-korea-19",
+      "title": "Opera med et budskap",
+      "text": "På 1970-tallet var det revolusjonære operaer som dominerte scenene i Nord-Korea. De hadde fargerike kostymer og store kulisser, og de skulle få folk til å støtte styret.",
+      "sources": [
+        "snl-nord-korea"
+      ]
+    },
+    {
+      "id": "nord-korea-20",
+      "title": "Flest bor i sørvest",
+      "text": "Mesteparten av Nord-Korea er fjell, så folk bor tett i lavlandet i sørvest og langs kysten. Pyongyang ligger ved elva Taedong og hadde 3,3 millioner innbyggere i 2008.",
+      "sources": [
+        "snl-nord-korea",
+        "snl-pyongyang"
+      ]
+    }
+  ]
+}

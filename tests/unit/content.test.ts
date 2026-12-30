@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { withCredits } from '../../build/credits.ts';
 import { buildContent, COLLECTIONS, readContent, validate, type RawContent } from '../../build/content.ts';
+import { aroundTheWorld, centreOf, distance } from '../../build/order.ts';
 import type { Entry } from '../../src/collections/types.ts';
 import { atlasMapSvg } from '../../src/atlas/map.ts';
 import { cosmosMapSvg, DWARFS, GALAXY, PLACES, STATIONS, UNIVERSE } from '../../src/cosmos/map.ts';
@@ -25,9 +26,28 @@ describe('innhold', () => {
     for (const key of COLLECTIONS) {
       const place = new Map(content.entries[key].map(({ entry: e }) => [e.id, (e.number ?? e.order)!]));
       const places = manifests[key].items.map((i) => place.get(i.id)!);
-      expect(places).toEqual([...places].sort((a, b) => a - b));
+      if (key !== 'atlas') expect(places).toEqual([...places].sort((a, b) => a - b));
       expect(places.length).toBeGreaterThanOrEqual(10);
     }
+  });
+
+  it('hopper rundt i verden i Atlas', () => {
+    const items = built.manifests.atlas.items;
+    const ids = items.map((i) => i.id);
+    expect(ids[0]).toBe('chile');
+    expect([...ids].sort()).toEqual(content.entries.atlas.filter((e) => e.entry.status === 'published').map((e) => e.entry.id).sort());
+    expect(buildContent('content').manifests.atlas.items.map((i) => i.id)).toEqual(ids);
+    // Rekka går i ring, så det siste landet følges av det første. Én enhet på kartet er rundt 40 km.
+    const points = items.map((i) => centreOf(content.countries[i.place]!));
+    const nearest = (step: number): number => Math.min(...points.map((p, i) => distance(p, points[(i + step) % points.length]!)));
+    expect(nearest(1)).toBeGreaterThan(75);
+    expect(nearest(2)).toBeGreaterThan(20);
+  });
+  it('regner avstanden den korteste veien rundt jorda', () => {
+    expect(distance({ x: 990, y: 10 }, { x: 10, y: 10 })).toBe(20);
+    expect(aroundTheWorld([], () => ({ x: 0, y: 0 }))).toEqual([]);
+    // To naboer, og så to andre naboer langt unna, skal flettes.
+    expect(aroundTheWorld([100, 101, 600, 601, 350, 850], (x) => ({ x, y: 0 })).slice(0, 2)).not.toEqual([100, 101]);
   });
   it('står i KREDITERING.md (kjør «npm run kreditering» hvis denne feiler)', () => {
     const file = readFileSync('KREDITERING.md', 'utf8');
@@ -183,6 +203,8 @@ describe('kartet i Atlas', () => {
     nederland: 37_400, // Verdensbanken regner med store havområder. Tallet er fra Natural Earth.
     'saudi-arabia': 1_921_725, // Kildene er uenige om grensene i ørkenen. Tallet er fra Natural Earth.
     jemen: 453_076, // Det samme gjelder grensen mot Saudi-Arabia og Oman.
+    maldivene: 26_200, // Øyene er for små til å synes, så omrisset viser atollene med det grunne havet.
+    pakistan: 873_365, // Verdensbanken regner ikke med den delen av Kashmir som Pakistan styrer. Tallet er fra omrisset.
   };
   const areaOf = (value: string): number => Number(/[\d ]+(,\d+)?/.exec(value)![0].replace(/ /g, '').replace(',', '.')) * (value.includes('million') ? 1e6 : 1);
   const outline = (shape: string): number => shape.split('M').filter(Boolean).reduce((sum, ring) => {

@@ -1,0 +1,221 @@
+{
+  "id": "bangladesh",
+  "order": 84,
+  "name": "Bangladesh",
+  "label": "Land i Sør-Asia",
+  "place": "bangladesh",
+  "status": "published",
+  "accent": "#9be3bd",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Dhaka",
+      "sources": [
+        "snl-dhaka"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "176 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "147 570 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Mest eksport (2015)",
+      "value": "T-skjorter",
+      "sources": [
+        "wits-bgd"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-bangladesh.webp",
+    "caption": "Store elver møtes her. Det meste av landet er flatt og lavt.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "bangladesh-1",
+      "title": "Kanskje er t-skjorta di herfra",
+      "text": "Bangladesh er det landet som selger nest mest klær og tekstiler til utlandet, og flere tusen fabrikker lager dem. Sjekk lappen i nakken din! Kanskje står det Bangladesh der.",
+      "sources": [
+        "snl-bangladesh"
+      ]
+    },
+    {
+      "id": "bangladesh-2",
+      "title": "Tigere i saltvannsskogen",
+      "text": "I Sundarbans vokser trærne i sump helt ute ved havet. Det er verdens største mangroveskog, og her lever bengaltigeren. Tigre er gode svømmere, og det trengs i en skog full av vann.",
+      "sources": [
+        "snl-sundarbans",
+        "snl-tiger"
+      ]
+    },
+    {
+      "id": "bangladesh-3",
+      "title": "Banken for de fattigste",
+      "text": "Muhammad Yunus startet en bank som gir små lån til fattige. Nesten alle som låner, er kvinner. I 2006 delte Yunus og Grameen Bank Nobels fredspris.",
+      "sources": [
+        "snl-muhammad-yunus",
+        "snl-grameen-bank"
+      ]
+    },
+    {
+      "id": "bangladesh-4",
+      "title": "Verdens nest største by",
+      "text": "Ifølge FN bodde det i 2025 rundt 40 millioner mennesker i og rundt Dhaka. Det er sju ganger så mange som i hele Norge. Bare Jakarta er større.",
+      "sources": [
+        "snl-dhaka",
+        "vb-folketall"
+      ],
+      "note": "40 / 5,6 = 7,1"
+    },
+    {
+      "id": "bangladesh-5",
+      "title": "Nesten under vann",
+      "text": "Ni tideler av Bangladesh ligger lavere enn ti meter over havet. Hvert tiår blir landet i snitt truffet av 16 sykloner fra Bengalbukta. De fører med seg store flodbølger.",
+      "sources": [
+        "snl-bangladesh",
+        "snl-bangladeshs-geografi"
+      ]
+    },
+    {
+      "id": "bangladesh-6",
+      "title": "Opprør for et språk",
+      "text": "I 1948 ble urdu bestemt som offisielt språk i det som nå er Bangladesh. Men de fleste snakket bengali, og det ble store opptøyer. I dag har nesten alle bengali som morsmål.",
+      "sources": [
+        "snl-bangladeshs-historie",
+        "snl-bengali"
+      ]
+    },
+    {
+      "id": "bangladesh-7",
+      "title": "Bygd av elvene",
+      "text": "Ganges og Brahmaputra møtes i Bangladesh. De har med seg så mye slam at de har laget verdens største delta. Noen steder er lagene mer enn 1800 meter tykke.",
+      "sources": [
+        "snl-ganges",
+        "snl-bangladeshs-geografi"
+      ]
+    },
+    {
+      "id": "bangladesh-8",
+      "title": "Plante som blir til sekker",
+      "text": "Jute kan bli fem meter høy og er klar til høsting etter tre–fire måneder. Trådene blir til kraftige sekker. En gang kom 84 prosent av eksportinntektene i Bangladesh fra jute.",
+      "sources": [
+        "snl-jute"
+      ]
+    },
+    {
+      "id": "bangladesh-9",
+      "title": "30 ganger så mange som i Norge",
+      "text": "Bangladesh er mindre enn halvparten så stort som Fastlands-Norge. Likevel bodde det 176 millioner mennesker der i 2025. Det er over 30 ganger så mange som i Norge.",
+      "sources": [
+        "vb-folketall",
+        "vb-areal"
+      ],
+      "note": "175,7 / 5,6 = 31"
+    },
+    {
+      "id": "bangladesh-10",
+      "title": "Landet som var delt i to",
+      "text": "Før 1971 het Bangladesh Øst-Pakistan. Resten av Pakistan lå 1500 kilometer unna, på den andre siden av India. Etter en kort krig ble Bangladesh et eget land.",
+      "sources": [
+        "snl-bangladeshs-historie",
+        "snl-pakistans-historie"
+      ]
+    },
+    {
+      "id": "bangladesh-11",
+      "title": "En halv million på flukt",
+      "text": "I 2017 flyktet over 500 000 rohingyaer fra Myanmar til Bangladesh i løpet av én måned. Rohingyaene er en muslimsk folkegruppe som er blitt forfulgt i Myanmar i mange år.",
+      "sources": [
+        "snl-rohingya"
+      ]
+    },
+    {
+      "id": "bangladesh-12",
+      "title": "Flagget lurer øyet",
+      "text": "Den røde sirkelen på flagget til Bangladesh er ikke midt på, men litt nærmere stanga. Når flagget vaier i vinden, ser det ut som om den er midt på.",
+      "sources": [
+        "snl-bangladeshs-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "bangladesh-13",
+      "title": "Over 4000 år gammel lek",
+      "text": "Kabaddi er en over 4000 år gammel aktivitet. Den er særlig populær på landsbygda i Bangladesh og nabolandene. Nå spilles den også som sport med egne mesterskap.",
+      "sources": [
+        "snl-kabaddi"
+      ]
+    },
+    {
+      "id": "bangladesh-14",
+      "title": "Delfiner i elva",
+      "text": "I Ganges i Bangladesh lever en egen delfin, langt fra det åpne havet. Den deler vannet med to slags krokodiller: saltvannskrokodillen og gavialen.",
+      "sources": [
+        "snl-dyreliv-i-bangladesh",
+        "snl-elvedelfiner"
+      ]
+    },
+    {
+      "id": "bangladesh-15",
+      "title": "Studentene felte regjeringen",
+      "text": "I 2024 protesterte studenter mot reglene for hvem som fikk jobb i staten. Protestene vokste, og statsministeren gikk av. Fredsprisvinneren Yunus tok over for en periode.",
+      "sources": [
+        "snl-bangladeshs-historie",
+        "snl-muhammad-yunus"
+      ]
+    },
+    {
+      "id": "bangladesh-16",
+      "title": "Norsk hjelp i mange år",
+      "text": "Bangladesh er ett av de ti landene som har fått mest bistand fra Norge gjennom tidene. Norad har også støttet banken til Muhammad Yunus.",
+      "sources": [
+        "snl-bangladesh",
+        "snl-muhammad-yunus"
+      ]
+    },
+    {
+      "id": "bangladesh-17",
+      "title": "Parlamentet i Dhaka",
+      "text": "Parlamentet i Dhaka er tegnet av Louis Kahn, en av de mest kjente arkitektene på 1900-tallet. Han ble født i Estland, vokste opp i USA og tegnet bygningen i 1962.",
+      "sources": [
+        "snl-louis-kahn"
+      ]
+    },
+    {
+      "id": "bangladesh-18",
+      "title": "Mitt gylne Bengal",
+      "text": "Nasjonalsangen til Bangladesh begynner slik: «Mitt gylne Bengal, jeg elsker deg.» Bengal er navnet på hele området. En del av det ligger i India.",
+      "sources": [
+        "snl-bangladesh",
+        "snl-bangladeshs-historie"
+      ]
+    },
+    {
+      "id": "bangladesh-19",
+      "title": "Nesten alle begynner på skolen",
+      "text": "På midten av 1980-tallet begynte 60 prosent av barna i Bangladesh på skolen. I 2010 var det 90 prosent. I 2018 kunne 93 prosent av de unge lese og skrive.",
+      "sources": [
+        "snl-skole-og-utdanning-i-bangladesh"
+      ]
+    },
+    {
+      "id": "bangladesh-20",
+      "title": "En blomst på vannet",
+      "text": "Riksvåpenet til Bangladesh viser en vannlilje som flyter over bølger. Rundt den er det risaks, og over er det blader fra tebusken.",
+      "sources": [
+        "snl-bangladeshs-flagg-og-vapen"
+      ]
+    }
+  ]
+}

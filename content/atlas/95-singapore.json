@@ -1,0 +1,228 @@
+{
+  "id": "singapore",
+  "order": 95,
+  "name": "Singapore",
+  "label": "Land i Sørøst-Asia",
+  "place": "singapore",
+  "compare": {
+    "place": "karmoy",
+    "name": "Karmøy"
+  },
+  "status": "published",
+  "accent": "#ffb3b8",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Singapore",
+      "sources": [
+        "snl-singapore"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "6,1 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "736 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "164 m",
+      "sources": [
+        "snl-singapores-geografi"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Databrikker",
+      "sources": [
+        "wits-sgp"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-singapore.webp",
+    "caption": "Singapore er en bystat på ei øy rett sør for Malaysia.",
+    "credit": "atlas-kart-smaa"
+  },
+  "facts": [
+    {
+      "id": "singapore-1",
+      "title": "Løvebyen",
+      "text": "Navnet Singapore kommer fra det gamle indiske språket sanskrit og betyr «løvebyen». På riksvåpenet holder en løve og en tiger skjoldet.",
+      "sources": [
+        "snl-singapore",
+        "snl-singapores-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "singapore-2",
+      "title": "Flere folk enn i Norge",
+      "text": "Singapore hadde 6,1 millioner innbyggere i 2025. Det er flere enn i hele Norge. Alle bor på et område som er bare 736 kvadratkilometer stort.",
+      "sources": [
+        "vb-folketall",
+        "vb-areal"
+      ]
+    },
+    {
+      "id": "singapore-3",
+      "title": "Landet vokser ut i havet",
+      "text": "Singapore har fylt ut sjøen for å få mer plass. Flere små øyer er slått sammen, og store deler av kysten er laget av mennesker.",
+      "sources": [
+        "snl-singapore",
+        "snl-singapores-geografi"
+      ]
+    },
+    {
+      "id": "singapore-4",
+      "title": "Fire offisielle språk",
+      "text": "Engelsk, kinesisk, malayisk og tamil er offisielle språk i Singapore. I 2020 var engelsk førstespråket til nesten halvparten av innbyggerne.",
+      "sources": [
+        "snl-singapores-befolkning"
+      ]
+    },
+    {
+      "id": "singapore-5",
+      "title": "Blant de beste på skoletest",
+      "text": "I skoletesten PISA er elevene i Singapore blant de aller beste i verden. Undervisningen er på engelsk, men elevene lærer også morsmålet sitt på skolen.",
+      "sources": [
+        "snl-skole-og-utdanning-i-singapore"
+      ]
+    },
+    {
+      "id": "singapore-6",
+      "title": "Hage på verdensarvlista",
+      "text": "Den botaniske hagen i Singapore er den eneste tropiske hagen på verdensarvlista. Den ble laget i 1859 og har vært viktig for dyrking av gummi i Asia.",
+      "sources": [
+        "snl-singapore"
+      ]
+    },
+    {
+      "id": "singapore-7",
+      "title": "Høyeste topp: 164 meter",
+      "text": "Den høyeste toppen i Singapore er bare 164 meter. Det meste av øya ligger lavere enn 15 meter over havet. Galdhøpiggen er 15 ganger så høy.",
+      "sources": [
+        "snl-singapores-geografi",
+        "snl-galdhopiggen"
+      ],
+      "note": "2469/164 = 15"
+    },
+    {
+      "id": "singapore-8",
+      "title": "Havn nummer to",
+      "text": "Singapore har den nest største containerhavna i verden, etter Shanghai. Skipsflåten til Singapore var den femte mest verdifulle i verden i 2025.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-singapore"
+      ]
+    },
+    {
+      "id": "singapore-9",
+      "title": "Nesten på ekvator",
+      "text": "Singapore ligger bare 137 kilometer nord for ekvator. Der er det nesten ingen årstider. Det er 27 grader i snitt og regner ofte.",
+      "sources": [
+        "snl-singapore"
+      ]
+    },
+    {
+      "id": "singapore-10",
+      "title": "Tettest etter Monaco",
+      "text": "Singapore er det tettest befolkede landet i verden etter Monaco (2023). De fleste bor i boligblokker. I de eldste bydelene kan det bo 40 000 på én kvadratkilometer.",
+      "sources": [
+        "snl-singapore"
+      ]
+    },
+    {
+      "id": "singapore-11",
+      "title": "Et land på 42 kilometer",
+      "text": "Hovedøya i Singapore er 42 kilometer lang og 23 kilometer bred. Rundt den ligger 62 små øyer. To broer går over til Malaysia i nord.",
+      "sources": [
+        "snl-singapores-geografi",
+        "snl-singapore"
+      ]
+    },
+    {
+      "id": "singapore-12",
+      "title": "Måne og fem stjerner",
+      "text": "Flagget til Singapore er rødt og hvitt, med en halvmåne og fem stjerner i hjørnet. Det ble tatt i bruk i 1959, da landet fikk styre seg selv.",
+      "sources": [
+        "snl-singapores-flagg-og-vapen",
+        "snl-singapores-historie"
+      ]
+    },
+    {
+      "id": "singapore-13",
+      "title": "Ut av Malaysia",
+      "text": "I 1963 ble Singapore en del av Malaysia. Det gikk ikke bra, for lederne var uenige om mye. I august 1965 ble Singapore et eget land.",
+      "sources": [
+        "snl-singapores-historie"
+      ]
+    },
+    {
+      "id": "singapore-14",
+      "title": "Grunnlagt av en naturforsker",
+      "text": "Singapore ble grunnlagt som britisk handelsby i 1819 av Stamford Raffles. Han var også naturforsker og interessert i folkene som bodde i området.",
+      "sources": [
+        "snl-stamford-raffles"
+      ]
+    },
+    {
+      "id": "singapore-15",
+      "title": "To år i forsvaret",
+      "text": "Verneplikten i Singapore varer i 22 til 24 måneder. Det er omtrent dobbelt så lenge som i Norge. Forsvaret har både hær, marine og flyvåpen.",
+      "sources": [
+        "snl-singapores-forsvar",
+        "snl-forstegangstjeneste"
+      ]
+    },
+    {
+      "id": "singapore-16",
+      "title": "Regnskog midt i byen",
+      "text": "Bare tolv kilometer fra sentrum ligger et stykke gammel regnskog. I Singapore lever det aper, skjelldyr, kobraer og pytonslanger, og 250 slags sommerfugler.",
+      "sources": [
+        "snl-singapore"
+      ]
+    },
+    {
+      "id": "singapore-17",
+      "title": "Et langt liv",
+      "text": "Folk i Singapore lever lenge. Et barn født der i 2023 kunne vente å bli 83 år. Landet ligger høyere enn alle andre land i Asia på FNs liste over hvor godt folk har det (2024).",
+      "sources": [
+        "snl-singapore"
+      ]
+    },
+    {
+      "id": "singapore-18",
+      "title": "Flere turister enn folk",
+      "text": "I 2024 kom det 16,5 millioner turister til Singapore. Det er nesten tre ganger så mange som bor der. De ble i tre og et halvt døgn, i snitt.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-singapore",
+        "vb-folketall"
+      ],
+      "note": "16,5/6,1 = 2,7"
+    },
+    {
+      "id": "singapore-19",
+      "title": "Samme parti siden 1959",
+      "text": "Ett og samme parti har styrt Singapore siden 1959. Det er valg hvert femte år, men de som er uenige med regjeringen, blir holdt nede.",
+      "sources": [
+        "snl-singapore"
+      ]
+    },
+    {
+      "id": "singapore-20",
+      "title": "Norsk kirke i Singapore",
+      "text": "Norge har både ambassade og sjømannskirke i Singapore. Byen har vært et sentrum for handel til sjøs siden britenes tid.",
+      "sources": [
+        "snl-singapore"
+      ]
+    }
+  ]
+}

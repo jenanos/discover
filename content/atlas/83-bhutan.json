@@ -1,0 +1,224 @@
+{
+  "id": "bhutan",
+  "order": 83,
+  "name": "Bhutan",
+  "label": "Land i Himalaya",
+  "place": "bhutan",
+  "status": "published",
+  "accent": "#ffcf87",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Thimphu",
+      "sources": [
+        "snl-thimphu"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "797 000",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "38 390 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "7570 m",
+      "sources": [
+        "snl-bhutan"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Ferrosilisium",
+      "sources": [
+        "wits-btn"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-bhutan.webp",
+    "caption": "Bhutan ligger mellom Kina og India. Fjellene i nord er over 7500 meter høye.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "bhutan-1",
+      "title": "Tordendragens land",
+      "text": "Folk i Bhutan kaller landet sitt Druk Yul. Det betyr tordendragens land. Midt på flagget er det en stor, hvit drage som holder perler i klørne.",
+      "sources": [
+        "snl-bhutan",
+        "snl-bhutans-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "bhutan-2",
+      "title": "Første turist i 1974",
+      "text": "Bhutan var stengt for omverdenen i hundrevis av år. Det første turistvisumet ble gitt i 1974. Landet begrenser fortsatt turismen for å ta vare på sin egen kultur.",
+      "sources": [
+        "snl-bhutans-historie",
+        "snl-bhutan"
+      ]
+    },
+    {
+      "id": "bhutan-3",
+      "title": "Konger må gå av når de er 65",
+      "text": "Kongen av Bhutan må gi fra seg trona når han fyller 65 år. Det står i grunnloven fra 2008. Den som overtar, må være i slekt med den første kongen, som kom på trona i 1907.",
+      "sources": [
+        "snl-bhutans-politiske-system"
+      ]
+    },
+    {
+      "id": "bhutan-4",
+      "title": "Dyret som ligner på alt",
+      "text": "Takinen lever i bratte bambusskoger i Bhutan og landene rundt. Den ligner litt på en ku, litt på en moskus og litt på en geit. En hann kan veie 350 kilo.",
+      "sources": [
+        "snl-takin"
+      ]
+    },
+    {
+      "id": "bhutan-5",
+      "title": "Bueskyting er nasjonalsport",
+      "text": "Nasjonalsporten i Bhutan er bueskyting. Norge har også satt spor i landet: Norske eksperter på vannkraft hjalp til med å få strøm ut til folk fra 2002 til 2020.",
+      "sources": [
+        "snl-bhutan"
+      ]
+    },
+    {
+      "id": "bhutan-6",
+      "title": "Kongen som ga bort makten",
+      "text": "Lenge bestemte kongen i Bhutan nesten alt. Men kongefamilien ga fra seg makt litt etter litt. I 2008 fikk folket stemme på flere partier for aller første gang.",
+      "sources": [
+        "snl-bhutan",
+        "snl-bhutans-historie",
+        "snl-bhutans-politiske-system"
+      ]
+    },
+    {
+      "id": "bhutan-7",
+      "title": "Et land uten byer",
+      "text": "Fram til midten av 1960-årene fantes det ingen vanlige byer i Bhutan. Folk bodde i små landsbyer. Så kom bedre veier, og i 2017 bodde en tredel av folket i by.",
+      "sources": [
+        "snl-bhutans-befolkning"
+      ]
+    },
+    {
+      "id": "bhutan-8",
+      "title": "Lever av elvene, som Norge",
+      "text": "Nesten all strømmen Bhutan lager, kommer fra vannkraft. Mye av den blir solgt til India. Elvene kan gi langt mer strøm enn de gjør i dag.",
+      "sources": [
+        "snl-bhutan"
+      ]
+    },
+    {
+      "id": "bhutan-9",
+      "title": "Norske misjonssykehus",
+      "text": "Den norske Santalmisjonen har drevet to sykehus i Bhutan. Der fikk folk med spedalskhet hjelp. Norge har også støttet flere prosjekter i landet gjennom Norad.",
+      "sources": [
+        "snl-bhutans-utenrikspolitikk"
+      ]
+    },
+    {
+      "id": "bhutan-10",
+      "title": "Fra jungel til evig snø",
+      "text": "Lengst sør i Bhutan vokser det kjempebambus og planter i slekt med bananen. Bare 170 kilometer lenger nord ligger fjelltopper som er mer enn 7500 meter høye.",
+      "sources": [
+        "snl-bhutan"
+      ]
+    },
+    {
+      "id": "bhutan-11",
+      "title": "Buddhister på tibetansk vis",
+      "text": "De fleste i Bhutan følger den samme formen for buddhisme som i Tibet. Det er det eneste landet i Asia der mahayana-buddhismen er statsreligion.",
+      "sources": [
+        "snl-bhutans-befolkning"
+      ]
+    },
+    {
+      "id": "bhutan-12",
+      "title": "Regjering i et kloster",
+      "text": "I hovedstaden Thimphu ligger et stort klosteranlegg fra 1600-tallet. Regjeringen har kontorene sine der. Byen ligger rundt 2200 meter over havet, midt inne i fjellheimen.",
+      "sources": [
+        "snl-thimphu"
+      ]
+    },
+    {
+      "id": "bhutan-13",
+      "title": "Hovedstaden flyttet om vinteren",
+      "text": "Fram til 1953 pakket kongen og regjeringen sakene sine hvert år. Om vinteren styrte de landet fra Punakha. Nå bor kongen i Thimphudalen hele året.",
+      "sources": [
+        "snl-thimphu"
+      ]
+    },
+    {
+      "id": "bhutan-14",
+      "title": "Ville tigre i fjellandet",
+      "text": "Bare rundt åtte land i verden har tigre som får unger i naturen. Bhutan er det minste av dem. Her lever det også snøleoparder, men de holder til høyere oppe i fjellet.",
+      "sources": [
+        "snl-tiger",
+        "snl-bhutan",
+        "vb-areal"
+      ]
+    },
+    {
+      "id": "bhutan-15",
+      "title": "Engelsk i timene",
+      "text": "Skolebarn i Bhutan får undervisning på engelsk. Landet har flere folkegrupper med hvert sitt språk. Det offisielle språket heter dzongkha og er i slekt med tibetansk.",
+      "sources": [
+        "snl-skole-og-utdanning-i-bhutan",
+        "snl-bhutans-befolkning"
+      ]
+    },
+    {
+      "id": "bhutan-16",
+      "title": "Lærerne skulle tjene best",
+      "text": "Bhutan manglet lærere. Derfor bestemte regjeringen at lærere som blir i jobben i ti år eller mer, skulle få dobbel lønn. Da ville læreryrket bli det best betalte i landet.",
+      "sources": [
+        "snl-skole-og-utdanning-i-bhutan"
+      ]
+    },
+    {
+      "id": "bhutan-17",
+      "title": "Åtte ganger inn i Norge",
+      "text": "Bhutan er 38 390 kvadratkilometer. Det går mer enn åtte ganger inn i Fastlands-Norge. Fra øst til vest er landet 300 kilometer langt.",
+      "sources": [
+        "snl-bhutan",
+        "vb-areal"
+      ],
+      "note": "323807/38390 = 8,4"
+    },
+    {
+      "id": "bhutan-18",
+      "title": "Tre etasjer med skog",
+      "text": "Nederst i Bhutan er det varm monsunskog. Så kommer eik og rododendron. Over 2800 meter vokser gran og lerk, høyere enn toppen av Galdhøpiggen.",
+      "sources": [
+        "snl-bhutan",
+        "snl-galdhopiggen"
+      ]
+    },
+    {
+      "id": "bhutan-19",
+      "title": "Farger med mening",
+      "text": "Den gule fargen på flagget til Bhutan står for makten til kongen. Den oransjerøde står for buddhismen. Dragen på midten er landet selv.",
+      "sources": [
+        "snl-bhutans-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "bhutan-20",
+      "title": "Elvene renner til India",
+      "text": "Elvene i Bhutan starter blant høye fjell i nord. De renner sørover gjennom dalene, inn i India og ut i storelva Brahmaputra.",
+      "sources": [
+        "snl-bhutans-geografi"
+      ]
+    }
+  ]
+}

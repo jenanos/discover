@@ -1,0 +1,227 @@
+{
+  "id": "nepal",
+  "order": 82,
+  "name": "Nepal",
+  "label": "Land i Himalaya",
+  "place": "nepal",
+  "status": "published",
+  "accent": "#f0b6cc",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Katmandu",
+      "sources": [
+        "snl-katmandu"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "29,6 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "147 180 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Everest, 8849 m",
+      "sources": [
+        "snl-mount-everest"
+      ]
+    },
+    {
+      "label": "Mest eksport (2022)",
+      "value": "Soyaolje",
+      "sources": [
+        "wits-npl"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-nepal.webp",
+    "caption": "Lavlandet i sør er varmt. I nord ligger Himalaya med snø og is.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "nepal-1",
+      "title": "Flagget som ikke er firkantet",
+      "text": "Flagget til Nepal er formet som to trekanter oppå hverandre. Det er laget av to vimpler som er sydd sammen. Sola og månen betyr at landet skal vare like lenge som dem.",
+      "sources": [
+        "snl-nepals-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "nepal-2",
+      "title": "De første på toppen av verden",
+      "text": "Tenzing Norgay fra Nepal og Edmund Hillary fra New Zealand nådde toppen av Mount Everest 29. mai 1953. Fjellet er 8849 meter, over tre ganger så høyt som Galdhøpiggen.",
+      "sources": [
+        "snl-mount-everest",
+        "snl-tenzing-norgay",
+        "snl-galdhopiggen"
+      ],
+      "note": "8849 / 2469 = 3,6"
+    },
+    {
+      "id": "nepal-3",
+      "title": "Seks nordmenn på toppen",
+      "text": "De første nordmennene kom til toppen av Everest i april 1985. Skipsreder Arne Næss junior ledet ekspedisjonen. Seks nordmenn nådde toppen på få dager.",
+      "sources": [
+        "snl-mount-everest"
+      ]
+    },
+    {
+      "id": "nepal-4",
+      "title": "Finnes snømannen?",
+      "text": "I Himalaya forteller folk om yeti, et stort og hårete vesen. I 1951 tok en klatrer bilde av store fotspor i snøen. Forskere tror de kan komme fra en bjørn.",
+      "sources": [
+        "snl-den-avskyelige-snomann"
+      ]
+    },
+    {
+      "id": "nepal-5",
+      "title": "Folket som tåler tynn luft",
+      "text": "Sherpaene bor høyt i fjellene i Nepal. Kroppen deres bruker oksygenet bedre enn vår, og de har store lunger. Mange arbeider som guider for klatrere.",
+      "sources": [
+        "snl-sherpa"
+      ]
+    },
+    {
+      "id": "nepal-6",
+      "title": "Neshornet med rustning",
+      "text": "Indianeshornet har hud som ser ut som plater i en rustning. Det kan veie over to tonn og har bare ett horn. Mange lever i nasjonalparken Chitwan.",
+      "sources": [
+        "snl-indianeshorn",
+        "snl-dyreliv-i-nepal"
+      ]
+    },
+    {
+      "id": "nepal-7",
+      "title": "Byen oppkalt etter et hus",
+      "text": "Katmandu betyr tretempel. Byen fikk navnet etter et tempel av tre som en fyrste bygde i 1596. Mange av templene i byen står på UNESCOs verdensarvliste.",
+      "sources": [
+        "snl-katmandu"
+      ]
+    },
+    {
+      "id": "nepal-8",
+      "title": "Jordskjelvet i 2015",
+      "text": "25. april 2015 rystet et kraftig jordskjelv Nepal. Så mange som 10 000 mennesker kan ha mistet livet, og mange gamle templer raste. Norge sendte nødhjelp.",
+      "sources": [
+        "snl-nepal",
+        "snl-katmandu"
+      ]
+    },
+    {
+      "id": "nepal-9",
+      "title": "Kongen måtte gå",
+      "text": "Nepal ble styrt av konger i nesten 240 år. Fra 1996 til 2006 var det borgerkrig. I 2008 ble kongedømmet avskaffet, og Nepal ble republikk.",
+      "sources": [
+        "snl-nepal",
+        "snl-nepals-samtidshistorie"
+      ],
+      "note": "1769-2008 = 239 år"
+    },
+    {
+      "id": "nepal-10",
+      "title": "Prinsen som ble Buddha",
+      "text": "Buddha vokste opp som prins for rundt 2500 år siden, ved grensen mellom Nepal og India. Han forlot rikdommen for å finne ut hvorfor mennesker lider.",
+      "sources": [
+        "snl-buddha"
+      ]
+    },
+    {
+      "id": "nepal-11",
+      "title": "Den første toppen over 8000",
+      "text": "Annapurna i Nepal var det første fjellet over 8000 meter som mennesker kom til toppen av. En fransk ekspedisjon klarte det i 1950, tre år før Everest.",
+      "sources": [
+        "snl-annapurna",
+        "snl-mount-everest"
+      ]
+    },
+    {
+      "id": "nepal-12",
+      "title": "Krokodillen med tynn snute",
+      "text": "Gavialen er en krokodille med lang og svært tynn snute. Med opptil hundre tenner er den perfekt til å fange fisk. Den er sjelden, men finnes i elvene i Nepal.",
+      "sources": [
+        "snl-gavialer",
+        "snl-dyreliv-i-nepal"
+      ]
+    },
+    {
+      "id": "nepal-13",
+      "title": "Aldri en koloni",
+      "text": "Britene styrte India, men tok aldri over Nepal. De to var i krig i 1814 og 1815. Nepal tapte store områder, men fortsatte å være et eget land.",
+      "sources": [
+        "snl-nepals-historie"
+      ]
+    },
+    {
+      "id": "nepal-14",
+      "title": "Slette med tiger og jungel",
+      "text": "Ikke hele Nepal er fjell. Lengst i sør ligger sletta Terai, der det er varmt og fuktig. I skogene lever tigre, leoparder og ville elefanter.",
+      "sources": [
+        "snl-nepals-geografi",
+        "snl-dyreliv-i-nepal"
+      ]
+    },
+    {
+      "id": "nepal-15",
+      "title": "En tredel til kvinner",
+      "text": "I Nepal skal minst en tredel av de folkevalgte være kvinner. Det står i grunnloven fra 2015. Samme år fikk landet sin første kvinnelige president, Bidhya Devi Bhandari.",
+      "sources": [
+        "snl-nepals-samtidshistorie"
+      ]
+    },
+    {
+      "id": "nepal-16",
+      "title": "Unge felte regjeringen",
+      "text": "I september 2025 gikk mange unge ut i gatene for å protestere mot styret. Statsministeren måtte gå av. En tidligere høyesterettsdommer, Sushila Karki, tok over for en tid.",
+      "sources": [
+        "snl-nepals-samtidshistorie"
+      ]
+    },
+    {
+      "id": "nepal-17",
+      "title": "Kalkstein på verdens tak",
+      "text": "Helt øverst på Mount Everest er det kalkstein. Det er en stein som ofte blir til av skall og skjelett på havbunnen. Siden er den blitt løftet nesten ni kilometer opp.",
+      "sources": [
+        "snl-mount-everest",
+        "snl-kalkstein"
+      ]
+    },
+    {
+      "id": "nepal-18",
+      "title": "Nesten 900 slags fugler",
+      "text": "Nesten 900 fuglearter er sett i Nepal. I Norge er tallet litt over 500, enda landet er dobbelt så stort. I fjellene i Nepal lever den fargerike glansfasanen.",
+      "sources": [
+        "snl-dyreliv-i-nepal",
+        "snl-fugler-i-norge"
+      ],
+      "note": "519 arter i 2020; 323 807 / 147 181 = 2,2"
+    },
+    {
+      "id": "nepal-19",
+      "title": "Musikere uten anseelse",
+      "text": "I Nepal hørte musikerne tradisjonelt til egne kaster med lav status. De tok betalt for å spille på lange trompeter, trommer og et strykeinstrument som heter sarangi.",
+      "sources": [
+        "snl-musikk-i-nepal"
+      ]
+    },
+    {
+      "id": "nepal-20",
+      "title": "Regnet kommer om sommeren",
+      "text": "Mesteparten av regnet i Nepal faller under monsunen, mest i juli. Mange steder kommer det mellom 1000 og 2000 millimeter i året. Resten av året er mye tørrere.",
+      "sources": [
+        "snl-klima-i-nepal"
+      ]
+    }
+  ]
+}

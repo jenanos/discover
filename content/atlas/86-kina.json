@@ -1,0 +1,222 @@
+{
+  "id": "kina",
+  "order": 86,
+  "name": "Kina",
+  "label": "Land i Øst-Asia",
+  "place": "kina",
+  "status": "published",
+  "accent": "#ffb59e",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Beijing",
+      "sources": [
+        "snl-beijing"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "1407 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "9 562 910 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "8849 m",
+      "sources": [
+        "snl-tibet"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Telefoner",
+      "sources": [
+        "wits-chn"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-kina.webp",
+    "caption": "Taiwan styrer seg selv, men Kina regner øya som sin.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "kina-1",
+      "title": "8000 soldater av leire",
+      "text": "I 1974 fant noen bønder en hel hær under jorda. Rundt 8000 figurer av brent leire sto på rekke for å vokte graven til en keiser. Alle har sitt eget ansikt.",
+      "sources": [
+        "snl-terrakottaharen"
+      ]
+    },
+    {
+      "id": "kina-2",
+      "title": "Opptil 38 kilo mat om dagen",
+      "text": "Pandaen må spise mellom 12 og 38 kilo bambus om dagen. Den er egentlig et rovdyr, men 99 prosent av maten er bambus. Pandaer lever i kjølige fjellskoger i tre kinesiske provinser.",
+      "sources": [
+        "snl-panda"
+      ]
+    },
+    {
+      "id": "kina-3",
+      "title": "Papir, krutt og kompass",
+      "text": "Papiret ble funnet opp i Kina. Det samme ble kruttet. Kineserne hadde også trykkekunst og magnetkompass tidlig. Dette kalles gjerne Kinas fire store oppfinnelser.",
+      "sources": [
+        "snl-papir",
+        "snl-svartkrutt"
+      ]
+    },
+    {
+      "id": "kina-4",
+      "title": "Den lange muren",
+      "text": "Kineserne kaller den bare «den lange muren». Den kan være rundt 8850 kilometer, men ingen er helt enige om hva som skal telles med. Det meste vi ser i dag, er fra 1368 til 1644.",
+      "sources": [
+        "snl-den-kinesiske-mur"
+      ]
+    },
+    {
+      "id": "kina-5",
+      "title": "Én stavelse, fire betydninger",
+      "text": "På kinesisk kan «ma» bety både mamma, hamp, hest og å skjelle ut. Alt avhenger av tonen du sier det med. Språket skrives med tegn i stedet for bokstaver.",
+      "sources": [
+        "snl-kinesisk"
+      ]
+    },
+    {
+      "id": "kina-6",
+      "title": "Nyttår på en annen dato",
+      "text": "Kinesisk nyttår starter ved nymåne en gang mellom 21. januar og 20. februar. Festen varer i 15 dager, med opptog, pynt og fyrverkeri.",
+      "sources": [
+        "snl-kinesisk-nyttar"
+      ]
+    },
+    {
+      "id": "kina-7",
+      "title": "Verdens kraftigste vannkraftverk",
+      "text": "Demningen Tre kløfter er over to kilometer lang og 185 meter høy. Kraftverket er det største i verden. Over én million mennesker måtte flytte da dalen ble fylt med vann.",
+      "sources": [
+        "snl-tre-klofter-demningen",
+        "snl-chang-jiang"
+      ]
+    },
+    {
+      "id": "kina-8",
+      "title": "Fredspris til en fange",
+      "text": "I 2010 fikk Liu Xiaobo Nobels fredspris. Han hadde vært gjesteforeleser i Oslo, men kunne ikke hente prisen. Han satt i fengsel i Kina, dømt til elleve år for å ha krevd demokrati.",
+      "sources": [
+        "snl-liu-xiaobo"
+      ]
+    },
+    {
+      "id": "kina-9",
+      "title": "En egen romstasjon",
+      "text": "Kina har sin egen romstasjon, Tiangong. Den sto ferdig i 2022. Astronauter fra Kina kalles taikonauter, og den første av dem var i rommet i 2003.",
+      "sources": [
+        "snl-kinas-program-for-bemannet-romfart"
+      ]
+    },
+    {
+      "id": "kina-10",
+      "title": "Tråden fra en larve",
+      "text": "Silke kommer fra Kina. En larve som spiser morbærblader, spinner tråden rundt seg selv. Når larven er en måned gammel og sju centimeter lang, begynner den å spinne.",
+      "sources": [
+        "snl-silke"
+      ]
+    },
+    {
+      "id": "kina-11",
+      "title": "Kjempeskip på 1400-tallet",
+      "text": "Admiral Zheng He seilte ut med rundt 250 skip om gangen. De største kan ha vært over 160 meter lange. Europeiske skip på den tiden var sjelden mer enn 65 meter.",
+      "sources": [
+        "snl-zheng-he"
+      ]
+    },
+    {
+      "id": "kina-12",
+      "title": "Fra Everest til under havet",
+      "text": "Kina deler verdens høyeste fjell med Nepal. Landet har også et sted som ligger 154 meter under havnivå. Det heter Turpansenkningen og ligger langt inne i landet.",
+      "sources": [
+        "snl-tibet",
+        "snl-kinas-geografi"
+      ]
+    },
+    {
+      "id": "kina-13",
+      "title": "Midtens rike",
+      "text": "Kineserne kaller landet sitt Zhongguo, som betyr «Midtens rike». Ordet Kina kommer fra Qin, en keiserslekt som samlet landet for over 2200 år siden.",
+      "sources": [
+        "snl-kina",
+        "snl-kinas-historie"
+      ]
+    },
+    {
+      "id": "kina-14",
+      "title": "Ett barn i hver familie",
+      "text": "Fra 1979 til 2015 fikk de fleste familier i Kina bare ha ett barn. Så ble regelen fjernet, blant annet fordi det ble så mange gamle og så få unge.",
+      "sources": [
+        "snl-kinas-befolkning",
+        "snl-kina"
+      ]
+    },
+    {
+      "id": "kina-15",
+      "title": "Spisepinner i 3000 år",
+      "text": "Spisepinner kommer fra Kina og har vært i bruk i mer enn 3000 år. I dag er de det vanligste spiseredskapet i store deler av Øst-Asia.",
+      "sources": [
+        "snl-spiseredskaper"
+      ]
+    },
+    {
+      "id": "kina-16",
+      "title": "Planen som endte i hungersnød",
+      "text": "Fra 1958 skulle Kina bli et industriland i en fart. Det gikk svært galt. Sammen med dårlige avlinger førte planen til hungersnød, og trolig døde rundt 30 millioner mennesker.",
+      "sources": [
+        "snl-mao-zedong"
+      ]
+    },
+    {
+      "id": "kina-17",
+      "title": "Tibet på verdens tak",
+      "text": "Tibet ligger i snitt over 4000 meter over havet. Mange tibetanere mener at landet deres er okkupert av Kina. Kina ser på Tibet som en del av landet.",
+      "sources": [
+        "snl-tibet"
+      ]
+    },
+    {
+      "id": "kina-18",
+      "title": "Størst på mat og kull",
+      "text": "Kina dyrker mer hvete enn noe annet land (2024). Det graver også ut over halvparten av kullet i verden, og er det landet som slipper ut mest CO₂.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-kina"
+      ]
+    },
+    {
+      "id": "kina-19",
+      "title": "Den forbudte by",
+      "text": "Midt i Beijing ligger et enormt palassområde som heter Den forbudte by. Det tok 14 år å bygge og sto ferdig i 1420. Riksvåpenet til Kina viser porten inn dit.",
+      "sources": [
+        "snl-beijing",
+        "snl-kinas-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "kina-20",
+      "title": "Byen med 25 millioner",
+      "text": "Shanghai er den største byen i Kina. I 2020 bodde det nesten 25 millioner mennesker der. Det er mer enn fire ganger så mange som i hele Norge.",
+      "sources": [
+        "snl-shanghai",
+        "vb-folketall"
+      ],
+      "note": "24,87/5,6 = 4,4"
+    }
+  ]
+}

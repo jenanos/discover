@@ -1,0 +1,233 @@
+{
+  "id": "brunei",
+  "order": 96,
+  "name": "Brunei",
+  "label": "Land i Sørøst-Asia",
+  "place": "brunei",
+  "status": "published",
+  "accent": "#ffe066",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Bandar Seri Begawan",
+      "sources": [
+        "snl-bandar-seri-begawan"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "466 000",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "5770 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "1850 m",
+      "sources": [
+        "snl-bruneis-geografi"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Oljeprodukter",
+      "sources": [
+        "wits-brn"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-brunei.webp",
+    "caption": "Brunei er delt i to. Malaysia ligger på alle kanter mot land.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "brunei-1",
+      "title": "Slottet med 1788 rom",
+      "text": "Sultanen i Brunei bor i det største palasset til noe statsoverhode i verden. Det har 1788 rom og sto ferdig i 1985. Sov du i et nytt rom hver natt, ville det ta nesten fem år.",
+      "sources": [
+        "snl-brunei",
+        "snl-hassanal-bolkiah-muizaddin-waddaulah"
+      ],
+      "note": "1788/365 = 4,9"
+    },
+    {
+      "id": "brunei-2",
+      "title": "Sultan siden 1967",
+      "text": "Hassanal Bolkiah har vært sultan i Brunei siden 1967. Han er også statsminister, forsvarsminister og finansminister. Familien hans har styrt i over 500 år.",
+      "sources": [
+        "snl-hassanal-bolkiah-muizaddin-waddaulah",
+        "snl-bruneis-historie"
+      ]
+    },
+    {
+      "id": "brunei-3",
+      "title": "En bydel på påler",
+      "text": "Bydelen Kampong Ayer i hovedstaden er bygd på påler ute i elva. Flere tusen mennesker bor der, med vann under gulvet.",
+      "sources": [
+        "snl-bandar-seri-begawan"
+      ]
+    },
+    {
+      "id": "brunei-4",
+      "title": "Skattefritt i oljelandet",
+      "text": "Folk i Brunei betaler ikke skatt av inntekten sin, og skole er gratis for alle. Pengene kommer fra olje og gass.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-brunei",
+        "snl-skole-og-utdanning-i-brunei"
+      ]
+    },
+    {
+      "id": "brunei-5",
+      "title": "Oljen i Seria",
+      "text": "I 1929 ble det funnet olje ved byen Seria i Brunei. Norge oppdaget Ekofisk, det første store oljefeltet sitt, førti år senere, i 1969.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-brunei",
+        "snl-ekofisk"
+      ],
+      "note": "1969-1929 = 40"
+    },
+    {
+      "id": "brunei-6",
+      "title": "Landet i to biter",
+      "text": "Brunei består av to deler som ikke henger sammen. Mellom dem ligger et stykke av Malaysia. Hele landet er på 5770 kvadratkilometer, litt mindre enn Akershus.",
+      "sources": [
+        "snl-brunei",
+        "vb-areal"
+      ]
+    },
+    {
+      "id": "brunei-7",
+      "title": "Ga navn til en stor øy",
+      "text": "Navnet Borneo kommer trolig av Brunei. En gang styrte sultanene i Brunei hele øya. Nå har landet bare et lite hjørne av den.",
+      "sources": [
+        "snl-borneo",
+        "snl-brunei"
+      ]
+    },
+    {
+      "id": "brunei-8",
+      "title": "Nesten bare skog",
+      "text": "I 2022 var 72 prosent av Brunei dekket av skog. I regnskog kan det vokse opptil 250 forskjellige slags trær på et område som er litt større enn en fotballbane.",
+      "sources": [
+        "snl-brunei",
+        "snl-regnskog"
+      ]
+    },
+    {
+      "id": "brunei-9",
+      "title": "Sju meter regn",
+      "text": "Noen steder inne i Brunei faller det mer enn 7000 millimeter regn i året. Det er nesten tre ganger så mye som i Bergen.",
+      "sources": [
+        "snl-bruneis-geografi",
+        "snl-bergen"
+      ],
+      "note": "7000/2500 = 2,8"
+    },
+    {
+      "id": "brunei-10",
+      "title": "Forbudt å selge alkohol",
+      "text": "Det er forbudt å selge alkohol i Brunei. Islam er statsreligion, og 82 prosent av innbyggerne er muslimer (2023). Loven bygger også på islam.",
+      "sources": [
+        "snl-brunei",
+        "snl-bruneis-befolkning"
+      ]
+    },
+    {
+      "id": "brunei-11",
+      "title": "To hender på flagget",
+      "text": "På flagget til Brunei løftes to hender opp på hver side av et rødt merke. De står for at staten skal forsvare folket. Selve flagget er gult, hvitt og svart.",
+      "sources": [
+        "snl-bruneis-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "brunei-12",
+      "title": "Apen som stuper",
+      "text": "Neseapen lever i Brunei og andre steder på Borneo. Når det blir for langt mellom trærne, stuper den i elva. Den svømmer fort og har svømmehud mellom fingrene.",
+      "sources": [
+        "snl-neseape"
+      ]
+    },
+    {
+      "id": "brunei-13",
+      "title": "Sent selvstendig",
+      "text": "Storbritannia hadde ansvaret for forsvaret og forholdet til andre land helt til 1. januar 1984. Da ble Brunei selvstendig. Samme år kom landet med i ASEAN.",
+      "sources": [
+        "snl-bruneis-historie",
+        "snl-asean"
+      ]
+    },
+    {
+      "id": "brunei-14",
+      "title": "Moskeen fra 1958",
+      "text": "I hovedstaden i Brunei ligger en stor moské fra 1958. Byen har også et eget museum om sultanen, et om regnskogen og et nasjonalmuseum som viser hvordan landet fikk oljeindustri.",
+      "sources": [
+        "snl-bandar-seri-begawan"
+      ]
+    },
+    {
+      "id": "brunei-15",
+      "title": "Få folk i landet",
+      "text": "I 2025 bodde det 466 000 mennesker i Brunei. Nesten åtte av ti holdt til i byer (2023). Inne i skogen, langt fra kysten, bor det få.",
+      "sources": [
+        "vb-folketall",
+        "snl-bruneis-befolkning"
+      ]
+    },
+    {
+      "id": "brunei-16",
+      "title": "Skolen er på engelsk",
+      "text": "Språket i Brunei er malayisk, men på de fleste skoler er det meste av undervisningen på engelsk. 97 av 100 voksne kunne lese og skrive i 2018.",
+      "sources": [
+        "snl-skole-og-utdanning-i-brunei"
+      ]
+    },
+    {
+      "id": "brunei-17",
+      "title": "Soldater fra Nepal",
+      "text": "Gurkhaene er soldater fra Nepal. En gruppe av dem, fra den britiske hæren, har holdt til i Brunei siden et opprør i 1962, etter ønske fra sultanen.",
+      "sources": [
+        "snl-bruneis-historie",
+        "snl-bruneis-forsvar",
+        "snl-nepal"
+      ]
+    },
+    {
+      "id": "brunei-18",
+      "title": "Byttet bort land mot hjelp",
+      "text": "I 1841 hjalp briten James Brooke sultanen i kampen mot sjørøvere. Som takk fikk han styre området Sarawak på Borneo. I dag er Sarawak en del av Malaysia.",
+      "sources": [
+        "snl-borneo"
+      ]
+    },
+    {
+      "id": "brunei-19",
+      "title": "Fjell på grensa",
+      "text": "Det høyeste fjellet i Brunei er 1850 meter og ligger ved grensen til Malaysia. Langs kysten er det mangrove, trær som tåler å stå i saltvann.",
+      "sources": [
+        "snl-bruneis-geografi",
+        "snl-brunei",
+        "snl-mangrove"
+      ]
+    },
+    {
+      "id": "brunei-20",
+      "title": "Nesten bare olje og gass",
+      "text": "Nesten alt det Brunei selger til utlandet, er olje og gass. Mesteparten går til andre land i Asia, og Japan er en av de største kundene.",
+      "sources": [
+        "snl-brunei",
+        "snl-okonomi-og-naringsliv-i-brunei"
+      ]
+    }
+  ]
+}

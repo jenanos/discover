@@ -1,0 +1,224 @@
+{
+  "id": "tadsjikistan",
+  "order": 79,
+  "name": "Tadsjikistan",
+  "label": "Land i Sentral-Asia",
+  "place": "tadsjikistan",
+  "status": "published",
+  "accent": "#cfd4f5",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Dusjanbe",
+      "sources": [
+        "snl-dusjanbe"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "10,8 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "141 380 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Ismail Samani, 7495 m",
+      "sources": [
+        "snl-ismail-samani"
+      ]
+    },
+    {
+      "label": "Andel fjell",
+      "value": "Over 90 prosent",
+      "sources": [
+        "snl-tadsjikistan"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-tadsjikistan.webp",
+    "caption": "Over halvparten av Tadsjikistan ligger høyere enn 3000 meter over havet.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "tadsjikistan-1",
+      "title": "Byen som heter mandag",
+      "text": "Dusjanbe betyr mandag. Navnet kommer av et stort marked som ble holdt der på mandager. I noen tiår het byen Stalinabad, etter Sovjetunionens leder Stalin.",
+      "sources": [
+        "snl-dusjanbe"
+      ]
+    },
+    {
+      "id": "tadsjikistan-2",
+      "title": "Fjellet som skiftet navn",
+      "text": "Det høyeste fjellet i Sovjetunionen lå i Tadsjikistan. Det ble kalt Pik Stalin og senere Kommunismetoppen. Nå er det oppkalt etter herskeren Ismail Samani, som levde for 1100 år siden.",
+      "sources": [
+        "snl-ismail-samani"
+      ]
+    },
+    {
+      "id": "tadsjikistan-3",
+      "title": "Sauen til Marco Polo",
+      "text": "I Pamirfjellene lever Marco Polo-sauen, som er oppkalt etter oppdageren. Han reiste gjennom Pamir på vei til Kina på 1200-tallet. Hornene til en slik sau kan bli 190 centimeter.",
+      "sources": [
+        "snl-argalisau",
+        "snl-marco-polo",
+        "snl-dyreliv-i-afghanistan"
+      ]
+    },
+    {
+      "id": "tadsjikistan-4",
+      "title": "Skal bli høyere enn Eiffeltårnet",
+      "text": "Demningen Rogun skal bli 335 meter høy. Da blir den verdens høyeste. Den bygges av stein og jord. Arbeidet startet i 1976 og har blitt forsinket mange ganger.",
+      "sources": [
+        "snl-rogun-demning"
+      ]
+    },
+    {
+      "id": "tadsjikistan-5",
+      "title": "Innsjøen fra verdensrommet",
+      "text": "Karakul er den største innsjøen i Tadsjikistan. For flere millioner år siden slo en meteoritt ned her og laget en stor grop. Nå er gropa full av vann.",
+      "sources": [
+        "snl-tadsjikistans-geografi"
+      ]
+    },
+    {
+      "id": "tadsjikistan-6",
+      "title": "Persisk med russiske bokstaver",
+      "text": "Folk i Tadsjikistan og Iran kan forstå mye av det de andre sier, for språkene er nære slektninger. Men de skriver ulikt. Tadsjikisk bruker de samme bokstavene som russisk.",
+      "sources": [
+        "snl-tadsjikisk",
+        "snl-tadsjikistans-befolkning"
+      ]
+    },
+    {
+      "id": "tadsjikistan-7",
+      "title": "Presidenten endret navnet sitt",
+      "text": "I 2007 bestemte presidenten at nyfødte ikke lenger skulle få russiske endelser på navnene sine. Han byttet også sitt eget navn.",
+      "sources": [
+        "snl-emomalii-rahmon"
+      ]
+    },
+    {
+      "id": "tadsjikistan-8",
+      "title": "Krona på flagget",
+      "text": "På flagget til Tadsjikistan er det en krone med sju stjerner over. Det hvite feltet står for snø og is i fjellene og for bomullen på åkrene.",
+      "sources": [
+        "snl-tadsjikistans-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "tadsjikistan-9",
+      "title": "Danser som dyr",
+      "text": "I fjellene i Tadsjikistan har folk danset med masker og etterlignet dyr. De har også små skuespill der de gjør narr av andre.",
+      "sources": [
+        "snl-musikk-i-tadsjikistan"
+      ]
+    },
+    {
+      "id": "tadsjikistan-10",
+      "title": "Pengene som sendes hjem",
+      "text": "Mange tadsjikere bor i utlandet, de fleste i Russland. Derfra sender mange penger hjem til familien. Disse pengene er svært viktige for hele landet.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-tadsjikistan"
+      ]
+    },
+    {
+      "id": "tadsjikistan-11",
+      "title": "Hydro kjøper aluminium",
+      "text": "Norske Hydro har vært en stor kunde i Tadsjikistan. Selskapet har kjøpt aluminium som blir laget med strøm fra elvene i fjellet, slik det også gjøres i Norge.",
+      "sources": [
+        "snl-tadsjikistan",
+        "snl-okonomi-og-naringsliv-i-tadsjikistan"
+      ]
+    },
+    {
+      "id": "tadsjikistan-12",
+      "title": "Diktets far",
+      "text": "Dikteren Rudaki levde for over tusen år siden og kalles den persiske diktningens far. Han skrev for fyrsten i Bukhara, men falt i unåde og døde fattig.",
+      "sources": [
+        "snl-abu-abdullah-jafar-rudaki"
+      ]
+    },
+    {
+      "id": "tadsjikistan-13",
+      "title": "Fire fjellkjeder møtes",
+      "text": "I Pamir møtes Hindukush, Karakorum, Tian Shan og Kunlun. I øst er det en høyslette på 4000 til 5000 meter. Der er selv dalbunnen mye høyere enn Galdhøpiggen.",
+      "sources": [
+        "snl-pamir",
+        "snl-galdhopiggen"
+      ]
+    },
+    {
+      "id": "tadsjikistan-14",
+      "title": "Aleksander giftet seg her",
+      "text": "Aleksander den store erobret området som nå er Tadsjikistan. Byen Khodsjent tok han i år 329 før vår tidsregning. To år senere giftet han seg med prinsesse Roxane fra Baktria.",
+      "sources": [
+        "snl-khodsjent",
+        "snl-aleksander-den-store",
+        "snl-tadsjikistans-historie"
+      ]
+    },
+    {
+      "id": "tadsjikistan-15",
+      "title": "Krig etter friheten",
+      "text": "Tadsjikistan ble selvstendig i 1991. Året etter brøt det ut en borgerkrig som varte til 1997. Minst 50 000 mennesker mistet livet, og over én million måtte flykte.",
+      "sources": [
+        "snl-tadsjikistan"
+      ]
+    },
+    {
+      "id": "tadsjikistan-16",
+      "title": "En tidel å bo på",
+      "text": "Mer enn 90 prosent av Tadsjikistan er fjell. Nesten alle bor derfor i dalene, som til sammen er under ti prosent av landet.",
+      "sources": [
+        "snl-tadsjikistan"
+      ]
+    },
+    {
+      "id": "tadsjikistan-17",
+      "title": "Språket fra Silkeveien",
+      "text": "Sogdianerne var berømte handelsfolk på Silkeveien. Noen få mennesker i Zeravsjandalen snakker fortsatt et språk som stammer fra deres. De kalles yagnobier.",
+      "sources": [
+        "snl-tadsjikistans-befolkning",
+        "snl-sogdiana"
+      ]
+    },
+    {
+      "id": "tadsjikistan-18",
+      "title": "Et land av barn og unge",
+      "text": "Nesten halvparten av folk i Tadsjikistan var under 25 år i 2021. Rundt 1970 fikk hver kvinne sju barn i snitt. I 2021 var tallet litt over tre.",
+      "sources": [
+        "snl-tadsjikistans-befolkning"
+      ]
+    },
+    {
+      "id": "tadsjikistan-19",
+      "title": "Isbreer i sør",
+      "text": "Tadsjikistan ligger like langt sør som Spania. Likevel er rundt 10 000 kvadratkilometer dekket av isbreer. Det er mer enn fire ganger så mye som i hele Fastlands-Norge.",
+      "sources": [
+        "snl-tadsjikistans-geografi",
+        "snl-isbre"
+      ],
+      "note": "10 000 / 2320 = 4,3"
+    },
+    {
+      "id": "tadsjikistan-20",
+      "title": "Aprikosens hjemsted",
+      "text": "Aprikosen kommer fra Asia. En av artene vokser vilt i Sentral-Asia. Folk spiser frukten fersk om sommeren og tørker den, så den kan lagres.",
+      "sources": [
+        "snl-aprikos"
+      ]
+    }
+  ]
+}

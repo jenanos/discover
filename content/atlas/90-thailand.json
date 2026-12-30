@@ -1,0 +1,223 @@
+{
+  "id": "thailand",
+  "order": 90,
+  "name": "Thailand",
+  "label": "Land i Sørøst-Asia",
+  "place": "thailand",
+  "status": "published",
+  "accent": "#f3b7e0",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Bangkok",
+      "sources": [
+        "snl-bangkok"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "71,6 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "513 115 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "2595 m",
+      "sources": [
+        "snl-thailands-geografi"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Datadeler",
+      "sources": [
+        "wits-tha"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-thailand.webp",
+    "caption": "I sør er Thailand en smal stripe land med hav på begge sider.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "thailand-1",
+      "title": "Slapp unna kolonitiden",
+      "text": "Thailand er det eneste landet i Sørøst-Asia som aldri ble styrt av et land i Europa. Britene hadde koloniene på den ene siden og franskmennene på den andre.",
+      "sources": [
+        "snl-thailand"
+      ]
+    },
+    {
+      "id": "thailand-2",
+      "title": "Stedet med ville plommer",
+      "text": "Navnet Bangkok kommer av Bang Makok. «Bang» betyr by, og «makok» er et tre med ville plommer. Byen har ikke hett det offisielt siden 1785.",
+      "sources": [
+        "snl-bangkok"
+      ]
+    },
+    {
+      "id": "thailand-3",
+      "title": "Kunsten med åtte kroppsdeler",
+      "text": "I thaiboksing slåss utøverne med både hender, albuer, knær og legger. Barn kan begynne å trene fra de er fem år. Før kampen danser bokseren til tradisjonell musikk.",
+      "sources": [
+        "snl-thaiboksing"
+      ]
+    },
+    {
+      "id": "thailand-4",
+      "title": "Hvit elefant på flagget",
+      "text": "Før 1917 var flagget i Thailand rødt med en hvit elefant. Nå har det striper: rødt for landet, hvitt for religionen og blått for kongen.",
+      "sources": [
+        "snl-thailands-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "thailand-5",
+      "title": "Fuglenes konge",
+      "text": "Thailands symbol er Garuda, en halvgud som er halvt mann og halvt kjempefugl. Han kalles fuglenes konge og finnes i både hinduismen og buddhismen.",
+      "sources": [
+        "snl-thailands-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "thailand-6",
+      "title": "Drikken bak Red Bull",
+      "text": "Energidrikken Red Bull bygger på en thailandsk drikk som heter Krating Daeng. En østerriker smakte den og startet selskapet sammen med en forretningsmann fra Thailand i 1984.",
+      "sources": [
+        "snl-red-bull"
+      ]
+    },
+    {
+      "id": "thailand-7",
+      "title": "Flodbølgen i 2004",
+      "text": "26. desember 2004 traff en tsunami landene rundt Det indiske hav. Phuket i Thailand ble hardt rammet. Rundt 220 000 mennesker døde i alt, og 84 av dem var fra Norge.",
+      "sources": [
+        "snl-tsunami",
+        "snl-phuket"
+      ]
+    },
+    {
+      "id": "thailand-8",
+      "title": "Tigrene blir flere",
+      "text": "I 2022 regnet forskerne med at det var 148–149 ville tigre i skogene i Thailand. Det er ikke mange, men tallet er på vei forsiktig oppover.",
+      "sources": [
+        "snl-dyreliv-i-thailand"
+      ]
+    },
+    {
+      "id": "thailand-9",
+      "title": "Munk for en stund",
+      "text": "De fleste gutter i Thailand lever som buddhistmunker en periode i livet. Nesten alle i landet er buddhister. Buddha-statuer og klostre er en del av hverdagen der.",
+      "sources": [
+        "snl-thailands-befolkning",
+        "snl-thailand"
+      ]
+    },
+    {
+      "id": "thailand-10",
+      "title": "Gummi til hele verden",
+      "text": "Thailand selger mer gummi til utlandet enn noe annet land. Det er også en av de største i verden på å selge ris og sukker. Mye av risen dyrkes i det tørre nordøst.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-thailand"
+      ]
+    },
+    {
+      "id": "thailand-11",
+      "title": "Landet som het Siam",
+      "text": "I 1939 skiftet landet navn fra Siam til Thailand. Etter andre verdenskrig het det Siam igjen i noen år, før det ble Thailand for godt i 1949.",
+      "sources": [
+        "snl-thailand",
+        "snl-thailands-historie"
+      ]
+    },
+    {
+      "id": "thailand-12",
+      "title": "Høyst fem timer skole",
+      "text": "Skoleelever i Thailand får ikke ha mer enn fem timer undervisning om dagen. Nesten alle unge kan lese og skrive: 98 av 100 i 2018.",
+      "sources": [
+        "snl-skole-og-utdanning-i-thailand"
+      ]
+    },
+    {
+      "id": "thailand-13",
+      "title": "Fem toner i språket",
+      "text": "Thai har fem toner: høy, midtre, lav, stigende og fallende. Ett og samme ord kan bety flere ting. Den eldste skrifta vi kjenner på thai, er fra slutten av 1200-tallet.",
+      "sources": [
+        "snl-thai"
+      ]
+    },
+    {
+      "id": "thailand-14",
+      "title": "Halvannen gang Norge",
+      "text": "Thailand er 1,6 ganger så stort som Fastlands-Norge. I 2025 bodde det 71,6 millioner mennesker der. Litt over halvparten av folket bor i byer (2021).",
+      "sources": [
+        "snl-thailand",
+        "vb-areal",
+        "vb-folketall"
+      ],
+      "note": "513115/323807 = 1,58"
+    },
+    {
+      "id": "thailand-15",
+      "title": "Litt høyere enn Galdhøpiggen",
+      "text": "Doi Inthanon er det høyeste fjellet i Thailand, med 2595 meter. Det er bare 126 meter høyere enn Galdhøpiggen, som er høyest i Norge.",
+      "sources": [
+        "snl-thailands-geografi",
+        "snl-galdhopiggen"
+      ],
+      "note": "2595-2469 = 126"
+    },
+    {
+      "id": "thailand-16",
+      "title": "Byen med fylte kanaler",
+      "text": "Bangkok hadde bymur og kanaler på kryss og tvers. Siden 1950-årene er mange av kanalene fylt igjen og gjort om til brede gater.",
+      "sources": [
+        "snl-bangkok"
+      ]
+    },
+    {
+      "id": "thailand-17",
+      "title": "Det helligste tempelet",
+      "text": "Ved det gamle kongeslottet i Bangkok ligger Wat Phra Kaew. Det regnes som det helligste tempelet i Thailand. På den andre siden av elva står det berømte Wat Arun.",
+      "sources": [
+        "snl-bangkok"
+      ]
+    },
+    {
+      "id": "thailand-18",
+      "title": "Slutt på slaveri i 1905",
+      "text": "Slaveriet i Thailand ble avskaffet i 1905. Mange av dem som ble frie, begynte å dyrke ris. I 1932 mistet også kongen makten til å bestemme alt alene.",
+      "sources": [
+        "snl-thailands-historie"
+      ]
+    },
+    {
+      "id": "thailand-19",
+      "title": "Fem meter regn",
+      "text": "Thailand har regntid fra mai til oktober. Noen steder på halvøya i sør kommer det opptil 5000 millimeter regn i året. Bergen er kjent for regn, men får langt mindre enn det.",
+      "sources": [
+        "snl-thailand",
+        "snl-bergen"
+      ]
+    },
+    {
+      "id": "thailand-20",
+      "title": "Store slanger og 900 fugler",
+      "text": "I Thailand lever både nettpyton og giftige kobraer. Det er sett mer enn 900 fuglearter, og mange fugler fra nord i Asia flyr hit om vinteren.",
+      "sources": [
+        "snl-dyreliv-i-thailand"
+      ]
+    }
+  ]
+}

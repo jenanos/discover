@@ -1,0 +1,221 @@
+{
+  "id": "maldivene",
+  "order": 74,
+  "name": "Maldivene",
+  "label": "Land i Det indiske hav",
+  "place": "maldivene",
+  "status": "published",
+  "accent": "#9fe0e6",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Malé",
+      "sources": [
+        "snl-mali"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "530 000",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "300 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "2,4 m",
+      "sources": [
+        "snl-maldivene"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Fryst tunfisk",
+      "sources": [
+        "wits-mdv"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-maldivene.webp",
+    "caption": "Det lyseblå er grunt hav rundt korallrevene. Øyene er nesten for små til å se.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "maldivene-1",
+      "title": "Lavere enn et rom",
+      "text": "Det høyeste punktet på Maldivene er 2,4 meter over havet. Det er omtrent som fra gulv til tak i en vanlig stue. Mer enn 80 prosent av landet ligger under én meter.",
+      "sources": [
+        "snl-maldivene"
+      ]
+    },
+    {
+      "id": "maldivene-2",
+      "title": "Heyerdahl gravde her",
+      "text": "Thor Heyerdahl gravde ut gamle ruiner på Maldivene i 1982 og 1983. Han fant spor etter buddhister og hinduer som bodde på øyene før folk ble muslimer på 1100-tallet.",
+      "sources": [
+        "snl-maldivenes-historie"
+      ]
+    },
+    {
+      "id": "maldivene-3",
+      "title": "Penger fra havet",
+      "text": "Kaurisnegler har små, blanke skall. Folk på Maldivene samlet dem i store mengder, og skallene ble brukt som penger, blant annet i Afrika.",
+      "sources": [
+        "snl-kauri"
+      ]
+    },
+    {
+      "id": "maldivene-4",
+      "title": "Restene av sunkne vulkaner",
+      "text": "Atollene er ringer av koraller. Charles Darwin mente at korallene vokste rundt vulkaner som siden sank i havet. Boring har senere vist at det ligger vulkansk stein langt der nede.",
+      "sources": [
+        "snl-atoll"
+      ]
+    },
+    {
+      "id": "maldivene-5",
+      "title": "Bare for turister",
+      "text": "Mange turister på Maldivene bor på egne hotelløyer der ingen andre bor enn de som arbeider der. Slik ville landet ta vare på kulturen sin da turismen begynte på 1970-tallet.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-pa-maldivene",
+        "snl-maldivenes-historie"
+      ]
+    },
+    {
+      "id": "maldivene-6",
+      "title": "Verdens største fisk",
+      "text": "Hvalhaien lever i varme hav og er verdens største fisk. Den største som er målt, var 20 meter lang og veide 34 tonn.",
+      "sources": [
+        "snl-hvalhai"
+      ]
+    },
+    {
+      "id": "maldivene-7",
+      "title": "Mer hav enn land",
+      "text": "Maldivene er spredt over et område på 800 ganger 120 kilometer, men 99 prosent av det er hav. Alt landet til sammen er mindre enn innsjøen Mjøsa.",
+      "sources": [
+        "snl-maldivene",
+        "vb-areal",
+        "snl-mjosa"
+      ],
+      "note": "300 km² mot Mjøsas 369 km²"
+    },
+    {
+      "id": "maldivene-8",
+      "title": "Bokstaver laget av tall",
+      "text": "Skriften på Maldivene heter thaana og leses fra høyre mot venstre. Mange av bokstavene er laget av gamle arabiske og indiske tall.",
+      "sources": [
+        "snl-thaana"
+      ]
+    },
+    {
+      "id": "maldivene-9",
+      "title": "Hovedstaden fyller hele øya",
+      "text": "Malé er en av de tettest befolkede øyene i verden. I 2020 bodde det rundt 143 000 mennesker på bare noen få kvadratkilometer.",
+      "sources": [
+        "snl-mali"
+      ]
+    },
+    {
+      "id": "maldivene-10",
+      "title": "Da bølgen kom",
+      "text": "I desember 2004 traff en tsunami Maldivene etter et stort jordskjelv ved Indonesia. Mye av hovedstaden ble oversvømt. Norge sendte penger gjennom FN til å bygge opp igjen.",
+      "sources": [
+        "snl-mali",
+        "snl-maldivene"
+      ]
+    },
+    {
+      "id": "maldivene-11",
+      "title": "Fly som lander på vannet",
+      "text": "Mange reiser mellom øyene med sjøfly. De har flottører i stedet for hjul og kan lande rett på vannet. Andre tar hurtigbåt.",
+      "sources": [
+        "snl-maldivene"
+      ]
+    },
+    {
+      "id": "maldivene-12",
+      "title": "Koraller som blir hvite",
+      "text": "Koraller får de sterke fargene sine av små alger som lever inni dem. Når korallene er stresset, forsvinner algene. Da blir de hvite, og mange dør.",
+      "sources": [
+        "snl-korallrev",
+        "snl-korallbleking"
+      ]
+    },
+    {
+      "id": "maldivene-13",
+      "title": "Hval og skilpadder",
+      "text": "I havet rundt Maldivene lever mer enn 20 hvalarter og fem arter av havskilpadder. På land er det nesten ingen ville pattedyr, bare to slags flygehunder og én spissmus.",
+      "sources": [
+        "snl-maldivene"
+      ]
+    },
+    {
+      "id": "maldivene-14",
+      "title": "Tunfisk til hele verden",
+      "text": "Folk på Maldivene har alltid fisket. Mest fanger de tunfisk, som blir frosset, tørket eller lagt på boks. Den selges til blant annet Thailand, Storbritannia og Japan.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-pa-maldivene"
+      ]
+    },
+    {
+      "id": "maldivene-15",
+      "title": "Portugiserne ble i 17 år",
+      "text": "Maldivene har stort sett styrt seg selv. På 1500-tallet hersket portugiserne der i 17 år. Fra 1887 til 1965 var landet under britisk beskyttelse, men britene blandet seg lite inn.",
+      "sources": [
+        "snl-maldivenes-historie"
+      ]
+    },
+    {
+      "id": "maldivene-16",
+      "title": "Sultanen ble stemt bort",
+      "text": "I over 800 år var Maldivene styrt av sultaner. Landet ble selvstendig i 1965. Tre år senere stemte folket for å bli republikk, og siden har de hatt president.",
+      "sources": [
+        "snl-maldivenes-historie"
+      ],
+      "note": "1153-1968 = 815 år"
+    },
+    {
+      "id": "maldivene-17",
+      "title": "Flagget med halvmånen",
+      "text": "Flagget til Maldivene er rødt med et grønt felt i midten. Der er det en hvit halvmåne, som står for islam. De eldste flaggene var helt røde og formet som to trekanter.",
+      "sources": [
+        "snl-maldivenes-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "maldivene-18",
+      "title": "Nøtta som reiser med havet",
+      "text": "Kokosnøtter flyter. De kan drive med strømmen i rundt 120 døgn og likevel spire når de skyller i land. Slik har palmene spredt seg til mange øyer.",
+      "sources": [
+        "snl-kokospalme"
+      ]
+    },
+    {
+      "id": "maldivene-19",
+      "title": "Varmen bestemmer kjønnet",
+      "text": "Havskilpadder graver eggene ned i sanden på stranda, og sola ruger dem ut. Blir sanden varm, kommer det hunner. Er den kjøligere, blir det hanner.",
+      "sources": [
+        "snl-havskilpadder"
+      ]
+    },
+    {
+      "id": "maldivene-20",
+      "title": "Like varmt hele året",
+      "text": "På Maldivene er det rundt 28 grader i snitt hele året. Det er nesten ingen forskjell på den varmeste og den kaldeste måneden.",
+      "sources": [
+        "snl-maldivenes-geografi-og-klima"
+      ]
+    }
+  ]
+}

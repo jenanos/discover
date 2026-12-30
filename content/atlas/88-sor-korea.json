@@ -1,0 +1,216 @@
+{
+  "id": "sor-korea",
+  "order": 88,
+  "name": "Sør-Korea",
+  "label": "Land i Øst-Asia",
+  "place": "sor-korea",
+  "status": "published",
+  "accent": "#b9c8ff",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Seoul",
+      "sources": [
+        "snl-seoul"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "51,7 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "100 460 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "1950 m",
+      "sources": [
+        "snl-sor-koreas-geografi"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Databrikker",
+      "sources": [
+        "wits-kor"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-sor-korea.webp",
+    "caption": "Sør-Korea deler halvøya med Nord-Korea. En lang fjellkjede følger østkysten.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "sor-korea-1",
+      "title": "Kongen som laget et alfabet",
+      "text": "Kong Sejong mente at kinesiske tegn var for vanskelige for vanlige folk. I 1446 kom et helt nytt alfabet. I dag brukes det i både Sør- og Nord-Korea.",
+      "sources": [
+        "snl-koreansk"
+      ]
+    },
+    {
+      "id": "sor-korea-2",
+      "title": "Sanger fra Trøndelag",
+      "text": "Mange k-poplåter er laget av nordmenn. Gruppa Dsign Music fra Trøndelag har vært med på rundt 200 sanger for koreanske artister, som Girls' Generation og Red Velvet.",
+      "sources": [
+        "snl-k-pop"
+      ]
+    },
+    {
+      "id": "sor-korea-3",
+      "title": "Norsk feltsykehus i krigen",
+      "text": "Fra 1951 til 1954 drev Norge et feltsykehus i Sør-Korea. Det tok imot folk som var skadet i Koreakrigen. Nesten 99 av 100 pasienter overlevde.",
+      "sources": [
+        "snl-koreakrigen"
+      ]
+    },
+    {
+      "id": "sor-korea-4",
+      "title": "Krigen som aldri sluttet",
+      "text": "Koreakrigen endte med våpenhvile i 1953. Men Nord- og Sør-Korea har aldri skrevet under på en fredsavtale. Mellom tre og fire millioner mennesker døde i krigen.",
+      "sources": [
+        "snl-koreakrigen"
+      ]
+    },
+    {
+      "id": "sor-korea-5",
+      "title": "Først med trykte bøker",
+      "text": "Den eldste boka i verden som er trykt med løse typer av metall, kommer fra Korea. Den heter Jikji og er fra 1377. Det var før Gutenberg i Tyskland.",
+      "sources": [
+        "snl-boktrykkerkunst"
+      ]
+    },
+    {
+      "id": "sor-korea-6",
+      "title": "Åtte timer lang eksamen",
+      "text": "Skoleelever i Sør-Korea tar en eksamen som varer i rundt åtte timer. Den dekker ni fag. I 2020 hadde 70 prosent av de unge voksne høyere utdanning.",
+      "sources": [
+        "snl-skole-og-utdanning-i-sor-korea"
+      ]
+    },
+    {
+      "id": "sor-korea-7",
+      "title": "Spark som ble OL-idrett",
+      "text": "Taekwondo kommer fra Korea og ble OL-idrett i 2000. Trude Gundersen tok sølv for Norge det året. I 2008 fikk Nina Solheim også sølv.",
+      "sources": [
+        "snl-taekwondo"
+      ]
+    },
+    {
+      "id": "sor-korea-8",
+      "title": "Nobelprisen til Han Kang",
+      "text": "I 2024 fikk Han Kang Nobelprisen i litteratur. Hun var den første kvinnen fra Asia som fikk den. Boka hennes «Vegetarianeren» finnes på norsk.",
+      "sources": [
+        "snl-han-kang"
+      ]
+    },
+    {
+      "id": "sor-korea-9",
+      "title": "E-sport på TV",
+      "text": "Sør-Korea var tidlig ute med egne TV-kanaler for e-sport. Dataspillet StarCraft ble enormt populært der på slutten av 1990-tallet, lenge før resten av verden fulgte etter.",
+      "sources": [
+        "snl-e-sport"
+      ]
+    },
+    {
+      "id": "sor-korea-10",
+      "title": "Rapperen som erobret verden",
+      "text": "I 2012 kom «Gangnam Style» med den sørkoreanske rapperen Psy. Sangen ble en hit over hele verden og gjorde mange nysgjerrige på k-pop.",
+      "sources": [
+        "snl-k-pop"
+      ]
+    },
+    {
+      "id": "sor-korea-11",
+      "title": "Demonjegere som synger",
+      "text": "I 2025 kom tegnefilmen «Kpop: Demonjegerne» på Netflix. Etter noen måneder var den filmen flest hadde sett der noen gang. Sangen «Golden» gikk til topps i 15 land, også Norge.",
+      "sources": [
+        "snl-k-pop"
+      ]
+    },
+    {
+      "id": "sor-korea-12",
+      "title": "Byen som vokste til himmels",
+      "text": "I 1950 bodde det 1,6 millioner mennesker i Seoul. I 1977 var det 7,5 millioner. Da satte staten grenser for hvor mange som fikk flytte inn, og bygde nye byer rundt.",
+      "sources": [
+        "snl-seoul"
+      ]
+    },
+    {
+      "id": "sor-korea-13",
+      "title": "Laks for skip",
+      "text": "Sør-Korea er et av landene i Asia som Norge handler mest med. Norge selger blant annet laks og makrell dit. Sør-Korea er blant dem som bygger flest skip i verden.",
+      "sources": [
+        "snl-sor-korea",
+        "snl-okonomi-og-naringsliv-i-sor-korea"
+      ]
+    },
+    {
+      "id": "sor-korea-14",
+      "title": "Begynte med handel, ikke telefoner",
+      "text": "Samsung ble startet som et handelsselskap i Sør-Korea i 1938. Senere bygde gründeren sukkerfabrikk og ullfabrikk. Nå selger Samsung svært mye til utlandet.",
+      "sources": [
+        "snl-samsung"
+      ]
+    },
+    {
+      "id": "sor-korea-15",
+      "title": "Minst siden Lillehammer",
+      "text": "Sør-Korea hadde sommer-OL i Seoul i 1988 og vinter-OL i Pyeongchang i 2018. Pyeongchang var den minste OL-byen siden Lillehammer i 1994.",
+      "sources": [
+        "snl-seoul",
+        "snl-pyeongchang"
+      ]
+    },
+    {
+      "id": "sor-korea-16",
+      "title": "Flagg i balanse",
+      "text": "Sirkelen i det sørkoreanske flagget er yin og yang i rødt og blått, et symbol for fred og harmoni. De svarte strekene rundt står blant annet for sola, månen, jorda og himmelen.",
+      "sources": [
+        "snl-sor-koreas-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "sor-korea-17",
+      "title": "Fra landsby til storby",
+      "text": "I 1950 bodde bare 20 av 100 sørkoreanere i byer. I 2019 var det 81 av 100. Hele landet har forandret seg fra landsbygd til bysamfunn på én livstid.",
+      "sources": [
+        "snl-sor-koreas-befolkning"
+      ]
+    },
+    {
+      "id": "sor-korea-18",
+      "title": "Vulkanen på øya",
+      "text": "Det høyeste fjellet i Sør-Korea er en slokket vulkan. Den heter Halla-san og ligger på ei øy sør for fastlandet. Toppen er 1950 meter høy.",
+      "sources": [
+        "snl-sor-koreas-geografi"
+      ]
+    },
+    {
+      "id": "sor-korea-19",
+      "title": "Fra diktatur til folkestyre",
+      "text": "I 1987 demonstrerte folk i Sør-Korea til de fikk velge president selv. I 2024 innførte en president krigsrett. Det varte i mindre enn én dag, og han ble avsatt.",
+      "sources": [
+        "snl-sor-koreas-historie"
+      ]
+    },
+    {
+      "id": "sor-korea-20",
+      "title": "Dødsdømt, så president",
+      "text": "Kim Dae-jung ble dømt til døden i 1980 fordi han kjempet mot diktaturet. Han slapp unna og ble president i 1998. I 2000 fikk han Nobels fredspris for å ville forsones med Nord-Korea.",
+      "sources": [
+        "snl-kim-dae-jung"
+      ]
+    }
+  ]
+}

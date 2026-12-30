@@ -1,0 +1,223 @@
+{
+  "id": "malaysia",
+  "order": 94,
+  "name": "Malaysia",
+  "label": "Land i Sørøst-Asia",
+  "place": "malaysia",
+  "status": "published",
+  "accent": "#9fe0a0",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Kuala Lumpur",
+      "sources": [
+        "snl-kuala-lumpur"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "36,0 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "330 534 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "4095 m",
+      "sources": [
+        "snl-kinabalu"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Databrikker",
+      "sources": [
+        "wits-mys"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-malaysia.webp",
+    "caption": "Malaysia er delt i to av havet: på fastlandet og på øya Borneo.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "malaysia-1",
+      "title": "Kongen byttes hvert femte år",
+      "text": "Ni av delstatene i Malaysia har sin egen sultan eller fyrste. De velger en av seg selv til konge, og han sitter i fem år. Så er det tid for å velge på nytt.",
+      "sources": [
+        "snl-malaysias-politiske-system"
+      ]
+    },
+    {
+      "id": "malaysia-2",
+      "title": "Verdens største blomst",
+      "text": "I regnskogen vokser Rafflesia arnoldii, som har større blomster enn noen annen plante vi kjenner. Den lukter som et råttent dyr. Det lokker til seg fluer.",
+      "sources": [
+        "snl-atselblomst"
+      ]
+    },
+    {
+      "id": "malaysia-3",
+      "title": "Tårnene med bro i lufta",
+      "text": "De to Petronas-tårnene i Kuala Lumpur er 452 meter høye. En gang var de de høyeste husene i verden. Mellom dem går det en gangbro, 170 meter over gata.",
+      "sources": [
+        "snl-petronas-twin-towers"
+      ]
+    },
+    {
+      "id": "malaysia-4",
+      "title": "Mennesket i skogen",
+      "text": "Orangutangen lever i regnskogen på Borneo og Sumatra. Den er det største dyret som bor i trær. Ungene dier i sju år, helt til de er like gamle som en andreklassing.",
+      "sources": [
+        "snl-orangutang",
+        "snl-dyreliv-i-malaysia"
+      ]
+    },
+    {
+      "id": "malaysia-5",
+      "title": "Apen med den store nesa",
+      "text": "Neseapen finnes bare på Borneo. Hannen har den største nesa av alle aper og en stor, rund mage. Den kan veie over 20 kilo.",
+      "sources": [
+        "snl-neseape"
+      ]
+    },
+    {
+      "id": "malaysia-6",
+      "title": "Frukten som stinker",
+      "text": "Durian smaker godt, men lukter som kloakk eller sure sokker, sier mange. Frukten er full av pigger og kan veie tre kilo, så det er farlig å stå under treet når den faller.",
+      "sources": [
+        "snl-duriantre"
+      ]
+    },
+    {
+      "id": "malaysia-7",
+      "title": "Den minste bjørnen",
+      "text": "Malayabjørnen er den minste av alle bjørner i verden. Den spiser både planter og dyr og holder til i skogen.",
+      "sources": [
+        "snl-malayabjorn",
+        "snl-dyreliv-i-malaysia"
+      ]
+    },
+    {
+      "id": "malaysia-8",
+      "title": "Dyr som kan sveve",
+      "text": "I regnskogen i Malaysia finnes det ekorn, øgler, slanger og til og med frosker som kan sveve fra tre til tre.",
+      "sources": [
+        "snl-dyreliv-i-malaysia"
+      ]
+    },
+    {
+      "id": "malaysia-9",
+      "title": "Ord vi har lånt",
+      "text": "Bambus, ketsjup og orangutang er ord som har kommet til norsk fra malayisk. Kecap betyr saus, og ordet kommer egentlig fra Kina.",
+      "sources": [
+        "snl-malayisk"
+      ]
+    },
+    {
+      "id": "malaysia-10",
+      "title": "Si det to ganger",
+      "text": "I malayisk er det vanlig å si et ord to ganger på rad for å lage et nytt ord. Språket skrives med latinske bokstaver og har ord fra mange andre språk, blant annet arabisk.",
+      "sources": [
+        "snl-malayisk"
+      ]
+    },
+    {
+      "id": "malaysia-11",
+      "title": "Høyt over regnskogen",
+      "text": "Kinabalu på Borneo er 4095 meter høyt. Det er det høyeste fjellet mellom Himalaya og Ny-Guinea, og 1600 meter høyere enn Galdhøpiggen.",
+      "sources": [
+        "snl-kinabalu",
+        "snl-galdhopiggen"
+      ],
+      "note": "4095-2469 = 1626"
+    },
+    {
+      "id": "malaysia-12",
+      "title": "Startet med tinn",
+      "text": "Kuala Lumpur ble grunnlagt i 1857 av kinesiske gruvearbeidere som gravde etter tinn. I 2023 bodde det over åtte millioner mennesker i og rundt byen.",
+      "sources": [
+        "snl-kuala-lumpur"
+      ]
+    },
+    {
+      "id": "malaysia-13",
+      "title": "Landet i to deler",
+      "text": "Malaysia består av en del på fastlandet og en del på øya Borneo. Mellom dem er det hav. Til sammen er landet litt større enn Fastlands-Norge.",
+      "sources": [
+        "snl-malaysia",
+        "snl-malaysias-geografi",
+        "vb-areal"
+      ],
+      "note": "330534/323807 = 1,02"
+    },
+    {
+      "id": "malaysia-14",
+      "title": "Elefantene på Borneo",
+      "text": "På Borneo lever det en egen underart av elefanter, som er mindre enn andre elefanter i Asia. Det er bare rundt 2000 igjen, og 95 av 100 holder til i delstaten Sabah i Malaysia.",
+      "sources": [
+        "snl-dyreliv-i-malaysia"
+      ]
+    },
+    {
+      "id": "malaysia-15",
+      "title": "Halvparten av pengene fra gummi",
+      "text": "I 1961 kom halvparten av eksportinntektene i Malaysia fra gummi. Førti år senere var det bare fire prosent. Nå selger landet mest databrikker.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-malaysia",
+        "wits-mys"
+      ]
+    },
+    {
+      "id": "malaysia-16",
+      "title": "Mest palmeolje",
+      "text": "Bare Indonesia lager mer palmeolje enn Malaysia. I 2023 kom en firedel av all palmeolje i verden fra Malaysia. Store plantasjer med oljepalmer har tatt over der det før var skog.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-malaysia"
+      ]
+    },
+    {
+      "id": "malaysia-17",
+      "title": "Tre store folkegrupper",
+      "text": "I Malaysia bor malayer, kinesere og indere sammen. På skolen kan barna ha undervisning i malayisk, kinesisk eller tamil, og i tillegg lærer de engelsk.",
+      "sources": [
+        "snl-skole-og-utdanning-i-malaysia",
+        "snl-malaysias-historie"
+      ]
+    },
+    {
+      "id": "malaysia-18",
+      "title": "Skoleåret starter i januar",
+      "text": "I Malaysia begynner barna på skolen når de er sju år. Skoleåret går fra januar til november. Barneskolen varer i seks år, og nesten alle barn går der.",
+      "sources": [
+        "snl-skole-og-utdanning-i-malaysia"
+      ]
+    },
+    {
+      "id": "malaysia-19",
+      "title": "Badmintonens hovedkvarter",
+      "text": "Det internasjonale badmintonforbundet holder til i Kuala Lumpur i Malaysia. Fram til 2006 het det noe annet, men da skiftet det navn til Badminton World Federation.",
+      "sources": [
+        "snl-badminton"
+      ]
+    },
+    {
+      "id": "malaysia-20",
+      "title": "14 striper",
+      "text": "Flagget til Malaysia har 14 striper, en for hver av de 13 delstatene og en for hovedstadsområdet. Det første flagget, fra 1950, hadde bare 11.",
+      "sources": [
+        "snl-malaysias-flagg-og-vapen"
+      ]
+    }
+  ]
+}
