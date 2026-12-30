@@ -1,0 +1,220 @@
+{
+  "id": "usbekistan",
+  "order": 76,
+  "name": "Usbekistan",
+  "label": "Land i Sentral-Asia",
+  "place": "usbekistan",
+  "status": "draft",
+  "accent": "#9fd9ee",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Tasjkent",
+      "sources": [
+        "snl-tasjkent"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "37,1 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "448 920 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Khazret Sultan, 4643 m",
+      "sources": [
+        "snl-usbekistans-geografi"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Gull",
+      "sources": [
+        "wits-uzb"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-usbekistan.webp",
+    "caption": "I vest er det mest ørken. Folk bor langs elvene og i dalene i øst.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "usbekistan-1",
+      "title": "Mannen bak algoritmen",
+      "text": "Matematikeren al-Khwarizmi kom fra en familie i det som nå er Usbekistan. På latin ble navnet hans til «Algoritmus». Derfor heter oppskriftene som datamaskiner følger, algoritmer.",
+      "sources": [
+        "snl-mohamed-ibn-musa-al-khwarizm"
+      ]
+    },
+    {
+      "id": "usbekistan-2",
+      "title": "To grenser fra havet",
+      "text": "Usbekistan har ingen kyst, og det har ingen av nabolandene heller. Bare ett annet land i verden har det slik: lille Liechtenstein i Alpene.",
+      "sources": [
+        "snl-usbekistan",
+        "snl-liechtenstein"
+      ]
+    },
+    {
+      "id": "usbekistan-3",
+      "title": "Sjøen som ble en ørken",
+      "text": "Aralsjøen var en gang verdens fjerde største innsjø. Så ble vannet i elvene brukt på bomull. Nå er det en ny ørken på den gamle havbunnen. Den heter Aralkum.",
+      "sources": [
+        "snl-aralsjoen"
+      ]
+    },
+    {
+      "id": "usbekistan-4",
+      "title": "Den halte erobreren",
+      "text": "Timur Lenk ble skadet i kamp og haltet resten av livet. Likevel erobret han store deler av Asia på 1300-tallet. Hæren drepte svært mange. Hovedstaden hans var Samarkand.",
+      "sources": [
+        "snl-timur-lenk"
+      ]
+    },
+    {
+      "id": "usbekistan-5",
+      "title": "Tre skoler rundt et torg",
+      "text": "Torget Registan i Samarkand har tre store, gamle skoler rundt seg. De er dekket av fliser i blått og gull. Byen er 2500 år gammel og lå ved Silkeveien.",
+      "sources": [
+        "snl-samarkand"
+      ]
+    },
+    {
+      "id": "usbekistan-6",
+      "title": "Byen bak muren",
+      "text": "Gamlebyen i Khiva har en ti meter høy mur rundt seg. Her stoppet handelsfolk med karavanene sine før de skulle krysse ørkenen til Persia.",
+      "sources": [
+        "snl-khiva"
+      ]
+    },
+    {
+      "id": "usbekistan-7",
+      "title": "Boka alle leger leste",
+      "text": "Avicenna vokste opp i Bukhara og ble en berømt lege for tusen år siden. Boka hans samlet det grekere og arabere visste om medisin. Leger brukte den i flere hundre år.",
+      "sources": [
+        "snl-avicenna"
+      ]
+    },
+    {
+      "id": "usbekistan-8",
+      "title": "Sentral-Asias første T-bane",
+      "text": "T-banen i Tasjkent åpnet i 1976 og var den første i Sentral-Asia. Ti år før hadde jordskjelv ødelagt store deler av byen, så den måtte bygges opp på nytt.",
+      "sources": [
+        "snl-tasjkent"
+      ]
+    },
+    {
+      "id": "usbekistan-9",
+      "title": "En tråd på én kilometer",
+      "text": "Samarkand og Bukhara lå på Silkeveien. Silke lages av larver som spinner seg inn i en tråd. Fra bare ett lite hylster kan man få 500 til 1200 meter sammenhengende tråd.",
+      "sources": [
+        "snl-samarkand",
+        "snl-silke"
+      ]
+    },
+    {
+      "id": "usbekistan-10",
+      "title": "Verdens største sau",
+      "text": "I fjellene i Usbekistan lever argalisauen, verdens største sau. Hornene til hannen er snodd og kan bli 190 centimeter lange fra rot til spiss.",
+      "sources": [
+        "snl-dyreliv-i-usbekistan",
+        "snl-argalisau"
+      ]
+    },
+    {
+      "id": "usbekistan-11",
+      "title": "Gull i ørkenen",
+      "text": "I ørkenen Kysylkum ligger Muruntau, et av verdens største dagbrudd for gull. I 2022 ble det hentet ut rundt 100 tonn gull i Usbekistan.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-usbekistan"
+      ]
+    },
+    {
+      "id": "usbekistan-12",
+      "title": "Tråden farges før veving",
+      "text": "Ikat er stoff der mønsteret blir laget før veven er i gang. Garnet bindes stramt sammen, så noen steder ikke får farge. Derfor blir kantene i mønsteret litt uklare.",
+      "sources": [
+        "snl-ikat"
+      ]
+    },
+    {
+      "id": "usbekistan-13",
+      "title": "Folket med svart hatt",
+      "text": "I vest ligger Karakalpakstan, som har eget styre for en del saker. Navnet betyr svart hatt, men ingen vet sikkert hvorfor. I 2021 bodde det 1,6 millioner der.",
+      "sources": [
+        "snl-karakalpakstan",
+        "snl-dyreliv-i-usbekistan"
+      ]
+    },
+    {
+      "id": "usbekistan-14",
+      "title": "Havnebyen uten hav",
+      "text": "Moynaq var en havneby ved Aralsjøen med mange fiskere. Så trakk vannet seg bort. Sjøen ga jobb til rundt 40 000 fiskere før den tørket inn.",
+      "sources": [
+        "snl-aralsjoen"
+      ]
+    },
+    {
+      "id": "usbekistan-15",
+      "title": "En fugl i våpenet",
+      "text": "Riksvåpenet til Usbekistan viser eventyrfuglen Huma med vingene ute. Den sitter mellom bomull og hvete, for begge deler er viktig for landet.",
+      "sources": [
+        "snl-usbekistans-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "usbekistan-16",
+      "title": "Kvinnene spiller lutt",
+      "text": "Dutar er en lutt med to strenger. Rundt Tasjkent og i Ferganadalen er det ofte kvinner som spiller den. De har også uvanlig mange sanger.",
+      "sources": [
+        "snl-musikk-i-usbekistan"
+      ]
+    },
+    {
+      "id": "usbekistan-17",
+      "title": "Planter bare her",
+      "text": "Over 3700 slags planter vokser i Usbekistan. Rundt 20 prosent av dem finnes ikke andre steder. Lengst øst vokser det eplearter, lønn og valnøtt.",
+      "sources": [
+        "snl-dyreliv-i-usbekistan"
+      ]
+    },
+    {
+      "id": "usbekistan-18",
+      "title": "Erobret India",
+      "text": "Babur var i slekt med Timur Lenk. I 1526 tok han makten i Nord-India og grunnla Mogulriket. En av etterkommerne bygde Taj Mahal.",
+      "sources": [
+        "snl-timur-lenk",
+        "snl-mogulriket",
+        "snl-taj-mahal"
+      ]
+    },
+    {
+      "id": "usbekistan-19",
+      "title": "Byen med tepper og moskeer",
+      "text": "Folk har bodd i Bukhara i rundt 2500 år. UNESCO mener det er den best bevarte middelalderbyen i Sentral-Asia. Byen har også gitt navn til bukharateppene.",
+      "sources": [
+        "snl-bukhara"
+      ]
+    },
+    {
+      "id": "usbekistan-20",
+      "title": "Barna i bomullsåkrene",
+      "text": "Bomull har vært viktig for Usbekistan lenge. Landet har fått mye kritikk fordi barn og voksne ble tvunget til å plukke bomullen om høsten.",
+      "sources": [
+        "snl-usbekistan"
+      ]
+    }
+  ]
+}

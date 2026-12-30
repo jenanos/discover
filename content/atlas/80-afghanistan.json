@@ -1,0 +1,224 @@
+{
+  "id": "afghanistan",
+  "order": 80,
+  "name": "Afghanistan",
+  "label": "Land i Asia",
+  "place": "afghanistan",
+  "status": "draft",
+  "accent": "#e8c9a0",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Kabul",
+      "sources": [
+        "snl-kabul"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "43,8 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "652 870 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Noshaq, 7485 m",
+      "sources": [
+        "snl-afghanistans-geografi"
+      ]
+    },
+    {
+      "label": "Provinser",
+      "value": "34",
+      "sources": [
+        "snl-afghanistan"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-afghanistan.webp",
+    "caption": "Fjellkjeden Hindu Kush går tvers gjennom landet. Afghanistan har ingen kyst.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "afghanistan-1",
+      "title": "Blåfargen fra fjellet",
+      "text": "I over 4000 år har folk hentet den blå steinen lapis lazuli ut av fjellene i Afghanistan. Malere knuste den til pulver og laget blå maling av den.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-afghanistan",
+        "snl-lapis-lazuli"
+      ]
+    },
+    {
+      "id": "afghanistan-2",
+      "title": "Statuene som ble sprengt",
+      "text": "To kjempestore Buddhaer sto hugget inn i en fjellvegg i Bamiandalen i over 1500 år. I mars 2001 sprengte Taliban dem i stykker. Hele verden reagerte.",
+      "sources": [
+        "snl-bamian",
+        "snl-kunst-og-arkitektur-i-afghanistan"
+      ],
+      "note": "Hugget ut på 300- og 400-tallet: minst 1501 år"
+    },
+    {
+      "id": "afghanistan-3",
+      "title": "Over tjue flagg",
+      "text": "Afghanistan har byttet flagg mer enn 20 ganger siden 1900. Nesten hver gang noen nye tok makten, kom det et nytt. Talibans flagg er hvitt med svart skrift.",
+      "sources": [
+        "snl-afghanistans-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "afghanistan-4",
+      "title": "Jentene som ikke får gå på skolen",
+      "text": "Taliban tok makten igjen i august 2021. Kort tid etter ble det forbudt for jenter å gå på skole etter barneskolen. Slik var det også fra 1996 til 2001.",
+      "sources": [
+        "snl-skole-og-utdanning-i-afghanistan",
+        "snl-afghanistan"
+      ]
+    },
+    {
+      "id": "afghanistan-5",
+      "title": "Hund med langt, blankt hår",
+      "text": "Den afghanske mynden har hår som silke. Den er ikke bare pen, for i hjemlandet brukes den til å jakte på rev og kanin. Hannene er rundt 70 centimeter høye.",
+      "sources": [
+        "snl-afghansk-mynde"
+      ]
+    },
+    {
+      "id": "afghanistan-6",
+      "title": "Passet mellom to verdener",
+      "text": "Khyberpasset er en 53 kilometer lang vei gjennom fjellene mellom Afghanistan og Pakistan. Handelsfolk og hærer har brukt den i årtusener. Aleksander den store var en av dem.",
+      "sources": [
+        "snl-khyberpasset"
+      ]
+    },
+    {
+      "id": "afghanistan-7",
+      "title": "Snøleoparder på film",
+      "text": "I Afghanistan har forskere satt ut kameraer som tar bilder når dyr går forbi. Slik fant de ut at det lever nærmere 200 snøleoparder der, flere enn de trodde.",
+      "sources": [
+        "snl-dyreliv-i-afghanistan"
+      ]
+    },
+    {
+      "id": "afghanistan-8",
+      "title": "Frukt og nøtter",
+      "text": "Rundt Kandahar dyrker folk druer, meloner og granatepler. I 2019 var lakrisekstrakt, rosiner og fiken det Afghanistan solgte mest av til andre land.",
+      "sources": [
+        "snl-kandahar",
+        "wits-afg"
+      ]
+    },
+    {
+      "id": "afghanistan-9",
+      "title": "Folk på vandring",
+      "text": "Rundt 1970 var omkring to millioner afghanere nomader. De flyttet mellom fjellet og lavlandet for å finne gress til dyrene. Krig og tørke har gjort at langt færre lever slik nå.",
+      "sources": [
+        "snl-afghanistans-befolkning"
+      ]
+    },
+    {
+      "id": "afghanistan-10",
+      "title": "Nordmenn i krig",
+      "text": "Rundt 9200 norske soldater tjenestegjorde i Afghanistan mellom 2001 og 2021. Ti av dem mistet livet. Mange arbeidet i provinsen Faryab nordvest i landet.",
+      "sources": [
+        "snl-norge-i-afghanistan-krigen",
+        "snl-afghanistan"
+      ]
+    },
+    {
+      "id": "afghanistan-11",
+      "title": "Dikteren som ble tyrkisk",
+      "text": "Rumi ble født i Balkh, i det som nå er Afghanistan. Familien flyktet fra mongolene og havnet i Tyrkia. Diktene hans om kjærlighet blir fortsatt lest over hele verden.",
+      "sources": [
+        "snl-jalal-al-din-rumi"
+      ]
+    },
+    {
+      "id": "afghanistan-12",
+      "title": "To språk side om side",
+      "text": "Afghanistan har to offisielle språk, pashto og dari. Dari er nesten det samme som persisk i Iran. Folk fra ulike grupper bruker ofte dari når de snakker sammen.",
+      "sources": [
+        "snl-afghanistans-befolkning",
+        "snl-afghanistan"
+      ]
+    },
+    {
+      "id": "afghanistan-13",
+      "title": "Da musikken ble stille",
+      "text": "Under Taliban fra 1996 til 2001 var musikk nesten helt forbudt, og instrumenter ble ødelagt. Etterpå kom sangene tilbake. Siden 2021 har musikere igjen fått problemer.",
+      "sources": [
+        "snl-musikk-i-afghanistan"
+      ]
+    },
+    {
+      "id": "afghanistan-14",
+      "title": "Supermakten som trakk seg ut",
+      "text": "Sovjetunionen gikk inn i Afghanistan i 1979 og ble der i ti år. De klarte ikke å vinne. Soldatene dro hjem i 1989, og så begynte en borgerkrig.",
+      "sources": [
+        "snl-afghanistan",
+        "snl-afghanistans-historie"
+      ]
+    },
+    {
+      "id": "afghanistan-15",
+      "title": "En hage fra en keiser",
+      "text": "I Kabul ligger Baburs hage. Den ble laget på 1500-tallet av Babur, keiseren som grunnla Mogulriket i India. Byen ligger høyt, rundt 1800 meter over havet.",
+      "sources": [
+        "snl-kabul",
+        "snl-mogulriket"
+      ]
+    },
+    {
+      "id": "afghanistan-16",
+      "title": "Et råd av eldste",
+      "text": "Når noe er vanskelig, har folk i Afghanistan ofte samlet seg til en jirga. Det er et råd der de eldste diskuterer helt til alle er enige.",
+      "sources": [
+        "snl-afghanistan"
+      ]
+    },
+    {
+      "id": "afghanistan-17",
+      "title": "Blå moské ved en grav",
+      "text": "I byen Mazar-e Sharif står en moské dekket av blå fliser. Mange afghanere tror at Ali, som var gift med datteren til profeten Muhammad, ligger gravlagt der.",
+      "sources": [
+        "snl-mazar-e-sharif"
+      ]
+    },
+    {
+      "id": "afghanistan-18",
+      "title": "Høye fjell i en smal arm",
+      "text": "Lengst øst har Afghanistan en lang og smal arm som når helt til Kina. Den heter Vakhankorridoren, og fjellene der er over 7000 meter høye.",
+      "sources": [
+        "snl-afghanistans-geografi",
+        "snl-afghanistan"
+      ]
+    },
+    {
+      "id": "afghanistan-19",
+      "title": "Tunnelen under passet",
+      "text": "Fjellene i Hindu Kush deler landet i to. Ved Salangpasset går det en 2,3 kilometer lang veitunnel, så biler slipper over toppen. Et annet pass brukte Aleksander den store.",
+      "sources": [
+        "snl-hindu-kush"
+      ]
+    },
+    {
+      "id": "afghanistan-20",
+      "title": "Afghanere i Norge",
+      "text": "I 2025 bodde det rundt 20 000 mennesker i Norge som hadde flyttet hit fra Afghanistan, eller som var født her med foreldre derfra.",
+      "sources": [
+        "snl-afghanistan"
+      ]
+    }
+  ]
+}

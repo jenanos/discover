@@ -1,0 +1,225 @@
+{
+  "id": "ost-timor",
+  "order": 99,
+  "name": "Øst-Timor",
+  "label": "Land i Sørøst-Asia",
+  "place": "ost-timor",
+  "status": "draft",
+  "accent": "#ffd0a8",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Dili",
+      "sources": [
+        "snl-dili"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "1,4 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "14 870 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "2986 m",
+      "sources": [
+        "snl-ost-timors-geografi"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Råolje",
+      "sources": [
+        "wits-tmp"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-ost-timor.webp",
+    "caption": "Øst-Timor har den østlige delen av øya, og et lite område i vest.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "ost-timor-1",
+      "title": "Et av verdens yngste land",
+      "text": "Øst-Timor ble selvstendig i 2002. Da hadde landet først vært portugisisk koloni og så okkupert av Indonesia fra 1975 til 1999.",
+      "sources": [
+        "snl-ost-timors-historie",
+        "snl-ost-timor"
+      ]
+    },
+    {
+      "id": "ost-timor-2",
+      "title": "Oljefond etter norsk oppskrift",
+      "text": "Øst-Timor har olje, akkurat som Norge. I 2005 laget landet et oljefond med det norske fondet som mønster. Norge har også hjulpet til med å bygge opp oljeforvaltningen.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-ost-timor",
+        "snl-ost-timors-utenrikspolitikk"
+      ]
+    },
+    {
+      "id": "ost-timor-3",
+      "title": "Fredsprisen i 1996",
+      "text": "Biskop Carlos Belo og José Ramos-Horta fikk Nobels fredspris i 1996 for arbeidet for Øst-Timor. Ramos-Horta ble senere president i landet.",
+      "sources": [
+        "snl-josi-ramos-horta",
+        "snl-carlos-felipe-ximenes-belo"
+      ]
+    },
+    {
+      "id": "ost-timor-4",
+      "title": "Fra fengsel til president",
+      "text": "Xanana Gusmão var leder i kampen mot Indonesia og ble dømt til fengsel på livstid i 1992. Ti år senere ble han den første presidenten i Øst-Timor.",
+      "sources": [
+        "snl-xanana-gusm-o"
+      ]
+    },
+    {
+      "id": "ost-timor-5",
+      "title": "Duftende tre",
+      "text": "Fra gammelt av var Timor kjent for sandeltre. Oljen i treet brukes i parfyme. Så mye ble hogd at skogene nesten var borte i 1920-årene.",
+      "sources": [
+        "snl-ost-timors-historie",
+        "snl-sandeltre"
+      ]
+    },
+    {
+      "id": "ost-timor-6",
+      "title": "Et land av barn",
+      "text": "Øst-Timor har mange barn. I 2024 var 39 prosent av folket under 15 år, og bare fem prosent var over 65.",
+      "sources": [
+        "snl-ost-timors-befolkning"
+      ]
+    },
+    {
+      "id": "ost-timor-7",
+      "title": "Kvinner med trommer",
+      "text": "Likurai er en gammel dans med trommer fra Øst-Timor. Kvinnene danset den for å ønske mennene velkommen hjem etter et slag.",
+      "sources": [
+        "snl-musikk-i-ost-timor"
+      ]
+    },
+    {
+      "id": "ost-timor-8",
+      "title": "En halv øy og litt til",
+      "text": "Øst-Timor er den østlige halvdelen av øya Timor. I tillegg har landet et lite område langt vest på øya, omringet av Indonesia.",
+      "sources": [
+        "snl-timor",
+        "snl-ost-timor"
+      ]
+    },
+    {
+      "id": "ost-timor-9",
+      "title": "Pungdyr i trærne",
+      "text": "I Øst-Timor lever kuskusen, et pungdyr. Ungen bor først i pungen til moren og rir deretter på ryggen hennes. De fleste andre dyr på øya har kommet fra Asia.",
+      "sources": [
+        "snl-dyreliv-i-ost-timor",
+        "snl-kuskuser"
+      ]
+    },
+    {
+      "id": "ost-timor-10",
+      "title": "Over 25 slags flaggermus",
+      "text": "Det er få slags pattedyr i Øst-Timor, men mer enn 25 av dem er flaggermus. Det er også sett over 210 fuglearter, blant annet papegøyer.",
+      "sources": [
+        "snl-dyreliv-i-ost-timor"
+      ]
+    },
+    {
+      "id": "ost-timor-11",
+      "title": "Nesten åtte av ti sa ja",
+      "text": "I 1999 fikk folk i Øst-Timor stemme over framtiden sin. 78,5 prosent ville ha et eget land og ikke være en del av Indonesia.",
+      "sources": [
+        "snl-ost-timor"
+      ]
+    },
+    {
+      "id": "ost-timor-12",
+      "title": "Fjell nesten på 3000 meter",
+      "text": "Det høyeste fjellet i Øst-Timor heter Tatamailau og er 2986 meter. Landet er lite, men toppen er over 500 meter høyere enn Galdhøpiggen.",
+      "sources": [
+        "snl-ost-timor",
+        "snl-galdhopiggen"
+      ],
+      "note": "2986-2469 = 517"
+    },
+    {
+      "id": "ost-timor-13",
+      "title": "Portugisisk i Asia",
+      "text": "Tetum og portugisisk er offisielle språk i Øst-Timor, men bare en av fem forstår portugisisk. Det kommer av at Portugal hadde landet som koloni.",
+      "sources": [
+        "snl-ost-timors-befolkning",
+        "snl-ost-timor"
+      ]
+    },
+    {
+      "id": "ost-timor-14",
+      "title": "Våpen og bok i merket",
+      "text": "Riksvåpenet til Øst-Timor viser et fjell med en stjerne som lyser på ei åpen bok. Under ligger et gevær, et spyd og en bue.",
+      "sources": [
+        "snl-ost-timors-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "ost-timor-15",
+      "title": "Håpets stjerne",
+      "text": "Flagget til Øst-Timor er rødt, gult og svart. Den hvite stjernen står for håpet om en bedre framtid, og det røde for kampen for frihet.",
+      "sources": [
+        "snl-ost-timors-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "ost-timor-16",
+      "title": "Ei øy uten folk",
+      "text": "Øya Jaco ligger bare 600 meter fra kysten av Øst-Timor. Ingen bor der. Landet har også ei større øy i nord, som heter Atauro.",
+      "sources": [
+        "snl-ost-timor"
+      ]
+    },
+    {
+      "id": "ost-timor-17",
+      "title": "Yngst i ASEAN",
+      "text": "I oktober 2025 ble Øst-Timor med i ASEAN, der landene i Sørøst-Asia samarbeider. Nå er alle elleve landene i området med.",
+      "sources": [
+        "snl-asean"
+      ]
+    },
+    {
+      "id": "ost-timor-18",
+      "title": "Mest olje og gass",
+      "text": "Omkring 90 prosent av inntektene til Øst-Timor kommer fra olje og gass. Ellers er kaffe en av de viktigste varene landet selger.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-ost-timor"
+      ]
+    },
+    {
+      "id": "ost-timor-19",
+      "title": "Lang tørketid",
+      "text": "Det regner mest fra november til mai i Øst-Timor. Resten av året er tørt. Hvert tredje eller fjerde år blir tørken ekstra lang.",
+      "sources": [
+        "snl-ost-timors-geografi",
+        "snl-ost-timor"
+      ]
+    },
+    {
+      "id": "ost-timor-20",
+      "title": "Fredspris og Raftopris",
+      "text": "José Ramos-Horta fikk Raftoprisen i Bergen i 1993, på vegne av folket på Øst-Timor. Tre år senere kom Nobels fredspris.",
+      "sources": [
+        "snl-josi-ramos-horta",
+        "snl-raftoprisen"
+      ]
+    }
+  ]
+}

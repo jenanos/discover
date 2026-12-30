@@ -1,0 +1,222 @@
+{
+  "id": "myanmar",
+  "order": 89,
+  "name": "Myanmar",
+  "label": "Land i Sørøst-Asia",
+  "place": "myanmar",
+  "status": "draft",
+  "accent": "#ffd98a",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Naypyidaw",
+      "sources": [
+        "snl-naypyidaw"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "54,9 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "676 578 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "5881 m",
+      "sources": [
+        "snl-myanmars-geografi"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Naturgass",
+      "sources": [
+        "wits-mmr"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-myanmar.webp",
+    "caption": "Elva Ayeyarwady renner gjennom landet og ut i et stort delta i sør.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "myanmar-1",
+      "title": "Den gylne pagoden",
+      "text": "I Yangon ruver Shwedagon, en pagode med et 99 meter høyt spir dekket av gull. Den er det helligste stedet for buddhister i Myanmar. Byen vokste fram rundt den.",
+      "sources": [
+        "snl-yangon"
+      ]
+    },
+    {
+      "id": "myanmar-2",
+      "title": "Røde steiner fra Mogok",
+      "text": "De mest ettertraktede rubinene i verden kommer fra området Mogok i Myanmar. Landet er også kjent for safirer og jade.",
+      "sources": [
+        "snl-rubin",
+        "snl-myanmar"
+      ]
+    },
+    {
+      "id": "myanmar-3",
+      "title": "Flyttet hovedstaden uten å si fra",
+      "text": "En dag i november 2005 begynte styresmaktene å flytte hovedstaden, uten forvarsel. Den nye byen fikk navnet Naypyidaw og ligger over 300 kilometer nord for den gamle.",
+      "sources": [
+        "snl-naypyidaw",
+        "snl-yangon"
+      ]
+    },
+    {
+      "id": "myanmar-4",
+      "title": "Nobeltale 21 år for sent",
+      "text": "Aung San Suu Kyi fikk fredsprisen i 1991, men satt i husarrest. Sønnene hentet den for henne. Først i 2012 kunne hun komme til Oslo og holde talen sin.",
+      "sources": [
+        "snl-aung-san-suu-kyi"
+      ]
+    },
+    {
+      "id": "myanmar-5",
+      "title": "Kuppet i 2021",
+      "text": "I februar 2021 tok militæret makten i Myanmar. Den folkevalgte lederen Aung San Suu Kyi ble arrestert og dømt til til sammen 33 års fengsel.",
+      "sources": [
+        "snl-aung-san-suu-kyi",
+        "snl-myanmar"
+      ]
+    },
+    {
+      "id": "myanmar-6",
+      "title": "Etter Trygve Lie",
+      "text": "Nordmannen Trygve Lie var den første generalsekretæren i FN. Den tredje kom fra Myanmar og het U Thant. Han hadde jobben fra 1961 til 1971.",
+      "sources": [
+        "snl-trygve-lie",
+        "snl-u-thant"
+      ]
+    },
+    {
+      "id": "myanmar-7",
+      "title": "Burma ble Myanmar",
+      "text": "Fram til 1989 het landet Burma på engelsk. Så bestemte militæret at det skulle hete Myanmar. Begge navnene er gamle og betyr det samme.",
+      "sources": [
+        "snl-myanmar"
+      ]
+    },
+    {
+      "id": "myanmar-8",
+      "title": "Bokstaven som ikke høres",
+      "text": "R-en til slutt i Myanmar finnes ikke på burmesisk. Den ble lagt til fordi engelskmenn da ville uttale navnet omtrent riktig.",
+      "sources": [
+        "snl-burmesisk"
+      ]
+    },
+    {
+      "id": "myanmar-9",
+      "title": "Elefanter på jobb",
+      "text": "Myanmar har mange elefanter. Annethvert år blir noen av de ville fanget og lært opp til å arbeide. I skogene finnes også gaur, som er verdens største villfe.",
+      "sources": [
+        "snl-dyreliv-i-myanmar"
+      ]
+    },
+    {
+      "id": "myanmar-10",
+      "title": "Høna kommer fra jungelen",
+      "text": "I lavlandet i Myanmar lever bankivahøna. Alle tamhøns stammer fra den. Neste gang du spiser egg, kan du takke en fugl fra skogene i Asia.",
+      "sources": [
+        "snl-dyreliv-i-myanmar"
+      ]
+    },
+    {
+      "id": "myanmar-11",
+      "title": "Harpe formet som en bue",
+      "text": "Saung er en harpe som er bøyd som en bue. Den har eldgamle tradisjoner i Myanmar og blir fortsatt spilt. I nabolandene er slike instrumenter gått ut av bruk.",
+      "sources": [
+        "snl-musikk-i-myanmar"
+      ]
+    },
+    {
+      "id": "myanmar-12",
+      "title": "Trommer rundt hele spilleren",
+      "text": "I et tradisjonelt orkester i Myanmar sitter en av musikerne midt i en sirkel. Rundt seg har de trommer og små gonger som er stemt i ulike toner.",
+      "sources": [
+        "snl-musikk-i-myanmar"
+      ]
+    },
+    {
+      "id": "myanmar-13",
+      "title": "Tre av fire teaktrær",
+      "text": "Teak er et hardt og verdifullt treslag. Myanmar har mer enn tre firedeler av all teak i verden som kan hogges. Teaken herfra har ofte vært regnet som den beste.",
+      "sources": [
+        "snl-myanmar",
+        "snl-teak"
+      ]
+    },
+    {
+      "id": "myanmar-14",
+      "title": "Den store gamle byen",
+      "text": "Bagan var hovedstad i Myanmar for tusen år siden og en av de mest praktfulle byene i Asia. Etter at mongolene kom i 1287, ble byen litt etter litt forlatt.",
+      "sources": [
+        "snl-myanmars-historie"
+      ]
+    },
+    {
+      "id": "myanmar-15",
+      "title": "En gang verdens største på ris",
+      "text": "Da britene styrte landet, solgte Myanmar en tid mer ris til utlandet enn noe annet land. Fortsatt brukes halvparten av jordene til ris.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-myanmar"
+      ]
+    },
+    {
+      "id": "myanmar-16",
+      "title": "George Orwell var politimann her",
+      "text": "Forfatteren George Orwell skrev «Kamerat Napoleon» og «1984». Som ung var han politimann i Burma i fem år. Det han så der, gjorde ham til motstander av kolonier.",
+      "sources": [
+        "snl-george-orwell"
+      ]
+    },
+    {
+      "id": "myanmar-17",
+      "title": "Norske selskaper flyttet inn",
+      "text": "Da Myanmar åpnet seg for verden etter 2011, kom norske Telenor, Statkraft og Equinor for å investere. I 2021 tok militæret makten igjen.",
+      "sources": [
+        "snl-myanmar"
+      ]
+    },
+    {
+      "id": "myanmar-18",
+      "title": "Over 5800 meter",
+      "text": "Hkakabo Razi er 5881 meter høyt og ligger helt nord i Myanmar, ved grensen til Kina. Det er mer enn dobbelt så høyt som Galdhøpiggen.",
+      "sources": [
+        "snl-myanmars-geografi",
+        "snl-galdhopiggen"
+      ],
+      "note": "5881/2469 = 2,4"
+    },
+    {
+      "id": "myanmar-19",
+      "title": "Tre årstider",
+      "text": "Myanmar har ikke fire årstider, men tre. Fra november er det kjølig, fra mars er det veldig varmt, og fra mai til oktober regner det.",
+      "sources": [
+        "snl-myanmar"
+      ]
+    },
+    {
+      "id": "myanmar-20",
+      "title": "135 folkegrupper",
+      "text": "Myanmar regner offisielt med 135 folkegrupper, men tallet er omstridt. Rohingyaene er ikke godkjent. Rundt 800 000 av dem flyktet til Bangladesh i 2016 og 2017.",
+      "sources": [
+        "snl-myanmar",
+        "snl-myanmars-befolkning"
+      ]
+    }
+  ]
+}

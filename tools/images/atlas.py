@@ -164,6 +164,10 @@ def render(key, data, out, geo):
 
     depth = np.clip(-z, 0, 6000)
     sea = ramp(depth, [(0, '#1d4663'), (200, '#153a56'), (2000, '#0e2a42'), (6000, '#081a2c')]) * (.55 + .45 * shade[..., None])
+    if c.get('atoll'):
+        # Grunt hav rundt korallrevene, tonet inn over de siste meterne.
+        reef = np.clip((c['atoll'] - depth) / (c['atoll'] * .6), 0, 1)[..., None]
+        sea = sea * (1 - .75 * reef) + .75 * reef * hexrgb('#4fc3c8')
     top = c.get('topp', 3500)
     h = np.clip(z, 0, None) / top
     other = ramp(h, [(0, '#24323d'), (.5, '#33424d'), (1, '#4f5c65')]) * (.35 + .65 * shade[..., None])

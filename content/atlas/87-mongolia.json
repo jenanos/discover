@@ -1,0 +1,226 @@
+{
+  "id": "mongolia",
+  "order": 87,
+  "name": "Mongolia",
+  "label": "Land i Sentral-Asia",
+  "place": "mongolia",
+  "status": "draft",
+  "accent": "#a8d4ff",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Ulan Bator",
+      "sources": [
+        "snl-ulan-bator"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "3,6 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "1 564 116 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "4374 m",
+      "sources": [
+        "snl-mongolia"
+      ]
+    },
+    {
+      "label": "Mest eksport (2022)",
+      "value": "Kull",
+      "sources": [
+        "wits-mng"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-mongolia.webp",
+    "caption": "Gobiørkenen dekker sørsiden av landet. Fjellene ligger i nord og vest.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "mongolia-1",
+      "title": "Kaldest av alle hovedsteder",
+      "text": "Ulan Bator er den kaldeste hovedstaden i verden. Gjennomsnittet for hele året er null grader. Vintrene er lange og tørre, og somrene er korte og varme.",
+      "sources": [
+        "snl-mongolia"
+      ]
+    },
+    {
+      "id": "mongolia-2",
+      "title": "Riket som nådde til Polen",
+      "text": "På 1200-tallet styrte mongolene det største sammenhengende riket som har vært. Det gikk fra Korea til Polen og var større enn dagens Kina og Russland til sammen.",
+      "sources": [
+        "snl-mongolriket"
+      ]
+    },
+    {
+      "id": "mongolia-3",
+      "title": "Gutten som het Smed",
+      "text": "Djengis khan het egentlig Temudsjin, som betyr «smed». Han mistet faren da han var ni år. Senere samlet han mongolene og la under seg store deler av Asia.",
+      "sources": [
+        "snl-djengis-khan"
+      ]
+    },
+    {
+      "id": "mongolia-4",
+      "title": "Synger to toner på én gang",
+      "text": "I Mongolia finnes sangere som kan synge tostemt helt alene. De holder en dyp tone i strupen og lager en lys melodi over. Det kalles strupesang.",
+      "sources": [
+        "snl-musikk-i-mongolia",
+        "snl-strupesong"
+      ]
+    },
+    {
+      "id": "mongolia-5",
+      "title": "God plass til alle",
+      "text": "Mongolia er nesten fem ganger så stort som Fastlands-Norge, men hadde bare 3,6 millioner innbyggere i 2025. Det er det tynnest befolkede selvstendige landet i verden.",
+      "sources": [
+        "snl-mongolia",
+        "vb-folketall",
+        "vb-areal"
+      ],
+      "note": "1564116/323807 = 4,8"
+    },
+    {
+      "id": "mongolia-6",
+      "title": "Villhesten som kom hjem",
+      "text": "Den mongolske villhesten er på størrelse med en ponni. Til slutt fantes den nesten bare i europeiske dyreparker. Nå lever den på steppen igjen, blant annet i en nasjonalpark.",
+      "sources": [
+        "snl-dyreliv-i-mongolia",
+        "snl-przewalskihest"
+      ]
+    },
+    {
+      "id": "mongolia-7",
+      "title": "Huset man tar med seg",
+      "text": "Mange mongoler bor i jurt. Det er et rundt telt av filt. Rundt 30 prosent av folket flytter på seg med dyrene, hele eller deler av året.",
+      "sources": [
+        "snl-mongolia",
+        "snl-jurt"
+      ]
+    },
+    {
+      "id": "mongolia-8",
+      "title": "Skole langt hjemmefra",
+      "text": "Barn i familier som flytter med dyrene, må ofte bo på internat eller hos slektninger når de går på skole. Likevel kan nesten alle lese: 98 av 100 i 2021.",
+      "sources": [
+        "snl-skole-og-utdanning-i-mongolia"
+      ]
+    },
+    {
+      "id": "mongolia-9",
+      "title": "Jeger fra dinosaurenes tid",
+      "text": "Dinosauren Velociraptor levde i dagens Mongolia og Kina for rundt 75 millioner år siden. Den hadde store øyne, lange armer og fingre som kunne gripe. Forskerne tror den var smart.",
+      "sources": [
+        "snl-velociraptor"
+      ]
+    },
+    {
+      "id": "mongolia-10",
+      "title": "Ørken i regnskygge",
+      "text": "Gobi er en av de største ørkenene i Asia og dekker en tredel av Mongolia. Den er tørr fordi den ligger i regnskyggen av høye fjell, blant annet Himalaya.",
+      "sources": [
+        "snl-mongolia",
+        "snl-gobi"
+      ]
+    },
+    {
+      "id": "mongolia-11",
+      "title": "Kameler med to pukler",
+      "text": "I ørkenen i Mongolia lever noen av de siste ville kamelene. Det er kanskje bare 400 igjen. En voksen kamel kan veie 700 kilo og har to pukler.",
+      "sources": [
+        "snl-dyreliv-i-mongolia",
+        "snl-kamel"
+      ]
+    },
+    {
+      "id": "mongolia-12",
+      "title": "Katt med flatt hode",
+      "text": "På steppen i Mongolia lever pallaskatten. Den veier bare 2,5–5 kilo og har et bredt, kort hode med små, runde ører. Den spiser mest mus og andre gnagere.",
+      "sources": [
+        "snl-dyreliv-i-mongolia"
+      ]
+    },
+    {
+      "id": "mongolia-13",
+      "title": "Bryting, buer og hester",
+      "text": "De mest populære idrettene i Mongolia er mongolsk bryting, bueskyting og ridning. Bueskyting er populært i Bhutan også. Der er det nasjonalsporten.",
+      "sources": [
+        "snl-mongolia",
+        "snl-bhutan"
+      ]
+    },
+    {
+      "id": "mongolia-14",
+      "title": "Norsk jazz på steppen",
+      "text": "Hvert år er det jazzfestival i Mongolia. Den heter «Giant Steppes of Jazz», og flere norske musikere har spilt der. I 2012 kom presidenten i Mongolia på besøk til Norge.",
+      "sources": [
+        "snl-mongolia",
+        "snl-mongolias-utenrikspolitikk"
+      ]
+    },
+    {
+      "id": "mongolia-15",
+      "title": "Et tegn fullt av symboler",
+      "text": "Det gule tegnet på flagget til Mongolia heter soyombo. Øverst er det en flamme, og så kommer sol og måne. De er symboler fra et folk som levde her før vår tidsregning.",
+      "sources": [
+        "snl-mongolias-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "mongolia-16",
+      "title": "Høyere enn Finse",
+      "text": "Mongolia er et av de høyeste landene i verden. Halvparten ligger over 1400 meter. Finse, den høyeste jernbanestasjonen i Norge, ligger på 1222 meter.",
+      "sources": [
+        "snl-mongolias-geografi",
+        "snl-finse"
+      ]
+    },
+    {
+      "id": "mongolia-17",
+      "title": "Myk ull fra kjemmede geiter",
+      "text": "Kasjmir er den fine underulla til geiter som lever der det er kaldt og høyt. Geitene blir kjemmet for hånd. Rundt en femdel av kasjmiren i verden kommer fra Mongolia.",
+      "sources": [
+        "snl-kasjmir"
+      ]
+    },
+    {
+      "id": "mongolia-18",
+      "title": "Landet i midten",
+      "text": "Mongolia har bare to naboer: Russland i nord og Kina på alle andre kanter. Kina styrte landet til 1911. Fra 1924 var det kommunistisk og nær knyttet til Sovjetunionen, helt til 1990.",
+      "sources": [
+        "snl-mongolia",
+        "snl-mongolias-historie"
+      ]
+    },
+    {
+      "id": "mongolia-19",
+      "title": "Lånte skrift av en fange",
+      "text": "Djengis khan ville ha et skriftspråk. En skriver han hadde tatt til fange, laget det av skrifta til et annet folk. I dag skriver de fleste i Mongolia med russiske bokstaver.",
+      "sources": [
+        "snl-mongolsk"
+      ]
+    },
+    {
+      "id": "mongolia-20",
+      "title": "Den hemmelige graven",
+      "text": "Graven til Djengis khan er aldri funnet. Et sagn forteller at tjenerne og soldatene som var med på begravelsen, ble drept for at stedet skulle være hemmelig.",
+      "sources": [
+        "snl-djengis-khan"
+      ]
+    }
+  ]
+}

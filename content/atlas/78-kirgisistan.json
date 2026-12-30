@@ -1,0 +1,226 @@
+{
+  "id": "kirgisistan",
+  "order": 78,
+  "name": "Kirgisistan",
+  "label": "Land i Sentral-Asia",
+  "place": "kirgisistan",
+  "status": "draft",
+  "accent": "#f2b6a0",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Bisjkek",
+      "sources": [
+        "snl-bisjkek"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "7,3 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "199 950 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Pik Pobedy, 7439 m",
+      "sources": [
+        "snl-kirgisistans-geografi"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Gull",
+      "sources": [
+        "wits-kgz"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-kirgisistan.webp",
+    "caption": "Tre firedeler av Kirgisistan er fjell. Innsjøen i øst heter Issyk-Kul.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "kirgisistan-1",
+      "title": "Taket i teltet er på flagget",
+      "text": "Midt på flagget til Kirgisistan er det en gul sol med et kryssmønster. Mønsteret er taket i en jurt, det første du ser når du våkner i det runde teltet.",
+      "sources": [
+        "snl-kirgisistans-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "kirgisistan-2",
+      "title": "Den varme sjøen",
+      "text": "Issyk-Kul betyr den varme sjøen. Den ligger 1608 meter over havet og er 702 meter dyp. Vannet er litt salt, fordi det ikke renner noen elv ut av sjøen.",
+      "sources": [
+        "snl-issyk-kul"
+      ]
+    },
+    {
+      "id": "kirgisistan-3",
+      "title": "Et dikt på 200 000 linjer",
+      "text": "Fortellingen om helten Manas er på rundt 200 000 verselinjer. Den handler om hvordan han og familien hans kjempet mot fiender. Folk har lært den utenat og framført den.",
+      "sources": [
+        "snl-kirgisistans-litteratur"
+      ]
+    },
+    {
+      "id": "kirgisistan-4",
+      "title": "Førti stammer",
+      "text": "Sola på flagget har 40 stråler, én for hver stamme som helten Manas samlet. Tallet 40 finnes også i navnet på folket. En forklaring er at det betyr førti jenter.",
+      "sources": [
+        "snl-kirgisere",
+        "snl-kirgisistans-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "kirgisistan-5",
+      "title": "Katten med lang hale",
+      "text": "Snøleoparden lever høyt i fjellene i Kirgisistan. Halen kan bli over én meter, nesten like lang som kroppen. Den hjelper katten å holde balansen i bratte skrenter.",
+      "sources": [
+        "snl-snoleopard",
+        "snl-dyreliv-i-kirgisistan"
+      ]
+    },
+    {
+      "id": "kirgisistan-6",
+      "title": "Høyt over havet",
+      "text": "Hele 40 prosent av Kirgisistan ligger over 3000 meter. Så høyt er det ikke noe sted i Norge. Det høyeste fjellet er 7439 meter, tre ganger så høyt som Galdhøpiggen.",
+      "sources": [
+        "snl-kirgisistan",
+        "snl-kirgisistans-geografi",
+        "snl-galdhopiggen"
+      ],
+      "note": "7439 / 2469 = 3,0"
+    },
+    {
+      "id": "kirgisistan-7",
+      "title": "Sang i stedet for hei",
+      "text": "I Kirgisistan finnes det egne sanger for å hilse når to møtes. Mange er også flinke til å finne på sangtekster mens de synger.",
+      "sources": [
+        "snl-musikk-i-kirgisistan"
+      ]
+    },
+    {
+      "id": "kirgisistan-8",
+      "title": "Folket som flyttet med dyra",
+      "text": "Kirgiserne har levd som gjetere med sauer, geiter, jakokser og hester. Fortsatt flytter noen med dyrene opp i fjellet om sommeren og ned igjen når det blir kaldt.",
+      "sources": [
+        "snl-kirgisere",
+        "snl-kirgisistan"
+      ]
+    },
+    {
+      "id": "kirgisistan-9",
+      "title": "Gullgruve over 4000 meter",
+      "text": "Gruva Kumtor ligger mer enn 4000 meter over havet. Den er en av de høyeste gullgruvene i verden. I 2023 var gull det landet solgte mest av til utlandet.",
+      "sources": [
+        "snl-kumtor",
+        "wits-kgz"
+      ]
+    },
+    {
+      "id": "kirgisistan-10",
+      "title": "Kjærlighetshistorien fra steppen",
+      "text": "Forfatteren Tsjingis Ajtmatov ble verdenskjent for boka «Dsjamilja», en kjærlighetshistorie fra Kirgisistan. Flere av bøkene hans er oversatt til norsk.",
+      "sources": [
+        "snl-kirgisistans-litteratur",
+        "snl-tsjingis-ajtmatov"
+      ]
+    },
+    {
+      "id": "kirgisistan-11",
+      "title": "Oksen med pels til bakken",
+      "text": "Jakoksen har så lang pels at den kan nå ned til bakken. Den tåler kulde og tynn luft. Folk får melk, kjøtt og ull av den, og bruker møkka som brensel.",
+      "sources": [
+        "snl-jak"
+      ]
+    },
+    {
+      "id": "kirgisistan-12",
+      "title": "Munnharpe som i Norge",
+      "text": "Munnharpa blir brukt i folkemusikken i Kirgisistan, akkurat som i Norge. Andre vanlige instrumenter er en lutt med tre strenger og en fele med to.",
+      "sources": [
+        "snl-kirgisistan",
+        "snl-musikk-i-kirgisistan"
+      ]
+    },
+    {
+      "id": "kirgisistan-13",
+      "title": "Byen på Silkeveien",
+      "text": "Osj er en av de eldste byene i Sentral-Asia. Handelsfolk på Silkeveien stoppet der. På 1200-tallet ødela mongolene byen, men den ble bygd opp igjen.",
+      "sources": [
+        "snl-osj"
+      ]
+    },
+    {
+      "id": "kirgisistan-14",
+      "title": "Kvinnen som ble president",
+      "text": "Roza Otunbajeva ledet Kirgisistan fra 2010 til 2011. Hun er den eneste kvinnen som har vært statsoverhode i et av landene i Sentral-Asia.",
+      "sources": [
+        "snl-kirgisistans-samtidshistorie"
+      ]
+    },
+    {
+      "id": "kirgisistan-15",
+      "title": "Revolusjon med blomsternavn",
+      "text": "I 2005 gikk folk ut i gatene fordi de var lei av fusk og dårlige tider. Presidenten måtte gå av. Opprøret kalles tulipanrevolusjonen. Fem år senere ble også den neste presidenten kastet.",
+      "sources": [
+        "snl-kirgisistans-samtidshistorie",
+        "snl-kirgisistan"
+      ]
+    },
+    {
+      "id": "kirgisistan-16",
+      "title": "Hovedstaden byttet navn",
+      "text": "Bisjkek het Frunze fra 1926 til 1991, etter en leder i den røde hæren. Byen har brede gater og mange parker. I 2017 bodde det nesten én million der.",
+      "sources": [
+        "snl-bisjkek",
+        "snl-kirgisistans-historie"
+      ]
+    },
+    {
+      "id": "kirgisistan-17",
+      "title": "Kinesere som ble igjen",
+      "text": "Dunganerne er etterkommere av muslimer som flyktet fra Kina på slutten av 1800-tallet. Språket deres ligner kinesisk, men de skriver det med de samme bokstavene som russisk.",
+      "sources": [
+        "snl-dunganer"
+      ]
+    },
+    {
+      "id": "kirgisistan-18",
+      "title": "Fra ovn til fryser",
+      "text": "Om sommeren er det målt 44 grader rundt Bisjkek. I dalene kan gjennomsnittet i januar være ned mot 18 kuldegrader. Oppe i fjellet er det enda kaldere.",
+      "sources": [
+        "snl-klima-i-kirgisistan"
+      ]
+    },
+    {
+      "id": "kirgisistan-19",
+      "title": "Fuglen som slipper bein",
+      "text": "Lammegribben lever i fjellene i Kirgisistan. Den liker beinmarg best. For å få tak i den slipper fuglen knoklene ned på stein fra stor høyde, så de knuser.",
+      "sources": [
+        "snl-lammegribb",
+        "snl-dyreliv-i-kirgisistan"
+      ]
+    },
+    {
+      "id": "kirgisistan-20",
+      "title": "Strøm fra elvene",
+      "text": "Elva Naryn starter høyt i fjellene, og der er det bygd store kraftverk. I 2022 kom 85 prosent av strømmen i Kirgisistan fra vannkraft. Det ligner på Norge.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-kirgisistan"
+      ]
+    }
+  ]
+}

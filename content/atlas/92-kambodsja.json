@@ -1,0 +1,219 @@
+{
+  "id": "kambodsja",
+  "order": 92,
+  "name": "Kambodsja",
+  "label": "Land i Sørøst-Asia",
+  "place": "kambodsja",
+  "status": "draft",
+  "accent": "#ffc2a1",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Phnom Penh",
+      "sources": [
+        "snl-phnom-penh"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "17,8 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "181 035 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "1813 m",
+      "sources": [
+        "snl-kambodsjas-geografi"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Solceller",
+      "sources": [
+        "wits-khm"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-kambodsja.webp",
+    "caption": "Innsjøen Tonlé-Sap midt i landet blir mange ganger så stor i regntiden.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "kambodsja-1",
+      "title": "Innsjøen som vokser",
+      "text": "I tørketiden er innsjøen Tonlé-Sap 2700 kvadratkilometer. Når regnet kommer, presser Mekong vann inn i den. Da kan den bli 16 000 kvadratkilometer, nesten seks ganger så stor.",
+      "sources": [
+        "snl-tonli-sap"
+      ],
+      "note": "16000/2700 = 5,9"
+    },
+    {
+      "id": "kambodsja-2",
+      "title": "Byen som ble et tempel",
+      "text": "Angkor Wat ble bygd på 1100-tallet. Tempelet er 65 meter høyt og har fem tårn som ligner maiskolber. Hele tempelområdet er like stort som 280 fotballbaner.",
+      "sources": [
+        "snl-angkor"
+      ],
+      "note": "200 ha / 0,714 ha = 280"
+    },
+    {
+      "id": "kambodsja-3",
+      "title": "Tårn med fire ansikter",
+      "text": "Tempelet Bayon i Angkor hadde 49 store tårn. På hvert av dem er det hugget ut fire ansikter, som ser i hver sin himmelretning. 37 av tårnene står fortsatt.",
+      "sources": [
+        "snl-angkor"
+      ]
+    },
+    {
+      "id": "kambodsja-4",
+      "title": "Kanskje verdens største by",
+      "text": "Rundt år 1200 kan byen Angkor Thom ha hatt en million innbyggere. Da kan den ha vært den største byen i verden.",
+      "sources": [
+        "snl-angkor"
+      ]
+    },
+    {
+      "id": "kambodsja-5",
+      "title": "Et tempel på flagget",
+      "text": "Midt på flagget til Kambodsja er det et hvitt tempel med tre tårn. Det er Angkor Wat. Tempelet har vært på nesten alle flaggene landet har hatt.",
+      "sources": [
+        "snl-kambodsjas-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "kambodsja-6",
+      "title": "Fire år med skrekk",
+      "text": "Fra 1975 til 1979 styrte Røde Khmer Kambodsja. Folk ble jaget ut av byene for å arbeide på jordene. Forskere mener at mellom 1,7 og 2 millioner mennesker døde.",
+      "sources": [
+        "snl-rode-khmer"
+      ]
+    },
+    {
+      "id": "kambodsja-7",
+      "title": "Farlig å bruke briller",
+      "text": "Røde Khmer ville bli kvitt alle som hadde utdanning. Det kunne være nok å ha på seg briller. Skolene ble stengt, og 75 prosent av lærerne ble drept eller flyktet.",
+      "sources": [
+        "snl-rode-khmer",
+        "snl-skole-og-utdanning-i-kambodsja"
+      ]
+    },
+    {
+      "id": "kambodsja-8",
+      "title": "Da penger ble forbudt",
+      "text": "I 1975 bestemte Røde Khmer at det var år null. Penger ble avskaffet, religion ble forbudt, og ingen fikk eie noe selv.",
+      "sources": [
+        "snl-rode-khmer"
+      ]
+    },
+    {
+      "id": "kambodsja-9",
+      "title": "Et ungt land",
+      "text": "Nesten 29 prosent av folket i Kambodsja var under 15 år i 2023. Etter 1979 ble det født svært mange barn.",
+      "sources": [
+        "snl-kambodsjas-befolkning"
+      ]
+    },
+    {
+      "id": "kambodsja-10",
+      "title": "Konge to ganger",
+      "text": "Norodom Sihanouk ble konge i 1941 og gikk av i 1955 for å drive med politikk. I 1993 ble han konge på nytt. Nå er sønnen hans konge.",
+      "sources": [
+        "snl-norodom-sihanouk"
+      ]
+    },
+    {
+      "id": "kambodsja-11",
+      "title": "Dansen som kom tilbake",
+      "text": "Kambodsja har hatt ballett siden 1400-tallet. Apsara er den klassiske dansen, og den ble populær igjen på 1950-tallet. I dag danser Den kongelige ballett i Phnom Penh.",
+      "sources": [
+        "snl-kambodsja"
+      ]
+    },
+    {
+      "id": "kambodsja-12",
+      "title": "Skygger på scenen",
+      "text": "Skyggeteater har vært kjent i Kambodsja siden 1400-tallet. Et orkester spiller på gonger, xylofoner og trommer, mens figurene kaster skygger som forteller historier.",
+      "sources": [
+        "snl-kambodsja",
+        "snl-musikk-i-kambodsja"
+      ]
+    },
+    {
+      "id": "kambodsja-13",
+      "title": "Ord uten mellomrom",
+      "text": "På khmer settes ordene rett etter hverandre uten mellomrom. Mellomrommet brukes bare mellom setninger, omtrent der vi setter punktum. Prøvdetåleseennorskbokslik!",
+      "sources": [
+        "snl-khmer-sprak"
+      ]
+    },
+    {
+      "id": "kambodsja-14",
+      "title": "En av verdens beste fiskesjøer",
+      "text": "Det er 850 fiskearter i innsjøen Tonlé-Sap. Den er blant de rikeste stedene i verden for fiske i ferskvann. Fisk er en viktig del av maten i Kambodsja.",
+      "sources": [
+        "snl-kambodsja",
+        "snl-okonomi-og-naringsliv-i-kambodsja"
+      ]
+    },
+    {
+      "id": "kambodsja-15",
+      "title": "Lave fjell",
+      "text": "Det høyeste fjellet i Kambodsja er 1813 meter. Tre firedeler av landet er en stor, flat slette rundt Mekong og Tonlé-Sap.",
+      "sources": [
+        "snl-kambodsjas-geografi"
+      ]
+    },
+    {
+      "id": "kambodsja-16",
+      "title": "Pagoden av sølv",
+      "text": "Det kongelige palasset i Phnom Penh ble bygd i 1866. Der ligger også sølvpagoden. Byen vokste fram der tre elver møtes.",
+      "sources": [
+        "snl-phnom-penh"
+      ]
+    },
+    {
+      "id": "kambodsja-17",
+      "title": "Nesten samme folk overalt",
+      "text": "Over 95 prosent av innbyggerne i Kambodsja hører til khmerfolket (2020). Det er mer likt enn i noe annet land i Sørøst-Asia.",
+      "sources": [
+        "snl-kambodsjas-befolkning"
+      ]
+    },
+    {
+      "id": "kambodsja-18",
+      "title": "Skogen forsvinner",
+      "text": "I 2010 var 60 prosent av Kambodsja dekket av skog. I 2023 var det 42 prosent. Hogst og krig har også gjort at tigre og andre store dyr er blitt sjeldne.",
+      "sources": [
+        "snl-kambodsja"
+      ]
+    },
+    {
+      "id": "kambodsja-19",
+      "title": "Da riket var stort",
+      "text": "På 1100-tallet styrte kongene i Angkor også deler av det som nå er Thailand, Laos, Vietnam og Myanmar. De bygde store anlegg for å lede vann til rismarkene.",
+      "sources": [
+        "snl-angkor"
+      ]
+    },
+    {
+      "id": "kambodsja-20",
+      "title": "Elefantfjellene",
+      "text": "Ut mot kysten i Kambodsja ligger Elefantfjellene. De går helt ned til havet. Utenfor er det flere øyer, og den største er på 100 kvadratkilometer.",
+      "sources": [
+        "snl-kambodsjas-geografi"
+      ]
+    }
+  ]
+}

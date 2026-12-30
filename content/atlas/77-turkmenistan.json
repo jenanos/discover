@@ -1,0 +1,221 @@
+{
+  "id": "turkmenistan",
+  "order": 77,
+  "name": "Turkmenistan",
+  "label": "Land i Sentral-Asia",
+  "place": "turkmenistan",
+  "status": "draft",
+  "accent": "#a9e2b4",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Asjkhabad",
+      "sources": [
+        "snl-turkmenistan"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "7,6 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "491 210 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Andel ørken",
+      "value": "90 prosent",
+      "sources": [
+        "snl-turkmenistan"
+      ]
+    },
+    {
+      "label": "Selvstendig siden",
+      "value": "1991",
+      "sources": [
+        "snl-turkmenistan"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-turkmenistan.webp",
+    "caption": "Ørkenen Karakum fyller nesten hele landet. Folk bor i oasene i sør og øst.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "turkmenistan-1",
+      "title": "Døra til helvete",
+      "text": "I ørkenen i Turkmenistan er det et krater som har brent siden 1971. Bakken raste sammen da noen boret etter gass, og geologene tente på. Krateret er 70 meter bredt.",
+      "sources": [
+        "snl-darvaza-gasskrater"
+      ]
+    },
+    {
+      "id": "turkmenistan-2",
+      "title": "Presidenten i gull",
+      "text": "Landets første president reiste en 12 meter høy statue av seg selv, dekket med gull. Den sto på en 75 meter høy bue og dreide seg etter sola. I 2010 ble den flyttet ut av sentrum.",
+      "sources": [
+        "snl-turkmenistans-historie"
+      ]
+    },
+    {
+      "id": "turkmenistan-3",
+      "title": "Et teppe på flagget",
+      "text": "Flagget til Turkmenistan har en stripe med fem teppemønstre, ett for hver stamme eller landsdel. Turkmenerne er kjent for tepper som er knyttet for hånd.",
+      "sources": [
+        "snl-turkmenistans-flagg-og-vapen",
+        "snl-turkmener"
+      ]
+    },
+    {
+      "id": "turkmenistan-4",
+      "title": "Tannlegen som ble president",
+      "text": "Gurbanguly Berdymukhamedov var utdannet tannlege før han ble president i Turkmenistan. I 2022 gikk han av, og sønnen hans overtok.",
+      "sources": [
+        "snl-gurbanguly-berdymukhamedov"
+      ]
+    },
+    {
+      "id": "turkmenistan-5",
+      "title": "En elv laget av mennesker",
+      "text": "Karakumkanalen fører vann 1400 kilometer gjennom ørkenen. Uten den kunne ikke hovedstaden og bomullsåkrene fått nok vann. Men Aralsjøen fikk mindre.",
+      "sources": [
+        "snl-amu-darja",
+        "snl-aralsjoen"
+      ]
+    },
+    {
+      "id": "turkmenistan-6",
+      "title": "Byen som ble borte",
+      "text": "Merv var en stor by ved Silkeveien, der handelsfolk møttes. På 1200-tallet ødela mongolene den. Den ble bygd opp igjen, men ble aldri like viktig.",
+      "sources": [
+        "snl-merv"
+      ]
+    },
+    {
+      "id": "turkmenistan-7",
+      "title": "Byttet bokstaver tre ganger",
+      "text": "Turkmensk ble skrevet med arabiske bokstaver til 1927. Så kom latinske bokstaver, og fra 1940 russiske. På 1990-tallet gikk landet tilbake til latinske.",
+      "sources": [
+        "snl-turkmensk"
+      ]
+    },
+    {
+      "id": "turkmenistan-8",
+      "title": "Skjelvet i 1948",
+      "text": "I 1948 ødela et jordskjelv det meste av hovedstaden Asjkhabad. Byen ligger ved foten av fjellene mot Iran, der det ofte er skjelv.",
+      "sources": [
+        "snl-asjkhabad"
+      ]
+    },
+    {
+      "id": "turkmenistan-9",
+      "title": "Måneder med nye navn",
+      "text": "President Nijazov kalte seg Turkmenbashi, turkmenernes far. Han ga tre av årets måneder nye navn: etter seg selv, etter moren sin og etter læreren sin.",
+      "sources": [
+        "snl-turkmenistans-historie"
+      ]
+    },
+    {
+      "id": "turkmenistan-10",
+      "title": "Sangen som måtte skrives om",
+      "text": "I den første linja i nasjonalsangen sto det at president Nijazov skulle være udødelig. Han døde i 2006. Da ble teksten skrevet om, og navnet hans ble fjernet.",
+      "sources": [
+        "snl-turkmenistans-nasjonalsang"
+      ]
+    },
+    {
+      "id": "turkmenistan-11",
+      "title": "Eselet som ligner en hest",
+      "text": "Halveselet lever i ørkenen i Turkmenistan og noen få andre land. Det er den arten av esel som ligner mest på en hest.",
+      "sources": [
+        "snl-halvesel",
+        "snl-dyreliv-i-turkmenistan"
+      ]
+    },
+    {
+      "id": "turkmenistan-12",
+      "title": "Slanger og øgler",
+      "text": "Tørr og varm ørken passer godt for krypdyr. I Turkmenistan lever det nesten 100 slags slanger og øgler. Norge har til sammenligning bare fem arter.",
+      "sources": [
+        "snl-dyreliv-i-turkmenistan",
+        "snl-krypdyr"
+      ]
+    },
+    {
+      "id": "turkmenistan-13",
+      "title": "Blomster om våren",
+      "text": "Mesteparten av året er landskapet tørt og brunt. Men om våren blomstrer valmuer og ville tulipaner. Tulipaner vokste vilt i Asia lenge før de kom til hagene i Europa på 1500-tallet.",
+      "sources": [
+        "snl-planteliv-i-turkmenistan",
+        "snl-tulipan"
+      ]
+    },
+    {
+      "id": "turkmenistan-14",
+      "title": "Lite regn",
+      "text": "I ørkenen i Turkmenistan faller det bare rundt 80 millimeter nedbør på et helt år. I fjellene kommer det nesten fire ganger så mye, men det er også lite.",
+      "sources": [
+        "snl-turkmenistans-geografi"
+      ]
+    },
+    {
+      "id": "turkmenistan-15",
+      "title": "Folk på flyttefot",
+      "text": "I hundrevis av år flyttet de fleste turkmenere rundt med dyrene sine. De var delt i mange stammer. På 1700- og 1800-tallet begynte flere å bo fast i oasene.",
+      "sources": [
+        "snl-turkmenistans-befolkning"
+      ]
+    },
+    {
+      "id": "turkmenistan-16",
+      "title": "Gass i store mengder",
+      "text": "Turkmenistan har mye naturgass, som blir solgt til utlandet i lange rør. Planen er å bygge et 1800 kilometer langt rør gjennom Afghanistan til Pakistan og India.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-turkmenistan"
+      ]
+    },
+    {
+      "id": "turkmenistan-17",
+      "title": "Dikteren alle kjenner",
+      "text": "Makhtumguli levde på 1700-tallet og regnes som landets største dikter. Han skrev om følelser, men også dikt som skulle lære folk noe.",
+      "sources": [
+        "snl-turkmenistans-litteratur"
+      ]
+    },
+    {
+      "id": "turkmenistan-18",
+      "title": "Norge og Turkmenistan",
+      "text": "Norske Riksantikvaren har hjulpet Turkmenistan med å ta vare på gamle kulturminner, sammen med UNESCO. Handelen er liten. I 2024 solgte Norge varer dit for åtte millioner kroner.",
+      "sources": [
+        "snl-turkmenistan"
+      ]
+    },
+    {
+      "id": "turkmenistan-19",
+      "title": "Tolv år på skolen",
+      "text": "Barna i Turkmenistan begynner på skolen når de er seks år. Skolen er gratis og varer i tolv år. I 2014 kunne nesten alle over 15 år lese og skrive.",
+      "sources": [
+        "snl-skole-og-utdanning-i-turkmenistan"
+      ]
+    },
+    {
+      "id": "turkmenistan-20",
+      "title": "Havn ved en innsjø",
+      "text": "Byen Turkmenbasji ligger ved Det kaspiske hav, som egentlig er en innsjø. Herfra går det ferge til Aserbajdsjan og Iran. Byen er oppkalt etter presidenten som døde i 2006.",
+      "sources": [
+        "snl-turkmenbasji",
+        "snl-turkmenistans-historie",
+        "snl-kaspihavet"
+      ]
+    }
+  ]
+}

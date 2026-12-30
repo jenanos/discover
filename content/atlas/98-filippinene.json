@@ -1,0 +1,226 @@
+{
+  "id": "filippinene",
+  "order": 98,
+  "name": "Filippinene",
+  "label": "Land i Sørøst-Asia",
+  "place": "filippinene",
+  "status": "draft",
+  "accent": "#a9d3ff",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Manila",
+      "sources": [
+        "snl-manila"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "116,8 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "300 000 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "2954 m",
+      "sources": [
+        "snl-filippinene"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Databrikker",
+      "sources": [
+        "wits-phl"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-filippinene.webp",
+    "caption": "Filippinene har 7107 øyer. Luzon i nord er den største.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "filippinene-1",
+      "title": "Flagget som kan snus",
+      "text": "I fredstid har flagget til Filippinene det blå feltet øverst. Når landet er i krig, snur de det, så det røde feltet kommer øverst. Rødt står for mot.",
+      "sources": [
+        "snl-filippinenes-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "filippinene-2",
+      "title": "Oppkalt etter en konge",
+      "text": "Filippinene har navn etter kong Filip 2. av Spania. Spania styrte øyene i over 300 år, fra 1565 til 1898. Så tok USA over.",
+      "sources": [
+        "snl-filippinene",
+        "snl-filippinenes-historie"
+      ],
+      "note": "1898-1565 = 333"
+    },
+    {
+      "id": "filippinene-3",
+      "title": "Magellan kom ikke hjem",
+      "text": "Ferdinand Magellan ledet reisen som ble den første rundt jorda, men han kom ikke hjem selv. I 1521 ble han drept i en kamp på en av øyene i Filippinene.",
+      "sources": [
+        "snl-ferdinand-magellan"
+      ]
+    },
+    {
+      "id": "filippinene-4",
+      "title": "Fredspris til en journalist",
+      "text": "Maria Ressa startet nettavisa Rappler for å avsløre juks og falske nyheter. I 2021 fikk hun Nobels fredspris for å ha kjempet for ytringsfriheten.",
+      "sources": [
+        "snl-maria-ressa"
+      ]
+    },
+    {
+      "id": "filippinene-5",
+      "title": "Ørnen som finnes ett sted",
+      "text": "Apeørnen regnes som verdens største ørn, og den finnes bare på Filippinene. Den lever i fjellskogene på øya Mindanao og er sjelden.",
+      "sources": [
+        "snl-filippinene",
+        "snl-dyreliv-pa-filippinene"
+      ]
+    },
+    {
+      "id": "filippinene-6",
+      "title": "Våknet etter 600 år",
+      "text": "Vulkanen Pinatubo hadde vært rolig i over 600 år da den fikk et kraftig utbrudd i 1991. Asken sto 30 kilometer til værs, og 100 000 mennesker mistet hjemmet.",
+      "sources": [
+        "snl-pinatubo"
+      ]
+    },
+    {
+      "id": "filippinene-7",
+      "title": "Den travleste vulkanen",
+      "text": "Mayon er den mest aktive vulkanen i Filippinene. Mellom 2000 og 2018 hadde den ti utbrudd. Likevel ligger det en by ved foten av den.",
+      "sources": [
+        "snl-mayon"
+      ]
+    },
+    {
+      "id": "filippinene-8",
+      "title": "Dypere enn Everest er høyt",
+      "text": "Øst for Filippinene er havet 10 540 meter dypt. Sto Mount Everest på bunnen der, ville det være mer enn halvannen kilometer vann over toppen.",
+      "sources": [
+        "snl-filippinergropen",
+        "snl-mount-everest"
+      ],
+      "note": "10540-8849 = 1691"
+    },
+    {
+      "id": "filippinene-9",
+      "title": "7107 øyer",
+      "text": "Filippinene har 7107 øyer. Mer enn halvparten har ikke fått navn. De elleve største er til sammen 93 prosent av landet.",
+      "sources": [
+        "snl-filippinenes-geografi"
+      ],
+      "note": "2787/7107 = 39 % har navn"
+    },
+    {
+      "id": "filippinene-10",
+      "title": "Millioner jobber i utlandet",
+      "text": "I 2023 arbeidet over to millioner filippinere i andre land. Hjemme bodde det 116,8 millioner i 2025, på et område som er litt mindre enn Fastlands-Norge.",
+      "sources": [
+        "snl-filippinene",
+        "vb-folketall"
+      ]
+    },
+    {
+      "id": "filippinene-11",
+      "title": "Skole på tre språk",
+      "text": "De første skoleårene lærer barna på morsmålet sitt. Fra fjerde klasse går undervisningen over til filipino og engelsk. Det finnes over 100 språk i landet.",
+      "sources": [
+        "snl-skole-og-utdanning-pa-filippinene"
+      ]
+    },
+    {
+      "id": "filippinene-12",
+      "title": "Det kristne landet i Asia",
+      "text": "Filippinene er det eneste landet i Sørøst-Asia der de aller fleste er kristne. 86 prosent er katolikker. Spanierne kom med kristendommen da de tok over øyene på 1500-tallet.",
+      "sources": [
+        "snl-filippinene"
+      ]
+    },
+    {
+      "id": "filippinene-13",
+      "title": "Verdensmester i åtte klasser",
+      "text": "Bokseren Manny Pacquiao fra Filippinene er den eneste som har vunnet VM-titler i åtte vektklasser. Den letteste var 51 kilo, den tyngste 70.",
+      "sources": [
+        "snl-manny-pacquiao"
+      ]
+    },
+    {
+      "id": "filippinene-14",
+      "title": "Folket tok makten tilbake",
+      "text": "Ferdinand Marcos var president i Filippinene i 21 år, og styrte lenge med unntakstilstand. I 1986 gjorde soldater mytteri, og svært mange støttet dem. Marcos forlot landet.",
+      "sources": [
+        "snl-ferdinand-marcos"
+      ],
+      "note": "1986-1965 = 21"
+    },
+    {
+      "id": "filippinene-15",
+      "title": "Fløyte for nesa",
+      "text": "I nord på Filippinene finnes det en fløyte som man blåser i med nesa. I sør er orkestre med mange gonger fortsatt populære.",
+      "sources": [
+        "snl-musikk-pa-filippinene"
+      ]
+    },
+    {
+      "id": "filippinene-16",
+      "title": "Åtte solstråler",
+      "text": "På flagget til Filippinene er det en gul sol med åtte stråler. De står for åtte provinser som gjorde opprør mot Spania i 1898.",
+      "sources": [
+        "snl-filippinenes-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "filippinene-17",
+      "title": "Kokosnøtter for hele verden",
+      "text": "Filippinene er en av de største produsentene av kokosnøtter i verden. Landet selger også bananer, ananas, sukker og orkideer til andre land.",
+      "sources": [
+        "snl-filippinene",
+        "snl-okonomi-og-naringsliv-pa-filippinene"
+      ]
+    },
+    {
+      "id": "filippinene-18",
+      "title": "25 millioner i én by",
+      "text": "I 2025 bodde det rundt 25 millioner mennesker i og rundt Manila. Det er mer enn fire ganger så mange som i hele Norge.",
+      "sources": [
+        "snl-manila",
+        "vb-folketall"
+      ],
+      "note": "25/5,6 = 4,5"
+    },
+    {
+      "id": "filippinene-19",
+      "title": "Bøffelen på én øy",
+      "text": "Mindorobøffelen finnes bare i jungelen på øya Mindoro i Filippinene. Det er igjen mellom 100 og 200 av dem i hele verden.",
+      "sources": [
+        "snl-dyreliv-pa-filippinene"
+      ]
+    },
+    {
+      "id": "filippinene-20",
+      "title": "Orkaner fra havet",
+      "text": "Nord i Filippinene blir ofte truffet av tyfoner. Det er tropiske orkaner i denne delen av Stillehavet, med vind på over 33 meter i sekundet.",
+      "sources": [
+        "snl-filippinene",
+        "snl-tyfon"
+      ]
+    }
+  ]
+}

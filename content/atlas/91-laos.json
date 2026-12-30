@@ -1,0 +1,227 @@
+{
+  "id": "laos",
+  "order": 91,
+  "name": "Laos",
+  "label": "Land i Sørøst-Asia",
+  "place": "laos",
+  "status": "draft",
+  "accent": "#a5e6c8",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Vientiane",
+      "sources": [
+        "snl-vientiane"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "7,9 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "236 800 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "2819 m",
+      "sources": [
+        "snl-laos-geografi"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Gull",
+      "sources": [
+        "wits-lao"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-laos.webp",
+    "caption": "Laos har ingen kyst. Elva Mekong følger grensen mot Thailand.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "laos-1",
+      "title": "En million elefanter",
+      "text": "Det første riket i Laos ble grunnlagt i 1353. Det het Lan Xang, som betyr «millioner elefanters land». Fortsatt lever det noen elefanter i Laos.",
+      "sources": [
+        "snl-laos-historie",
+        "snl-laos"
+      ]
+    },
+    {
+      "id": "laos-2",
+      "title": "Sletta med steinkrukkene",
+      "text": "På en slette i Laos står mer enn 2100 store krukker av stein. De er rundt 1500 til 2500 år gamle og ble brukt da folk begravde sine døde.",
+      "sources": [
+        "snl-krukkesletta"
+      ]
+    },
+    {
+      "id": "laos-3",
+      "title": "Den asiatiske enhjørningen",
+      "text": "I 1992 oppdaget forskere et stort dyr ingen av dem kjente til: saolaen. Den lever i skogene mellom Laos og Vietnam og har to lange, rette horn.",
+      "sources": [
+        "snl-saola",
+        "snl-dyreliv-i-laos"
+      ]
+    },
+    {
+      "id": "laos-4",
+      "title": "Batteriet i Sørøst-Asia",
+      "text": "Laos lager mye strøm av vannkraft og selger nesten 75 prosent av strømmen sin til naboland. Derfor kalles landet «batteriet i Sørøst-Asia».",
+      "sources": [
+        "snl-laos"
+      ]
+    },
+    {
+      "id": "laos-5",
+      "title": "Norsk vannkraft i jungelen",
+      "text": "Norske selskaper har vært med på vannkraft i Laos siden 1990-årene. Norge har også hjulpet til med å rydde bomber etter Vietnamkrigen.",
+      "sources": [
+        "snl-laos-utenrikspolitikk",
+        "snl-laos"
+      ]
+    },
+    {
+      "id": "laos-6",
+      "title": "Orgel man blåser i",
+      "text": "Kaen er et munnorgel laget av bambus. Det finnes i mange varianter og er med på det meste av folkemusikken i Laos.",
+      "sources": [
+        "snl-musikk-i-laos",
+        "snl-laos"
+      ]
+    },
+    {
+      "id": "laos-7",
+      "title": "Tog til kongebyen",
+      "text": "I 2021 fikk Laos jernbane mellom hovedstaden Vientiane og den gamle kongebyen Luang Prabang. Nå kan folk ta toget 219 kilometer nordover.",
+      "sources": [
+        "snl-luang-prabang"
+      ]
+    },
+    {
+      "id": "laos-8",
+      "title": "Byen med 30 klostre",
+      "text": "Luang Prabang ligger på en halvøy mellom to elver og har rundt 30 klostre. Byen har fått navn etter den helligste Buddha-statuen i landet.",
+      "sources": [
+        "snl-luang-prabang"
+      ]
+    },
+    {
+      "id": "laos-9",
+      "title": "Elva gjennom seks land",
+      "text": "Mekong renner fra Tibet til Sør-Kina-havet, 4500 kilometer i alt. Den går gjennom eller langs seks land. De fleste i Laos bor i dalen langs elva.",
+      "sources": [
+        "snl-mekong",
+        "snl-laos-geografi"
+      ]
+    },
+    {
+      "id": "laos-10",
+      "title": "Ris nesten overalt",
+      "text": "Ris er den viktigste maten i Laos. 85 prosent av bøndene dyrker den. I høylandet vokser det også kaffe og te.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-laos"
+      ]
+    },
+    {
+      "id": "laos-11",
+      "title": "49 folkegrupper",
+      "text": "Laos har offisielt 49 folkegrupper. Nesten halvparten av folket har et annet språk enn lao som sitt eget. Mange kan i tillegg litt fransk, fra kolonitiden.",
+      "sources": [
+        "snl-laos"
+      ]
+    },
+    {
+      "id": "laos-12",
+      "title": "Ett ord, opptil sju toner",
+      "text": "På lao kan det samme ordet uttales med fire til sju ulike toner, alt etter hvor i landet du er. Språket har sitt eget alfabet.",
+      "sources": [
+        "snl-lao",
+        "snl-laos-befolkning"
+      ]
+    },
+    {
+      "id": "laos-13",
+      "title": "Den siste kongen i Laos",
+      "text": "I 1975 tok kommunistene makten i Laos, og kongen måtte gå av. Siden har bare ett parti vært lov. Fram til da bodde kongen i Luang Prabang.",
+      "sources": [
+        "snl-laos-historie",
+        "snl-luang-prabang",
+        "snl-laos"
+      ]
+    },
+    {
+      "id": "laos-14",
+      "title": "Skog på sju av ti steder",
+      "text": "Mer enn 70 prosent av Laos er dekket av skog (2023). Det er både regnskog og monsunskog. Her flyr det ekorn mellom trærne.",
+      "sources": [
+        "snl-laos"
+      ]
+    },
+    {
+      "id": "laos-15",
+      "title": "Sparker mest, spiller mest",
+      "text": "Kickboksing regnes som nasjonalsport i Laos. Men det er en annen idrett som er mest populær, akkurat som mange andre steder: fotball.",
+      "sources": [
+        "snl-laos"
+      ]
+    },
+    {
+      "id": "laos-16",
+      "title": "Fjellet Phou Bia",
+      "text": "Den høyeste toppen i Laos er 2819 meter. Det er 350 meter høyere enn Galdhøpiggen. Mer enn 90 prosent av landet er fjell og høye platåer.",
+      "sources": [
+        "snl-laos-geografi",
+        "snl-galdhopiggen"
+      ],
+      "note": "2819-2469 = 350"
+    },
+    {
+      "id": "laos-17",
+      "title": "Aper som synger",
+      "text": "I regnskogen i Laos lever gibboner. De svinger seg fra tre til tre og synger med klar stemme, særlig om kvelden.",
+      "sources": [
+        "snl-dyreliv-i-laos",
+        "snl-gibboner"
+      ]
+    },
+    {
+      "id": "laos-18",
+      "title": "Under fransk styre",
+      "text": "Frankrike styrte Laos fra 1893 til 1953. Landet betydde lite for handelen: Bare én prosent av varene fra de franske koloniene her kom fra Laos.",
+      "sources": [
+        "snl-laos-historie",
+        "snl-laos"
+      ]
+    },
+    {
+      "id": "laos-19",
+      "title": "Krigen de ikke var med i",
+      "text": "Under Vietnamkrigen sendte Nord-Vietnam våpen og soldater på hemmelige stier gjennom Laos. Derfor slapp USA mange bomber over landet, selv om krigen egentlig sto i nabolandet.",
+      "sources": [
+        "snl-laos",
+        "snl-vietnamkrigen"
+      ]
+    },
+    {
+      "id": "laos-20",
+      "title": "Få folk mellom store naboer",
+      "text": "Laos hadde 7,9 millioner innbyggere i 2025. Det er litt flere enn i Norge. Nabolandet Vietnam hadde over 100 millioner.",
+      "sources": [
+        "vb-folketall"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,225 @@
+{
+  "id": "pakistan",
+  "order": 81,
+  "name": "Pakistan",
+  "label": "Land i Sør-Asia",
+  "place": "pakistan",
+  "status": "draft",
+  "accent": "#a8dfae",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Islamabad",
+      "sources": [
+        "snl-islamabad"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "255 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "796 100 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "K2, 8609 m",
+      "sources": [
+        "snl-k2"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Ris",
+      "sources": [
+        "wits-pak"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-pakistan.webp",
+    "caption": "Kashmir i nord er delt. Både India og Pakistan gjør krav på området.",
+    "credit": "atlas-kart"
+  },
+  "facts": [
+    {
+      "id": "pakistan-1",
+      "title": "Navnet er et puslespill",
+      "text": "Navnet Pakistan er satt sammen av bokstaver fra områdene Punjab, Afghanistan, Kashmir, Sindh og Balutsjistan. Ordet betyr samtidig «de renes land».",
+      "sources": [
+        "snl-pakistan"
+      ]
+    },
+    {
+      "id": "pakistan-2",
+      "title": "Fjellet uten eget navn",
+      "text": "K2 er verdens nest høyeste fjell. Navnet kommer fra et kart. K står for fjellkjeden Karakorum, og tallet 2 var nummeret fjellet fikk på lista.",
+      "sources": [
+        "snl-k2"
+      ]
+    },
+    {
+      "id": "pakistan-3",
+      "title": "Yngst til å få Nobelprisen",
+      "text": "Malala Yousafzai kjempet for at jenter skulle få gå på skole. Taliban skjøt henne på skolebussen i 2012. Hun overlevde og fikk Nobels fredspris i 2014, som den yngste noensinne.",
+      "sources": [
+        "snl-malala-yousafzai"
+      ]
+    },
+    {
+      "id": "pakistan-4",
+      "title": "Do i huset for 4500 år siden",
+      "text": "Byen Mohenjo-daro ved elva Indus hadde bad i husene og kloakk under gatene for rundt 4500 år siden. Folk hadde også skrift, men ingen har klart å lese den.",
+      "sources": [
+        "snl-induskulturen"
+      ]
+    },
+    {
+      "id": "pakistan-5",
+      "title": "Norsk først på toppen",
+      "text": "Nordmenn var de første på toppen av Tirich Mir på 7708 meter. Det skjedde i 1950, og Arne Næss ledet ekspedisjonen. Det var tre år før noen nådde toppen av Everest.",
+      "sources": [
+        "snl-tirich-mir",
+        "snl-mount-everest"
+      ]
+    },
+    {
+      "id": "pakistan-6",
+      "title": "Delfinen som ikke ser",
+      "text": "I elva Indus lever en delfin som er nesten blind. Vannet er grumsete, så den har ikke bruk for øynene. Den finner fram ved å lytte.",
+      "sources": [
+        "snl-elvedelfiner"
+      ]
+    },
+    {
+      "id": "pakistan-7",
+      "title": "Pakistanere i Norge",
+      "text": "Fra 1967 kom mange fra Pakistan til Norge for å arbeide. I 2024 bodde det over 42 000 mennesker i Norge som hadde flyttet derfra eller hadde foreldre derfra.",
+      "sources": [
+        "snl-pakistan",
+        "snl-pakistans-befolkning"
+      ]
+    },
+    {
+      "id": "pakistan-8",
+      "title": "Landet ble født i to deler",
+      "text": "Pakistan ble til i 1947, da Britisk India ble delt. Landet fikk to deler med 1500 kilometer og hele India imellom. I 1971 ble den østlige delen til Bangladesh.",
+      "sources": [
+        "snl-pakistans-historie",
+        "snl-pakistan"
+      ]
+    },
+    {
+      "id": "pakistan-9",
+      "title": "Sju tusen meter, 82 ganger",
+      "text": "Pakistan har 82 fjelltopper som er over 7000 meter. Åtte av verdens tjue høyeste fjell ligger her. Ingen andre land har høye fjell så tett.",
+      "sources": [
+        "snl-pakistans-geografi",
+        "snl-pakistan"
+      ]
+    },
+    {
+      "id": "pakistan-10",
+      "title": "Horn som korketrekkere",
+      "text": "Skruegeita lever i fjellene i Pakistan og landene rundt. Hornene er vridd som korketrekkere og kan bli over 140 centimeter lange hos de største bukkene.",
+      "sources": [
+        "snl-skruegeit"
+      ]
+    },
+    {
+      "id": "pakistan-11",
+      "title": "Best med balltre",
+      "text": "Cricket er den mest populære sporten i Pakistan. I 1992 vant landet VM. Kapteinen, Imran Khan, ble siden politiker og var statsminister fra 2018 til 2022.",
+      "sources": [
+        "snl-idrett-i-pakistan",
+        "snl-imran-khan"
+      ]
+    },
+    {
+      "id": "pakistan-12",
+      "title": "Kvinnen som ledet landet",
+      "text": "Benazir Bhutto ble statsminister i Pakistan i 1988. Ingen kvinne hadde vært regjeringssjef i et muslimsk land før. I 2007 ble hun drept på et valgmøte.",
+      "sources": [
+        "snl-benazir-bhutto"
+      ]
+    },
+    {
+      "id": "pakistan-13",
+      "title": "Elva som lager mat",
+      "text": "Elva Indus får vann fra breer og snø i Himalaya. Kanaler leder vannet ut til åkrene. Slik kan folk dyrke hvete, ris og bomull i et land som ellers er tørt.",
+      "sources": [
+        "snl-pakistan",
+        "snl-indus",
+        "snl-okonomi-og-naringsliv-i-pakistan"
+      ]
+    },
+    {
+      "id": "pakistan-14",
+      "title": "Stemmen fra Pakistan",
+      "text": "Qawwali er muslimske, religiøse sanger med røtter i Persia. Nusrat Fateh Ali Khan gjorde dem kjent i hele verden og sang også på musikk til filmer fra Hollywood.",
+      "sources": [
+        "snl-musikk-i-pakistan",
+        "snl-nusrat-fateh-ali-khan"
+      ]
+    },
+    {
+      "id": "pakistan-15",
+      "title": "Verdens høyeste fjellvegg",
+      "text": "På fjellet Nanga Parbat er det en side som stuper rundt 4600 meter ned. Det er nesten tre ganger så høyt som fra dalen til toppen ved Trollveggen.",
+      "sources": [
+        "snl-nanga-parbat",
+        "snl-trollveggen"
+      ],
+      "note": "4600 / 1700 = 2,7"
+    },
+    {
+      "id": "pakistan-16",
+      "title": "En helt ny hovedstad",
+      "text": "Karachi var hovedstad først. Så bygde Pakistan en ny by og flyttet dit i 1966. En gresk arkitekt tegnet Islamabad, som er delt i soner for boliger, kontorer og annet.",
+      "sources": [
+        "snl-islamabad"
+      ]
+    },
+    {
+      "id": "pakistan-17",
+      "title": "Fysikeren fra Punjab",
+      "text": "Abdus Salam fra Pakistan fikk Nobelprisen i fysikk i 1979. Han og to andre viste at to av naturens krefter egentlig er to sider av samme sak.",
+      "sources": [
+        "snl-abdus-salam"
+      ]
+    },
+    {
+      "id": "pakistan-18",
+      "title": "Hvit stripe på flagget",
+      "text": "Flagget til Pakistan er grønt med halvmåne og stjerne, som står for islam. Den hvite stripa er for alle som har en annen tro, blant annet hinduer og kristne.",
+      "sources": [
+        "snl-pakistans-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "pakistan-19",
+      "title": "Dansen fra innhøstingen",
+      "text": "Bhangra begynte som en dans bønder i Punjab danset når innhøstingen var ferdig. Nå er den blitt til popmusikk med kraftige trommer.",
+      "sources": [
+        "snl-musikk-i-pakistan"
+      ]
+    },
+    {
+      "id": "pakistan-20",
+      "title": "Nesten så varmt som kroppen",
+      "text": "I byen Jacobabad er det 37 grader i snitt i juli. Langt nord i landet ligger Baltorobreen, en av de største isbreene utenfor polområdene.",
+      "sources": [
+        "snl-klima-i-pakistan",
+        "snl-karakorum-fjell"
+      ]
+    }
+  ]
+}
