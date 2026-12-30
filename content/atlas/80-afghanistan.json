@@ -62,7 +62,7 @@
     {
       "id": "afghanistan-2",
       "title": "Statuene som ble sprengt",
-      "text": "To kjempestore Buddhaer sto hugget inn i en fjellvegg i Bamiandalen i over 1500 år. I mars 2001 sprengte Taliban dem i stykker. Hele verden reagerte.",
+      "text": "To kjempestore Buddhaer sto hugget inn i en fjellvegg i Bamiandalen i langt over tusen år. I mars 2001 sprengte Taliban dem i stykker. Hele verden reagerte.",
       "sources": [
         "snl-bamian",
         "snl-kunst-og-arkitektur-i-afghanistan"
@@ -80,7 +80,7 @@
     {
       "id": "afghanistan-4",
       "title": "Jentene som ikke får gå på skolen",
-      "text": "Taliban tok makten igjen i august 2021. Kort tid etter ble det forbudt for jenter å gå på skole etter barneskolen. Slik var det også fra 1996 til 2001.",
+      "text": "Taliban tok makten igjen i august 2021. Kort tid etter ble det forbudt for jenter å gå på skole etter barneskolen. Da Taliban styrte fra 1996 til 2001, var all skole forbudt for jenter.",
       "sources": [
         "snl-skole-og-utdanning-i-afghanistan",
         "snl-afghanistan"
@@ -138,8 +138,8 @@
     },
     {
       "id": "afghanistan-11",
-      "title": "Dikteren som ble tyrkisk",
-      "text": "Rumi ble født i Balkh, i det som nå er Afghanistan. Familien flyktet fra mongolene og havnet i Tyrkia. Diktene hans om kjærlighet blir fortsatt lest over hele verden.",
+      "title": "Dikteren som måtte flykte",
+      "text": "Rumi ble født i Balkh, i det som nå er Afghanistan. Familien flyktet fra mongolene og havnet i det som nå er Tyrkia. Diktene hans om kjærlighet blir fortsatt lest over hele verden.",
       "sources": [
         "snl-jalal-al-din-rumi"
       ]
@@ -156,7 +156,7 @@
     {
       "id": "afghanistan-13",
       "title": "Da musikken ble stille",
-      "text": "Under Taliban fra 1996 til 2001 var musikk nesten helt forbudt, og instrumenter ble ødelagt. Etterpå kom sangene tilbake. Siden 2021 har musikere igjen fått problemer.",
+      "text": "Under Taliban fra 1996 til 2001 var musikk nesten helt forbudt, og instrumenter ble ødelagt. Etterpå kom sangene tilbake. Siden 2021 har nesten all musikk stilnet igjen.",
       "sources": [
         "snl-musikk-i-afghanistan"
       ]
@@ -164,7 +164,7 @@
     {
       "id": "afghanistan-14",
       "title": "Supermakten som trakk seg ut",
-      "text": "Sovjetunionen gikk inn i Afghanistan i 1979 og ble der i ti år. De klarte ikke å vinne. Soldatene dro hjem i 1989, og så begynte en borgerkrig.",
+      "text": "Sovjetunionen gikk inn i Afghanistan i 1979 og ble der i ti år. De klarte ikke å vinne. Soldatene dro hjem i 1989, men krigen i landet fortsatte.",
       "sources": [
         "snl-afghanistan",
         "snl-afghanistans-historie"

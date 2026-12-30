@@ -52,8 +52,8 @@
   "facts": [
     {
       "id": "usbekistan-1",
-      "title": "Mannen bak algoritmen",
-      "text": "Matematikeren al-Khwarizmi kom fra en familie i det som nå er Usbekistan. På latin ble navnet hans til «Algoritmus». Derfor heter oppskriftene som datamaskiner følger, algoritmer.",
+      "title": "Mannen som ga oss tallene",
+      "text": "Tallene 0 til 9 kommer fra India. Matematikeren al-Khwarizmi, fra en familie i det som nå er Usbekistan, skrev en bok om dem på 800-tallet. Den hjalp til med å spre tallene til Europa.",
       "sources": [
         "snl-mohamed-ibn-musa-al-khwarizm"
       ]
@@ -127,7 +127,7 @@
     {
       "id": "usbekistan-10",
       "title": "Verdens største sau",
-      "text": "I fjellene i Usbekistan lever argalisauen, verdens største sau. Hornene til hannen er snodd og kan bli 190 centimeter lange fra rot til spiss.",
+      "text": "I fjellene i Usbekistan lever argalisauen, som er den største sauearten i verden. Hannen har store, snodde horn. Bjørn, ulv og gaupe holder også til her oppe.",
       "sources": [
         "snl-dyreliv-i-usbekistan",
         "snl-argalisau"
@@ -161,7 +161,7 @@
     {
       "id": "usbekistan-14",
       "title": "Havnebyen uten hav",
-      "text": "Moynaq var en havneby ved Aralsjøen med mange fiskere. Så trakk vannet seg bort. Sjøen ga jobb til rundt 40 000 fiskere før den tørket inn.",
+      "text": "Moynaq var en havneby ved Aralsjøen med mange fiskere. Da sjøen forsvant, forsvant de fleste jobbene også. Nå kommer det turister for å se det rare landskapet.",
       "sources": [
         "snl-aralsjoen"
       ]
@@ -211,7 +211,7 @@
     {
       "id": "usbekistan-20",
       "title": "Barna i bomullsåkrene",
-      "text": "Bomull har vært viktig for Usbekistan lenge. Landet har fått mye kritikk fordi barn og voksne ble tvunget til å plukke bomullen om høsten.",
+      "text": "Bomull har lenge vært viktig for Usbekistan. Landet har fått mye kritikk fordi barn og voksne tidligere ble tvunget til å plukke bomullen om høsten.",
       "sources": [
         "snl-usbekistan"
       ]

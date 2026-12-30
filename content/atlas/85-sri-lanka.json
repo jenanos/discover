@@ -110,7 +110,7 @@
     {
       "id": "sri-lanka-8",
       "title": "Te fra fjellene",
-      "text": "Det meste av teen på Sri Lanka kommer fra høylandet rundt byen Kandy. I 2023 var te den varen landet solgte mest av til utlandet.",
+      "text": "Det meste av teen på Sri Lanka kommer fra høylandet rundt byen Kandy. Te er en av de viktigste varene landet selger til utlandet.",
       "sources": [
         "snl-kandy",
         "wits-lka"
@@ -119,7 +119,7 @@
     {
       "id": "sri-lanka-9",
       "title": "En bjørn med lange lepper",
-      "text": "Leppebjørnen har fått navnet sitt etter de lange, hengende leppene. Den er ute om natta og spiser insekter, honning og frukt. Den lever i India, men særlig på Sri Lanka.",
+      "text": "Leppebjørnen har fått navnet sitt etter de lange, hengende leppene. Den er ute om natta og spiser insekter, honning og frukt. Den lever på Sri Lanka og i India.",
       "sources": [
         "snl-leppebjorn"
       ]
@@ -134,17 +134,17 @@
     },
     {
       "id": "sri-lanka-11",
-      "title": "To hovedsteder på rad",
-      "text": "Sri Lanka regner med to hovedsteder: storbyen Colombo og den administrative hovedstaden Sri Jayawardenepura Kotte. Bare det siste navnet er på 24 bokstaver.",
+      "title": "Landet med to hovedsteder",
+      "text": "Sri Lanka regner med to hovedsteder: storbyen Colombo og den administrative hovedstaden Sri Jayawardenepura Kotte. Bare det siste navnet er på 23 bokstaver.",
       "sources": [
-        "snl-colombo"
+        "snl-sri-lanka"
       ],
-      "note": "Sri3 Jayawardenepura16 Kotte5 = 24"
+      "note": "3 + 15 + 5 = 23"
     },
     {
       "id": "sri-lanka-12",
       "title": "Folket som kom først",
-      "text": "Veddaene bodde over hele Sri Lanka før andre kom fra India for rundt 2500 år siden. I dag er de færre enn én av hundre innbyggere.",
+      "text": "Veddaene bodde over hele Sri Lanka før andre kom fra India for rundt 2500 år siden. I dag er de en svært liten del av folket.",
       "sources": [
         "snl-vedda"
       ]
@@ -210,7 +210,7 @@
     },
     {
       "id": "sri-lanka-20",
-      "title": "Over 240 sommerfugler",
+      "title": "Minst 240 sommerfugler",
       "text": "Mange insekter på Sri Lanka er store og fargerike. Det er funnet minst 240 slags dagsommerfugler på øya. Norge har omtrent 100 arter.",
       "sources": [
         "snl-dyreliv-pa-sri-lanka",

@@ -71,7 +71,7 @@
     {
       "id": "kambodsja-3",
       "title": "Tårn med fire ansikter",
-      "text": "Tempelet Bayon i Angkor hadde 49 store tårn. På hvert av dem er det hugget ut fire ansikter, som ser i hver sin himmelretning. 37 av tårnene står fortsatt.",
+      "text": "Tempelet Bayon i Angkor hadde 49 store tårn. På nesten alle er det hugget ut fire ansikter, som ser i hver sin himmelretning. 37 av tårnene står fortsatt.",
       "sources": [
         "snl-angkor"
       ]
@@ -194,7 +194,7 @@
     {
       "id": "kambodsja-18",
       "title": "Skogen forsvinner",
-      "text": "I 2010 var 60 prosent av Kambodsja dekket av skog. I 2023 var det 42 prosent. Hogst og krig har også gjort at tigre og andre store dyr er blitt sjeldne.",
+      "text": "I 2010 var 60 prosent av Kambodsja dekket av skog. I 2023 var det 42 prosent. Hogst, jakt og krig har gått hardt ut over de store dyrene.",
       "sources": [
         "snl-kambodsja"
       ]
@@ -202,9 +202,10 @@
     {
       "id": "kambodsja-19",
       "title": "Da riket var stort",
-      "text": "På 1100-tallet styrte kongene i Angkor også deler av det som nå er Thailand, Laos, Vietnam og Myanmar. De bygde store anlegg for å lede vann til rismarkene.",
+      "text": "På 1100-tallet styrte kongene i Angkor også deler av det som nå er Thailand, Laos, Vietnam og Myanmar. De bygde store anlegg for å lede vann ut til jordene.",
       "sources": [
-        "snl-angkor"
+        "snl-angkor",
+        "snl-kambodsjas-historie"
       ]
     },
     {

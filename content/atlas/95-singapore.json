@@ -75,7 +75,7 @@
     {
       "id": "singapore-3",
       "title": "Landet vokser ut i havet",
-      "text": "Singapore har fylt ut sjøen for å få mer plass. Små øyer blir slått sammen, og planen er at landet skal vokse med 100 kvadratkilometer fram til 2030.",
+      "text": "Singapore har fylt ut sjøen for å få mer plass. Flere små øyer er slått sammen, og store deler av kysten er laget av mennesker.",
       "sources": [
         "snl-singapore",
         "snl-singapores-geografi"
@@ -91,8 +91,8 @@
     },
     {
       "id": "singapore-5",
-      "title": "Best på PISA",
-      "text": "Elevene i Singapore får høyest poengsum av alle på PISA, en stor skoletest i mange land. Undervisningen i Singapore er på engelsk.",
+      "title": "Blant de beste på skoletest",
+      "text": "I skoletesten PISA er elevene i Singapore blant de aller beste i verden. Undervisningen er på engelsk, men elevene lærer også morsmålet sitt på skolen.",
       "sources": [
         "snl-skole-og-utdanning-i-singapore"
       ]
@@ -118,7 +118,7 @@
     {
       "id": "singapore-8",
       "title": "Havn nummer to",
-      "text": "Singapore har den nest største containerhavna i verden, etter Shanghai. Skipene i Singapore var de femte mest verdifulle i verden i 2025.",
+      "text": "Singapore har den nest største containerhavna i verden, etter Shanghai. Skipsflåten til Singapore var den femte mest verdifulle i verden i 2025.",
       "sources": [
         "snl-okonomi-og-naringsliv-i-singapore"
       ]
@@ -193,7 +193,7 @@
     {
       "id": "singapore-17",
       "title": "Et langt liv",
-      "text": "Folk i Singapore lever lenge. Et barn født der i 2023 kunne vente å bli 83 år. Landet ligger høyere enn alle andre i Asia på FNs liste over hvor godt folk har det (2024).",
+      "text": "Folk i Singapore lever lenge. Et barn født der i 2023 kunne vente å bli 83 år. Landet ligger høyere enn alle andre land i Asia på FNs liste over hvor godt folk har det (2024).",
       "sources": [
         "snl-singapore"
       ]

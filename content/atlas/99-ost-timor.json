@@ -71,7 +71,7 @@
     {
       "id": "ost-timor-3",
       "title": "Fredsprisen i 1996",
-      "text": "Biskop Carlos Belo og José Ramos-Horta fikk Nobels fredspris i 1996 for arbeidet for Øst-Timor. Ramos-Horta ble senere president i landet.",
+      "text": "José Ramos-Horta delte Nobels fredspris i 1996 med biskop Carlos Belo, for arbeidet for Øst-Timor. Senere ble Ramos-Horta president i landet.",
       "sources": [
         "snl-josi-ramos-horta",
         "snl-carlos-felipe-ximenes-belo"
@@ -122,7 +122,7 @@
     {
       "id": "ost-timor-9",
       "title": "Pungdyr i trærne",
-      "text": "I Øst-Timor lever kuskusen, et pungdyr. Ungen bor først i pungen til moren og rir deretter på ryggen hennes. De fleste andre dyr på øya har kommet fra Asia.",
+      "text": "I Øst-Timor lever kuskusen, et pungdyr. Ungen bor først i en pung på magen til moren. De fleste andre pattedyrene på øya har kommet fra Asia.",
       "sources": [
         "snl-dyreliv-i-ost-timor",
         "snl-kuskuser"
@@ -157,7 +157,7 @@
     {
       "id": "ost-timor-13",
       "title": "Portugisisk i Asia",
-      "text": "Tetum og portugisisk er offisielle språk i Øst-Timor, men bare en av fem forstår portugisisk. Det kommer av at Portugal hadde landet som koloni.",
+      "text": "Tetum og portugisisk er offisielle språk i Øst-Timor, men langt fra alle forstår portugisisk. Det er et offisielt språk fordi Portugal hadde landet som koloni.",
       "sources": [
         "snl-ost-timors-befolkning",
         "snl-ost-timor"
@@ -197,8 +197,8 @@
     },
     {
       "id": "ost-timor-18",
-      "title": "Mest olje og gass",
-      "text": "Omkring 90 prosent av inntektene til Øst-Timor kommer fra olje og gass. Ellers er kaffe en av de viktigste varene landet selger.",
+      "title": "Levde lenge av oljen",
+      "text": "Olje og gass har lenge gitt Øst-Timor det meste av inntektene. Mange av pengene er spart i et oljefond. Landet selger også kaffe til utlandet.",
       "sources": [
         "snl-okonomi-og-naringsliv-i-ost-timor"
       ]
@@ -214,8 +214,8 @@
     },
     {
       "id": "ost-timor-20",
-      "title": "Fredspris og Raftopris",
-      "text": "José Ramos-Horta fikk Raftoprisen i Bergen i 1993, på vegne av folket på Øst-Timor. Tre år senere kom Nobels fredspris.",
+      "title": "Raftoprisen i Bergen",
+      "text": "I 1993 gikk den norske Raftoprisen til folket på Øst-Timor. José Ramos-Horta tok den imot for dem. Raftoprisen deles ut hvert år i Bergen til noen som kjemper for menneskerettigheter.",
       "sources": [
         "snl-josi-ramos-horta",
         "snl-raftoprisen"

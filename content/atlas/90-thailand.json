@@ -110,7 +110,7 @@
     {
       "id": "thailand-8",
       "title": "Tigrene blir flere",
-      "text": "I 2022 ble det regnet med at det var 148–149 ville tigre i Thailand. Det er flest i Sørøst-Asia, og tallet er på vei forsiktig oppover.",
+      "text": "I 2022 regnet forskerne med at det var 148–149 ville tigre i skogene i Thailand. Det er ikke mange, men tallet er på vei forsiktig oppover.",
       "sources": [
         "snl-dyreliv-i-thailand"
       ]
@@ -118,7 +118,7 @@
     {
       "id": "thailand-9",
       "title": "Munk for en stund",
-      "text": "De fleste gutter i Thailand lever som buddhistmunker en periode i livet. Omkring 95 prosent av folket er buddhister. Buddha-statuer og klostre er en del av hverdagen der.",
+      "text": "De fleste gutter i Thailand lever som buddhistmunker en periode i livet. Nesten alle i landet er buddhister. Buddha-statuer og klostre er en del av hverdagen der.",
       "sources": [
         "snl-thailands-befolkning",
         "snl-thailand"
@@ -127,7 +127,7 @@
     {
       "id": "thailand-10",
       "title": "Gummi til hele verden",
-      "text": "Thailand selger mer gummi til utlandet enn noe annet land. Det er også nest størst på å selge ris og sukker. Nesten halvparten av risen dyrkes i det tørre nordøst.",
+      "text": "Thailand selger mer gummi til utlandet enn noe annet land. Det er også en av de største i verden på å selge ris og sukker. Nesten halvparten av risen dyrkes i det tørre nordøst.",
       "sources": [
         "snl-okonomi-og-naringsliv-i-thailand"
       ]
@@ -207,7 +207,8 @@
       "title": "Fem meter regn",
       "text": "Thailand har regntid fra mai til oktober. Noen steder på halvøya i sør kommer det opptil 5000 millimeter regn i året. Bergen er kjent for regn, men får langt mindre enn det.",
       "sources": [
-        "snl-thailand"
+        "snl-thailand",
+        "snl-bergen"
       ]
     },
     {

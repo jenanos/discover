@@ -30,13 +30,6 @@
       ]
     },
     {
-      "label": "Høyeste punkt",
-      "value": "1230 m",
-      "sources": [
-        "snl-bangladesh"
-      ]
-    },
-    {
       "label": "Mest eksport (2015)",
       "value": "T-skjorter",
       "sources": [
@@ -98,7 +91,7 @@
     {
       "id": "bangladesh-6",
       "title": "Opprør for et språk",
-      "text": "I 1948 ble urdu bestemt som offisielt språk i det som nå er Bangladesh. Men de fleste snakket bengali, og det ble store opptøyer. I dag har 98 prosent bengali som morsmål.",
+      "text": "I 1948 ble urdu bestemt som offisielt språk i det som nå er Bangladesh. Men de fleste snakket bengali, og det ble store opptøyer. I dag har nesten alle bengali som morsmål.",
       "sources": [
         "snl-bangladeshs-historie",
         "snl-bengali"
@@ -193,7 +186,7 @@
     },
     {
       "id": "bangladesh-17",
-      "title": "Betongen i Dhaka",
+      "title": "Parlamentet i Dhaka",
       "text": "Parlamentet i Dhaka er tegnet av Louis Kahn, en av de mest kjente arkitektene på 1900-tallet. Han ble født i Estland, vokste opp i USA og tegnet bygningen i 1962.",
       "sources": [
         "snl-louis-kahn"

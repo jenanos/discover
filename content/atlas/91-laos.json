@@ -96,7 +96,7 @@
     {
       "id": "laos-6",
       "title": "Orgel man blåser i",
-      "text": "Kaen er et munnorgel laget av bambus. Det finnes i mange varianter og er med på det meste av folkemusikken i Laos.",
+      "text": "Kaen er et munnorgel laget av bambus. Det finnes i mange varianter og brukes mye i folkemusikken i Laos. Man blåser i det med munnen.",
       "sources": [
         "snl-musikk-i-laos",
         "snl-laos"
@@ -138,15 +138,15 @@
     {
       "id": "laos-11",
       "title": "49 folkegrupper",
-      "text": "Laos har offisielt 49 folkegrupper. Nesten halvparten av folket har et annet språk enn lao som sitt eget. Mange kan i tillegg litt fransk, fra kolonitiden.",
+      "text": "Laos har offisielt 49 folkegrupper. Nesten halvparten av folket har et annet språk enn lao som sitt eget. Fransk blir fortsatt brukt i handel og på offentlige kontorer, fra kolonitiden.",
       "sources": [
         "snl-laos"
       ]
     },
     {
       "id": "laos-12",
-      "title": "Ett ord, opptil sju toner",
-      "text": "På lao kan det samme ordet uttales med fire til sju ulike toner, alt etter hvor i landet du er. Språket har sitt eget alfabet.",
+      "title": "Tonen er en del av ordet",
+      "text": "På lao kan samme stavelse bety ulike ting når tonen er en annen. Språket har fire til sju toner, alt etter hvor i landet du er. Det har også sitt eget alfabet.",
       "sources": [
         "snl-lao",
         "snl-laos-befolkning"
@@ -191,7 +191,7 @@
     {
       "id": "laos-17",
       "title": "Aper som synger",
-      "text": "I regnskogen i Laos lever gibboner. De svinger seg fra tre til tre og synger med klar stemme, særlig om kvelden.",
+      "text": "I regnskogen i Laos lever gibboner. De har svært lange armer og kan slynge seg ti meter eller mer fra tre til tre. De er også kjent for å synge med klar stemme.",
       "sources": [
         "snl-dyreliv-i-laos",
         "snl-gibboner"
@@ -208,17 +208,18 @@
     },
     {
       "id": "laos-19",
-      "title": "Krigen de ikke var med i",
-      "text": "Under Vietnamkrigen sendte Nord-Vietnam våpen og soldater på hemmelige stier gjennom Laos. Derfor slapp USA mange bomber over landet, selv om krigen egentlig sto i nabolandet.",
+      "title": "Krigen kom også til Laos",
+      "text": "Under Vietnamkrigen sendte Nord-Vietnam våpen og soldater på stier gjennom Laos. Derfor slapp USA mange bomber over landet. Samtidig var det borgerkrig i Laos, og naboene og USA støttet hver sin side.",
       "sources": [
         "snl-laos",
-        "snl-vietnamkrigen"
+        "snl-vietnamkrigen",
+        "snl-laos-historie"
       ]
     },
     {
       "id": "laos-20",
       "title": "Få folk mellom store naboer",
-      "text": "Laos hadde 7,9 millioner innbyggere i 2025. Det er litt flere enn i Norge. Nabolandet Vietnam hadde over 100 millioner.",
+      "text": "Laos hadde 7,9 millioner innbyggere i 2025. Det er over to millioner flere enn i Norge. Nabolandet Vietnam hadde over 100 millioner, nesten 13 ganger så mange som Laos.",
       "sources": [
         "vb-folketall"
       ]

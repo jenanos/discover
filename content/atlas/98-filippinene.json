@@ -46,7 +46,7 @@
   ],
   "image": {
     "file": "atlas-filippinene.webp",
-    "caption": "Filippinene har 7107 øyer. Luzon i nord er den største.",
+    "caption": "Filippinene har over 7000 øyer. Luzon i nord er den største.",
     "credit": "atlas-kart"
   },
   "facts": [
@@ -86,8 +86,8 @@
     },
     {
       "id": "filippinene-5",
-      "title": "Ørnen som finnes ett sted",
-      "text": "Apeørnen regnes som verdens største ørn, og den finnes bare på Filippinene. Den lever i fjellskogene på øya Mindanao og er sjelden.",
+      "title": "Ørnen fra Filippinene",
+      "text": "Apeørnen regnes som verdens største ørn, og den finnes bare i Filippinene. Den lever i fjellskogene, blant annet på øya Mindanao, og er svært sjelden.",
       "sources": [
         "snl-filippinene",
         "snl-dyreliv-pa-filippinene"
@@ -121,8 +121,8 @@
     },
     {
       "id": "filippinene-9",
-      "title": "7107 øyer",
-      "text": "Filippinene har 7107 øyer. Mer enn halvparten har ikke fått navn. De elleve største er til sammen 93 prosent av landet.",
+      "title": "Over 7000 øyer",
+      "text": "Filippinene består av mer enn 7000 øyer, og over halvparten har ikke fått navn. De elleve største er til sammen 93 prosent av landet. Fra nord til sør er det 1850 kilometer.",
       "sources": [
         "snl-filippinenes-geografi"
       ],
@@ -139,8 +139,8 @@
     },
     {
       "id": "filippinene-11",
-      "title": "Skole på tre språk",
-      "text": "De første skoleårene lærer barna på morsmålet sitt. Fra fjerde klasse går undervisningen over til filipino og engelsk. Det finnes over 100 språk i landet.",
+      "title": "Skole på to språk",
+      "text": "I Filippinene snakkes det over 100 språk. På skolen lærer barna både filipino og engelsk, og begge er offisielle språk i landet.",
       "sources": [
         "snl-skole-og-utdanning-pa-filippinene"
       ]
@@ -148,9 +148,11 @@
     {
       "id": "filippinene-12",
       "title": "Det kristne landet i Asia",
-      "text": "Filippinene er det eneste landet i Sørøst-Asia der de aller fleste er kristne. 86 prosent er katolikker. Spanierne kom med kristendommen da de tok over øyene på 1500-tallet.",
+      "text": "I Filippinene er de aller fleste kristne, og flest er katolikker. I Sørøst-Asia gjelder det ellers bare i Øst-Timor. Spanierne kom med kristendommen på 1500-tallet.",
       "sources": [
-        "snl-filippinene"
+        "snl-filippinene",
+        "snl-ost-timors-befolkning",
+        "snl-filippinenes-historie"
       ]
     },
     {
@@ -181,7 +183,7 @@
     {
       "id": "filippinene-16",
       "title": "Åtte solstråler",
-      "text": "På flagget til Filippinene er det en gul sol med åtte stråler. De står for åtte provinser som gjorde opprør mot Spania i 1898.",
+      "text": "På flagget til Filippinene er det en gul sol med åtte stråler. De står for åtte provinser som gjorde opprør mot Spania på slutten av 1800-tallet.",
       "sources": [
         "snl-filippinenes-flagg-og-vapen"
       ]
@@ -208,7 +210,7 @@
     {
       "id": "filippinene-19",
       "title": "Bøffelen på én øy",
-      "text": "Mindorobøffelen finnes bare i jungelen på øya Mindoro i Filippinene. Det er igjen mellom 100 og 200 av dem i hele verden.",
+      "text": "Mindorobøffelen lever vilt bare i jungelen på øya Mindoro i Filippinene. Den er svært sjelden, og det er bare noen hundre igjen av den.",
       "sources": [
         "snl-dyreliv-pa-filippinene"
       ]

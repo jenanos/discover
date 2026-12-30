@@ -60,7 +60,7 @@
     },
     {
       "id": "pakistan-2",
-      "title": "Fjellet uten eget navn",
+      "title": "Fjellet med et nummer",
       "text": "K2 er verdens nest høyeste fjell. Navnet kommer fra et kart. K står for fjellkjeden Karakorum, og tallet 2 var nummeret fjellet fikk på lista.",
       "sources": [
         "snl-k2"
@@ -76,7 +76,7 @@
     },
     {
       "id": "pakistan-4",
-      "title": "Do i huset for 4500 år siden",
+      "title": "Bad i huset for 4500 år siden",
       "text": "Byen Mohenjo-daro ved elva Indus hadde bad i husene og kloakk under gatene for rundt 4500 år siden. Folk hadde også skrift, men ingen har klart å lese den.",
       "sources": [
         "snl-induskulturen"
@@ -85,7 +85,7 @@
     {
       "id": "pakistan-5",
       "title": "Norsk først på toppen",
-      "text": "Nordmenn var de første på toppen av Tirich Mir på 7708 meter. Det skjedde i 1950, og Arne Næss ledet ekspedisjonen. Det var tre år før noen nådde toppen av Everest.",
+      "text": "En norsk ekspedisjon var først på toppen av Tirich Mir på 7708 meter. Det skjedde i 1950, og Arne Næss var leder. Det var tre år før noen nådde toppen av Everest.",
       "sources": [
         "snl-tirich-mir",
         "snl-mount-everest"

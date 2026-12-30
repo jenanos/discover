@@ -46,7 +46,7 @@
   ],
   "image": {
     "file": "atlas-mongolia.webp",
-    "caption": "Gobiørkenen dekker sørsiden av landet. Fjellene ligger i nord og vest.",
+    "caption": "Gobiørkenen ligger sør i landet. Fjellene ligger i nord og vest.",
     "credit": "atlas-kart"
   },
   "facts": [
@@ -61,7 +61,7 @@
     {
       "id": "mongolia-2",
       "title": "Riket som nådde til Polen",
-      "text": "På 1200-tallet styrte mongolene det største sammenhengende riket som har vært. Det gikk fra Korea til Polen og var større enn dagens Kina og Russland til sammen.",
+      "text": "På 1200-tallet styrte mongolene det største sammenhengende riket som har vært. Det gikk fra Korea i øst til Polen i vest og var større enn dagens Russland.",
       "sources": [
         "snl-mongolriket"
       ]
@@ -106,7 +106,7 @@
     {
       "id": "mongolia-7",
       "title": "Huset man tar med seg",
-      "text": "Mange mongoler bor i jurt. Det er et rundt telt av filt. Rundt 30 prosent av folket flytter på seg med dyrene, hele eller deler av året.",
+      "text": "Mange mongoler bor i jurt. Det er et rundt telt av filt. En stor del av folket flytter på seg med dyrene, hele eller deler av året.",
       "sources": [
         "snl-mongolia",
         "snl-jurt"
@@ -140,7 +140,7 @@
     {
       "id": "mongolia-11",
       "title": "Kameler med to pukler",
-      "text": "I ørkenen i Mongolia lever noen av de siste ville kamelene. Det er kanskje bare 400 igjen. En voksen kamel kan veie 700 kilo og har to pukler.",
+      "text": "I ørkenen i Mongolia lever noen av de siste ville kamelene. Det er bare rundt 950 igjen i hele verden, i Mongolia og Kina. En voksen kamel har to pukler og kan veie 700 kilo.",
       "sources": [
         "snl-dyreliv-i-mongolia",
         "snl-kamel"

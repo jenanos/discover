@@ -87,10 +87,9 @@
     {
       "id": "bhutan-5",
       "title": "Bueskyting er nasjonalsport",
-      "text": "Nasjonalsporten i Bhutan er bueskyting. I buddhistisk kunst og på riksvåpenet er dragen det viktigste dyret, men på idrettsbanen er det pil og bue som gjelder.",
+      "text": "Nasjonalsporten i Bhutan er bueskyting. Norge har også satt spor i landet: Norske eksperter på vannkraft hjalp til med å få strøm ut til folk fra 2002 til 2020.",
       "sources": [
-        "snl-bhutan",
-        "snl-bhutans-flagg-og-vapen"
+        "snl-bhutan"
       ]
     },
     {
@@ -114,11 +113,10 @@
     {
       "id": "bhutan-8",
       "title": "Lever av elvene, som Norge",
-      "text": "Mer enn 95 prosent av strømmen Bhutan lager, kommer fra vannkraft. Det meste som blir solgt til utlandet, går til India. Landet har bygd ut under en tidel av det som er mulig.",
+      "text": "Mer enn 95 prosent av strømmen Bhutan lager, kommer fra vannkraft. Mye av den blir solgt til India. Elvene kan gi langt mer strøm enn de gjør i dag.",
       "sources": [
-        "snl-okonomi-og-naringsliv-i-bhutan"
-      ],
-      "note": "1600 av 20 000 MW = 8 %"
+        "snl-bhutan"
+      ]
     },
     {
       "id": "bhutan-9",
@@ -163,7 +161,7 @@
     {
       "id": "bhutan-14",
       "title": "Ville tigre i fjellandet",
-      "text": "Bare åtte land i verden har tigre som får unger i naturen. Bhutan er det minste av dem. Her lever det også snøleoparder, men de holder til høyere oppe i fjellet.",
+      "text": "Bare rundt åtte land i verden har tigre som får unger i naturen. Bhutan er det minste av dem. Her lever det også snøleoparder, men de holder til høyere oppe i fjellet.",
       "sources": [
         "snl-tiger",
         "snl-bhutan",
@@ -189,7 +187,7 @@
     },
     {
       "id": "bhutan-17",
-      "title": "Mindre enn Finnmark",
+      "title": "Åtte ganger inn i Norge",
       "text": "Bhutan er 38 390 kvadratkilometer. Det går mer enn åtte ganger inn i Fastlands-Norge. Fra øst til vest er landet 300 kilometer langt.",
       "sources": [
         "snl-bhutan",

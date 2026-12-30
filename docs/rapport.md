@@ -1,5 +1,51 @@
 # Rapport
 
+## Atlas: resten av Asia og ny rekkefølge, 30. desember 2026
+
+27 nye land, fra Nord-Korea til Øst-Timor. Atlas har nå 99 land og 1980 faktatekster. 97 land gjenstår i planen.
+
+**Landene hopper nå rundt i verden.** Rekka regnes ut når siden bygges, så land som følger etter hverandre, ligger langt fra hverandre. Med dagens 99 land er det minst 3800 km mellom to på rad, og oftest over 8000. Chile er fortsatt først. Når nye land legges til, regnes rekka ut på nytt.
+
+### Kontroll
+
+- Tre agenter uten forhistorie sjekket alle 540 faktatekstene og egenskapene mot kildene. De fant omtrent 35 feil, utdaterte påstander eller påstander uten dekning, og en del småting. Det som hadde grunnlag, er rettet. De rettede tekstene er ikke sjekket av en ny agent.
+- Noe av det agentene fant, bygget bare på søketreff. Da er det usikre tallet tatt ut av teksten, ikke byttet.
+- Innholdskontrollen, 348 enhetstester og 1060 nettlesertester er bestått.
+- Alle 27 oppslagene er sett på som skjermbilder på PC. Indonesia, Kina, Maldivene og Singapore er også sett på i Chromium 61. Oppslagene er **ikke prøvd på TV**, og det er heller ikke den nye rekkefølgen.
+
+### Grenser
+
+Kartene følger Natural Earth, som viser hvem som styrer. Bildetekstene sier at Kashmir er delt, og at Kina regner Taiwan som sin.
+
+### Der kildene er uenige eller tar feil
+
+| Tema | Det vi valgte |
+| --- | --- |
+| Høyeste punkt i Bangladesh | Leksikonet sier 1230 m, nyere målinger rundt 1060. Tallet er ikke brukt |
+| K2 | 8609, 8611 og 8616 m. Vi bruker 8609 |
+| Mount Everest | 8844, 8849 og 8850 m. Vi bruker 8849 |
+| Gangkhar Puensum i Bhutan | 7550 og 7570 m. Vi bruker 7570 |
+| Høyeste fjell i Mongolia | 4356 og 4374 m. Vi bruker 4374 |
+| Phou Bia i Laos | 2817 og 2819 m. Vi bruker 2819 |
+| Høyeste punkt på Maldivene | 2,4 m i leksikonet, rundt 5 m andre steder. Vi bruker 2,4 |
+| Rogun-demningen i Tadsjikistan | Leksikonet sier ferdig i 2019. Den bygges fortsatt, så vi skriver «skal bli» |
+| Buddhaene i Bamian | Fra 100- til 500-tallet, etter hvem du spør. Vi skriver «langt over tusen år» |
+| Månedene i Turkmenistan | Leksikonet sier at tre fikk nye navn, andre sier alle. Antallet er ikke brukt |
+| Første menneske i rommet | Artikkelen om Bajkonur har feil år. Det var 1961 |
+| Største risprodusent | Leksikonet sier Kina, men India har trolig gått forbi. Vi nevner bare hvete |
+| Tigre i Thailand | «Flest i Sørøst-Asia» stemmer trolig ikke, for Sumatra har flere. Ikke brukt |
+| Kristne land i Sørøst-Asia | Leksikonet sier bare Filippinene, men Øst-Timor er også kristent. Vi nevner begge |
+| Øyer i Filippinene | 7107 er et gammelt tall. Vi skriver «over 7000» |
+| Øyer på Maldivene | 1192 eller rundt 1800, etter hva som telles |
+| Mindorobøffelen | Leksikonet sier 100–200, nyere tellinger over 400. Vi skriver «noen hundre» |
+| Ville kameler | 400 i Mongolia, 950 i verden. Vi bruker 950 |
+
+### Verdt å vite
+
+- **Areal:** Verdensbanken regner ikke med Kashmir i arealet til Pakistan. Omrisset av Maldivene viser atollene med det grunne havet, for øyene er for små til å synes. Begge har unntak i omrisstesten.
+- **Eksport** er for 2023, unntatt Nepal og Mongolia (2022) og Bangladesh (2015). «Mest eksport» gjelder én varegruppe. I Pakistan er ris størst, men tekstiler er større til sammen.
+- Noen tekster kan bli foreldet fort: styret i Myanmar og Afghanistan, Rogun-demningen og oljen i Øst-Timor.
+
 ## Atlas: Europa del 2 og Vest-Asia, 28. desember 2026
 
 31 nye land, fra Kroatia til Jemen. Atlas har nå 72 land og 1440 faktatekster. 124 land gjenstår i planen.

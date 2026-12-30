@@ -127,7 +127,7 @@
     {
       "id": "kina-10",
       "title": "Tråden fra en larve",
-      "text": "Silke kommer fra Kina. En larve som spiser morbærblader, spinner tråden rundt seg selv. Etter en måned er den rundt sju centimeter lang og klar til å begynne.",
+      "text": "Silke kommer fra Kina. En larve som spiser morbærblader, spinner tråden rundt seg selv. Når larven er en måned gammel og sju centimeter lang, begynner den å spinne.",
       "sources": [
         "snl-silke"
       ]
@@ -161,7 +161,7 @@
     {
       "id": "kina-14",
       "title": "Ett barn i hver familie",
-      "text": "Fra 1979 til 2015 fikk de fleste familier i Kina bare ha ett barn. Nå vil styresmaktene ha flere barn, men folketallet har krympet siden rundt 2020.",
+      "text": "Fra 1979 til 2015 fikk de fleste familier i Kina bare ha ett barn. Så ble regelen fjernet, blant annet fordi det ble så mange gamle og så få unge.",
       "sources": [
         "snl-kinas-befolkning",
         "snl-kina"
@@ -177,7 +177,7 @@
     },
     {
       "id": "kina-16",
-      "title": "Tiåret da millioner sultet",
+      "title": "Planen som endte i hungersnød",
       "text": "Fra 1958 skulle Kina bli et industriland i en fart. Det gikk svært galt. Sammen med dårlige avlinger førte planen til hungersnød, og trolig døde rundt 30 millioner mennesker.",
       "sources": [
         "snl-mao-zedong"
@@ -194,7 +194,7 @@
     {
       "id": "kina-18",
       "title": "Størst på mat og kull",
-      "text": "Kina dyrker mer ris og hvete enn noe annet land. Det graver også ut over halvparten av kullet i verden, og er det landet som slipper ut mest CO₂.",
+      "text": "Kina dyrker mer hvete enn noe annet land (2024). Det graver også ut over halvparten av kullet i verden, og er det landet som slipper ut mest CO₂.",
       "sources": [
         "snl-okonomi-og-naringsliv-i-kina"
       ]
