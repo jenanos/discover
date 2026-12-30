@@ -10,7 +10,7 @@ import { periodicTableSvg, positionOf } from '../../src/elements/periodicTable.t
 
 const content = readContent('content');
 const broken = (change: (c: RawContent) => void): string => {
-  const copy: RawContent = { ...structuredClone({ ...content, imageSize: undefined }), imageSize: content.imageSize } as RawContent;
+  const copy: RawContent = { ...structuredClone({ ...content, imageSize: undefined, flagSize: undefined }), imageSize: content.imageSize, flagSize: content.flagSize } as RawContent;
   change(copy);
   return validate(copy).join('\n');
 };
@@ -77,6 +77,16 @@ describe('innhold', () => {
 
   it('krever 20 fakta om et land', () => {
     expect(broken((c) => { c.entries.atlas[0]!.entry.facts.length = 19; })).toContain('trenger minst 20');
+  });
+
+  it('krever flagg til alle land, og sender det med landet', () => {
+    expect(broken((c) => { c.flagSize = (id) => (id === 'japan' ? null : 1000); })).toBe('atlas/02-japan.json: flagget japan.webp mangler i content/flagg, se tools/images/flagg.mjs');
+    expect(broken((c) => { c.flagSize = () => 40_000; })).toContain('flagget er 40 kB');
+    const entryOf = (key: 'atlas' | 'cosmos') => built.manifests[key].items.map((i) => JSON.parse(String(built.files.get(i.data))) as Entry);
+    const flags = entryOf('atlas').map((e) => e.flag);
+    for (const flag of flags) expect(flag).toMatch(/^data:image\/webp;base64,UklGR/);
+    expect(new Set(flags).size, 'to land har fått samme flagg').toBe(flags.length);
+    expect(entryOf('cosmos').some((e) => e.flag)).toBe(false);
   });
 
   it('oppdager feil i Cosmos', () => {

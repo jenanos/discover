@@ -1,0 +1,5 @@
+<!-- Flagget fra 8. desember 2024. Tre like striper og tre røde stjerner, 2:3. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 120">
+<path fill="#007a3d" d="M0 0h180v40H0z"/><path fill="#fff" d="M0 40h180v40H0z"/><path d="M0 80h180v40H0z"/>
+<path fill="#ce1126" d="M45.000 46.500L53.817 73.635L30.734 56.865L59.266 56.865L36.183 73.635zM90.000 46.500L98.817 73.635L75.734 56.865L104.266 56.865L81.183 73.635zM135.000 46.500L143.817 73.635L120.734 56.865L149.266 56.865L126.183 73.635z"/>
+</svg>

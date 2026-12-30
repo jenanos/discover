@@ -1,5 +1,17 @@
 # Rapport
 
+## Flagg i Atlas, 30. desember 2026
+
+Alle 99 landene viser nå flagget sitt under navnet, på samme plass som det kjemiske symbolet i Elements. Flaggene har sine egne proporsjoner, så Sveits er kvadratisk, Qatar er langt, og Nepal har sine to trekanter. Flagget følger med teksten i landets egen fil og kan ikke komme for sent.
+
+- Flaggene er fra npm-pakken `svg-country-flags` (fri bruk). Alle 99 er sammenlignet på skjerm med den nyere pakken `flag-icons`, og artiklene om flagg i Store norske leksikon er søkt gjennom etter endringer og proporsjoner.
+- **Tre var utdaterte og er byttet:** Syria (nytt i 2024), Kirgisistan (rette solstråler fra 2023) og Nord-Korea (nye proporsjoner i 2026). Leksikonet sier ikke hvor sirkelen i det nye nordkoreanske flagget står, så den står en tredel inn, som før.
+- **Afghanistan** vises med flagget fra 2004, ikke Talibans hvite flagg fra 2021. Leksikonet regner Talibans flagg som landets, men skriver også at få land anerkjenner styret. Faktateksten om flagget sier hvilket vi viser.
+- **Oman** har proporsjonene 1:2 i pakken og 2:3 i leksikonet. Vi bruker 1:2.
+- Fargetoner varierer mellom kildene, for eksempel i flaggene til Estland og Turkmenistan. De er ikke rettet.
+- Linja under Bosnia er kortet til «Bosnia-Hercegovina, på Balkan» for å få plass.
+- Flaggene er sett på i nettleser på PC. De er **ikke prøvd på TV**.
+
 ## Atlas: resten av Asia og ny rekkefølge, 30. desember 2026
 
 27 nye land, fra Nord-Korea til Øst-Timor. Atlas har nå 99 land og 1980 faktatekster. 97 land gjenstår i planen.

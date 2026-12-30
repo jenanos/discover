@@ -17,11 +17,13 @@ export interface Identity {
   place: string;
 }
 
-/** Omrisset følger med oppslaget i Atlas, så siden bare henter landet den viser. */
+/** Omrisset og flagget følger med oppslaget i Atlas, så siden bare henter landet den viser. */
 export interface Outlined {
   country?: Country;
   /** Landet det sammenlignes med. Uten denne er det Norge. */
   compare?: { name: string; country: Country };
+  /** Flagget som data-adresse. Da kommer det alltid samtidig med teksten. */
+  flag?: string;
 }
 
 /** Oppslaget slik det sendes til nettleseren. Kilder blir igjen i content/. */
