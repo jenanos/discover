@@ -23,6 +23,7 @@ Eieren godkjente disse 26. desember 2026.
 - **Atlas er godkjent på TV.** Eieren så på kartene 28. desember 2026 og syntes de var veldig bra. Skriften på kartene endres ikke, og pulje 6–11 kan gjøres.
 - **Atlas skal ha minst 20 fakta per land** (ønske fra eieren 28. desember 2026). Et oppslag står i ti minutter og en tekst i 30 sekunder, så 20 tekster gir ingen gjentakelser. Med 8 begynte de på nytt etter fire minutter.
 - **Atlas hopper rundt i verden** (ønske fra eieren 30. desember 2026). To naboland skal ikke komme etter hverandre. Rekka regnes ut i `build/order.ts`, og `order` i filene er bare et løpenummer.
+- **Alle land i Atlas skal vise flagget sitt** (ønske fra eieren 30. desember 2026). Det står under navnet, der grunnstoffene har kjemisk symbol. De 99 første er ferdige. Pulje 9–11 lager flagg sammen med kartene.
 - **Økonomi er fortsatt bra, men skal ikke dominere.** Velg det mest interessante om landet, se «Hva faktaene skal handle om».
 
 ## Fase 0: grunnarbeid (ferdig 26. desember 2026)
@@ -83,7 +84,7 @@ De 20 tekstene om et land skal gi et bilde av hele landet. Dette er en rettesnor
 ### Slik gjøres en pulje
 
 1. Finn og les kilder. Skriv oppslagene i en arbeidsfil, og lag filene med `tools/innhold/lag.ts`, eller `skriv.py` for land. Ta rundt fem land om gangen, og commit dem med `"status": "draft"`, så ikke noe går tapt om økten stopper.
-2. Lag bilder og kart. Se på alle med `tools/sjekk/bilder.mjs`.
+2. Lag bilder og kart, og flagg til land (se «Flagg» under). Se på alle med `tools/sjekk/bilder.mjs`.
 3. La en agent uten forhistorie sjekke hvert faktum mot kilden. Rett det som ikke stemmer.
 4. Sett `"status": "published"`. Kjør `npm run kreditering`, `npm run check` og alle nettlesertestene.
 5. Se på noen av oppslagene med `tools/sjekk/gammel.mjs`.
@@ -97,6 +98,17 @@ De 20 tekstene om et land skal gi et bilde av hele landet. Dette er en rettesnor
 - Svært små land blir nesten usynlige ved siden av Norge. Gi dem `compare` med noe mindre og kjent. I `atlas_land.py` merkes de `lite=True`, så omriss og høyder blir fine nok. Se etter kantete kyst, og legg til `kyst=True` hvis den er det.
 - Verdensbankens areal kan ta med havområder. Det gjaldt Sverige, Nederland og Frankrike. Omrisstesten fanger det.
 - Omrisset kontrolleres mot arealet i oppslaget. Avvik på over 8 prosent stopper testene. Unntak skrives i `tests/unit/content.test.ts` med en grunn.
+
+### Flagg
+
+Et land kan ikke publiseres uten flagg. Kontrollen stopper bygget hvis `content/flagg/<id>.webp` mangler.
+
+1. Legg landkoden inn i `CODES` i `tools/images/flagg.mjs`, og kjør skriptet for de nye landene. [`tools/images/README.md`](../tools/images/README.md) sier hvordan pakken med flagg hentes.
+2. Les «<land>s flagg og våpen» i Store norske leksikon. Sammenlign farger, figurer og proporsjoner med det ferdige flagget. Se særlig etter endringer etter 2018, for pakken kan ha gamle utgaver. Mauritania fikk for eksempel nytt flagg i 2017.
+3. Er flagget utdatert, legg et riktig som `tools/images/flagg/<id>.svg`, med en kommentar om kilden. Skriv det i rapporten. Bygger det på noe med egen lisens, får det sin egen kreditering, `atlas-flagg-<id>`.
+4. Har landet et omstridt flagg, velg ett og si i en faktatekst hvilket det er, som for Afghanistan.
+5. La den som sjekker faktaene, også se på flagget. Tekst om flagget må stemme med det som vises.
+6. Linja under navnet deler plass med flagget og bør ha høyst 30 tegn.
 
 ## Fase 2: avslutning
 

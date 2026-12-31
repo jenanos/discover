@@ -11,6 +11,7 @@ Skriptene som lagde bildene i `content/images/`. De er ikke en del av bygget, og
 | `atlas.py` | Tegner relieffkartene: `python atlas.py <data> ../../content/images chile`. Landene står i `atlas_land.py` |
 | `verden.py` | Lager verdenskartet og omrissene i Atlas: `python verden.py <data> ../../content chile`. Uten id lages alt på nytt |
 | `hent.py` | Henter Natural Earth og høydene rundt et land: `python hent.py <data> chile`. Landet må stå i `atlas_land.py` først. Land merket `lite=True` får omriss fra OpenStreetMap og høyder fra Copernicus DEM. Med `kyst=True` tegnes også kysten av høydene. Med `atoll=100` tegnes havet over 100 meters dybde lyst, og omrisset følger atollene, som på Maldivene |
+| `flagg.mjs` | Lager flaggene i Atlas: `node tools/images/flagg.mjs <mappa svg i pakken> kenya`. Hent pakken med `npm pack svg-country-flags@1.2.10` og pakk den ut utenfor repoet eller i `.data/`. Landkoden legges i `CODES`. Egne SVG-er i `flagg/` går foran pakken |
 
 På utviklingsmaskinen er `<data>` mappa `.data` i roten av repoet, og Python-miljøet er `.data/venv/bin/python`. Den skal ha:
 

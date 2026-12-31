@@ -19,5 +19,24 @@
     "sourceUrl": "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM",
     "sourceUrl2": "https://www.openstreetmap.org/copyright",
     "changes": "Egen karttegning med skyggelagt relieff. Fjellhøydene er overdrevet for at de skal synes."
+  },
+  "atlas-flagg": {
+    "subject": "Flaggene i Atlas",
+    "title": "svg-country-flags 1.2.10",
+    "creator": "Ulike tegnere på Wikipedia, samlet av Hampus Nilsson",
+    "display": "Flagg: svg-country-flags",
+    "license": "Fri bruk (public domain)",
+    "sourceUrl": "https://www.npmjs.com/package/svg-country-flags",
+    "changes": "Gjort om til WebP. Flaggene til Syria og Nord-Korea er tegnet for prosjektet etter beskrivelsen i Store norske leksikon."
+  },
+  "atlas-flagg-kirgisistan": {
+    "subject": "Flagget til Kirgisistan",
+    "title": "flag-icons 7.10.0",
+    "creator": "Panayiotis Lipiridis",
+    "display": "Flagg: flag-icons",
+    "license": "MIT",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "sourceUrl": "https://www.npmjs.com/package/flag-icons",
+    "changes": "Satt i formatet 3:5 og gjort om til WebP. Lisensteksten følger med nettstedet i lisenser/flag-icons.txt."
   }
 }

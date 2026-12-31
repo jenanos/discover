@@ -66,6 +66,8 @@ export function createView(drawMap: (entry: Identity & Outlined, side: Side) => 
     byId('name').classList.toggle('is-longer', e.name.length > 11);
     byId('symbol').textContent = e.symbol;
     byId('label').textContent = e.label;
+    if (e.flag) byId('flag').setAttribute('src', e.flag);
+    else byId('flag').removeAttribute('src');
     byId('map').innerHTML = drawMap(e, side);
   }
 

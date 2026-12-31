@@ -22,6 +22,24 @@ Samme opplysninger følger med nettstedet i `kreditering.txt`. Kilden er `conten
 - Kilde: <https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM>, <https://www.openstreetmap.org/copyright>
 - Endringer: Egen karttegning med skyggelagt relieff. Fjellhøydene er overdrevet for at de skal synes.
 
+### Flaggene i Atlas
+
+- Fil: 98 filer, `content/flagg/*.webp`
+- Tittel: svg-country-flags 1.2.10
+- Opphav: Ulike tegnere på Wikipedia, samlet av Hampus Nilsson
+- Lisens: Fri bruk (public domain)
+- Kilde: <https://www.npmjs.com/package/svg-country-flags>
+- Endringer: Gjort om til WebP. Flaggene til Syria og Nord-Korea er tegnet for prosjektet etter beskrivelsen i Store norske leksikon.
+
+### Flagget til Kirgisistan
+
+- Fil: `content/flagg/kirgisistan.webp`
+- Tittel: flag-icons 7.10.0
+- Opphav: Panayiotis Lipiridis
+- Lisens: [MIT](https://opensource.org/license/mit)
+- Kilde: <https://www.npmjs.com/package/flag-icons>
+- Endringer: Satt i formatet 3:5 og gjort om til WebP. Lisensteksten følger med nettstedet i lisenser/flag-icons.txt.
+
 ### Merkur, 14. januar 2008
 
 - Fil: `content/images/cosmos-merkur.webp`

@@ -6,7 +6,7 @@ Den har tre samlinger, med minst åtte faktatekster per oppslag og minst 20 per 
 
 - **Elements**: alle de 118 grunnstoffene, med hele periodesystemet.
 - **Cosmos**: en reise fra sola til det eldste lyset i universet, med et kart som viser hvor vi er.
-- **Atlas**: 99 land: Chile, Japan, Kenya, Island, Mexico, India, Nederland, New Zealand, Egypt, Brasil, Vatikanet, Kosovo, Sverige, Norge, Danmark, Finland, Russland, Estland, Latvia, Litauen, Polen, Tyskland, Belgia, Luxembourg, Frankrike, Monaco, Storbritannia, Irland, Spania, Portugal, Andorra, Italia, San Marino, Malta, Sveits, Liechtenstein, Østerrike, Tsjekkia, Slovakia, Ungarn, Slovenia, Kroatia, Bosnia-Hercegovina, Serbia, Montenegro, Nord-Makedonia, Albania, Hellas, Bulgaria, Romania, Moldova, Ukraina, Belarus, Tyrkia, Kypros, Georgia, Armenia, Aserbajdsjan, Syria, Libanon, Israel, Palestina, Jordan, Irak, Iran, Kuwait, Saudi-Arabia, Bahrain, Qatar, De forente arabiske emirater, Oman, Jemen, Nord-Korea, Maldivene, Kasakhstan, Usbekistan, Turkmenistan, Kirgisistan, Tadsjikistan, Afghanistan, Pakistan, Nepal, Bhutan, Bangladesh, Sri Lanka, Kina, Mongolia, Sør-Korea, Myanmar, Thailand, Laos, Kambodsja, Vietnam, Malaysia, Singapore, Brunei, Indonesia, Filippinene og Øst-Timor, med relieffkart og en sammenligning med Norge i samme målestokk. De minste landene sammenlignes med noe mindre, for eksempel Karmøy.
+- **Atlas**: 99 land: Chile, Japan, Kenya, Island, Mexico, India, Nederland, New Zealand, Egypt, Brasil, Vatikanet, Kosovo, Sverige, Norge, Danmark, Finland, Russland, Estland, Latvia, Litauen, Polen, Tyskland, Belgia, Luxembourg, Frankrike, Monaco, Storbritannia, Irland, Spania, Portugal, Andorra, Italia, San Marino, Malta, Sveits, Liechtenstein, Østerrike, Tsjekkia, Slovakia, Ungarn, Slovenia, Kroatia, Bosnia-Hercegovina, Serbia, Montenegro, Nord-Makedonia, Albania, Hellas, Bulgaria, Romania, Moldova, Ukraina, Belarus, Tyrkia, Kypros, Georgia, Armenia, Aserbajdsjan, Syria, Libanon, Israel, Palestina, Jordan, Irak, Iran, Kuwait, Saudi-Arabia, Bahrain, Qatar, De forente arabiske emirater, Oman, Jemen, Nord-Korea, Maldivene, Kasakhstan, Usbekistan, Turkmenistan, Kirgisistan, Tadsjikistan, Afghanistan, Pakistan, Nepal, Bhutan, Bangladesh, Sri Lanka, Kina, Mongolia, Sør-Korea, Myanmar, Thailand, Laos, Kambodsja, Vietnam, Malaysia, Singapore, Brunei, Indonesia, Filippinene og Øst-Timor, med flagg, relieffkart og en sammenligning med Norge i samme målestokk. De minste landene sammenlignes med noe mindre, for eksempel Karmøy.
 
 **Nettsted:** <https://jenanos.github.io/discover/>
 
@@ -119,6 +119,7 @@ Kartet har tre nivåer: solsystemet, stjernene og tåkene i Melkeveien, og galak
 
 1. Legg landet inn i `tools/images/atlas_land.py`, hent høydene med `hent.py`, og lag kartet og omrisset som beskrevet i [`tools/images/README.md`](tools/images/README.md).
 2. Lag `content/atlas/11-<id>.json` med de samme feltene som i Cosmos. `order` er neste ledige nummer og styrer ikke når landet vises. `place` er filnavnet i `content/land/`. Svært små land har også `compare`, som sier hva de skal sammenlignes med i stedet for Norge: `{ "place": "karmoy", "name": "Karmøy" }`. Det raskeste er å skrive landet som en tekstfil og bruke `tools/innhold/skriv.py`.
+3. Lag flagget med `tools/images/flagg.mjs`. Det havner i `content/flagg/<id>.webp`, og kontrollen stopper bygget hvis det mangler.
 
 Tall om økonomi og folketall skal ha årstall. Eksport og innbyggere må oppdateres når nye tall kommer.
 
@@ -132,7 +133,7 @@ Bygget bruker bare relative adresser. Det virker derfor både under `/discover/`
 
 | Sted | Innhold |
 | --- | --- |
-| `content/` | Oppslag, periodesystem, kilder, krediteringer og bilder |
+| `content/` | Oppslag, periodesystem, kilder, krediteringer, bilder og flagg |
 | `src/core/` | Dato, valg av oppslag, tidsplan og URL-parametere. Vet ingenting om innholdet |
 | `src/collections/` | Visning og lasting som samlingene deler |
 | `src/elements/`, `src/cosmos/`, `src/atlas/` | Kartet i hver samling |

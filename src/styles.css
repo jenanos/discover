@@ -80,6 +80,12 @@ h1.is-longer { font-size: 3.4rem; line-height: 5.4rem; }
 .symbol:empty + .label { margin-top: .85rem; }
 .symbol { font-family: Marcellus, Georgia, serif; font-size: 2.6rem; line-height: 1; margin-right: 1rem; }
 .label { font-size: 1.5rem; line-height: 1; }
+/* Flagget i Atlas står der grunnstoffene har symbolet sitt. Skyggen gir svarte felter en kant og følger formen på Nepals flagg. */
+.flag { flex: none; max-width: 6.4rem; max-height: 3.6rem; margin-right: 1.1rem; filter: drop-shadow(0 0 .07rem rgba(255, 255, 255, .65)); }
+.flag:not([src]) { display: none; }
+[data-collection="atlas"] .identity { align-items: center; margin-top: .9rem; height: 3.6rem; }
+[data-collection="atlas"] .symbol:empty + .label { margin-top: 0; }
+[data-collection="atlas"] .properties { margin-top: .55rem; }
 
 .properties { margin-top: 1.4rem; height: 9.5rem; }
 .properties div { display: flex; height: 1.9rem; align-items: baseline; font-size: 1.35rem; line-height: 1.9rem; white-space: nowrap; }

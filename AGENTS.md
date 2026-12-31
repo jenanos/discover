@@ -59,6 +59,8 @@ Discover er en illustrert faktabok for TV. Homey caster nettsiden til en Chromec
 - Noen områder er egne land i Natural Earth. `SAMLET` i `atlas_land.py` slår dem sammen, og `deling` tegner delelinja, som på Kypros.
 - Skriftene har bare latinske standardtegn. Se etter bokstaver som ș og ă, og bruk norske navn som Bukarest.
 - En bildetekst i Atlas på over 80 tegn går over to linjer og treffer navn på kartet. Hold den under 75.
+- Flagget til et land står under navnet, der grunnstoffene har symbolet. Fila heter `content/flagg/<id>.webp` og lages med `tools/images/flagg.mjs`. Pakken det bygger på, er fra 2022, så les SNL-artikkelen «<land>s flagg og våpen» og se etter endringer og proporsjoner. Et nyere flagg legges som SVG i `tools/images/flagg/`. Flagget må stemme med det faktatekstene sier om det.
+- Linja under navnet deler plass med flagget. Er den på over 30 tegn, må den kortes ned.
 - Grenser følger Natural Earth, som viser hvem som kontrollerer området i praksis. Si det i bildeteksten når grensen er omstridt.
 
 ## Testing

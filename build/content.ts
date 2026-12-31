@@ -46,9 +46,11 @@ export interface RawContent {
   duplicates: string[];
   /** Størrelse på bildefila i byte, eller null når den mangler. */
   imageSize(file: string): number | null;
+  /** Størrelsen på flagget til et land i Atlas, eller null når det mangler. */
+  flagSize(id: string): number | null;
 }
 
-export const RULES = { facts: 8, factsSuperheavy: 5, factsAtlas: 20, minWords: 20, maxWords: 45, maxTextLength: 265, maxTitleLength: 44, maxCaption: 90, maxImageBytes: 300_000 };
+export const RULES = { facts: 8, factsSuperheavy: 5, factsAtlas: 20, minWords: 20, maxWords: 45, maxTextLength: 265, maxTitleLength: 44, maxCaption: 90, maxImageBytes: 300_000, maxFlagBytes: 30_000 };
 
 const read = (path: string): unknown => JSON.parse(readFileSync(path, 'utf8'));
 const jsonIn = (dir: string): string[] => readdirSync(dir).filter((f) => f.endsWith('.json')).sort();
@@ -63,11 +65,14 @@ function merged<T>(dir: string, duplicates: string[]): Record<string, T> {
   return all;
 }
 
+const flagPath = (dir: string, id: string): string => join(dir, 'flagg', `${id}.webp`);
+
 export function readContent(dir: string): RawContent {
   const entriesIn = (key: CollectionKey): { file: string; entry: SourceEntry }[] =>
     jsonIn(join(dir, key))
       .map((file) => ({ file, entry: read(join(dir, key, file)) as SourceEntry }));
   const duplicates: string[] = [];
+  const sizeOf = (path: string): number | null => (existsSync(path) ? statSync(path).size : null);
   return {
     table: read(join(dir, 'periodic-table.json')) as TableElement[],
     world: read(join(dir, 'world.json')) as RawContent['world'],
@@ -76,10 +81,8 @@ export function readContent(dir: string): RawContent {
     credits: merged<Credit>(join(dir, 'credits'), duplicates),
     duplicates,
     entries: { elements: entriesIn('elements'), cosmos: entriesIn('cosmos'), atlas: entriesIn('atlas') },
-    imageSize: (file) => {
-      const path = join(dir, 'images', file);
-      return existsSync(path) ? statSync(path).size : null;
-    },
+    imageSize: (file) => sizeOf(join(dir, 'images', file)),
+    flagSize: (id) => sizeOf(flagPath(dir, id)),
   };
 }
 
@@ -145,6 +148,11 @@ export function validate(c: RawContent): string[] {
     const size = c.imageSize(e.image.file);
     if (size === null) fail(`bildet ${e.image.file} mangler i content/images`);
     else if (size > RULES.maxImageBytes) fail(`bildet er ${Math.round(size / 1000)} kB, grensen er ${RULES.maxImageBytes / 1000} kB`);
+    if (key === 'atlas') {
+      const flag = c.flagSize(e.id);
+      if (flag === null) fail(`flagget ${e.id}.webp mangler i content/flagg, se tools/images/flagg.mjs`);
+      else if (flag > RULES.maxFlagBytes) fail(`flagget er ${Math.round(flag / 1000)} kB, grensen er ${RULES.maxFlagBytes / 1000} kB`);
+    }
     if (!Object.hasOwn(c.credits, e.image.credit)) fail(`ukjent kreditering «${e.image.credit}»`);
     if (!e.image.caption || e.image.caption.length > RULES.maxCaption) fail(`bildeteksten må ha 1–${RULES.maxCaption} tegn`);
 
@@ -214,7 +222,7 @@ export function buildContent(dir: string): BuiltContent {
           properties: e.properties.map(({ label, value }) => ({ label, value })),
           image: { caption: tie(e.image.caption), credit: content.credits[e.image.credit]!.display },
           facts: e.facts.map(({ title, text }) => ({ title: tie(title), text: tie(text) })),
-          ...(key === 'atlas' ? outlineOf(e) : {}),
+          ...(key === 'atlas' ? { ...outlineOf(e), flag: `data:image/webp;base64,${readFileSync(flagPath(dir, e.id), 'base64')}` } : {}),
         };
         const json = Buffer.from(JSON.stringify(slim));
         const picture = readFileSync(join(dir, 'images', e.image.file));
@@ -239,6 +247,9 @@ export function buildContent(dir: string): BuiltContent {
   for (const font of ['marcellus', 'source-sans-3']) {
     files.set(`lisenser/${font}.txt`, readFileSync(join(dir, '..', 'node_modules', '@fontsource', font, 'LICENSE')));
   }
+
+  // Det samme gjelder MIT-lisensen til flagg som bygger på flag-icons.
+  files.set('lisenser/flag-icons.txt', readFileSync(join(dir, '..', 'tools', 'images', 'flagg', 'LICENSE-flag-icons.txt')));
 
   return { manifests, table: content.table, world: { ...content.world, norway: content.countries['norge']! }, files };
 }
