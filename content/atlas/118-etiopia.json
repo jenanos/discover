@@ -1,0 +1,224 @@
+{
+  "id": "etiopia",
+  "order": 118,
+  "name": "Etiopia",
+  "label": "Land på Afrikas horn",
+  "place": "etiopia",
+  "status": "published",
+  "accent": "#ffd54a",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Addis Abeba",
+      "sources": [
+        "snl-addis-abeba"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "135,5 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "1 129 819 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste fjell",
+      "value": "Ras Dejen, 4550 m",
+      "sources": [
+        "snl-ras-dejen"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Kaffe",
+      "sources": [
+        "wits-eth"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-etiopia.webp",
+    "caption": "Etiopia har ikke kyst. Høylandet er delt i to av den store Riftdalen.",
+    "credit": "atlas-kart-terreng"
+  },
+  "facts": [
+    {
+      "id": "etiopia-1",
+      "title": "Gull uten sko",
+      "text": "I OL i Roma i 1960 løp Abebe Bikila fra Etiopia maraton barbeint. Han vant og satte verdensrekord. Fire år senere vant han igjen i Tokyo.",
+      "sources": [
+        "snl-abebe-bikila"
+      ]
+    },
+    {
+      "id": "etiopia-2",
+      "title": "Sju år bak oss",
+      "text": "Etiopia har sin egen kalender. Den ligger sju til åtte år etter vår, så et barn som er født i dag, får et helt annet årstall. Nyttår er i september.",
+      "sources": [
+        "snl-etiopia",
+        "snl-eritrea"
+      ],
+      "note": "Eritrea-artikkelen forklarer geez-kalenderen"
+    },
+    {
+      "id": "etiopia-3",
+      "title": "Kirker hugget ut av fjellet",
+      "text": "I byen Lalibela står elleve kirker som ikke er bygd, men hugget ut av fjellet. Den største er over 30 meter lang. De er fra 1000- til 1200-tallet.",
+      "sources": [
+        "snl-lalibela"
+      ]
+    },
+    {
+      "id": "etiopia-4",
+      "title": "Skjelettet som heter Lucy",
+      "text": "I 1974 fant forskere et skjelett i Afar i Etiopia. Det fikk navnet Lucy. Slektningene våre av denne arten gikk oppreist for rundt 3 millioner år siden.",
+      "sources": [
+        "snl-afar",
+        "snl-australopithecus"
+      ]
+    },
+    {
+      "id": "etiopia-5",
+      "title": "Her begynte kaffen",
+      "text": "Kaffe skal først ha blitt brukt i Etiopia, og i skogene der vokser kaffetrærne vilt. I Norge drikker hver av oss opp nesten 10 kilo kaffe i året.",
+      "sources": [
+        "snl-kaffe"
+      ]
+    },
+    {
+      "id": "etiopia-6",
+      "title": "Ulven nesten ingen har sett",
+      "text": "Etiopiaulven finnes bare i Etiopia, og det er bare 400–500 igjen. Den er mye mindre enn ulven vår. Lenge trodde folk at den var en rev.",
+      "sources": [
+        "snl-etiopiaulv"
+      ]
+    },
+    {
+      "id": "etiopia-7",
+      "title": "Apen med rødt bryst",
+      "text": "Geladaen er en stor ape med lang pels som lever høyt i fjellene i Etiopia. Den spiser mest gress. På brystet har den en naken flekk som kan bli rød.",
+      "sources": [
+        "snl-gelada"
+      ]
+    },
+    {
+      "id": "etiopia-8",
+      "title": "Afrikas største kraftverk",
+      "text": "I 2025 åpnet Etiopia en enorm demning i Den blå Nilen. Den er 145 meter høy og 1,8 kilometer lang. Ikke noe vannkraftverk i Afrika er større.",
+      "sources": [
+        "snl-the-grand-ethiopian-renaissance-dam"
+      ]
+    },
+    {
+      "id": "etiopia-9",
+      "title": "Rykende vann",
+      "text": "Fossen Tis-Issat i Den blå Nilen er 400 meter bred og 45 meter høy. Navnet betyr «rykende vann». Noe av vannet går nå i rør til et kraftverk.",
+      "sources": [
+        "snl-den-bla-nilen"
+      ]
+    },
+    {
+      "id": "etiopia-10",
+      "title": "Aldri koloni",
+      "text": "Etiopia ble aldri gjort til koloni. I 1896 slo keiser Menelik den italienske hæren i slaget ved Adua. Italia kom tilbake og okkuperte landet fra 1936.",
+      "sources": [
+        "snl-etiopia"
+      ]
+    },
+    {
+      "id": "etiopia-11",
+      "title": "Keiseren som ble hellig på Jamaica",
+      "text": "Ras Tafari ble keiser i 1930 og tok navnet Haile Selassie. På Jamaica oppstod en religion som er oppkalt etter ham: rastafari.",
+      "sources": [
+        "snl-rastafari",
+        "snl-haile-selassie-1"
+      ]
+    },
+    {
+      "id": "etiopia-12",
+      "title": "Et alfabet for seg selv",
+      "text": "Amharisk skrives med etiopisk skrift, som er over 2000 år gammel. Hver konsonant endrer form etter hvilken vokal som kommer etter.",
+      "sources": [
+        "snl-etiopisk-skrift"
+      ]
+    },
+    {
+      "id": "etiopia-13",
+      "title": "Fredsprisen til statsministeren",
+      "text": "Statsminister Abiy Ahmed fikk Nobels fredspris for 2019 for å ha skapt fred med Eritrea. Året etter brøt det ut en blodig borgerkrig i hans eget land.",
+      "sources": [
+        "snl-abiy-ahmed",
+        "snl-etiopia"
+      ],
+      "note": "krigen i Tigray 2020–2022"
+    },
+    {
+      "id": "etiopia-14",
+      "title": "Kornet som blir borte",
+      "text": "Teff er et korn som er viktig mat i Etiopia. Kornene er så små at de lett forsvinner når de høstes. Navnet kommer av et ord som betyr nettopp «forsvinne».",
+      "sources": [
+        "snl-teff"
+      ]
+    },
+    {
+      "id": "etiopia-15",
+      "title": "Pannekake av surdeig",
+      "text": "I Etiopia spiser folk injera, en pannekake av surdeig. Den lages av mel fra teff. Deigen må stå og gjære i tre dager før den kan stekes.",
+      "sources": [
+        "snl-pannekake",
+        "snl-teff"
+      ]
+    },
+    {
+      "id": "etiopia-16",
+      "title": "Hovedstad i høyden",
+      "text": "Addis Abeba ligger på en kupert høyslette. Det laveste stedet i byen er 2326 meter over havet. Det høyeste er nær 3000, og det er mye høyere enn Galdhøpiggen.",
+      "sources": [
+        "snl-addis-abeba",
+        "snl-galdhopiggen"
+      ],
+      "note": "Galdhøpiggen 2469"
+    },
+    {
+      "id": "etiopia-17",
+      "title": "Paktens ark",
+      "text": "I Aksum står en kirke som ifølge legenden gjemmer Paktens ark, kisten med de ti bud fra Bibelen. Byen er også kjent for høye obelisker av stein.",
+      "sources": [
+        "snl-aksum"
+      ]
+    },
+    {
+      "id": "etiopia-18",
+      "title": "Bakken sprakk på ti dager",
+      "text": "Høsten 2005 åpnet det seg en sprekk i Afar-ørkenen. På ti dager ble den 60 kilometer lang og 8 meter bred. Afrika er i ferd med å dele seg her.",
+      "sources": [
+        "snl-afar"
+      ]
+    },
+    {
+      "id": "etiopia-19",
+      "title": "Kongene av 10 000 meter",
+      "text": "Menn fra Etiopia vant 10 000 meter i fire OL på rad. Haile Gebrselassie tok gull i 1996 og 2000, og Kenenisa Bekele tok over i 2004 og 2008.",
+      "sources": [
+        "snl-friidrett-olympiske-mestere-menn"
+      ]
+    },
+    {
+      "id": "etiopia-20",
+      "title": "Over 80 folkegrupper",
+      "text": "I Etiopia bor det mer enn 80 ulike folkegrupper. Den største er oromoene. I 2025 bodde det 135 millioner mennesker i landet. Bare Nigeria i Afrika har flere.",
+      "sources": [
+        "snl-etiopia",
+        "vb-folketall"
+      ]
+    }
+  ]
+}

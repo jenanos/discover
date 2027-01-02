@@ -20,6 +20,27 @@
     "sourceUrl2": "https://www.openstreetmap.org/copyright",
     "changes": "Egen karttegning med skyggelagt relieff. Fjellhøydene er overdrevet for at de skal synes."
   },
+  "atlas-kart-terreng": {
+    "subject": "Kartene over land i Afrika i Atlas",
+    "title": "Terrain Tiles (høyder fra SRTM og GMTED2010, havdyp fra ETOPO1) og Natural Earth 1:10m (grenser, kyst og innsjøer)",
+    "creator": "U.S. Geological Survey, NOAA National Centers for Environmental Information, Tilezen og Natural Earth",
+    "display": "Kart: laget med data fra USGS, NOAA og Natural Earth",
+    "license": "Fri bruk (public domain)",
+    "sourceUrl": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+    "sourceUrl2": "https://www.naturalearthdata.com/",
+    "changes": "Egen karttegning med skyggelagt relieff. Fjellhøydene er overdrevet for at de skal synes."
+  },
+  "atlas-kart-terreng-smaa": {
+    "subject": "Kartene over de minste landene i Afrika i Atlas",
+    "title": "Copernicus DEM GLO-30 (høyder og kyst), OpenStreetMap (grenser) og ETOPO1 fra Terrain Tiles (havdyp)",
+    "creator": "© DLR e.V. 2010–2014 og © Airbus Defence and Space GmbH 2014–2018, levert under Copernicus av EU og ESA, alle rettigheter reservert. © OpenStreetMaps bidragsytere. NOAA National Centers for Environmental Information",
+    "display": "Kart: laget med data fra Copernicus, © OpenStreetMap og NOAA",
+    "license": "Copernicus DEM: fri bruk med kreditering. OpenStreetMap: ODbL 1.0",
+    "licenseUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "sourceUrl": "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM",
+    "sourceUrl2": "https://www.openstreetmap.org/copyright",
+    "changes": "Egen karttegning med skyggelagt relieff. Fjellhøydene er overdrevet for at de skal synes."
+  },
   "atlas-flagg": {
     "subject": "Flaggene i Atlas",
     "title": "svg-country-flags 1.2.10",

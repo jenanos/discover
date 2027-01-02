@@ -1,0 +1,224 @@
+{
+  "id": "namibia",
+  "order": 104,
+  "name": "Namibia",
+  "label": "Land sørvest i Afrika",
+  "place": "namibia",
+  "status": "published",
+  "accent": "#ffb38a",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Windhoek",
+      "sources": [
+        "snl-windhoek"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "3,1 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "824 292 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "2573 m",
+      "sources": [
+        "snl-brandberg"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Diamanter",
+      "sources": [
+        "wits-nam"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-namibia.webp",
+    "caption": "Namibørkenen følger hele kysten. Innenfor ligger høysletta.",
+    "credit": "atlas-kart-terreng"
+  },
+  "facts": [
+    {
+      "id": "namibia-1",
+      "title": "Planten med to blader",
+      "text": "Welwitschia vokser i ørkenen i Namibia og Angola. Den får bare to blader, og de vokser hele livet. De eldste plantene kan være over 2000 år gamle.",
+      "sources": [
+        "snl-welwitschia"
+      ]
+    },
+    {
+      "id": "namibia-2",
+      "title": "Et tomt område",
+      "text": "Namibia har navn etter ørkenen Namib. Ordet betyr «tomt område» på språket til khoi-khoi-folket. Ørkenen følger hele kysten og er rundt 100 kilometer bred.",
+      "sources": [
+        "snl-namibia"
+      ]
+    },
+    {
+      "id": "namibia-3",
+      "title": "Verdens største meteoritt",
+      "text": "Hoba-meteoritten veier 60 tonn. Den falt ned for over 80 000 år siden og ligger der den landet. Merkelig nok laget den ikke noe krater.",
+      "sources": [
+        "snl-hoba-meteoritten"
+      ]
+    },
+    {
+      "id": "namibia-4",
+      "title": "Nesten folketomt",
+      "text": "Namibia er over to og en halv gang så stort som Fastlands-Norge. I 2025 bodde det 3,1 millioner der. Bare Mongolia er tynnere befolket.",
+      "sources": [
+        "snl-namibia",
+        "vb-folketall",
+        "vb-areal",
+        "kartverket-areal"
+      ],
+      "note": "824292/323807 = 2,55"
+    },
+    {
+      "id": "namibia-5",
+      "title": "Hvite elefanter",
+      "text": "Elefantene i Etosha nasjonalpark kan se hvite ut. De dusjer seg med hvit sand fra parken. Opptil hundre av dem kan drikke ved samme vannhull.",
+      "sources": [
+        "snl-dyreliv-i-namibia"
+      ]
+    },
+    {
+      "id": "namibia-6",
+      "title": "Byen ørkenen tok",
+      "text": "Kolmanskop var en rik by der folk lette etter diamanter. Nå er den forlatt, og ørkensanden har flyttet inn i husene.",
+      "sources": [
+        "snl-luderitz"
+      ]
+    },
+    {
+      "id": "namibia-7",
+      "title": "Sanddyner i verdensklasse",
+      "text": "Noen av de høyeste sanddynene i verden ligger i Namibia. Nasjonalparken rundt dem er på 50 000 kvadratkilometer. Det er større enn hele Danmark.",
+      "sources": [
+        "snl-dyreliv-i-namibia",
+        "snl-danmark"
+      ]
+    },
+    {
+      "id": "namibia-8",
+      "title": "Folkemordet på hereroene",
+      "text": "Tyskland hadde Namibia som koloni. Fra 1904 til 1908 drepte tyske soldater rundt 80 prosent av hereroene, etter et opprør. Også mange namaer ble drept. Det regnes som århundrets første folkemord.",
+      "sources": [
+        "snl-folkemordet-i-namibia",
+        "snl-herero"
+      ]
+    },
+    {
+      "id": "namibia-9",
+      "title": "Afrikas største kløft",
+      "text": "Fish River Canyon er 160 kilometer lang og opptil 550 meter dyp. Den er den største kløften i Afrika og en av de største i verden.",
+      "sources": [
+        "snl-fish-river-canyon"
+      ]
+    },
+    {
+      "id": "namibia-10",
+      "title": "Ingen elver hele året",
+      "text": "Inne i Namibia er det ingen elver som renner hele året. De fylles bare når det regner. Til gjengjeld skinner sola mer enn 300 dager i året.",
+      "sources": [
+        "snl-namibia"
+      ]
+    },
+    {
+      "id": "namibia-11",
+      "title": "En solfylt dag på flagget",
+      "text": "Flagget til Namibia har en gul sol med tolv stråler. Blått, rødt og grønt er fargene til bevegelsen som kjempet for et fritt land.",
+      "sources": [
+        "snl-namibias-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "namibia-12",
+      "title": "Fri i 1990",
+      "text": "Sør-Afrika tok over Namibia etter første verdenskrig og ville ikke gi landet fra seg. I 1990 ble det endelig selvstendig. Norge sendte politifolk for å hjelpe til.",
+      "sources": [
+        "snl-namibia",
+        "snl-namibias-historie"
+      ]
+    },
+    {
+      "id": "namibia-13",
+      "title": "Natur i grunnloven",
+      "text": "Namibia er et av få land som har skrevet i grunnloven at naturen skal tas vare på. Både svart og hvitt neshorn er truet her.",
+      "sources": [
+        "snl-namibia"
+      ]
+    },
+    {
+      "id": "namibia-14",
+      "title": "Første kvinne på toppen",
+      "text": "I 2024 ble Netumbo Nandi-Ndaitwah valgt til president i Namibia. Hun er den første kvinnen som har fått jobben siden landet ble selvstendig.",
+      "sources": [
+        "snl-namibia"
+      ]
+    },
+    {
+      "id": "namibia-15",
+      "title": "Løver i ørkenen",
+      "text": "I Damaraland nordvest i Namibia lever det elefanter, neshorn og løver midt i ørkenen. De har lært seg å klare seg med svært lite vann.",
+      "sources": [
+        "snl-dyreliv-i-namibia"
+      ]
+    },
+    {
+      "id": "namibia-16",
+      "title": "Hjelp fra Norge til fisken",
+      "text": "Da Namibia ble fritt, var det nesten tomt for fisk utenfor kysten. Landet fikk hjelp fra Norge til å lage nye regler, og det ble mer fisk igjen.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-namibia",
+        "snl-namibia"
+      ]
+    },
+    {
+      "id": "namibia-17",
+      "title": "Uran til hele verden",
+      "text": "Namibia er et av landene som henter opp mest uran. I 2023 var bare diamanter en større vare til utlandet.",
+      "sources": [
+        "snl-namibia",
+        "wits-nam"
+      ]
+    },
+    {
+      "id": "namibia-18",
+      "title": "Et offisielt språk nesten ingen har hjemme",
+      "text": "Engelsk er det eneste offisielle språket i Namibia. Likevel er det svært få som snakker det hjemme. Flest snakker oshiwambo.",
+      "sources": [
+        "snl-namibia"
+      ]
+    },
+    {
+      "id": "namibia-19",
+      "title": "Et langt håndtak",
+      "text": "Øverst til høyre på kartet har Namibia en smal stripe som stikker langt østover. Tyskland ville ha den i 1890 for å nå elva Zambezi.",
+      "sources": [
+        "snl-namibia"
+      ]
+    },
+    {
+      "id": "namibia-20",
+      "title": "Dyret med spydhorn",
+      "text": "Oryksen er en antilope med lange horn som spyd. Den lever i ørkenen i Namibia. To orykser holder skjoldet i landets våpen.",
+      "sources": [
+        "snl-dyreliv-i-namibia",
+        "snl-namibias-flagg-og-vapen"
+      ]
+    }
+  ]
+}

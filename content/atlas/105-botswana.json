@@ -1,0 +1,225 @@
+{
+  "id": "botswana",
+  "order": 105,
+  "name": "Botswana",
+  "label": "Land i det sørlige Afrika",
+  "place": "botswana",
+  "status": "published",
+  "accent": "#a8dcf7",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Gaborone",
+      "sources": [
+        "snl-gaborone"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "2,6 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "581 730 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Laveste punkt",
+      "value": "513 m",
+      "sources": [
+        "snl-botswana"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Diamanter",
+      "sources": [
+        "wits-bwa"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-botswana.webp",
+    "caption": "Kalahari dekker det meste av landet. I nord ligger Okavangodeltaet.",
+    "credit": "atlas-kart-terreng"
+  },
+  "facts": [
+    {
+      "id": "botswana-1",
+      "title": "Elva som aldri når havet",
+      "text": "Okavango renner 1600 kilometer og ender midt i ørkenen i Botswana. Der sprer den seg i et enormt delta. Vannet blir drukket av planter, fordamper eller siver ned i bakken.",
+      "sources": [
+        "snl-okavango",
+        "snl-botswana"
+      ]
+    },
+    {
+      "id": "botswana-2",
+      "title": "Fort som vinden",
+      "text": "I OL i Paris i 2024 vant Letsile Tebogo fra Botswana 200 meter. Han løp på 19,46 sekunder. Det er over ti meter i sekundet i snitt.",
+      "sources": [
+        "snl-friidrett-olympiske-mestere-menn"
+      ]
+    },
+    {
+      "id": "botswana-3",
+      "title": "Slangen av stein",
+      "text": "I en hule nord i Botswana er en seks meter lang pytonslange hogget ut i fjellet. Redskapene i hulen er 70 000 år gamle. Kanskje er det spor etter verdens eldste ritual.",
+      "sources": [
+        "snl-botswana"
+      ]
+    },
+    {
+      "id": "botswana-4",
+      "title": "Kongen som giftet seg med Ruth",
+      "text": "I 1948 giftet tswanakongen Seretse Khama seg med britiske Ruth Williams. Det var så mye bråk om at han var svart og hun hvit, at han ble sendt bort. Siden ble han landets første president.",
+      "sources": [
+        "snl-botswana",
+        "snl-seretse-khama"
+      ]
+    },
+    {
+      "id": "botswana-5",
+      "title": "Rik på diamanter",
+      "text": "I 1966 var Botswana et av de fattigste landene i verden. Så kom diamantgruvene. Pengene ble blant annet brukt til skoler og helsevesen.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-botswana"
+      ]
+    },
+    {
+      "id": "botswana-6",
+      "title": "En innsjø ble til salt",
+      "text": "Makgadikgadi er restene av en enorm innsjø. I dag er det saltsletter og åpent land på et område så stort som Sveits. Strutsen er det eneste store dyret som klarer seg her hele året.",
+      "sources": [
+        "snl-makgadikgadi"
+      ]
+    },
+    {
+      "id": "botswana-7",
+      "title": "Fuglene kommer med regnet",
+      "text": "Når regnet faller på saltsletta Makgadikgadi, kommer tusenvis av fugler. Da kan du se både flamingoer, pelikaner og storker i ørkenen.",
+      "sources": [
+        "snl-makgadikgadi"
+      ]
+    },
+    {
+      "id": "botswana-8",
+      "title": "Regn på flagget",
+      "text": "Den lyseblå fargen på flagget til Botswana står for himmelen og regnet. Svart og hvitt ved siden av hverandre står for at alle folk skal ha like muligheter.",
+      "sources": [
+        "snl-botswanas-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "botswana-9",
+      "title": "Tre konger i London",
+      "text": "I 1895 ville Cecil Rhodes ta over Botswana med selskapet sitt. Tre konger reiste helt til London for å be om hjelp. De klarte å stoppe ham.",
+      "sources": [
+        "snl-botswana"
+      ]
+    },
+    {
+      "id": "botswana-10",
+      "title": "Ørkenen som ikke er helt ørken",
+      "text": "Kalahari dekker 70 prosent av Botswana. Den kalles en ørken, men det meste er sletter med gress og busker. Derfor kan mange dyr leve der.",
+      "sources": [
+        "snl-botswana",
+        "snl-kalahari"
+      ]
+    },
+    {
+      "id": "botswana-11",
+      "title": "Hjemmet til san-folket",
+      "text": "Flere av san-folket bor i Botswana enn i noe annet land. De regnes som det eldste folket i det sørlige Afrika, og levde av å jakte og samle planter.",
+      "sources": [
+        "snl-san"
+      ]
+    },
+    {
+      "id": "botswana-12",
+      "title": "Ord med klikk",
+      "text": "Noen av språkene i Botswana har klikkelyder. De ligner på smattelyden vi lager for å få en hest til å gå.",
+      "sources": [
+        "snl-klikkelyd",
+        "snl-botswana",
+        "snl-san"
+      ]
+    },
+    {
+      "id": "botswana-13",
+      "title": "Verdens raskeste dyr på land",
+      "text": "Geparden lever blant annet i Botswana. Den kan løpe i over 100 kilometer i timen. Flekkene er forskjellige på alle, omtrent som fingeravtrykk.",
+      "sources": [
+        "snl-gepard",
+        "snl-makgadikgadi"
+      ]
+    },
+    {
+      "id": "botswana-14",
+      "title": "150 meter med nabo",
+      "text": "Botswana har en grense mot Zambia som bare er 150 meter lang. Den er blant de korteste grensene mellom to land.",
+      "sources": [
+        "snl-botswana"
+      ]
+    },
+    {
+      "id": "botswana-15",
+      "title": "Samme parti i 58 år",
+      "text": "Det samme partiet styrte Botswana fra 1966 til 2024. Da tapte det valget stort og fikk bare fire av 61 plasser. Makten skiftet fredelig.",
+      "sources": [
+        "snl-botswana"
+      ],
+      "note": "2024-1966 = 58"
+    },
+    {
+      "id": "botswana-16",
+      "title": "En landsby på størrelse med en by",
+      "text": "Molepolole er den største landsbyen i Botswana, og har mange tusen innbyggere. Hovedstaden Gaborone er mye større. Der bodde det 246 000 mennesker i 2022.",
+      "sources": [
+        "snl-botswana"
+      ]
+    },
+    {
+      "id": "botswana-17",
+      "title": "Hunder på jakt",
+      "text": "Den afrikanske villhunden lever blant annet i Botswana og jakter i flokk. Pelsen er flekket i gult, brunt, svart og hvitt, og ingen er helt like. Arten er sterkt truet.",
+      "sources": [
+        "snl-afrikansk-villhund",
+        "snl-makgadikgadi"
+      ]
+    },
+    {
+      "id": "botswana-18",
+      "title": "Flatt, men høyt",
+      "text": "Botswana er nesten helt flatt, men ligger høyt. Det laveste punktet er 513 meter over havet, og det er bare litt under tusen meter opp til det høyeste.",
+      "sources": [
+        "snl-botswana"
+      ],
+      "note": "1494-513 = 981"
+    },
+    {
+      "id": "botswana-19",
+      "title": "Nesten alt fra én stein",
+      "text": "Diamanter var den klart største varen Botswana solgte til andre land i 2023. Men prisene har falt, blant annet fordi det nå lages kunstige diamanter.",
+      "sources": [
+        "wits-bwa",
+        "snl-okonomi-og-naringsliv-i-botswana"
+      ]
+    },
+    {
+      "id": "botswana-20",
+      "title": "Kaldt i ørkenen",
+      "text": "Om sommeren kan det bli over 40 grader i Botswana. Men om vinteren kan det bli kuldegrader om natta, midt i juli.",
+      "sources": [
+        "snl-botswanas-geografi",
+        "snl-botswana"
+      ]
+    }
+  ]
+}

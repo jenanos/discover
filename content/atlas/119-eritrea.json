@@ -1,0 +1,221 @@
+{
+  "id": "eritrea",
+  "order": 119,
+  "name": "Eritrea",
+  "label": "Land ved Rødehavet",
+  "place": "eritrea",
+  "status": "published",
+  "accent": "#ff9d7a",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Asmara",
+      "sources": [
+        "snl-asmara"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "Rundt 3,6 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "121 630 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste fjell",
+      "value": "Emba Soira, 3018 m",
+      "sources": [
+        "snl-eritrea"
+      ]
+    },
+    {
+      "label": "Kystlinje",
+      "value": "1347 km",
+      "sources": [
+        "snl-eritrea"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-eritrea.webp",
+    "caption": "Eritrea ligger langs Rødehavet. Utenfor kysten ligger Dahlak-øyene.",
+    "credit": "atlas-kart-terreng"
+  },
+  "facts": [
+    {
+      "id": "eritrea-1",
+      "title": "Lille Roma",
+      "text": "Hovedstaden Asmara er blitt kalt «Lille Roma». Italienerne prøvde ut moderne arkitektur der da de styrte landet. Byen er på Unescos verdensarvliste.",
+      "sources": [
+        "snl-asmara"
+      ]
+    },
+    {
+      "id": "eritrea-2",
+      "title": "Kino, kaffebar og pizza",
+      "text": "I Asmara står kinoer, barer og pizzarestauranter fra italienernes tid. Noen butikker har fortsatt italienske navn, som Casa del Formaggio. Det betyr «ostehuset».",
+      "sources": [
+        "snl-asmara"
+      ]
+    },
+    {
+      "id": "eritrea-3",
+      "title": "Øyene i Rødehavet",
+      "text": "Eritrea har mer enn 350 øyer i Rødehavet. Den største heter Dahlak og er på 750 kvadratkilometer. Rundt øyene er det korallrev.",
+      "sources": [
+        "snl-eritrea",
+        "snl-dahlak-arkipelet"
+      ]
+    },
+    {
+      "id": "eritrea-4",
+      "title": "Sjøkua ved kysten",
+      "text": "Langs kysten av Eritrea lever dugongen, en sjøku som kan bli fire meter lang. Den beiter på sjøgress og kan bli rundt 70 år gammel.",
+      "sources": [
+        "snl-dyreliv-i-eritrea",
+        "snl-dugong"
+      ]
+    },
+    {
+      "id": "eritrea-5",
+      "title": "Jul i januar",
+      "text": "Mange i Eritrea følger en eldgammel kirkekalender. Etter vår kalender feirer de jul 7. januar, og det nye året begynner 11. eller 12. september.",
+      "sources": [
+        "snl-eritrea",
+        "snl-jul"
+      ]
+    },
+    {
+      "id": "eritrea-6",
+      "title": "En av verdens varmeste byer",
+      "text": "Havnebyen Massawa er et av de varmeste stedene på jorda. Snittet for hele året er 30 grader, og lufta er fuktig i tillegg.",
+      "sources": [
+        "snl-massawa"
+      ]
+    },
+    {
+      "id": "eritrea-7",
+      "title": "Svalt på toppen",
+      "text": "Asmara ligger 2325 meter over havet. Derfor er det i snitt bare 16 grader der, og nesten like varmt hele året. I Massawa ved kysten er snittet nesten dobbelt så høyt.",
+      "sources": [
+        "snl-asmara",
+        "snl-eritrea",
+        "snl-massawa"
+      ]
+    },
+    {
+      "id": "eritrea-8",
+      "title": "Landet med navn etter et hav",
+      "text": "Navnet Eritrea kommer fra Mare Erythraeum. Det er det latinske navnet på Rødehavet. Landet strekker seg 1150 kilometer langs det.",
+      "sources": [
+        "snl-eritrea"
+      ]
+    },
+    {
+      "id": "eritrea-9",
+      "title": "Tretti års kamp",
+      "text": "Eritrea ble innlemmet i Etiopia i 1962. Geriljaen kjempet imot i nesten tretti år, og i 1993 ble Eritrea en egen stat.",
+      "sources": [
+        "snl-eritrea"
+      ]
+    },
+    {
+      "id": "eritrea-10",
+      "title": "Fra Eritrea til Norge",
+      "text": "I 2024 bodde det 34 040 mennesker med bakgrunn fra Eritrea i Norge. Nesten 9000 av dem var født her med foreldre som hadde innvandret.",
+      "sources": [
+        "snl-eritrea"
+      ]
+    },
+    {
+      "id": "eritrea-11",
+      "title": "Bare én president",
+      "text": "Isaias Afewerki har vært president siden Eritrea ble selvstendig i 1993. Landet fikk en grunnlov i 1997, men den er aldri blitt tatt i bruk.",
+      "sources": [
+        "snl-isaias-afewerki",
+        "snl-eritrea"
+      ]
+    },
+    {
+      "id": "eritrea-12",
+      "title": "Olivengrenen i flagget",
+      "text": "I flagget til Eritrea er det en rød trekant med en gul olivengren og en krans. Feltet over er grønt, og feltet under er blått. Flagget er fra 1995.",
+      "sources": [
+        "snl-eritreas-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "eritrea-13",
+      "title": "Dromedaren er merket",
+      "text": "Riksmerket til Eritrea viser en gyllen dromedar som står på sand. Under står navnet på landet på tre språk: tigrinja, engelsk og arabisk.",
+      "sources": [
+        "snl-eritreas-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "eritrea-14",
+      "title": "Redskaper ved stranda",
+      "text": "Ved kysten av Eritrea har forskere funnet steinredskaper som er 125 000 år gamle. Kanskje var det herfra de første menneskene gikk ut av Afrika.",
+      "sources": [
+        "snl-eritreas-historie"
+      ]
+    },
+    {
+      "id": "eritrea-15",
+      "title": "Gudenes land",
+      "text": "De gamle egypterne reiste til et rike de kalte Punt for å kjøpe gull, elfenben og røkelse. Ingen vet helt hvor det var, men kanskje lå mye av det i Eritrea.",
+      "sources": [
+        "snl-eritreas-historie",
+        "snl-punt"
+      ]
+    },
+    {
+      "id": "eritrea-16",
+      "title": "Struts og bieter",
+      "text": "Det er sett over 500 fuglearter i Eritrea. Her finnes både struts, ørner, blåråker og bietere, og det er mange gribber.",
+      "sources": [
+        "snl-dyreliv-i-eritrea"
+      ]
+    },
+    {
+      "id": "eritrea-17",
+      "title": "Fire landsbyer ble én",
+      "text": "Ifølge fortellingen slo fire landsbyer seg sammen på 1100-tallet. De kalte seg Arbate Asmera, «samlet av fire». I dag er det hovedstaden Asmara.",
+      "sources": [
+        "snl-asmara"
+      ]
+    },
+    {
+      "id": "eritrea-18",
+      "title": "Vanskelig å telle",
+      "text": "Ingen vet sikkert hvor mange som bor i Eritrea. Et anslag fra 2023 sier 3,75 millioner. Et annet fra 2024 sier 6,34 millioner.",
+      "sources": [
+        "snl-eritreas-befolkning"
+      ]
+    },
+    {
+      "id": "eritrea-19",
+      "title": "To religioner side om side",
+      "text": "De fleste i Eritrea er enten muslimer eller kristne. Det finnes ingen helt sikre tall på hvor mange det er av hver. Bare noen få trossamfunn er lovlige.",
+      "sources": [
+        "snl-eritrea"
+      ]
+    },
+    {
+      "id": "eritrea-20",
+      "title": "Skatt til hjemlandet",
+      "text": "Eritreere som bor i andre land, må betale en egen skatt til Eritrea. De som sier nei, får ikke hjelp på ambassaden.",
+      "sources": [
+        "snl-eritrea"
+      ]
+    }
+  ]
+}

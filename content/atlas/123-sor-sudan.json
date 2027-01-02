@@ -1,0 +1,224 @@
+{
+  "id": "sor-sudan",
+  "order": 123,
+  "name": "Sør-Sudan",
+  "label": "Eget land siden 2011",
+  "place": "sor-sudan",
+  "status": "published",
+  "accent": "#7fdc9a",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Juba",
+      "sources": [
+        "snl-juba-hovedstad-i-sor-sudan"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "12,2 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "646 883 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste fjell",
+      "value": "Kinyeti, 3187 m",
+      "sources": [
+        "snl-sor-sudan"
+      ]
+    },
+    {
+      "label": "Selvstendig",
+      "value": "9. juli 2011",
+      "sources": [
+        "snl-sor-sudan"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-sor-sudan.webp",
+    "caption": "Stiplet: Abyei er omstridt. Både Sudan og Sør-Sudan vil ha området.",
+    "credit": "atlas-kart-terreng"
+  },
+  "facts": [
+    {
+      "id": "sor-sudan-1",
+      "title": "Ja til eget land",
+      "text": "Folk sør i Sudan stemte i 2011 over om de ville ha sitt eget land. De fleste svarte ja, og 9. juli samme år ble Sør-Sudan selvstendig.",
+      "sources": [
+        "snl-sor-sudan"
+      ]
+    },
+    {
+      "id": "sor-sudan-2",
+      "title": "En av verdens største sumper",
+      "text": "Den hvite Nilen renner inn i Sudd, en av de største sumpene i verden. Den dekker i snitt 30 000 kvadratkilometer, nesten en tidel av Fastlands-Norge.",
+      "sources": [
+        "snl-sor-sudan",
+        "snl-sudd",
+        "kartverket-areal"
+      ],
+      "note": "30000/323807 = 9,3 %"
+    },
+    {
+      "id": "sor-sudan-3",
+      "title": "Kua som kunstverk",
+      "text": "Nuerfolket lever av kveg og er svært opptatt av hvor vakre dyrene er. De fineste kyrne blir nesten sett på som skulpturer.",
+      "sources": [
+        "snl-nuer"
+      ]
+    },
+    {
+      "id": "sor-sudan-4",
+      "title": "Norge meglet fred",
+      "text": "Hilde Frafjord Johnson fra Norge hjalp partene i Sudan med å bli enige om fred i 2005. Da Sør-Sudan ble et eget land i 2011, ble hun FNs øverste leder der. Hun hadde jobben til 2014.",
+      "sources": [
+        "snl-hilde-frafjord-johnson",
+        "snl-sor-sudan"
+      ]
+    },
+    {
+      "id": "sor-sudan-5",
+      "title": "De første skolene",
+      "text": "Den første skolen i Sør-Sudan åpnet i byen Wau i 1903. Den var for sønner av soldater og embetsmenn. I 1920 var det fortsatt bare rundt 500 elever i hele området.",
+      "sources": [
+        "snl-sor-sudan"
+      ]
+    },
+    {
+      "id": "sor-sudan-6",
+      "title": "Tegnet av en soldat",
+      "text": "Samuel Ajak tegnet flagget til Sør-Sudan. Han var både kunstner og offiser i kampen for frihet. Det har en gul stjerne på en blå trekant.",
+      "sources": [
+        "snl-sor-sudans-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "sor-sudan-7",
+      "title": "Ørnen i våpenet",
+      "text": "Riksvåpenet til Sør-Sudan viser en flodørn med skjold, spyd og spade. Flodørnen lever mest av fisk. Når den skriker, kaster den hodet bakover, og det høres ut som en måke.",
+      "sources": [
+        "snl-sor-sudans-flagg-og-vapen",
+        "snl-flodorn"
+      ]
+    },
+    {
+      "id": "sor-sudan-8",
+      "title": "De flytter etter vannet",
+      "text": "Nuerfolket bor ved de store sumpene langs Nilen. En del av året flytter de med dyrene, fordi elva flommer over slettene. De har aldri hatt noen felles leder.",
+      "sources": [
+        "snl-nuer"
+      ]
+    },
+    {
+      "id": "sor-sudan-9",
+      "title": "Fjellelva",
+      "text": "Fra grensen til Uganda fosser Nilen ned fra fjellene i 160 kilometer. Der heter den Bahr el-Jebel, som er arabisk og betyr «fjellelva».",
+      "sources": [
+        "snl-sor-sudan"
+      ]
+    },
+    {
+      "id": "sor-sudan-10",
+      "title": "Melkehvit elv",
+      "text": "Elva Sobat har vann med farge som melk. Den kommer fra Etiopia og er rundt 740 kilometer lang før den renner ut i Den hvite Nilen.",
+      "sources": [
+        "snl-sobat"
+      ]
+    },
+    {
+      "id": "sor-sudan-11",
+      "title": "Kongen hos shilluk",
+      "text": "Shillukfolket har tradisjonelt én konge. Før ble han sett på som guddommelig. Folk mente at Nyikang, som grunnla folket, levde videre i kongen.",
+      "sources": [
+        "snl-shilluk"
+      ]
+    },
+    {
+      "id": "sor-sudan-12",
+      "title": "Det største folket",
+      "text": "Dinka er den største folkegruppen i Sør-Sudan, med rundt 4,5 millioner mennesker i 2022. De har levd av kveg, og kyrne er med når de feirer.",
+      "sources": [
+        "snl-dinka"
+      ]
+    },
+    {
+      "id": "sor-sudan-13",
+      "title": "Seksti folkeslag",
+      "text": "I Sør-Sudan bor det rundt 60 ulike folkegrupper, og de har mange ulike språk. Engelsk er det offisielle språket, men mange snakker arabisk.",
+      "sources": [
+        "snl-sor-sudans-befolkning"
+      ]
+    },
+    {
+      "id": "sor-sudan-14",
+      "title": "Universitetet på flyttefot",
+      "text": "Universitetet i Juba måtte flytte til Khartoum på grunn av krigen. I 2011, da Sør-Sudan ble selvstendig, kunne det flytte hjem igjen.",
+      "sources": [
+        "snl-skole-og-utdanning-i-sor-sudan"
+      ]
+    },
+    {
+      "id": "sor-sudan-15",
+      "title": "Krig etter to år",
+      "text": "I desember 2013 brøt det ut borgerkrig mellom presidenten og den tidligere visepresidenten. Det er siden laget flere fredsavtaler, men uroen er ikke over.",
+      "sources": [
+        "snl-sor-sudan"
+      ]
+    },
+    {
+      "id": "sor-sudan-16",
+      "title": "Et ungt folk",
+      "text": "Gjennomsnittsalderen i Sør-Sudan er bare 18 år. I 2025 var 38 prosent av innbyggerne yngre enn 15 år, mer enn hver tredje.",
+      "sources": [
+        "snl-sor-sudans-befolkning",
+        "vb-under-15"
+      ]
+    },
+    {
+      "id": "sor-sudan-17",
+      "title": "Opprører med doktorgrad",
+      "text": "John Garang ledet kampen sør i Sudan. Han tok doktorgrad i USA før han ble opprører. I 2005 ble han visepresident, men døde i en helikopterulykke tre uker etter.",
+      "sources": [
+        "snl-john-garang-de-mabior"
+      ]
+    },
+    {
+      "id": "sor-sudan-18",
+      "title": "Historien ingen har skrevet ned",
+      "text": "Nesten ingen vet hva som hendte i Sør-Sudan før år 1500. Det er knapt gjort utgravninger der, så mye kan fortsatt ligge i jorda.",
+      "sources": [
+        "snl-sor-sudan"
+      ]
+    },
+    {
+      "id": "sor-sudan-19",
+      "title": "Forskeren og trolldommen",
+      "text": "Den britiske forskeren Evans-Pritchard skrev bøker om folkene nuer og azande. I 1937 viste han at troen på trolldom hos azande fulgte sin egen logikk.",
+      "sources": [
+        "snl-edward-evan-evans-pritchard",
+        "snl-azande"
+      ]
+    },
+    {
+      "id": "sor-sudan-20",
+      "title": "To ganger Norge",
+      "text": "Sør-Sudan er dobbelt så stort som Fastlands-Norge og har et rikt dyreliv. Her lever både løver, leoparder, geparder, elefanter, sjiraffer, sebraer, bøfler, flodhester og krokodiller.",
+      "sources": [
+        "snl-sor-sudan",
+        "vb-areal",
+        "kartverket-areal"
+      ],
+      "note": "646883/323807 = 2,0"
+    }
+  ]
+}

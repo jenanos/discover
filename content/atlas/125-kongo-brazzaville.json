@@ -1,0 +1,221 @@
+{
+  "id": "kongo-brazzaville",
+  "order": 125,
+  "name": "Kongo-Brazzaville",
+  "label": "Republikken Kongo",
+  "place": "kongo-brazzaville",
+  "status": "published",
+  "accent": "#b6e36a",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Brazzaville",
+      "sources": [
+        "snl-brazzaville"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "6,5 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "342 000 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Kystlinje",
+      "value": "169 km",
+      "sources": [
+        "snl-republikken-kongos-geografi"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Råolje",
+      "sources": [
+        "wits-cog"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-kongo-brazzaville.webp",
+    "caption": "Brazzaville og Kinshasa ligger rett overfor hverandre ved Kongoelva.",
+    "credit": "atlas-kart-terreng"
+  },
+  "facts": [
+    {
+      "id": "kongo-brazzaville-1",
+      "title": "To hovedsteder, én elv",
+      "text": "Brazzaville ligger på den ene siden av Kongoelva, og Kinshasa ligger på den andre. De er hovedsteder i hvert sitt land, og begge landene heter Kongo.",
+      "sources": [
+        "snl-brazzaville"
+      ]
+    },
+    {
+      "id": "kongo-brazzaville-2",
+      "title": "Gorillaenes land",
+      "text": "I Kongo-Brazzaville lever det rundt 125 000 gorillaer. Mange av dem holder til i sumpskogene, der det er så vått at mennesker nesten ikke kommer fram.",
+      "sources": [
+        "snl-dyreliv-i-republikken-kongo"
+      ]
+    },
+    {
+      "id": "kongo-brazzaville-3",
+      "title": "Gorillaer på rekke og rad",
+      "text": "I parken Nouabalé-Ndoki er det et lite område på tre kvadratkilometer der man har sett opptil 180 gorillaer. Det har aldri vært hogst i parken.",
+      "sources": [
+        "snl-dyreliv-i-republikken-kongo"
+      ]
+    },
+    {
+      "id": "kongo-brazzaville-4",
+      "title": "Dresser med stil",
+      "text": "I Brazzaville møter du sapeurer, folk som er kjent for å kle seg svært elegant. Navnet er en forkortelse for et fransk selskap for elegante mennesker.",
+      "sources": [
+        "snl-brazzaville"
+      ]
+    },
+    {
+      "id": "kongo-brazzaville-5",
+      "title": "Elefanten som planter trær",
+      "text": "Skogselefanten spiser mye frukt og sprer fruktsteinene rundt i skogen. Den er litt over halvparten så stor som elefanten på savannen.",
+      "sources": [
+        "snl-skogselefant",
+        "snl-dyreliv-i-republikken-kongo"
+      ]
+    },
+    {
+      "id": "kongo-brazzaville-6",
+      "title": "Først fram til elva",
+      "text": "I 1880 var to oppdagere på vei til samme sted ved Kongoelva. Pierre de Brazza kom dit rett før Stanley. Han fikk i stand avtaler med folk der, og landet ble en fransk koloni.",
+      "sources": [
+        "snl-pierre-savorgnan-de-brazza"
+      ]
+    },
+    {
+      "id": "kongo-brazzaville-7",
+      "title": "Byen med italiensk navn",
+      "text": "Brazzaville er oppkalt etter Pierre de Brazza. Han var født italiensk, men reiste for Frankrike. Senere kritiserte han hvordan folk ble mishandlet i kolonien.",
+      "sources": [
+        "snl-pierre-savorgnan-de-brazza",
+        "snl-republikken-kongos-historie"
+      ]
+    },
+    {
+      "id": "kongo-brazzaville-8",
+      "title": "Den fargerike mandrillen",
+      "text": "I regnskogen lever mandrillen, en stor og fargerik ape. Her finnes også sjimpanser og flere slags aper som holder til i trærne.",
+      "sources": [
+        "snl-dyreliv-i-republikken-kongo"
+      ]
+    },
+    {
+      "id": "kongo-brazzaville-9",
+      "title": "Sykdommen som tok apene",
+      "text": "Mellom 2002 og 2005 kom ebola til nasjonalparken Odzala. Mellom 70 og 95 prosent av gorillaene der døde. Parken har likevel en god bestand igjen.",
+      "sources": [
+        "snl-dyreliv-i-republikken-kongo"
+      ]
+    },
+    {
+      "id": "kongo-brazzaville-10",
+      "title": "Loven for skogens folk",
+      "text": "I 2011 fikk landet en lov som skal beskytte rettighetene til urfolkene. Ikke noe annet land i Afrika hadde hatt en slik lov før.",
+      "sources": [
+        "snl-republikken-kongos-befolkning"
+      ]
+    },
+    {
+      "id": "kongo-brazzaville-11",
+      "title": "Jodling i jungelen",
+      "text": "Babingafolket i regnskogen er kjent som dyktige musikere. Når de synger, hopper stemmen opp og ned som når noen jodler, og mange synger ulikt på en gang.",
+      "sources": [
+        "snl-musikk-i-republikken-kongo"
+      ]
+    },
+    {
+      "id": "kongo-brazzaville-12",
+      "title": "Et land som lever av olje",
+      "text": "Råolje er det Kongo-Brazzaville selger mest av til andre land. Likevel er det bare svært få av innbyggerne som jobber i oljebransjen.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-republikken-kongo",
+        "wits-cog"
+      ]
+    },
+    {
+      "id": "kongo-brazzaville-13",
+      "title": "Oljen og Frankrike",
+      "text": "Et fransk selskap har kontrollert det meste av oljen i Kongo-Brazzaville. Det norske selskapet Panoro Energy har også funnet olje der, men trakk seg siden ut av landet.",
+      "sources": [
+        "snl-kongo-brazzaville"
+      ]
+    },
+    {
+      "id": "kongo-brazzaville-14",
+      "title": "Flagget som ble byttet tilbake",
+      "text": "Flagget til Kongo-Brazzaville er fra 1958. I 1970 fikk landet et rødt kommunistisk flagg, men i 1991 tok folk tilbake det gamle.",
+      "sources": [
+        "snl-republikken-kongos-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "kongo-brazzaville-15",
+      "title": "Løve og grønn elv",
+      "text": "Riksvåpenet til landet er gult med en rød løve og en grønn stripe som bølger. Stripen er elva Kongo. Flagget har de samme tre fargene.",
+      "sources": [
+        "snl-republikken-kongos-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "kongo-brazzaville-16",
+      "title": "Forfatter med mor som ikke kunne lese",
+      "text": "Alain Mabanckou vokste opp ved Pointe-Noire, og moren hans kunne ikke lese. Nå er han professor og en av de mest leste forfatterne på fransk.",
+      "sources": [
+        "snl-alain-mabanckou"
+      ]
+    },
+    {
+      "id": "kongo-brazzaville-17",
+      "title": "Hovedkvarter i krig",
+      "text": "Under andre verdenskrig var Frankrike okkupert. De franske styrkene som fortsatt var frie, gjorde Brazzaville til hovedkvarteret sitt i Afrika.",
+      "sources": [
+        "snl-brazzaville"
+      ]
+    },
+    {
+      "id": "kongo-brazzaville-18",
+      "title": "Skog og lite folk",
+      "text": "To tredeler av landet er dekket av skog. Landet er litt større enn Fastlands-Norge, og i 2025 bodde det også litt flere der: 6,5 millioner.",
+      "sources": [
+        "snl-republikken-kongos-geografi",
+        "vb-folketall",
+        "vb-areal",
+        "kartverket-areal"
+      ]
+    },
+    {
+      "id": "kongo-brazzaville-19",
+      "title": "De fleste bor ved jernbanen",
+      "text": "En jernbane på 515 kilometer går fra Brazzaville til havnebyen Pointe-Noire. De fleste i landet bor i en av de to byene eller langs skinnene mellom dem.",
+      "sources": [
+        "snl-republikken-kongos-befolkning",
+        "snl-pointe-noire"
+      ]
+    },
+    {
+      "id": "kongo-brazzaville-20",
+      "title": "Figurer med rom i magen",
+      "text": "Tekefolket er kjent for treskulpturer som ligner på mennesker og har hulrom inni. De heter biteke og ble brukt i ritualer.",
+      "sources": [
+        "snl-teke"
+      ]
+    }
+  ]
+}

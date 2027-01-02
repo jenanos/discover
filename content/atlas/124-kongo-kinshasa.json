@@ -1,0 +1,221 @@
+{
+  "id": "kongo-kinshasa",
+  "order": 124,
+  "name": "Kongo-Kinshasa",
+  "label": "Kalles også DR Kongo",
+  "place": "kongo-kinshasa",
+  "status": "published",
+  "accent": "#8fc7ff",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Kinshasa",
+      "sources": [
+        "snl-kinshasa"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "112,8 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "2 345 410 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste fjell",
+      "value": "Mount Stanley, 5109 m",
+      "sources": [
+        "snl-den-demokratiske-republikken-kongo"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Kobber",
+      "sources": [
+        "wits-zar"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-kongo-kinshasa.webp",
+    "caption": "Kongoelva renner i en stor bue og krysser ekvator to ganger.",
+    "credit": "atlas-kart-terreng"
+  },
+  "facts": [
+    {
+      "id": "kongo-kinshasa-1",
+      "title": "Verdens dypeste elv",
+      "text": "Kongoelva er over 220 meter dyp på det dypeste. Ikke noen annen elv er dypere. Bare Amazonas fører mer vann ut i havet.",
+      "sources": [
+        "snl-den-demokratiske-republikken-kongo"
+      ]
+    },
+    {
+      "id": "kongo-kinshasa-2",
+      "title": "Sjiraffen med sebrabein",
+      "text": "Okapien ser ut som en blanding av flere dyr, men er i slekt med sjiraffen. Den lever bare i regnskogen i Kongo-Kinshasa.",
+      "sources": [
+        "snl-okapi"
+      ]
+    },
+    {
+      "id": "kongo-kinshasa-3",
+      "title": "Vasker ørene med tunga",
+      "text": "Okapien har en blåaktig tunge på 45 centimeter. Den er så lang at dyret kan vaske både øynene og ørene sine med den.",
+      "sources": [
+        "snl-okapi"
+      ]
+    },
+    {
+      "id": "kongo-kinshasa-4",
+      "title": "Ape i nær slekt",
+      "text": "Dvergsjimpansen, også kalt bonobo, lever bare mellom elvene Kongo og Kasai. Sammen med sjimpansen er den dyret som ligner mest på oss.",
+      "sources": [
+        "snl-bonobo"
+      ]
+    },
+    {
+      "id": "kongo-kinshasa-5",
+      "title": "Ali mot Foreman",
+      "text": "I 1974 møttes Muhammad Ali og George Foreman til boksekamp i Kinshasa. Mot alle odds slo Ali den ubeseirede Foreman ut i åttende runde.",
+      "sources": [
+        "snl-muhammad-ali",
+        "snl-george-foreman"
+      ]
+    },
+    {
+      "id": "kongo-kinshasa-6",
+      "title": "Lava på 60 kilometer i timen",
+      "text": "Vulkanen Nyiragongo har hatt en sjø av lava i krateret. I 1977 rant den ut på under en time. Lavaen gikk i mer enn 60 kilometer i timen, og rundt 600 mennesker døde.",
+      "sources": [
+        "snl-nyiragongo"
+      ]
+    },
+    {
+      "id": "kongo-kinshasa-7",
+      "title": "Den eldste nasjonalparken",
+      "text": "Virunga er den eldste nasjonalparken i Afrika. Den ble opprettet i 1925 for å ta vare på fjellgorillaene. Den er også kjent for flodhester.",
+      "sources": [
+        "snl-virunga"
+      ]
+    },
+    {
+      "id": "kongo-kinshasa-8",
+      "title": "Legen med fredsprisen",
+      "text": "Legen Denis Mukwege har behandlet kvinner og jenter som er blitt utsatt for seksuell vold i krigen. I 2018 fikk han Nobels fredspris.",
+      "sources": [
+        "snl-denis-mukwege"
+      ]
+    },
+    {
+      "id": "kongo-kinshasa-9",
+      "title": "Landet som var en konges",
+      "text": "I 1885 ble Kongo den private kolonien til Leopold 2. av Belgia. Styret var svært brutalt, og millioner døde. Noen forskere tror folketallet ble halvert. I 1908 tok Belgia over.",
+      "sources": [
+        "snl-leopold-2-konge-av-belgia"
+      ]
+    },
+    {
+      "id": "kongo-kinshasa-10",
+      "title": "Metallet i den blå fargen",
+      "text": "I 2023 kom nesten tre firedeler av all kobolt i verden fra Kongo-Kinshasa. Før ble kobolt brukt til å lage blåfarge, blant annet på Blaafarveværket på Modum.",
+      "sources": [
+        "snl-kobolt"
+      ]
+    },
+    {
+      "id": "kongo-kinshasa-11",
+      "title": "Hunden som ikke bjeffer",
+      "text": "Hunderasen basenji kommer opprinnelig fra Kongo og ble brukt til jakt. Den kan ikke bjeffe, bare pipe og klynke. Halen er tett ringet.",
+      "sources": [
+        "snl-basenji"
+      ]
+    },
+    {
+      "id": "kongo-kinshasa-12",
+      "title": "Rumba tur-retur",
+      "text": "På 1940-tallet laget musikere i Kongo sin egen rumba med rytmer fra Cuba. Musikken ble populær over store deler av Afrika.",
+      "sources": [
+        "snl-musikk-i-dr-kongo"
+      ]
+    },
+    {
+      "id": "kongo-kinshasa-13",
+      "title": "Da landet het Zaïre",
+      "text": "Fra 1971 til 1997 het landet Zaïre. Det er også det portugisiske navnet på Kongoelva. Nå heter landet egentlig Den demokratiske republikken Kongo.",
+      "sources": [
+        "snl-za-re",
+        "snl-mobutu-sese-seko"
+      ]
+    },
+    {
+      "id": "kongo-kinshasa-14",
+      "title": "Statsminister i noen måneder",
+      "text": "Patrice Lumumba ble den første statsministeren da Kongo ble fritt i 1960. Samme år ble han avsatt, og i januar 1961 ble han henrettet.",
+      "sources": [
+        "snl-patrice-lumumba"
+      ]
+    },
+    {
+      "id": "kongo-kinshasa-15",
+      "title": "Sju ganger Norge",
+      "text": "Kongo-Kinshasa er over sju ganger så stort som Fastlands-Norge og det nest største landet i Afrika. Kysten er likevel bare 37 kilometer lang.",
+      "sources": [
+        "snl-den-demokratiske-republikken-kongo",
+        "vb-areal",
+        "kartverket-areal"
+      ],
+      "note": "2345410/323807 = 7,2"
+    },
+    {
+      "id": "kongo-kinshasa-16",
+      "title": "Atten millioner i én by",
+      "text": "I 2025 bodde det rundt 18 millioner mennesker i Kinshasa. Det er tre ganger så mange som i hele Norge, og byen er en av de største i Afrika.",
+      "sources": [
+        "snl-kinshasa",
+        "vb-folketall"
+      ]
+    },
+    {
+      "id": "kongo-kinshasa-17",
+      "title": "Over 200 språk",
+      "text": "Det snakkes mer enn 200 språk i landet. Fransk er det offisielle språket, og i Kinshasa og i hæren har lingala vært viktig.",
+      "sources": [
+        "snl-den-demokratiske-republikken-kongo",
+        "snl-lingala"
+      ]
+    },
+    {
+      "id": "kongo-kinshasa-18",
+      "title": "Honning fra skogen",
+      "text": "Mbutifolket har levd av det de finner i regnskogen: honning, sopp, røtter og vilt. De har ingen høvding, og krangler blir løst med en prat i leiren.",
+      "sources": [
+        "snl-mbuti"
+      ]
+    },
+    {
+      "id": "kongo-kinshasa-19",
+      "title": "Leoparden i våpenet",
+      "text": "Riksvåpenet viser hodet til en leopard ved siden av en støttann og et spyd. Flagget er blått med en gul stjerne og en rød stripe på skrå.",
+      "sources": [
+        "snl-dr-kongos-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "kongo-kinshasa-20",
+      "title": "Reisen inn i mørket",
+      "text": "Joseph Conrad var styrmann på en elvebåt på Kongoelva i 1890. Volden han så der, ble til romanen «Mørkets hjerte» fra 1899. Den er en av de mest kjente bøkene på engelsk.",
+      "sources": [
+        "snl-morkets-hjerte"
+      ]
+    }
+  ]
+}

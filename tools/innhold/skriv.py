@@ -10,6 +10,7 @@ Et nytt land trenger linjene med #, = og %. Linja med ~ er stedet landet sammenl
   % Bildetekst
   Tittel | Tekst på 20-45 ord | Kebnekaise, wits-swe | Regnestykke, kan utelates
 
+Er høydene hentet med hent.py --terreng, kjør med KART=-terreng, så kartet krediteres riktig.
 En kilde er enten en nøkkel i content/sources/ eller navnet på en artikkel hentet med snl.py.
 """
 import glob, json, os, re, sys
@@ -22,7 +23,7 @@ by_url = {v['url']: k for k, v in shared.items()}
 TODAY = os.environ.get('DATO') or __import__('datetime').date.today().isoformat()
 errors = []
 # Land med lite=True i tools/images/atlas_land.py er tegnet med andre data.
-SMALL = {'vatikanet', 'monaco', 'andorra', 'san-marino', 'malta', 'liechtenstein', 'bahrain', 'singapore'}
+SMALL = {'vatikanet', 'monaco', 'andorra', 'san-marino', 'malta', 'liechtenstein', 'bahrain', 'singapore', 'seychellene', 'mauritius', 'komorene'}
 
 
 def source(ref, where):
@@ -80,7 +81,7 @@ for id_, b in blocks.items():
         order, name, label, accent, _ = b['head']
         entry = {'id': id_, 'order': int(order), 'name': name, 'label': label, 'place': id_, **({'compare': dict(zip(('place', 'name'), b['compare']))} if 'compare' in b else {}), 'status': 'draft', 'accent': accent, 'background': '#07121c',
                  'properties': [{'label': l, 'value': v, 'sources': [source(r, id_) for r in s.split(',')]} for l, v, s in b['properties']],
-                 'image': {'file': f'atlas-{id_}.webp', 'caption': b['caption'], 'credit': 'atlas-kart-smaa' if id_ in SMALL else 'atlas-kart'},
+                 'image': {'file': f'atlas-{id_}.webp', 'caption': b['caption'], 'credit': 'atlas-kart' + os.environ.get('KART', '') + ('-smaa' if id_ in SMALL else '')},
                  'facts': [{'id': f'{id_}-{i + 1}', **f} for i, f in enumerate(new)]}
         if path: entry['status'] = json.load(open(path, encoding='utf8'))['status']
         if len(b['caption']) > 90: errors.append(f'{id_}: bildeteksten har {len(b["caption"])} tegn')

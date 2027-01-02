@@ -1,0 +1,227 @@
+{
+  "id": "burundi",
+  "order": 117,
+  "name": "Burundi",
+  "label": "Land i Sentral-Afrika",
+  "place": "burundi",
+  "status": "published",
+  "accent": "#ff9a9a",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Gitega",
+      "sources": [
+        "snl-gitega"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "14,4 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "27 834 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Største by",
+      "value": "Bujumbura",
+      "sources": [
+        "snl-bujumbura"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Gull",
+      "sources": [
+        "wits-bdi"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-burundi.webp",
+    "caption": "Burundi ligger ved nordenden av Tanganyikasjøen.",
+    "credit": "atlas-kart-terreng"
+  },
+  "facts": [
+    {
+      "id": "burundi-1",
+      "title": "Trommer i halvsirkel",
+      "text": "I Burundi spiller store grupper på 24 trommer i en halvsirkel, med én tromme i midten. Før i tiden spilte de når landet fikk ny konge.",
+      "sources": [
+        "snl-musikk-i-burundi",
+        "snl-burundi"
+      ]
+    },
+    {
+      "id": "burundi-2",
+      "title": "Ny hovedstad til jul",
+      "text": "Bujumbura ved Tanganyikasjøen var hovedstad i Burundi til desember 2018. Da tok den mindre byen Gitega over, midt inne i landet.",
+      "sources": [
+        "snl-bujumbura",
+        "snl-gitega"
+      ]
+    },
+    {
+      "id": "burundi-3",
+      "title": "Gull midt i krigen",
+      "text": "Vénuste Niyongabo fra Burundi vant OL-gull på 5000 meter i 1996. Han løp på 13 minutter og 7,96 sekunder. Hjemme i Burundi var det borgerkrig.",
+      "sources": [
+        "snl-friidrett-olympiske-mestere-menn",
+        "snl-burundi"
+      ]
+    },
+    {
+      "id": "burundi-4",
+      "title": "Afrikas lengste innsjø",
+      "text": "Burundi grenser til Tanganyikasjøen. Den er 660 kilometer lang, men bare 20–70 kilometer bred. Ingen innsjø i Afrika er lengre eller dypere.",
+      "sources": [
+        "snl-burundi",
+        "snl-tanganyikasjoen"
+      ]
+    },
+    {
+      "id": "burundi-5",
+      "title": "Tre stjerner",
+      "text": "Flagget til Burundi har et hvitt kryss på skrå og tre røde stjerner. De står for de tre folkegruppene hutu, tutsi og twa.",
+      "sources": [
+        "snl-burundis-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "burundi-6",
+      "title": "Kaffe i høyden",
+      "text": "Kaffe er en av varene Burundi er mest kjent for. De fleste i landet lever av å dyrke jorda, og det meste av maten spiser de selv.",
+      "sources": [
+        "snl-burundi"
+      ]
+    },
+    {
+      "id": "burundi-7",
+      "title": "Krigen som varte i tolv år",
+      "text": "I 1993 brøt det ut borgerkrig i Burundi mellom grupper av hutuer og tutsier. Den varte til 2005, og flere hundre tusen mennesker mistet livet.",
+      "sources": [
+        "snl-burundi",
+        "snl-okonomi-og-naringsliv-i-burundi"
+      ]
+    },
+    {
+      "id": "burundi-8",
+      "title": "Makten må deles",
+      "text": "Etter krigen fikk Burundi en grunnlov som sier at både hutuer og tutsier skal være med og bestemme. Ingen av dem får ha mer enn halvparten av soldatene i hæren.",
+      "sources": [
+        "snl-burundi"
+      ]
+    },
+    {
+      "id": "burundi-9",
+      "title": "Et kongerike fra 1600-tallet",
+      "text": "Burundi var et kongerike fra 1600-tallet. Kongen ble kalt mwami. Landet hadde fortsatt konge da det ble fritt i 1962, men fire år senere var det slutt.",
+      "sources": [
+        "snl-burundi",
+        "snl-burundis-historie"
+      ],
+      "note": "1966-1962 = 4"
+    },
+    {
+      "id": "burundi-10",
+      "title": "Styrt sammen med Rwanda",
+      "text": "Burundi og Rwanda ble styrt sammen av Belgia under navnet Ruanda-Urundi. I 1962 ble de fri og delt i to egne land.",
+      "sources": [
+        "snl-ruanda-urundi"
+      ]
+    },
+    {
+      "id": "burundi-11",
+      "title": "Her begynner en elv til Nilen",
+      "text": "Elva Kagera har utspring i Burundi og renner ut i Victoriasjøen. Derfra går vannet videre ut i Nilen og helt til Egypt.",
+      "sources": [
+        "snl-victoriasjoen",
+        "snl-nilen"
+      ]
+    },
+    {
+      "id": "burundi-12",
+      "title": "Mange mennesker, lite plass",
+      "text": "Fastlands-Norge er over elleve ganger så stort som Burundi. Likevel bodde det 14,4 millioner mennesker i Burundi i 2025. Landet er et av de tettest befolkede i Afrika.",
+      "sources": [
+        "vb-folketall",
+        "vb-areal",
+        "kartverket-areal",
+        "snl-okonomi-og-naringsliv-i-burundi"
+      ],
+      "note": "323807/27834 = 11,6"
+    },
+    {
+      "id": "burundi-13",
+      "title": "Flodhest og krokodille",
+      "text": "I Burundi lever det flodhester, leoparder og kafferbøfler. I elvene finnes det krokodiller, og det er mange kameleoner både i skogen og på savannen.",
+      "sources": [
+        "snl-dyreliv-i-burundi"
+      ]
+    },
+    {
+      "id": "burundi-14",
+      "title": "Et av de fattigste landene",
+      "text": "I 2020 hadde Burundi den laveste verdiskapingen per innbygger av alle landene Verdensbanken har tall for. Krig og dårlige veier er noe av grunnen.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-burundi"
+      ]
+    },
+    {
+      "id": "burundi-15",
+      "title": "To regntider",
+      "text": "I Burundi er det to regntider og to tørketider hvert år. Det regner mest fra februar til mai, og det er tørt i juni, juli og august.",
+      "sources": [
+        "snl-burundi"
+      ]
+    },
+    {
+      "id": "burundi-16",
+      "title": "Diktene fra Canada",
+      "text": "Ketty Nivyabandi fra Burundi skriver dikt som er oversatt til flere språk. Hun protesterte mot presidenten i 2015 og måtte flykte. Nå bor hun i Canada.",
+      "sources": [
+        "snl-burundi"
+      ]
+    },
+    {
+      "id": "burundi-17",
+      "title": "Alle snakker rundi",
+      "text": "De aller fleste i Burundi snakker rundi. Det er offisielt språk sammen med fransk. Hutuer og tutsier kalles ofte to folkegrupper, men de har samme språk og samme kultur.",
+      "sources": [
+        "snl-burundi"
+      ]
+    },
+    {
+      "id": "burundi-18",
+      "title": "Fjellene ved sjøen",
+      "text": "Fra Tanganyikasjøen reiser landet seg bratt til en fjellkjede på rundt 2500 meter. Øst for den ligger høye sletter i trinn.",
+      "sources": [
+        "snl-burundis-geografi"
+      ]
+    },
+    {
+      "id": "burundi-19",
+      "title": "Presidenten som døde i jobben",
+      "text": "Pierre Nkurunziza var opprører i borgerkrigen og ble valgt til president i Burundi etterpå. Han styrte fra 2005 til han døde i 2020.",
+      "sources": [
+        "snl-pierre-nkurunziza",
+        "snl-burundis-historie"
+      ]
+    },
+    {
+      "id": "burundi-20",
+      "title": "Løvehode og tre spyd",
+      "text": "Våpenet til Burundi har et løvehode på et rødt skjold og tre spyd bak. Under står mottoet på fransk, og det betyr «enighet, arbeid, fremskritt».",
+      "sources": [
+        "snl-burundis-flagg-og-vapen"
+      ]
+    }
+  ]
+}

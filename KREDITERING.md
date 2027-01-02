@@ -22,9 +22,27 @@ Samme opplysninger følger med nettstedet i `kreditering.txt`. Kilden er `conten
 - Kilde: <https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM>, <https://www.openstreetmap.org/copyright>
 - Endringer: Egen karttegning med skyggelagt relieff. Fjellhøydene er overdrevet for at de skal synes.
 
+### Kartene over land i Afrika i Atlas
+
+- Fil: 23 filer, `content/images/atlas-*.webp`
+- Tittel: Terrain Tiles (høyder fra SRTM og GMTED2010, havdyp fra ETOPO1) og Natural Earth 1:10m (grenser, kyst og innsjøer)
+- Opphav: U.S. Geological Survey, NOAA National Centers for Environmental Information, Tilezen og Natural Earth
+- Lisens: Fri bruk (public domain)
+- Kilde: <https://github.com/tilezen/joerd/blob/master/docs/attribution.md>, <https://www.naturalearthdata.com/>
+- Endringer: Egen karttegning med skyggelagt relieff. Fjellhøydene er overdrevet for at de skal synes.
+
+### Kartene over de minste landene i Afrika i Atlas
+
+- Fil: `content/images/atlas-seychellene.webp`, `content/images/atlas-mauritius.webp`, `content/images/atlas-komorene.webp`
+- Tittel: Copernicus DEM GLO-30 (høyder og kyst), OpenStreetMap (grenser) og ETOPO1 fra Terrain Tiles (havdyp)
+- Opphav: © DLR e.V. 2010–2014 og © Airbus Defence and Space GmbH 2014–2018, levert under Copernicus av EU og ESA, alle rettigheter reservert. © OpenStreetMaps bidragsytere. NOAA National Centers for Environmental Information
+- Lisens: [Copernicus DEM: fri bruk med kreditering. OpenStreetMap: ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/)
+- Kilde: <https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM>, <https://www.openstreetmap.org/copyright>
+- Endringer: Egen karttegning med skyggelagt relieff. Fjellhøydene er overdrevet for at de skal synes.
+
 ### Flaggene i Atlas
 
-- Fil: 98 filer, `content/flagg/*.webp`
+- Fil: 124 filer, `content/flagg/*.webp`
 - Tittel: svg-country-flags 1.2.10
 - Opphav: Ulike tegnere på Wikipedia, samlet av Hampus Nilsson
 - Lisens: Fri bruk (public domain)

@@ -55,6 +55,9 @@ Discover er en illustrert faktabok for TV. Homey caster nettsiden til en Chromec
 - Finnes det ikke foto av stoffet, vis personen, laboratoriet eller stedet. Portretter med lys bakgrunn blir finest tonet ut i en oval (`PHOTOS`), for frilegging tar ofte med seg skuldrene.
 - Navn på kartet kan kollidere med bildeteksten nederst. Legg dem høyere, eller kort ned bildeteksten.
 - Polygoner fra andre siden av kloden kan brette seg over og farge havet som land. `atlas.py` klipper dem, men se etter det i store land.
+- Er NOAA nede, hent høydene med `hent.py <data> <land> --terreng`, og sett `KART=-terreng` når du kjører `skriv.py`, så krediteringen blir riktig.
+- Natural Earth har egne landkoder noen steder, for eksempel `SDS` for Sør-Sudan og `SOL` for Somaliland.
+- `atlas.py` sier fra når et navn ligger utenfor den trygge delen av kartet. Navn under y = 700 treffer bildeteksten.
 - Natural Earth er for grovt til svært små land. Bruk `lite=True`, og `kyst=True` når kysten blir kantete.
 - Noen områder er egne land i Natural Earth. `SAMLET` i `atlas_land.py` slår dem sammen, og `deling` tegner delelinja, som på Kypros.
 - Skriftene har bare latinske standardtegn. Se etter bokstaver som ș og ă, og bruk norske navn som Bukarest.

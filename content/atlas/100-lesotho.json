@@ -1,0 +1,223 @@
+{
+  "id": "lesotho",
+  "order": 100,
+  "name": "Lesotho",
+  "label": "Kongerike i sørlige Afrika",
+  "place": "lesotho",
+  "status": "published",
+  "accent": "#9ed8f5",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Maseru",
+      "sources": [
+        "snl-maseru"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "2,4 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "30 360 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "3482 m",
+      "sources": [
+        "snl-drakensberg"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Diamanter",
+      "sources": [
+        "wits-lso"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-lesotho.webp",
+    "caption": "Lesotho er et fjelland. Lavlandet ligger i vest, rundt Maseru.",
+    "credit": "atlas-kart-terreng"
+  },
+  "facts": [
+    {
+      "id": "lesotho-1",
+      "title": "Et land inni et annet",
+      "text": "Lesotho har Sør-Afrika på alle kanter. Skal du reise derfra til et annet land, må du alltid gjennom eller over Sør-Afrika først.",
+      "sources": [
+        "snl-lesotho"
+      ],
+      "note": ""
+    },
+    {
+      "id": "lesotho-2",
+      "title": "Hatten på flagget",
+      "text": "Midt på flagget til Lesotho er det en svart, spiss hatt. Den er symbolet på kongedømmet. Stripene er blå, hvite og grønne.",
+      "sources": [
+        "snl-lesothos-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "lesotho-3",
+      "title": "Snø i juli",
+      "text": "I fjellene i Lesotho kan det ligge snø midt i den norske sommeren. Sør for ekvator er det nemlig vinter i juni, juli og august.",
+      "sources": [
+        "snl-lesotho"
+      ]
+    },
+    {
+      "id": "lesotho-4",
+      "title": "Selger vann til naboen",
+      "text": "Lesotho har mye vann i fjellene. Store demninger samler det opp, og lange rør fører det til Sør-Afrika. Det gir penger til Lesotho, og strøm i tillegg.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-lesotho",
+        "snl-lesotho"
+      ]
+    },
+    {
+      "id": "lesotho-5",
+      "title": "Kongen som samlet folket",
+      "text": "Rundt 1820 ble området herjet av krigere og røvere. Høvdingen Moshoeshoe samlet mange klaner til ett folk. Slik begynte kongedømmet som nå er Lesotho.",
+      "sources": [
+        "snl-lesothos-historie"
+      ]
+    },
+    {
+      "id": "lesotho-6",
+      "title": "Høyere enn Galdhøpiggen",
+      "text": "Thabana Ntlenyana er 3482 meter høyt og det høyeste fjellet i Lesotho. Det er en hel kilometer høyere enn Galdhøpiggen.",
+      "sources": [
+        "snl-drakensberg",
+        "snl-galdhopiggen"
+      ],
+      "note": "3482-2469 = 1013"
+    },
+    {
+      "id": "lesotho-7",
+      "title": "Lavest i høyden",
+      "text": "Selv slettene i Lesotho ligger høyt, mellom 1500 og 2000 meter over havet. Resten av landet er fjell. Det er rundt to tredeler.",
+      "sources": [
+        "snl-lesothos-geografi",
+        "snl-lesotho"
+      ]
+    },
+    {
+      "id": "lesotho-8",
+      "title": "Kvinnene maler husene",
+      "text": "Mange hus i Lesotho har mønstre i jordfarger på ytterveggene. Det er kvinnene som maler dem, og de finner stadig på nye mønstre.",
+      "sources": [
+        "snl-kunst-i-lesotho"
+      ]
+    },
+    {
+      "id": "lesotho-9",
+      "title": "Maleriene i hulene",
+      "text": "San-folket var de første som bodde i Lesotho. De har malt bilder på klipper og i huler i fjellene. Det har bodd mennesker her i over 50 000 år.",
+      "sources": [
+        "snl-lesothos-historie",
+        "snl-kunst-i-lesotho"
+      ]
+    },
+    {
+      "id": "lesotho-10",
+      "title": "Boka ingen ville trykke",
+      "text": "Thomas Mofolo skrev en roman om zulukongen Shaka i 1910. Misjonærene likte den ikke, så den kom først ut i 1925. Nå er den en klassiker i Afrika.",
+      "sources": [
+        "snl-thomas-mofolo"
+      ]
+    },
+    {
+      "id": "lesotho-11",
+      "title": "Klær mot kulde",
+      "text": "Folk i Lesotho er kjent for å spinne og veve ull til tepper og plagg. De trengs, for det er kaldt i fjellene. Mange lever av å selge saueull og mohair.",
+      "sources": [
+        "snl-lesotho",
+        "snl-okonomi-og-naringsliv-i-lesotho"
+      ]
+    },
+    {
+      "id": "lesotho-12",
+      "title": "Ett folk, ett språk",
+      "text": "De fleste landene i Afrika har mange folkegrupper. I Lesotho hører nesten alle til basothoene, og de snakker sesotho. Mange i Sør-Afrika snakker det også.",
+      "sources": [
+        "snl-lesotho"
+      ]
+    },
+    {
+      "id": "lesotho-13",
+      "title": "Fred, regn og velstand",
+      "text": "Mottoet i riksvåpenet til Lesotho er «Khotso Pula Nala». Det betyr fred, regn og velstand. Våpenet har også to hester og en krokodille.",
+      "sources": [
+        "snl-lesothos-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "lesotho-14",
+      "title": "Der den lange elva starter",
+      "text": "Elva Oranje begynner over 3000 meter oppe i fjellene i Lesotho. Den renner tvers gjennom Sør-Afrika og ut i Atlanterhavet. Hele turen er 2092 kilometer.",
+      "sources": [
+        "snl-oranje-elv"
+      ]
+    },
+    {
+      "id": "lesotho-15",
+      "title": "Et fristed i fjellene",
+      "text": "Mange flyktet fra apartheid i Sør-Afrika til Lesotho. Noen av dem kjempet videre derfra. I 1982 sendte Sør-Afrika soldater over grensen, og 42 mennesker ble drept.",
+      "sources": [
+        "snl-lesotho"
+      ]
+    },
+    {
+      "id": "lesotho-16",
+      "title": "Diamanter på taket",
+      "text": "Noen av diamantgruvene i Lesotho er blant de høyeste i verden. I 2023 solgte landet mer diamanter enn noe annet til utlandet.",
+      "sources": [
+        "snl-lesothos-geografi",
+        "wits-lso"
+      ]
+    },
+    {
+      "id": "lesotho-17",
+      "title": "Synge med føttene",
+      "text": "I Lesotho deler man sanger i to grupper. Noen synges mens man står stille. Andre synges «med føttene», til dans eller arbeid.",
+      "sources": [
+        "snl-musikk-i-lesotho"
+      ]
+    },
+    {
+      "id": "lesotho-18",
+      "title": "Bukser og T-skjorter til Amerika",
+      "text": "Mange kvinner i hovedstaden Maseru syr klær på fabrikk. Mye blir solgt til Sør-Afrika og USA. Dette vokste fram etter år 2000.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-lesotho",
+        "snl-maseru"
+      ]
+    },
+    {
+      "id": "lesotho-19",
+      "title": "En hovedstad på grensen",
+      "text": "Maseru ligger 1500 meter over havet, rett ved elva som er grense mot Sør-Afrika. I 2024 bodde det rundt 360 000 mennesker der.",
+      "sources": [
+        "snl-maseru"
+      ]
+    },
+    {
+      "id": "lesotho-20",
+      "title": "Bøker siden 1841",
+      "text": "Lesotho fikk sitt første trykkeri allerede i 1841. Derfor har folk der skrevet og lest på sitt eget språk lenger enn i mange andre land i Afrika.",
+      "sources": [
+        "snl-lesothos-litteratur"
+      ]
+    }
+  ]
+}

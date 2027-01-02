@@ -1,5 +1,62 @@
 # Rapport
 
+## Atlas: Afrika del 1, 2. januar 2027
+
+26 nye land, fra Lesotho til Kongo-Brazzaville. Atlas har nå 125 land og 2500 faktatekster. 71 land gjenstår i planen.
+
+### Kontroll
+
+- Tre agenter uten forhistorie sjekket alle 520 faktatekstene, egenskapene og bildetekstene mot kildene. De fant rundt 90 ting, fra klare feil og utdaterte påstander til språk og gjentakelser. Det som hadde grunnlag, er rettet. De rettede tekstene er ikke sjekket av en ny agent.
+- Noe av det agentene fant, bygget bare på egen kunnskap. Da er den usikre påstanden tatt ut eller dempet, ikke byttet med et nytt tall.
+- Innholdskontrollen, 401 enhetstester og 1164 nettlesertester er bestått.
+- Alle 26 oppslagene er sett på som skjermbilder på PC. Seychellene, Mauritius, Somalia og Kongo-Brazzaville er også sett på i Chromium 61. Oppslagene er **ikke prøvd på TV**.
+- Codex gikk gjennom pull requesten. Etter det er andeler og folketall uten årstall i kilden byttet med ord, og bildetekstene til Malawi og Tanzania nevner grensestriden.
+
+### Kart og navn
+
+- **Høydene kommer fra en annen kilde enn før.** NOAA svarte ikke, så `hent.py --terreng` henter åpne terrengfliser med data fra blant annet USGS og NOAA. Krediteringen under kartet er tilpasset.
+- «Kongo (Brazzaville)» er for langt til å få plass. De to landene heter Kongo-Kinshasa og Kongo-Brazzaville, også på kartene til naboene.
+- Kartene følger Natural Earth. Somaliland er tegnet som en del av Somalia med stiplet linje, og Abyei mellom Sudan og Sør-Sudan er stiplet. Bildetekstene sier det.
+- Kartet og omrisset av Seychellene viser bare øyene rundt Mahé, for de andre ligger for langt unna. Seychellene og Komorene har derfor unntak i omrisstesten.
+- Seychellene sammenlignes med Hitra, Mauritius og Komorene med Hinnøya.
+- Malawi og Tanzania er uenige om grensen i Malawisjøen. Bildetekstene til begge sier det.
+
+### Der kildene er uenige eller tar feil
+
+| Tema | Det vi valgte |
+| --- | --- |
+| Høyeste punkt i Namibia | 2573 og 2606 m. Vi bruker 2573 |
+| Thabana Ntlenyana i Lesotho | 3482 og 3483 m. Vi bruker 3482 |
+| Laveste punkt i Lesotho | Leksikonet sier 1000 m, men det er trolig rundt 1400. Ikke brukt |
+| Nyangani i Zimbabwe | 2592 og 2593 m. Vi bruker 2592 |
+| Ras Dejen i Etiopia | 4620 og 4550 m. Vi bruker 4550, fra artikkelen om fjellet |
+| Shimbiris i Somalia | 2460 og 2407 m. Vi bruker 2407 |
+| Deriba i Sudan | 3042 og 3088 m. Vi bruker 3042 |
+| Heha i Burundi | 2684 og 2670 m |
+| Kilimanjaro | 5895 og 5892 m. Vi bruker 5895 |
+| Dybden i Malawisjøen | 704 og 700 m. Vi bruker 704 |
+| Øyer på Seychellene | 115 eller 154, etter hva som telles |
+| Arealet til Mauritius | 2010 km² (Verdensbanken) og 2040 |
+| Minste land med egen valuta | Leksikonet sier Seychellene, men Maldivene er mindre. Vi skriver «et av de minste» |
+| Høyeste sanddyner og nest største kløft i verden | Leksikonet sier Namibia, men det er omstridt. Vi skriver «noen av» og «en av» |
+| Under 15 år i Eswatini og på Komorene | Leksikonet sier 17 og 33 prosent, og avviker fra Verdensbanken. Vi bruker ikke leksikonets tall |
+| Gislene på Entebbe | Leksikonet sier at 200 ble befridd, men tallet er trolig rundt halvparten. Ikke brukt |
+| Alderen på hodeskallen fra Kabwe | Leksikonet sier 125 000–200 000 år, nyere målinger trolig rundt 300 000. Ikke brukt |
+| Elefanter i Burundi og neshorn i Sør-Sudan | Nevnes i leksikonet, men er trolig utryddet der. Ikke brukt |
+| Fuglearter i Sudan | «Mer enn 1000» regner trolig med Sør-Sudan. Ikke brukt |
+| Fugler i Zambia | 750 og 779. Vi skriver «over 750» |
+| Jul i Eritrea | 6. januar i landartikkelen, 7. januar i artikkelen om jul. Vi bruker 7. januar |
+| Folketallet i Eritrea | Fra 3,6 til over 6 millioner. Vi bruker 3,6 fra Verdensbanken |
+| Sudd i Sør-Sudan | «Den største sumpen» eller «en av de største». Vi bruker det siste |
+| Skog i Kongo-Brazzaville | 55 og 65 prosent. Verdensbanken støtter det siste, så vi skriver «to tredeler» |
+| Skatten for eritreere i utlandet | Leksikonet sier 2,5 prosent, Landinfo skal oppgi 2 (vi fikk ikke åpnet siden). Satsen er ikke brukt |
+| Kongeriket Darfur | Fra 1100- eller 1200-tallet. Vi skriver «i middelalderen» |
+
+### Verdt å vite
+
+- **Eksport** er for 2023, unntatt Rwanda (2022) og Sudan (2018). Somalia, Eritrea og Sør-Sudan har ikke tall i WITS, så der viser vi noe annet.
+- Noen tekster kan bli foreldet fort: avtalen om Chagosøyene, skipstrafikken ved Djibouti, krigene i Sudan, Sør-Sudan og Kongo-Kinshasa, og den norske ambassaden i Malawi, som etter planen legges ned i 2027.
+
 ## Flagg i Atlas, 30. desember 2026
 
 Alle 99 landene viser nå flagget sitt under navnet, på samme plass som det kjemiske symbolet i Elements. Flaggene har sine egne proporsjoner, så Sveits er kvadratisk, Qatar er langt, og Nepal har sine to trekanter. Flagget følger med teksten i landets egen fil og kan ikke komme for sent.

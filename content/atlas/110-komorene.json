@@ -1,0 +1,227 @@
+{
+  "id": "komorene",
+  "order": 110,
+  "name": "Komorene",
+  "label": "Øyrike i Indiahavet",
+  "place": "komorene",
+  "compare": {
+    "place": "hinnoya",
+    "name": "Hinnøya"
+  },
+  "status": "published",
+  "accent": "#a9e3a0",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Moroni",
+      "sources": [
+        "snl-moroni"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "883 000",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "1870 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Karthala, 2361 m",
+      "sources": [
+        "snl-komorenes-geografi"
+      ]
+    },
+    {
+      "label": "Største øy",
+      "value": "Njazídja",
+      "sources": [
+        "snl-grande-comore"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-komorene.webp",
+    "caption": "Tre vulkanøyer. Den fjerde, Mayotte, ligger utenfor kartet.",
+    "credit": "atlas-kart-terreng-smaa"
+  },
+  "facts": [
+    {
+      "id": "komorene-1",
+      "title": "Måneøyene",
+      "text": "Navnet Komorene kommer av det arabiske ordet for måne og betyr «de små måneøyene». De som bor der, kaller landet Masiwa, som betyr «øyene».",
+      "sources": [
+        "snl-komorene"
+      ]
+    },
+    {
+      "id": "komorene-2",
+      "title": "Fisken som ikke var utdødd",
+      "text": "Blåfisken lever i dypet ved Komorene. Forskerne trodde at gruppen den hører til, døde ut for 70 millioner år siden. Så dukket det opp en på et fiskemarked i Sør-Afrika i 1938.",
+      "sources": [
+        "snl-blafisk"
+      ]
+    },
+    {
+      "id": "komorene-3",
+      "title": "Finner som hender",
+      "text": "Blåfisken har finner med knokler som ligner på dem vi har i hender og føtter. Fisker i nær slekt med den ble de første dyrene med ryggrad på land.",
+      "sources": [
+        "snl-blafisk"
+      ]
+    },
+    {
+      "id": "komorene-4",
+      "title": "Parfyme i eksport",
+      "text": "Komorene lager mer ylang-ylang enn noe annet land. Det er et tre som opprinnelig er fra Asia. Blomstene gir en olje som brukes i parfyme.",
+      "sources": [
+        "snl-komorene",
+        "snl-ylang-ylang-tre"
+      ]
+    },
+    {
+      "id": "komorene-5",
+      "title": "Hovedstaden ved vulkanen",
+      "text": "Vulkanen Karthala er fortsatt aktiv. Den er 2361 meter høy, og hovedstaden Moroni ligger bare ti kilometer unna. Byen er sentrum for både politikk og kultur i landet.",
+      "sources": [
+        "snl-moroni"
+      ]
+    },
+    {
+      "id": "komorene-6",
+      "title": "Den fjerde øya",
+      "text": "Mayotte hører til samme øygruppe som Komorene. Men da de andre øyene ble selvstendige, ville folk på Mayotte høre til Frankrike. Det gjør de fortsatt.",
+      "sources": [
+        "snl-mayotte",
+        "snl-komorenes-historie"
+      ]
+    },
+    {
+      "id": "komorene-7",
+      "title": "Fire stjerner på flagget",
+      "text": "Flagget til Komorene har fire stjerner, én for hver øy. Den ene står for Mayotte, selv om øya styres av Frankrike. Halvmånen er et symbol for islam.",
+      "sources": [
+        "snl-komorenes-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "komorene-8",
+      "title": "Tjueen kupp",
+      "text": "Siden Komorene ble selvstendig i 1975, har det vært 21 kupp og forsøk på kupp. Først i 2006 fikk landet en ny president helt fredelig.",
+      "sources": [
+        "snl-komorene"
+      ]
+    },
+    {
+      "id": "komorene-9",
+      "title": "Blandet språk",
+      "text": "Språket shikomor er en blanding av swahili og arabisk. Det er offisielt språk sammen med fransk og arabisk, og radioen sender på alle tre.",
+      "sources": [
+        "snl-komorene"
+      ]
+    },
+    {
+      "id": "komorene-10",
+      "title": "Vanilje fra øyene",
+      "text": "Vanilje er en av de viktigste varene på Komorene. Mesteparten dyrkes på den største øya og blir bearbeidet i Moroni før den sendes ut i verden.",
+      "sources": [
+        "snl-moroni",
+        "snl-grande-comore",
+        "snl-komorene"
+      ]
+    },
+    {
+      "id": "komorene-11",
+      "title": "Flaggermus og halvaper",
+      "text": "På Komorene finnes det seks arter flaggermus og to arter halvaper. Mange andre pattedyr er tatt med av mennesker. Ett av dem er mangusten, et lite rovdyr.",
+      "sources": [
+        "snl-komorene"
+      ]
+    },
+    {
+      "id": "komorene-12",
+      "title": "Over grensen for å jobbe",
+      "text": "Svært mange komorere bor i utlandet, de fleste av dem i Frankrike. Pengene de sender hjem, er svært viktige for familiene på øyene.",
+      "sources": [
+        "snl-komorene",
+        "snl-okonomi-og-naringsliv-pa-komorene"
+      ]
+    },
+    {
+      "id": "komorene-13",
+      "title": "Unge bøker",
+      "text": "Komorene har en lang tradisjon for å fortelle historier muntlig. De første romanene og novellene kom ikke i bokform før på 1980-tallet.",
+      "sources": [
+        "snl-komorenes-litteratur"
+      ]
+    },
+    {
+      "id": "komorene-14",
+      "title": "Øyenes egne fugler",
+      "text": "Det hekker 43 fuglearter på Komorene. Nesten halvparten av dem finnes ingen andre steder i verden enn på disse øyene.",
+      "sources": [
+        "snl-komorene"
+      ]
+    },
+    {
+      "id": "komorene-15",
+      "title": "Varmt hele året",
+      "text": "På Komorene er det nesten like varmt hele året. I Moroni er det 26,7 grader i snitt om sommeren og 23,5 om vinteren. Men det regner mye, mest fra januar til april.",
+      "sources": [
+        "snl-komorene"
+      ]
+    },
+    {
+      "id": "komorene-16",
+      "title": "Krigere fra Madagaskar",
+      "text": "I 1793 kom krigere fra Madagaskar til Komorene for å ta slaver. Litt etter litt tok Frankrike over øyene, og fra 1912 ble de styrt fra Madagaskar.",
+      "sources": [
+        "snl-komorenes-historie"
+      ]
+    },
+    {
+      "id": "komorene-17",
+      "title": "Musikk fra Zanzibar",
+      "text": "Den mest kjente musikken på Komorene heter twarab. Den kommer fra øya Zanzibar i Tanzania, der den kalles taarab, men har fått sin egen lyd.",
+      "sources": [
+        "snl-komorene"
+      ]
+    },
+    {
+      "id": "komorene-18",
+      "title": "Høyere enn nesten alt i Norge",
+      "text": "Det høyeste fjellet på Komorene er bare rundt 100 meter lavere enn Galdhøpiggen. Likevel er hele landet mindre enn øya Hinnøya.",
+      "sources": [
+        "snl-komorenes-geografi",
+        "snl-galdhopiggen",
+        "vb-areal",
+        "snl-norges-storste-oyer"
+      ],
+      "note": "2469-2361 = 108"
+    },
+    {
+      "id": "komorene-19",
+      "title": "Mat og krydder fra jorda",
+      "text": "Folk på Komorene dyrker mye av maten selv, som maniok, bananer, mais og ris. Den beste jorda brukes til kryddernellik, vanilje og ylang-ylang, som selges til andre land.",
+      "sources": [
+        "snl-komorene"
+      ]
+    },
+    {
+      "id": "komorene-20",
+      "title": "Skolen varer lenge",
+      "text": "På papiret må alle barn på Komorene gå på skole fra de er 6 til de er 18 år. I 2021 kunne 76 prosent av befolkningen lese og skrive.",
+      "sources": [
+        "snl-komorene"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,224 @@
+{
+  "id": "eswatini",
+  "order": 103,
+  "name": "Eswatini",
+  "label": "Før 2018 het det Swaziland",
+  "place": "eswatini",
+  "status": "published",
+  "accent": "#f9b4a8",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Mbabane",
+      "sources": [
+        "snl-mbabane"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "1,3 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "17 364 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "1862 m",
+      "sources": [
+        "snl-eswatinis-geografi"
+      ]
+    },
+    {
+      "label": "Styreform",
+      "value": "Enevelde",
+      "sources": [
+        "snl-eswatini"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-eswatini.webp",
+    "caption": "Fjellene ligger i vest. Mot øst synker landet ned til varmt lavland.",
+    "credit": "atlas-kart-terreng"
+  },
+  "facts": [
+    {
+      "id": "eswatini-1",
+      "title": "Kongen bestemmer alt",
+      "text": "Eswatini er det eneste landet i Afrika der kongen har all makt. Mswati 3. velger statsministeren selv og kan stoppe lover han ikke liker.",
+      "sources": [
+        "snl-eswatini"
+      ]
+    },
+    {
+      "id": "eswatini-2",
+      "title": "Landet som byttet navn",
+      "text": "I 2018 ble Swaziland til Eswatini. Begge navnene kommer fra swaziene, folket som bor der. De har igjen navn etter kong Mswati 2. fra 1800-tallet.",
+      "sources": [
+        "snl-eswatini",
+        "snl-eswatinis-historie"
+      ]
+    },
+    {
+      "id": "eswatini-3",
+      "title": "210 barn",
+      "text": "Kong Sobhuza 2. var konge fra han ble født i 1899, til han døde i 1982. Han fikk 210 barn. Ett av dem ble valgt til å bli den neste kongen.",
+      "sources": [
+        "snl-eswatini"
+      ]
+    },
+    {
+      "id": "eswatini-4",
+      "title": "Konge som 18-åring",
+      "text": "Mswati 3. ble kronet i 1986, da han var 18 år. Da var han den yngste kongen i verden. Tittelen hans betyr «løven».",
+      "sources": [
+        "snl-mswati-3"
+      ]
+    },
+    {
+      "id": "eswatini-5",
+      "title": "Gruvearbeid i steinalderen",
+      "text": "I Eswatini er det spor etter at folk hentet mineraler ut av fjellet for 42 000 år siden. Det er noe av den eldste gruvedriften vi kjenner til.",
+      "sources": [
+        "snl-eswatinis-historie"
+      ]
+    },
+    {
+      "id": "eswatini-6",
+      "title": "Skjold og fjær",
+      "text": "På flagget til Eswatini ligger det et svart og hvitt kampskjold, to spyd og en stav. Staven og skjoldet er pyntet med blå fjær.",
+      "sources": [
+        "snl-eswatinis-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "eswatini-7",
+      "title": "Et lite land",
+      "text": "Eswatini er bare 175 kilometer fra nord til sør og 130 kilometer på tvers. Hele landet får plass nesten nitten ganger i Fastlands-Norge.",
+      "sources": [
+        "snl-eswatinis-geografi",
+        "vb-areal",
+        "kartverket-areal"
+      ],
+      "note": "323807/17364 = 18,65"
+    },
+    {
+      "id": "eswatini-8",
+      "title": "To hovedsteder",
+      "text": "Regjeringen i Eswatini holder til i Mbabane, høyt oppe i fjellene. Kongen og parlamentet er i Lobamba, som er en liten by like ved.",
+      "sources": [
+        "snl-mbabane",
+        "snl-eswatinis-befolkning"
+      ]
+    },
+    {
+      "id": "eswatini-9",
+      "title": "Fra fjell til varme sletter",
+      "text": "I vest i Eswatini er det fjell og skog, og det høyeste er 1862 meter. I øst er det varmt lavland, og det laveste punktet er bare 21 meter over havet.",
+      "sources": [
+        "snl-eswatinis-geografi"
+      ]
+    },
+    {
+      "id": "eswatini-10",
+      "title": "Sukker i lavlandet",
+      "text": "I det varme lavlandet øst i Eswatini dyrkes sukkerrør. I 2023 solgte landet råsukker for rundt 370 millioner dollar til andre land.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-eswatini",
+        "wits-swz"
+      ],
+      "note": "368,9 mill USD"
+    },
+    {
+      "id": "eswatini-11",
+      "title": "Smaken av eksport",
+      "text": "I Eswatini lages det smaksstoffer til mat og drikke. I 2023 var det den største varen landet solgte til utlandet.",
+      "sources": [
+        "wits-swz"
+      ]
+    },
+    {
+      "id": "eswatini-12",
+      "title": "Skolen for alle",
+      "text": "I 1963 åpnet en videregående skole i Eswatini for elever med alle hudfarger. Det var den første av sitt slag i det sørlige Afrika. I nabolandet Sør-Afrika var det forbudt.",
+      "sources": [
+        "snl-eswatini",
+        "snl-apartheid"
+      ]
+    },
+    {
+      "id": "eswatini-13",
+      "title": "Mot hiv",
+      "text": "Eswatini er det landet i verden der størst andel har hiv. Rundt år 2000 var forventet levealder under 40 år. Med medisiner var den over 60 i 2023.",
+      "sources": [
+        "snl-eswatini",
+        "snl-eswatinis-befolkning"
+      ]
+    },
+    {
+      "id": "eswatini-14",
+      "title": "Penger med samme verdi",
+      "text": "Pengene i Eswatini heter lilangeni. Én er alltid verdt like mye som én sørafrikansk rand, og folk kan betale med begge.",
+      "sources": [
+        "snl-eswatini"
+      ]
+    },
+    {
+      "id": "eswatini-15",
+      "title": "Eneste venn i Afrika",
+      "text": "Eswatini er det eneste landet i Afrika som har diplomatisk kontakt med Taiwan. Eswatini anerkjenner ikke Folkerepublikken Kina, som styrer i Beijing.",
+      "sources": [
+        "snl-eswatini"
+      ]
+    },
+    {
+      "id": "eswatini-16",
+      "title": "Over 550 fuglearter",
+      "text": "Det er sett mer enn 550 fuglearter i Eswatini, og 50 av dem er rovfugler. En av dem heter gjøglerørn.",
+      "sources": [
+        "snl-eswatini"
+      ]
+    },
+    {
+      "id": "eswatini-17",
+      "title": "Løver bak gjerdet",
+      "text": "Jakt og jordbruk har tatt plassen til mange store dyr i Eswatini. Elefanter, løver og neshorn lever nå nesten bare i små reservater.",
+      "sources": [
+        "snl-eswatini"
+      ]
+    },
+    {
+      "id": "eswatini-18",
+      "title": "Nesten samme folk",
+      "text": "De aller fleste som bor i Eswatini, er swazier. Så likt er det sjelden i Afrika, der de fleste land har mange folkegrupper.",
+      "sources": [
+        "snl-eswatini"
+      ]
+    },
+    {
+      "id": "eswatini-19",
+      "title": "2600 slags planter",
+      "text": "I Eswatini vokser over 2600 arter av bregner og høyere planter. Mellom dem er orkideer, gladiolus og aloe. Tolv arter finnes ikke andre steder.",
+      "sources": [
+        "snl-eswatini"
+      ]
+    },
+    {
+      "id": "eswatini-20",
+      "title": "Uavhengig i 1968",
+      "text": "Storbritannia styrte Eswatini fra 1906. Landet ble selvstendig i 1968, men bare fem år senere avskaffet kongen grunnloven og tok all makt selv.",
+      "sources": [
+        "snl-eswatini",
+        "snl-eswatinis-historie"
+      ]
+    }
+  ]
+}

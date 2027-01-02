@@ -1,0 +1,222 @@
+{
+  "id": "sor-afrika",
+  "order": 102,
+  "name": "Sør-Afrika",
+  "label": "Lengst sør i Afrika",
+  "place": "sor-afrika",
+  "status": "published",
+  "accent": "#ffc07a",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Regjeringens by",
+      "value": "Pretoria",
+      "sources": [
+        "snl-sor-afrika"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "64,7 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "1 219 602 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Offisielle språk",
+      "value": "12",
+      "sources": [
+        "snl-sor-afrika"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Kull",
+      "sources": [
+        "wits-zaf"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-sor-afrika.webp",
+    "caption": "Innlandet er en høyslette med fjell rundt. Hullet i kartet er landet Lesotho.",
+    "credit": "atlas-kart-terreng"
+  },
+  "facts": [
+    {
+      "id": "sor-afrika-1",
+      "title": "27 år i fengsel",
+      "text": "Nelson Mandela satt i fengsel i over 27 år fordi han kjempet mot apartheid. I 1994 ble han Sør-Afrikas første president valgt av hele folket.",
+      "sources": [
+        "snl-nelson-mandela",
+        "snl-sor-afrika"
+      ]
+    },
+    {
+      "id": "sor-afrika-2",
+      "title": "Det første nye hjertet",
+      "text": "I 1967 flyttet legen Christiaan Barnard et hjerte fra ett menneske til et annet. Det skjedde på et sykehus i Cape Town og var første gang i verden at det lyktes.",
+      "sources": [
+        "snl-christiaan-barnard"
+      ]
+    },
+    {
+      "id": "sor-afrika-3",
+      "title": "Verdens største diamant",
+      "text": "I 1905 ble Cullinan-diamanten funnet i Sør-Afrika. Den veide 621 gram, mer enn en halvliter vann. De to største bitene er blant de britiske kronjuvelene.",
+      "sources": [
+        "snl-cullinan-diamanten"
+      ]
+    },
+    {
+      "id": "sor-afrika-4",
+      "title": "Pingvinen som skryter",
+      "text": "På kysten av Sør-Afrika lever kappingvinen. Den er 70 centimeter lang og blir også kalt eselpingvin, fordi skriket ligner på lyden fra et esel.",
+      "sources": [
+        "snl-kappingvin"
+      ]
+    },
+    {
+      "id": "sor-afrika-5",
+      "title": "Musikken som gikk over grensen",
+      "text": "Sangeren Miriam Makeba ble berømt med «Pata Pata» og «The Click Song». Hun talte mot apartheid og måtte bo i utlandet mens det varte.",
+      "sources": [
+        "snl-miriam-makeba",
+        "snl-musikk-i-sor-afrika"
+      ]
+    },
+    {
+      "id": "sor-afrika-6",
+      "title": "Et meteorittkrater i særklasse",
+      "text": "For to milliarder år siden slo en stein på over ti kilometer ned der Vredefort ligger nå. Krateret er et av de største og eldste på jorda.",
+      "sources": [
+        "snl-vredefort"
+      ]
+    },
+    {
+      "id": "sor-afrika-7",
+      "title": "Hjemme hos Tolkien",
+      "text": "J.R.R. Tolkien, som skrev «Hobbiten» og «Ringenes herre», ble født i byen Bloemfontein i 1892. Som barn flyttet han til England.",
+      "sources": [
+        "snl-john-ronald-reuel-tolkien"
+      ]
+    },
+    {
+      "id": "sor-afrika-8",
+      "title": "Tolv offisielle språk",
+      "text": "Sør-Afrika har tolv offisielle språk. Tegnspråk kom med i 2023. Flest snakker zulu og xhosa, og så kommer afrikaans, som er i slekt med nederlandsk.",
+      "sources": [
+        "snl-sor-afrika",
+        "snl-afrikaans"
+      ]
+    },
+    {
+      "id": "sor-afrika-9",
+      "title": "Fem store i én park",
+      "text": "I Kruger nasjonalpark kan du se løve, leopard, elefant, bøffel og neshorn. Parken er 350 kilometer lang, og her lever over 500 fuglearter.",
+      "sources": [
+        "snl-kruger-national-park"
+      ]
+    },
+    {
+      "id": "sor-afrika-10",
+      "title": "Flat på toppen",
+      "text": "Table Mountain i Cape Town betyr bordfjellet. Det er tre kilometer langt og nesten helt flatt øverst, 1086 meter over havet. En taubane går opp til toppen.",
+      "sources": [
+        "snl-table-mountain"
+      ]
+    },
+    {
+      "id": "sor-afrika-11",
+      "title": "Verdens eldste tegning",
+      "text": "I hulen Blombos er det funnet en tegning som er over 73 000 år gammel. Det er den eldste vi kjenner til som er laget av mennesker.",
+      "sources": [
+        "snl-blombos"
+      ]
+    },
+    {
+      "id": "sor-afrika-12",
+      "title": "Ikke lengst sør",
+      "text": "Mange tror at Kapp det gode håp er det sørligste punktet i Afrika. Det er feil. Kapp Agulhas ligger flere titalls kilometer lenger sør.",
+      "sources": [
+        "snl-kapp-det-gode-hap"
+      ]
+    },
+    {
+      "id": "sor-afrika-13",
+      "title": "Fem vinnere av fredsprisen",
+      "text": "Fem fra Sør-Afrika har fått Nobels fredspris. Albert Luthuli, Desmond Tutu, Nelson Mandela og Frederik de Klerk fikk den for arbeid mot apartheid. I 2026 fikk juristen Navi Pillay prisen.",
+      "sources": [
+        "snl-sor-afrika",
+        "snl-nobels-fredspris"
+      ]
+    },
+    {
+      "id": "sor-afrika-14",
+      "title": "Byen som er bygd på gull",
+      "text": "Johannesburg blir også kalt «gullbyen». Den ligger 1750 meter over havet, ved noen av de rikeste gullfeltene i verden. Den er landets største by.",
+      "sources": [
+        "snl-johannesburg",
+        "snl-sor-afrikas-geografi"
+      ]
+    },
+    {
+      "id": "sor-afrika-15",
+      "title": "Fotballfest i Afrika",
+      "text": "I 2010 var Sør-Afrika vert for fotball-VM for menn. Det var første gang mesterskapet ble holdt i Afrika. Spania vant.",
+      "sources": [
+        "snl-fotball-vm-i-2010-menn"
+      ]
+    },
+    {
+      "id": "sor-afrika-16",
+      "title": "En ukjent slektning",
+      "text": "I 2013 ble det funnet knokler av femten individer i en hule i Sør-Afrika. De var rundt 150 centimeter høye og hørte til en menneskeart ingen kjente til.",
+      "sources": [
+        "snl-homo-naledi"
+      ]
+    },
+    {
+      "id": "sor-afrika-17",
+      "title": "Fengselsøya",
+      "text": "Robben Island ligger i bukta utenfor Cape Town. Her satt Nelson Mandela i 18 år. I dag er øya museum, og skoleklasser kommer på besøk.",
+      "sources": [
+        "snl-robben-island"
+      ],
+      "note": "1964-1982 = 18"
+    },
+    {
+      "id": "sor-afrika-18",
+      "title": "Jakten på diamanter",
+      "text": "I byen Kimberley gravde folk etter diamanter til hullet var 463 meter bredt og 240 meter dypt. Det heter «Big Hole».",
+      "sources": [
+        "snl-big-hole"
+      ]
+    },
+    {
+      "id": "sor-afrika-19",
+      "title": "Busken med kjempeblomster",
+      "text": "Protea er busker med store, fargerike blomsterhoder. Ni av ti arter finnes i det tørre krattet sørvest i Sør-Afrika, som heter fynbos.",
+      "sources": [
+        "snl-protea",
+        "snl-fynbos"
+      ]
+    },
+    {
+      "id": "sor-afrika-20",
+      "title": "Energi fra kull",
+      "text": "Sør-Afrika får mesteparten av energien sin fra kull. Landet vil bygge ut mer fornybar kraft. I 2023 var kull også den varen landet solgte mest av til utlandet.",
+      "sources": [
+        "snl-sor-afrika",
+        "wits-zaf"
+      ]
+    }
+  ]
+}
