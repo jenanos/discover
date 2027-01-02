@@ -1,0 +1,234 @@
+{
+  "id": "gambia",
+  "order": 150,
+  "name": "Gambia",
+  "label": "Land i Vest-Afrika",
+  "place": "gambia",
+  "status": "draft",
+  "accent": "#a9d4f5",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Banjul",
+      "sources": [
+        "snl-banjul"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "2,8 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "11 295 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Red Rock, 53 m",
+      "sources": [
+        "snl-gambia"
+      ]
+    },
+    {
+      "label": "Bredde",
+      "value": "24–50 km",
+      "sources": [
+        "snl-gambia"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-gambia.webp",
+    "caption": "Landet er en smal stripe langs Gambiaelva, med Senegal rundt.",
+    "credit": "atlas-kart-terreng"
+  },
+  "facts": [
+    {
+      "id": "gambia-1",
+      "title": "Et land langs en elv",
+      "text": "Gambia er en smal stripe på begge sider av Gambiaelva. Landet er 24–50 kilometer bredt. Det er det minste landet på Afrikas fastland.",
+      "sources": [
+        "snl-gambia"
+      ]
+    },
+    {
+      "id": "gambia-2",
+      "title": "Omringet av Senegal",
+      "text": "Gambia har ett naboland, Senegal, på tre kanter. I vest er det hav. Fra 1982 til 1989 var de to landene i en union.",
+      "sources": [
+        "snl-gambia",
+        "snl-senegambia"
+      ]
+    },
+    {
+      "id": "gambia-3",
+      "title": "Fiskeørna på vinterferie",
+      "text": "Fiskeørna fra Nord-Europa tilbringer vinteren i Gambia, blant andre steder. Vingespennet er på rundt halvannen meter. Den ene tåa kan vris bakover, så fisken sitter godt.",
+      "sources": [
+        "snl-dyreliv-i-gambia",
+        "snl-fiskeorn"
+      ]
+    },
+    {
+      "id": "gambia-4",
+      "title": "Krabben som vinker",
+      "text": "Hannen til vinkekrabben har én enorm klo. Den kan være halvparten av vekten til dyret. Med den vinker han til hunnen.",
+      "sources": [
+        "snl-dyreliv-i-gambia",
+        "snl-vinkekrabber"
+      ]
+    },
+    {
+      "id": "gambia-5",
+      "title": "Høyden 53 meter",
+      "text": "Det høyeste punktet i Gambia er Red Rock, 53 meter over havet. Hele landet er en flat dal som kan bli oversvømt.",
+      "sources": [
+        "snl-gambia"
+      ]
+    },
+    {
+      "id": "gambia-6",
+      "title": "Mygg til middag",
+      "text": "I Gambia er det mange flaggermusarter, og de spiser store mengder malariamygg. Flaggermus er de eneste pattedyrene som kan fly.",
+      "sources": [
+        "snl-gambia",
+        "snl-flaggermus"
+      ]
+    },
+    {
+      "id": "gambia-7",
+      "title": "Fisken som går på land",
+      "text": "I mangroveskogen lever slamkryperen, en fisk som kan bevege seg på land. Finnene virker nesten som ben, og den spretter med halen.",
+      "sources": [
+        "snl-dyreliv-i-gambia",
+        "snl-slamkrypere"
+      ]
+    },
+    {
+      "id": "gambia-8",
+      "title": "Den store harpa",
+      "text": "Kora er en stor harpe med 21 strenger. Den lages av et stort fruktskall med skinn fra ku over. Griotene i Gambia spiller på kora når de synger.",
+      "sources": [
+        "snl-kora",
+        "snl-gambia"
+      ]
+    },
+    {
+      "id": "gambia-9",
+      "title": "Brede og smale striper",
+      "text": "Flagget har rødt, blått og grønt, med smale hvite striper imellom. Den røde og den grønne stripa er seks ganger så brede som de hvite.",
+      "sources": [
+        "snl-gambias-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "gambia-10",
+      "title": "Øks og hakke",
+      "text": "I riksvåpenet er det en øks og en hakke i kryss. De står for folkegruppene mandinka og fulani. To løver holder skjoldet.",
+      "sources": [
+        "snl-gambias-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "gambia-11",
+      "title": "Presidenten som ikke ville gå",
+      "text": "Yahya Jammeh styrte Gambia i over 20 år. Da han tapte valget i 2016, nektet han å gå av. Han ble tvunget ut av landet i januar 2017.",
+      "sources": [
+        "snl-gambia",
+        "snl-yahya-jammeh"
+      ]
+    },
+    {
+      "id": "gambia-12",
+      "title": "Vakten som ble president",
+      "text": "Adama Barrow jobbet som sikkerhetsvakt i Storbritannia mens han studerte. I 2017 ble han president i Gambia, etter å ha slått Jammeh i valget.",
+      "sources": [
+        "snl-adama-barrow"
+      ]
+    },
+    {
+      "id": "gambia-13",
+      "title": "Hovedstaden på øya",
+      "text": "Banjul ligger på en øy der elva møter havet. I 2024 bodde det bare rundt 26 000 i selve byen, men 400 000 med områdene rundt.",
+      "sources": [
+        "snl-banjul"
+      ]
+    },
+    {
+      "id": "gambia-14",
+      "title": "Peanøttlandet",
+      "text": "Peanøtter er den viktigste avlingen i Gambia. Halvparten av dem presses til olje. De fleste som dyrker, har små gårder.",
+      "sources": [
+        "snl-gambia"
+      ]
+    },
+    {
+      "id": "gambia-15",
+      "title": "Turister fra nord",
+      "text": "Mange turister fra Nord-Europa reiser på pakketur til Gambia. Det gir arbeid, men selskaper fra andre land styrer nesten alt.",
+      "sources": [
+        "snl-gambia"
+      ]
+    },
+    {
+      "id": "gambia-16",
+      "title": "600 fuglearter",
+      "text": "Mer enn 600 fuglearter er sett i Gambia. Mange av dem har sterke farger, som bieterne. De spiser bier og veps og graver lange reirganger.",
+      "sources": [
+        "snl-dyreliv-i-gambia",
+        "snl-bietere"
+      ]
+    },
+    {
+      "id": "gambia-17",
+      "title": "To naboer, samme musikk",
+      "text": "Mbalax er dansemusikk som oppsto i Senegal på 1970-tallet. Den er svært populær i Gambia også, og bygger på trommer fra woloffolket.",
+      "sources": [
+        "snl-musikk-i-gambia"
+      ]
+    },
+    {
+      "id": "gambia-18",
+      "title": "Mange barn og unge",
+      "text": "I 2017 var 38 av 100 innbyggere i Gambia under 15 år. Barna skal gå på skole i ni år, og de begynner når de er sju.",
+      "sources": [
+        "snl-gambia"
+      ]
+    },
+    {
+      "id": "gambia-19",
+      "title": "Smått, men langt",
+      "text": "Gambia får plass 28 ganger i Fastlands-Norge. Men landet er langt og smalt: Det følger elva i omtrent 475 kilometer.",
+      "sources": [
+        "vb-areal",
+        "snl-gambia"
+      ],
+      "note": "323 807 : 11 295 = 28,7"
+    },
+    {
+      "id": "gambia-20",
+      "title": "Portugisere i 1455",
+      "text": "Portugisere kom til Gambiaelva i 1455. Det var 37 år før Columbus kom til Amerika. Engelskmenn og franskmenn kom senere.",
+      "sources": [
+        "snl-gambia",
+        "snl-christofer-columbus"
+      ]
+    },
+    {
+      "id": "gambia-21",
+      "title": "Britisk elv i fransk land",
+      "text": "Gambia ble en britisk koloni i 1888 og selvstendig i 1965. Rundt lå Senegal, som var fransk. Derfor er engelsk offisielt språk i Gambia og fransk i Senegal.",
+      "sources": [
+        "snl-gambia",
+        "snl-senegal"
+      ]
+    }
+  ]
+}

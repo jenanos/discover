@@ -1,0 +1,235 @@
+{
+  "id": "togo",
+  "order": 141,
+  "name": "Togo",
+  "label": "Land i Vest-Afrika",
+  "place": "togo",
+  "status": "draft",
+  "accent": "#f2d976",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Lomé",
+      "sources": [
+        "snl-lomi"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "8,6 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "56 785 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Kystlinje",
+      "value": "56 km",
+      "sources": [
+        "snl-togo"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Mont Agou, 986 m",
+      "sources": [
+        "snl-togo"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-togo.webp",
+    "caption": "Togo er langt og smalt, med bare 56 kilometer kyst.",
+    "credit": "atlas-kart-terreng"
+  },
+  "facts": [
+    {
+      "id": "togo-1",
+      "title": "Smalt og langt land",
+      "text": "Kysten av Togo er bare 56 kilometer lang. Derfra strekker landet seg som en lang korridor 540 kilometer mot nord.",
+      "sources": [
+        "snl-togo"
+      ]
+    },
+    {
+      "id": "togo-2",
+      "title": "Flagget fra matematikken",
+      "text": "Flagget til Togo har formen til det gylne rektangel. Det bygger på det gylne snitt, en måte å dele en linje på som er blitt oppfattet som vakker.",
+      "sources": [
+        "snl-togos-flagg-og-vapen",
+        "snl-det-gylne-snitt"
+      ]
+    },
+    {
+      "id": "togo-3",
+      "title": "Kjeder skåret av ett stykke",
+      "text": "Treskjærere i Togo lager «ekteskapskjeder». Det er to figurer som henger sammen med ringer. Alt er skåret ut av ett eneste trestykke.",
+      "sources": [
+        "snl-togo"
+      ]
+    },
+    {
+      "id": "togo-4",
+      "title": "Landet ved vannet",
+      "text": "Togo betyr «ved vannet» på språket ewe. Først var det bare navnet på en by ved en innsjø. Nå heter byen Togoville.",
+      "sources": [
+        "snl-togo"
+      ]
+    },
+    {
+      "id": "togo-5",
+      "title": "Litt større enn Innlandet",
+      "text": "Togo er litt større enn Innlandet fylke. I 2025 bodde det 8,6 millioner mennesker der, altså flere enn i hele Norge.",
+      "sources": [
+        "snl-togo",
+        "vb-folketall"
+      ]
+    },
+    {
+      "id": "togo-6",
+      "title": "Danmark-Norge var her",
+      "text": "På 1600- og 1700-tallet hadde Danmark-Norge handelsstasjon på kysten her. Det hadde flere andre land i Europa også. Fra stasjonene ble slaver sendt over havet.",
+      "sources": [
+        "snl-togo"
+      ]
+    },
+    {
+      "id": "togo-7",
+      "title": "Løver med pil og bue",
+      "text": "To løver står på bakbeina i Togos riksvåpen. De har pil og bue. Det betyr at folket er villig til å forsvare friheten sin.",
+      "sources": [
+        "snl-togos-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "togo-8",
+      "title": "Tre land har styrt her",
+      "text": "Togo ble styrt av Tyskland fra 1884 til 1914. Så tok britene og franskmennene over og delte landet i to. Den britiske delen ble en del av Ghana.",
+      "sources": [
+        "snl-togo"
+      ]
+    },
+    {
+      "id": "togo-9",
+      "title": "Makten gikk i arv",
+      "text": "Étienne Eyadéma Gnassingbé tok makten i 1967 og satt i 38 år. Da han døde i 2005, ble sønnen Faure president.",
+      "sources": [
+        "snl-togo"
+      ]
+    },
+    {
+      "id": "togo-10",
+      "title": "Sjøkua i havet",
+      "text": "Senegalmanaten lever langs kysten av Togo. Den er en sjøku. Sjøkuer ser litt ut som små hvaler, men de nærmeste slektningene er elefanter.",
+      "sources": [
+        "snl-dyreliv-i-togo",
+        "snl-sjokuer"
+      ]
+    },
+    {
+      "id": "togo-11",
+      "title": "To slags krokodiller",
+      "text": "I Togo finnes både vestpanserkrokodille og ørkenkrokodille. Til sammen lever det 107 arter av krypdyr og 196 arter av pattedyr i landet.",
+      "sources": [
+        "snl-dyreliv-i-togo"
+      ]
+    },
+    {
+      "id": "togo-12",
+      "title": "Nesten 700 fuglearter",
+      "text": "Det er sett 676 fuglearter i Togo. Av dem er 45 rovfugler. Ellers finnes det mange isfugler, hornfugler, solfugler og vevere.",
+      "sources": [
+        "snl-dyreliv-i-togo"
+      ]
+    },
+    {
+      "id": "togo-13",
+      "title": "Gjødsel fra gruvene",
+      "text": "Togo har verdens fjerde største reserver av kalsiumfosfat. Fosfat brukes særlig i kunstgjødsel. Det var også det landet solgte mest av i 2023.",
+      "sources": [
+        "snl-togo",
+        "snl-fosfater",
+        "wits-tgo"
+      ]
+    },
+    {
+      "id": "togo-14",
+      "title": "Såper og kremer",
+      "text": "Skjønnhetsprodukter er en av de største varene Togo selger til utlandet. I 2023 kom de på fjerdeplass, etter fosfat, drivstoff og soyakake.",
+      "sources": [
+        "wits-tgo"
+      ]
+    },
+    {
+      "id": "togo-15",
+      "title": "Stemmen som ble borte",
+      "text": "Bella Bellow er en av de store stemmene i populærmusikken fra Togo. Hun ble født i 1945 og døde allerede i 1973.",
+      "sources": [
+        "snl-togo"
+      ]
+    },
+    {
+      "id": "togo-16",
+      "title": "Ballett fra Afrika",
+      "text": "Dansegruppen Ballets Africains du Togo ble startet i 1967. Den viser fram de gamle dansene fra Togo, slik at flere skal bli kjent med dem.",
+      "sources": [
+        "snl-togo"
+      ]
+    },
+    {
+      "id": "togo-17",
+      "title": "Havna for tre andre land",
+      "text": "Lomé har den største havna i landet. Den brukes også av Mali, Burkina Faso og Niger, som ikke har noen kyst selv.",
+      "sources": [
+        "snl-lomi"
+      ]
+    },
+    {
+      "id": "togo-18",
+      "title": "Hovedstad ved grensen",
+      "text": "Lomé ligger nær grensen til Ghana. I 2023 bodde det rundt to millioner mennesker i byen. På nordsiden av byen ligger det en lagune.",
+      "sources": [
+        "snl-lomi"
+      ]
+    },
+    {
+      "id": "togo-19",
+      "title": "Vind med støv",
+      "text": "Fra november til februar blåser det en tørr vind fra nordøst over Togo. Den er full av støv. I sør regner det minst da.",
+      "sources": [
+        "snl-togo"
+      ]
+    },
+    {
+      "id": "togo-20",
+      "title": "Folket på begge sider",
+      "text": "Ewefolket bor både i Togo og Ghana. I 1945 startet de en bevegelse for å bli samlet i ett område. Det lyktes ikke.",
+      "sources": [
+        "snl-ewe"
+      ]
+    },
+    {
+      "id": "togo-21",
+      "title": "Skole på eget språk",
+      "text": "På skolen i Togo er det fransk som brukes mest. Men alle elever skal også lære de afrikanske språkene ewe og kabre.",
+      "sources": [
+        "snl-togo"
+      ]
+    },
+    {
+      "id": "togo-22",
+      "title": "Elva på grensen",
+      "text": "Mono er den lengste elva i Togo. Den er 400 kilometer lang. Nederst er den grensen mellom Togo og Benin, før den renner ut i havet.",
+      "sources": [
+        "snl-togo"
+      ]
+    }
+  ]
+}

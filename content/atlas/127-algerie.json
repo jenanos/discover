@@ -1,0 +1,236 @@
+{
+  "id": "algerie",
+  "order": 127,
+  "name": "Algerie",
+  "label": "Størst i Afrika",
+  "place": "algerie",
+  "status": "draft",
+  "accent": "#9fe0b0",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Alger",
+      "sources": [
+        "snl-alger"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "47,4 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "2,38 mill. km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Mest eksport (2017)",
+      "value": "Råolje og gass",
+      "sources": [
+        "wits-dza"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-algerie.webp",
+    "caption": "Nesten alle algeriere bor langs kysten. Lenger sør er det Sahara.",
+    "credit": "atlas-kart-terreng"
+  },
+  "facts": [
+    {
+      "id": "algerie-1",
+      "title": "Afrikas største land",
+      "text": "Algerie er det største landet i Afrika og det tiende største i verden. Fastlands-Norge får plass der mer enn sju ganger.",
+      "sources": [
+        "snl-algerie",
+        "vb-areal"
+      ],
+      "note": "2 381 740 : 323 807 = 7,4"
+    },
+    {
+      "id": "algerie-2",
+      "title": "Bildene i ørkenen",
+      "text": "På platået Tassili midt i Sahara er det funnet rundt 5000 bilder malt på berget. De eldste er fra steinalderen. Noen figurer er små, andre er opptil seks meter.",
+      "sources": [
+        "snl-tassili-n-ajjer"
+      ]
+    },
+    {
+      "id": "algerie-3",
+      "title": "Reven med de store ørene",
+      "text": "Ørkenreven fennek er den minste av alle rever, men har de største ørene. Den veier bare 1–2 kilo. Om natten hører den musene og insektene som den jakter på.",
+      "sources": [
+        "snl-fennek",
+        "snl-dyreliv-i-algerie"
+      ]
+    },
+    {
+      "id": "algerie-4",
+      "title": "Alle bor i nord",
+      "text": "Omtrent 95 prosent av algerierne holder til på de nordligste 10–12 prosentene av landet. I Sahara er det bare oasene som er bebodd.",
+      "sources": [
+        "snl-algerie"
+      ],
+      "note": "Andelen er fra artikkelen om landet, som er holdt ved like."
+    },
+    {
+      "id": "algerie-5",
+      "title": "Kongen i oasen",
+      "text": "Daddelpalmen vokser i oasene. Et arabisk ordtak sier at den står med føttene i vann og hodet bart i solsteken. Algerie er blant landene som selger mest dadler.",
+      "sources": [
+        "snl-daddelpalme",
+        "snl-okonomi-og-naringsliv-i-algerie"
+      ]
+    },
+    {
+      "id": "algerie-6",
+      "title": "Sjørøverne fra Alger",
+      "text": "I rundt 300 år var Alger en base for sjørøvere. De tok også norske skip og gjorde sjøfolkene til slaver. I 1770 gikk Danmark-Norge til krig mot byen, men mislyktes.",
+      "sources": [
+        "snl-alger",
+        "snl-algeries-historie",
+        "snl-algerie"
+      ]
+    },
+    {
+      "id": "algerie-7",
+      "title": "Øyene som forsvant",
+      "text": "Algerie har navn etter byen Alger, som betyr «øyene» på arabisk. Det lå fire øyer utenfor byen. Nå er de blitt en del av fastlandet.",
+      "sources": [
+        "snl-algerie"
+      ]
+    },
+    {
+      "id": "algerie-8",
+      "title": "Rai fra kafeene i Oran",
+      "text": "Musikken rai oppsto i byen Oran på 1920-tallet og ble spilt på kafeer. Fra 1980-årene ble den kjent i mange land. Noen av tekstene var så frekke at de ble sensurert.",
+      "sources": [
+        "snl-rai"
+      ]
+    },
+    {
+      "id": "algerie-9",
+      "title": "Nobelpris til en gutt fra Alger",
+      "text": "Forfatteren Albert Camus mistet faren sin i første verdenskrig og vokste opp med moren og broren i Alger. I 1957 fikk han Nobelprisen i litteratur.",
+      "sources": [
+        "snl-albert-camus"
+      ]
+    },
+    {
+      "id": "algerie-10",
+      "title": "Byen tegnet med linjal",
+      "text": "Timgad ble bygd for romerske soldater i år 100. Byen var et kvadrat med 355 meter lange sider og gater i rutenett. Den er en av de best bevarte byene fra oldtiden.",
+      "sources": [
+        "snl-timgad"
+      ]
+    },
+    {
+      "id": "algerie-11",
+      "title": "Byen over kløften",
+      "text": "I Constantine har en elv gravd ut en dyp kløft rundt gamlebyen. Flere broer går over stupet. Uten dem kom man bare inn i bydelen fra vest.",
+      "sources": [
+        "snl-constantine"
+      ]
+    },
+    {
+      "id": "algerie-12",
+      "title": "Mils-rekorden til Morceli",
+      "text": "Løperen Noureddine Morceli vant 1500 meter i OL i 1996. På noen få år på 1990-tallet satte han verdensrekorder på fire ulike distanser.",
+      "sources": [
+        "snl-noureddine-morceli"
+      ],
+      "note": "1500 m, engelsk mil, 2000 m og 3000 m, 1992–1995"
+    },
+    {
+      "id": "algerie-13",
+      "title": "Nomader i Algerie",
+      "text": "Omtrent 1,5 millioner algeriere lever helt eller delvis som nomader. I fjellene langt sør i Sahara bor tuaregene. Selv kaller de seg folket som snakker tamasheq.",
+      "sources": [
+        "snl-algerie",
+        "snl-tuareger"
+      ]
+    },
+    {
+      "id": "algerie-14",
+      "title": "Flagget fra eksil",
+      "text": "Algeries flagg er halvt grønt og halvt hvitt, med rød halvmåne og stjerne. En regjering i eksil tok det i bruk i 1958, fire år før landet ble selvstendig.",
+      "sources": [
+        "snl-algeries-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "algerie-15",
+      "title": "Hånden i riksvåpenet",
+      "text": "Midt i Algeries riksvåpen er det en hånd, Fatimas hånd. Bak den går sola opp over Atlasfjellene. Rundt er det korn, planter og en fabrikk.",
+      "sources": [
+        "snl-algeries-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "algerie-16",
+      "title": "Åtte år med krig",
+      "text": "Frankrike tok Alger i 1830 og styrte Algerie til 1962. Da hadde algerierne kjempet for frihet siden 1954. De fleste franskmennene flyttet fra landet.",
+      "sources": [
+        "snl-algerie",
+        "snl-okonomi-og-naringsliv-i-algerie"
+      ]
+    },
+    {
+      "id": "algerie-17",
+      "title": "Gass til Europa",
+      "text": "I Sahara ligger det store mengder olje og gass. Algerie er blant landene i verden som produserer mest. I 2017 var råolje varen landet solgte aller mest av.",
+      "sources": [
+        "snl-algerie",
+        "wits-dza"
+      ]
+    },
+    {
+      "id": "algerie-18",
+      "title": "Angrepet på In Amenas",
+      "text": "Norske Equinor er med på to gassfelt i Sahara. I 2013 ble det ene, In Amenas, angrepet av terrorister. Fem nordmenn var blant de 39 som ble drept.",
+      "sources": [
+        "snl-algerie"
+      ]
+    },
+    {
+      "id": "algerie-19",
+      "title": "Verdens største varme ørken",
+      "text": "Sahara dekker fire femdeler av Algerie. Ørkenen er 5800 kilometer lang, fra Atlanterhavet til Rødehavet. Det er over tre ganger så langt som Norge.",
+      "sources": [
+        "snl-algerie",
+        "snl-sahara"
+      ],
+      "note": "Norge er 1752 km i luftlinje fra Lindesnes til Kinnarodden. 5800 : 1752 = 3,3"
+    },
+    {
+      "id": "algerie-20",
+      "title": "Lite skog igjen",
+      "text": "Bare rundt to prosent av Algerie er dekket av skog, og den vokser nær kysten. Mye av den gamle skogen er hogd. Nå er det kratt der trærne sto.",
+      "sources": [
+        "snl-algerie"
+      ]
+    },
+    {
+      "id": "algerie-21",
+      "title": "Dyr som tåler tørken",
+      "text": "På kanten av ørkenen lever gaseller. Høyt oppe i tørre fjell holder mankesauen til sammen med hyener og sjakaler. Om vinteren kommer mange trekkfugler til landet.",
+      "sources": [
+        "snl-algerie"
+      ]
+    },
+    {
+      "id": "algerie-22",
+      "title": "De Gaulles by i krigen",
+      "text": "De allierte inntok Alger i november 1942, midt under andre verdenskrig. Etterpå holdt general Charles de Gaulle og hans midlertidige franske regjering til i byen.",
+      "sources": [
+        "snl-alger"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,240 @@
+{
+  "id": "tsjad",
+  "order": 133,
+  "name": "Tsjad",
+  "label": "Innlandsland i Sentral-Afrika",
+  "place": "tsjad",
+  "status": "draft",
+  "accent": "#a9c4f7",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "N’Djamena",
+      "sources": [
+        "snl-ndjamena"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "21,0 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "1,28 mill. km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Emi Koussi, 3415 m",
+      "sources": [
+        "snl-emi-koussi"
+      ]
+    },
+    {
+      "label": "Viktigste eksport",
+      "value": "Olje",
+      "sources": [
+        "snl-tsjad"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-tsjad.webp",
+    "caption": "I nord ligger Tibesti, et fjellområde med utslokte vulkaner i Sahara.",
+    "credit": "atlas-kart-terreng"
+  },
+  "facts": [
+    {
+      "id": "tsjad-1",
+      "title": "Vulkanen midt i Sahara",
+      "text": "Emi Koussi er det høyeste fjellet i Sahara, 3415 meter. Det er en utslokt vulkan. Krateret på toppen er rundt 19 kilometer bredt og 1200 meter dypt.",
+      "sources": [
+        "snl-emi-koussi",
+        "snl-tibesti"
+      ]
+    },
+    {
+      "id": "tsjad-2",
+      "title": "Innsjøen som krymper",
+      "text": "I 1963 var Tsjadsjøen 25 000 kvadratkilometer. Nå regnes den for å være rundt 1500, omtrent fire ganger så stor som Mjøsa. Den er bare halvannen meter dyp i snitt.",
+      "sources": [
+        "snl-tsjadsjoen"
+      ],
+      "note": "Mjøsa er 369 km². 1500 : 369 = 4,1"
+    },
+    {
+      "id": "tsjad-3",
+      "title": "Mega-Tsjad",
+      "text": "For 5000–10 000 år siden var Tsjadsjøen mange ganger større enn nå. Forskere kaller den Mega-Tsjad. Noe av det som var sjøbunn, er i dag tørr ørken.",
+      "sources": [
+        "snl-klima-i-tsjad"
+      ]
+    },
+    {
+      "id": "tsjad-4",
+      "title": "Tvillingflagget",
+      "text": "Flaggene til Tsjad og Romania er nesten helt like. Begge har blått, gult og rødt, for begge er inspirert av flagget til Frankrike. Tsjads farger er litt mørkere.",
+      "sources": [
+        "snl-tsjads-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "tsjad-5",
+      "title": "En geit og en løve",
+      "text": "En geit og en løve holder riksvåpenet til Tsjad. Under henger en medalje fra en elefant av gull. Bak skjoldet står det en rød sol opp.",
+      "sources": [
+        "snl-tsjads-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "tsjad-6",
+      "title": "Norske soldater i Abéché",
+      "text": "I 2009 og 2010 drev Norge et militært sykehus i byen Abéché for FN. Rundt 150 norske soldater var der. I området bodde det mange flyktninger fra Sudan.",
+      "sources": [
+        "snl-abichi"
+      ]
+    },
+    {
+      "id": "tsjad-7",
+      "title": "Pris i Cannes",
+      "text": "Filmskaperen Mahamat-Saleh Haroun fra Tsjad vant en pris i Cannes i 2010 med En mann som skriker. Året etter ble filmen vist på norske kinoer.",
+      "sources": [
+        "snl-mahamat-saleh-haroun",
+        "snl-tsjad"
+      ]
+    },
+    {
+      "id": "tsjad-8",
+      "title": "Riket Kanem",
+      "text": "Riket Kanem ble grunnlagt ved Tsjadsjøen på 800-tallet. Det varte i nesten tusen år og ble rikt på handel gjennom Sahara, blant annet med salt og slaver.",
+      "sources": [
+        "snl-tsjads-historie",
+        "snl-kanem-bornu"
+      ]
+    },
+    {
+      "id": "tsjad-9",
+      "title": "Langt til havet",
+      "text": "Tsjad har ingen kyst, men nesten 6000 kilometer grense mot seks land. Alt som skal til utlandet med skip, må først gjennom et naboland.",
+      "sources": [
+        "snl-tsjad"
+      ]
+    },
+    {
+      "id": "tsjad-10",
+      "title": "Et rør til kysten",
+      "text": "Olje er det landet selger mest av. Den pumpes opp i sørvest og renner i et rør på over 1000 kilometer, gjennom Kamerun og ut til havet.",
+      "sources": [
+        "snl-tsjad"
+      ]
+    },
+    {
+      "id": "tsjad-11",
+      "title": "Lite strøm",
+      "text": "I 2022 hadde bare åtte prosent av folket i Tsjad strøm. Det meste av strømmen lages med diesel og gass, selv om det er godt med sol og vind.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-tsjad"
+      ],
+      "note": "Artikkelen nevner vindenergi og solenergi."
+    },
+    {
+      "id": "tsjad-12",
+      "title": "En tromme i vann",
+      "text": "En av trommene i Tsjad er en halv kalebass, et hult fruktskall. Den legges med bunnen opp i en bolle med vann. Der flyter den mens man spiller.",
+      "sources": [
+        "snl-musikk-i-tsjad"
+      ]
+    },
+    {
+      "id": "tsjad-13",
+      "title": "Dyr i nord og sør",
+      "text": "Sør i Tsjad lever elefanter, løver, sjiraffer og leoparder. I ørkenen er det færre store dyr, men gaseller, sjakaler og hyener klarer seg der.",
+      "sources": [
+        "snl-dyreliv-i-tsjad"
+      ]
+    },
+    {
+      "id": "tsjad-14",
+      "title": "600 slags fugler",
+      "text": "Det er sett rundt 600 fuglearter i Tsjad. Ved Tsjadsjøen vader storker og ibiser, og i åpent land løper strutsen. Mange av fuglene kommer hit fra Europa.",
+      "sources": [
+        "snl-dyreliv-i-tsjad"
+      ]
+    },
+    {
+      "id": "tsjad-15",
+      "title": "Byen som fikk nytt navn",
+      "text": "Hovedstaden het Fort-Lamy til 1973, etter en fransk offiser. Så ville presidenten ha afrikanske navn i landet, og byen ble hetende N’Djamena.",
+      "sources": [
+        "snl-ndjamena"
+      ]
+    },
+    {
+      "id": "tsjad-16",
+      "title": "Gullfeber i fjellene",
+      "text": "I 2012 ble det funnet gull i Tibestifjellene. I 2019 var det flere gullgravere enn innbyggere der. Mange døde da gruvene raste sammen.",
+      "sources": [
+        "snl-tibesti"
+      ]
+    },
+    {
+      "id": "tsjad-17",
+      "title": "Fire ganger Norge",
+      "text": "Tsjad er nesten fire ganger så stort som Fastlands-Norge, og det femte største landet i Afrika. Bare rundt fem prosent av landet kan brukes til åkrer.",
+      "sources": [
+        "snl-tsjad",
+        "vb-areal"
+      ],
+      "note": "1 284 000 : 323 807 = 3,97"
+    },
+    {
+      "id": "tsjad-18",
+      "title": "Gjetere og bønder",
+      "text": "I nord gjeter mange dromedarer. I sør er mange småbønder som dyrker hirse, bønner og grønnsaker. Husdyr gir arbeid til omtrent 40 prosent av dem som jobber.",
+      "sources": [
+        "snl-tsjad",
+        "snl-okonomi-og-naringsliv-i-tsjad"
+      ]
+    },
+    {
+      "id": "tsjad-19",
+      "title": "Fra far til sønn",
+      "text": "Idriss Déby styrte Tsjad i over 30 år, til han ble drept i 2021. Da tok sønnen hans over. I 2024 ble sønnen valgt til president.",
+      "sources": [
+        "snl-tsjad"
+      ]
+    },
+    {
+      "id": "tsjad-20",
+      "title": "Det rike riket Wadai",
+      "text": "På 1850-tallet var Wadai et av de rikeste og mektigste rikene i Afrika. Hovedstaden var Abéché, øst i det som nå er Tsjad.",
+      "sources": [
+        "snl-tsjad",
+        "snl-tsjads-historie",
+        "snl-abichi"
+      ]
+    },
+    {
+      "id": "tsjad-21",
+      "title": "Oasene i Tibesti",
+      "text": "Mellom de tørre fjellene i Tibesti finnes det oaser. Der lever folk av å holde dromedarer og selge dadler. Det er svært vanskelig å komme dit.",
+      "sources": [
+        "snl-tibesti"
+      ]
+    },
+    {
+      "id": "tsjad-22",
+      "title": "Skoler for alle",
+      "text": "Tsjad har ti år med obligatorisk skole. Likevel kan bare 22 prosent av de voksne lese og skrive. Universitetet i hovedstaden ble åpnet i 1971.",
+      "sources": [
+        "snl-tsjad"
+      ]
+    }
+  ]
+}

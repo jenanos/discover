@@ -1,0 +1,241 @@
+{
+  "id": "libya",
+  "order": 129,
+  "name": "Libya",
+  "label": "Ørkenland ved Middelhavet",
+  "place": "libya",
+  "status": "draft",
+  "accent": "#f2c98a",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Tripoli",
+      "sources": [
+        "snl-tripoli-libya"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "7,5 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "1,76 mill. km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Kystlinje",
+      "value": "1770 km",
+      "sources": [
+        "snl-libya"
+      ]
+    },
+    {
+      "label": "Mest eksport (2019)",
+      "value": "Råolje",
+      "sources": [
+        "wits-lby"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-libya.webp",
+    "caption": "De fleste i Libya bor langs Middelhavet. Resten er nesten bare ørken.",
+    "credit": "atlas-kart-terreng"
+  },
+  "facts": [
+    {
+      "id": "libya-1",
+      "title": "Flagget uten noe på",
+      "text": "I 34 år var Libyas flagg bare en grønn duk, uten mønster eller merke. Det var det eneste ensfargede flagget i verden. I 2011 kom det gamle flagget tilbake.",
+      "sources": [
+        "snl-libyas-flagg-og-vapen"
+      ],
+      "note": "1977–2011: 34 år"
+    },
+    {
+      "id": "libya-2",
+      "title": "Løver på skip til Roma",
+      "text": "Leptis Magna var en rik romersk havneby. Herfra ble det sendt olivenolje og ville dyr. Dyrene ble brukt i kamplekene på de romerske arenaene.",
+      "sources": [
+        "snl-leptis-magna"
+      ]
+    },
+    {
+      "id": "libya-3",
+      "title": "Keiseren fra Libya",
+      "text": "Septimius Severus ble født i Leptis Magna og ble keiser i Roma. Han glemte ikke hjembyen, som ble bygd kraftig ut mens han hadde makten.",
+      "sources": [
+        "snl-leptis-magna"
+      ]
+    },
+    {
+      "id": "libya-4",
+      "title": "Tegninger i steinbuenes land",
+      "text": "I ørkenområdet Tadrart Acacus finnes tusener av tegninger på berget. De eldste kan være 14 000 år gamle. Landskapet har fargerike sanddyner, kløfter og steinbuer.",
+      "sources": [
+        "snl-tadrart-acacus"
+      ],
+      "note": "12 000 fvt. + 2026 = ca. 14 000 år"
+    },
+    {
+      "id": "libya-5",
+      "title": "Byen med tak over gatene",
+      "text": "Ørkenbyen Ghadamis har en egen byggeskikk i leire. Gatene er bygd over, og inne i husene er veggene pyntet med geometriske mønstre.",
+      "sources": [
+        "snl-kunst-i-libya",
+        "snl-ghadames"
+      ]
+    },
+    {
+      "id": "libya-6",
+      "title": "Mannen som målte jorda",
+      "text": "Eratosthenes ble født i Kyrene, som nå ligger i Libya, i oldtiden. Ved å måle skygger i Egypt regnet han ut hvor stor jordkloden er. Han bommet med bare ti prosent.",
+      "sources": [
+        "snl-eratosthenes"
+      ]
+    },
+    {
+      "id": "libya-7",
+      "title": "Vann fra under ørkenen",
+      "text": "Under Sahara ligger det mye grunnvann. Libya satte i gang et enormt prosjekt for å pumpe det opp. Målet var seks milliarder liter i døgnet, mest til åkrene nær kysten.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-libya"
+      ],
+      "note": "Seks millioner kubikkmeter = seks milliarder liter per døgn"
+    },
+    {
+      "id": "libya-8",
+      "title": "Plass til fem Norge",
+      "text": "Libya er det fjerde største landet i Afrika. Fastlands-Norge får plass der fem ganger. I 2025 bodde det likevel bare to millioner flere i Libya enn i Norge.",
+      "sources": [
+        "snl-libya",
+        "vb-areal",
+        "vb-folketall"
+      ],
+      "note": "1 759 540 : 323 807 = 5,4. 7,46 mill. − 5,6 mill. = 1,9 mill."
+    },
+    {
+      "id": "libya-9",
+      "title": "Nesten bare sand",
+      "text": "Bare rundt én prosent av Libya er dyrket mark. Det meste av resten er ørken, og i øst ligger et stort område med ren sand.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-libya",
+        "snl-planteliv-i-libya"
+      ]
+    },
+    {
+      "id": "libya-10",
+      "title": "Ørkenen som blomstrer",
+      "text": "I år med mye regn blomstrer ørkenen i Libya. Det er ettårige planter som spirer fram, de fleste av dem gress og liljer.",
+      "sources": [
+        "snl-libya",
+        "snl-planteliv-i-libya"
+      ]
+    },
+    {
+      "id": "libya-11",
+      "title": "To millimeter regn i året",
+      "text": "Noen steder midt i Libya kommer det bare rundt to millimeter nedbør i året. Om sommeren kan det bli 40–50 grader. Om vinteren hender det at det fryser om natten.",
+      "sources": [
+        "snl-klima-i-libya"
+      ]
+    },
+    {
+      "id": "libya-12",
+      "title": "Dyret med dobbelt sett øyevipper",
+      "text": "Dromedaren har brede føtter som passer i sand, og doble øyevipper. Den kan lukke neseborene når det blåser sandstorm. Pukkelen er for det meste fett.",
+      "sources": [
+        "snl-dromedar"
+      ]
+    },
+    {
+      "id": "libya-13",
+      "title": "Lederen i teltet",
+      "text": "Muammar al-Gaddafi styrte Libya fra 1969 til 2011. Han var sønn av fattige beduiner og tok gjerne imot gjester i et telt, slik de gjorde i ørkenen.",
+      "sources": [
+        "snl-muammar-al-gaddafi"
+      ]
+    },
+    {
+      "id": "libya-14",
+      "title": "Norske fly over Libya",
+      "text": "I 2011 gjorde folk opprør mot Gaddafi. Norge var et av de første landene som sendte jagerfly for å beskytte sivile. Flyene tok av fra øya Kreta.",
+      "sources": [
+        "snl-libya"
+      ]
+    },
+    {
+      "id": "libya-15",
+      "title": "Et land med to regjeringer",
+      "text": "Etter at Gaddafi falt, ble det krig om makten. I 2014 endte Libya med to regjeringer og to parlamenter, ett i Tripoli i vest og ett i Tobruk i øst.",
+      "sources": [
+        "snl-libya"
+      ]
+    },
+    {
+      "id": "libya-16",
+      "title": "Oljen som ble funnet i 1959",
+      "text": "I 1959 ble det funnet mye olje og gass i Libya. Siden har de to stått for mer enn 95 prosent av det landet tjener på salg til utlandet.",
+      "sources": [
+        "snl-libya"
+      ]
+    },
+    {
+      "id": "libya-17",
+      "title": "Gammelt navn på et stort land",
+      "text": "Før i tiden var Libya et navn på hele Nord-Afrika vest for Nildalen. Landet vi kaller Libya nå, ble satt sammen av tre områder mens Italia styrte her.",
+      "sources": [
+        "snl-libya",
+        "snl-libyas-historie"
+      ]
+    },
+    {
+      "id": "libya-18",
+      "title": "Selvstendig på julaften",
+      "text": "Libya ble et selvstendig kongerike 24. desember 1951. Flagget fra den dagen er det samme som landet bruker nå. Det ble tegnet av forsvarsministeren.",
+      "sources": [
+        "snl-libyas-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "libya-19",
+      "title": "Fra ti til åtti prosent",
+      "text": "Da Libya ble selvstendig i 1951, kunne bare rundt ti prosent lese og skrive. Gratis skole gjorde at tallet siden kom over 80 prosent.",
+      "sources": [
+        "snl-libya"
+      ]
+    },
+    {
+      "id": "libya-20",
+      "title": "Havn i tusener av år",
+      "text": "Tripoli har en av de eldste havnene ved Middelhavet. Ved havnen ligger gamlebyen med murer, tre porter og et stort kastell fra 1500-tallet.",
+      "sources": [
+        "snl-tripoli-libya"
+      ]
+    },
+    {
+      "id": "libya-21",
+      "title": "Geparden i ørkenen",
+      "text": "I Libyas ørken finnes det gepard, stripete hyener og ørkenrev. De fleste pattedyrene er likevel små gnagere. Noen ørkenmus der lever ikke noe annet sted.",
+      "sources": [
+        "snl-dyreliv-i-libya",
+        "snl-libya"
+      ]
+    },
+    {
+      "id": "libya-22",
+      "title": "Rast på fugletrekket",
+      "text": "340 fuglearter er sett i Libya, men færre enn 100 hekker der. Mange er bare innom på vei mellom Europa og landene sør for Sahara.",
+      "sources": [
+        "snl-dyreliv-i-libya"
+      ]
+    }
+  ]
+}

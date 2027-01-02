@@ -16,7 +16,7 @@ W, H = 1920, 1080
 SS = 2                      # tegner masker i dobbel størrelse
 BOX = (90, 60, 1080, 700)   # der landet skal ligge: venstre, topp, høyre, bunn
 # id: ISO, midtpunkt lon/lat, utsnitt av landet (lon0, lat0, lon1, lat1), farge, navn på naboer og hav
-LAND = {}; SAMLET = {}
+LAND = {}; SAMLET = {}; DELT = {}
 TOMT = {'Kakhovka Reservoir'}  # tappet da demningen ble ødelagt i 2023
 exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'atlas_land.py')).read())
 
@@ -40,7 +40,15 @@ def countries(data):
     r = shapefile.Reader(f'{data}/ne/ne_10m_admin_0_countries/ne_10m_admin_0_countries.shp', encoding='utf-8')
     parts = {}
     for s in r.iterShapeRecords(): parts.setdefault(SAMLET.get(s.record['ADM0_A3'], s.record['ADM0_A3']), []).append(shape(s.shape.__geo_interface__))
+    move(parts)
     return [(k, unary_union([p.buffer(1e-3) for p in g]).buffer(-1e-3) if len(g) > 1 else g[0]) for k, g in parts.items()]
+
+
+def move(parts):
+    """Flytter det som ligger sør for breddegraden i DELT, over til det andre området."""
+    for k, (to, lat) in DELT.items():
+        parts.setdefault(to, []).extend(g.intersection(box(-180, -90, 180, lat)) for g in parts[k])
+        parts[k] = [g.intersection(box(-180, lat, 180, 90)) for g in parts[k]]
 
 
 def dividing(data, isos):

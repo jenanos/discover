@@ -1,0 +1,249 @@
+{
+  "id": "tunisia",
+  "order": 128,
+  "name": "Tunisia",
+  "label": "Land i Nord-Afrika",
+  "place": "tunisia",
+  "status": "draft",
+  "accent": "#f2a3a3",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Tunis",
+      "sources": [
+        "snl-tunis"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "12,3 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "163 610 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Jebel Chambi, 1544 m",
+      "sources": [
+        "snl-tunisia"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Kabler og ledninger",
+      "sources": [
+        "wits-tun"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-tunisia.webp",
+    "caption": "Nord i Tunisia ligger Ras ben Sakka, det nordligste punktet i Afrika.",
+    "credit": "atlas-kart-terreng"
+  },
+  "facts": [
+    {
+      "id": "tunisia-1",
+      "title": "En galakse langt borte",
+      "text": "Filmene om Star Wars foregår i verdensrommet, men flere av dem ble delvis spilt inn på jorda i Tunisia. Den aller første filmen kom i 1977.",
+      "sources": [
+        "snl-tunisia",
+        "snl-star-wars"
+      ]
+    },
+    {
+      "id": "tunisia-2",
+      "title": "Bylivet i Karthago",
+      "text": "For over 2000 år siden var Karthago en storby med mer enn 100 000 innbyggere. Husene hadde seks–sju etasjer. Ruinene ligger i en forstad til Tunis.",
+      "sources": [
+        "snl-karthago"
+      ]
+    },
+    {
+      "id": "tunisia-3",
+      "title": "Havnen som var rund",
+      "text": "På 300-tallet før vår tid bygde Karthago en havn formet som en sirkel. Der var det plass til 220 krigsskip på en gang.",
+      "sources": [
+        "snl-karthago"
+      ]
+    },
+    {
+      "id": "tunisia-4",
+      "title": "Folk som bor i grotter",
+      "text": "I Matmata har berberne boliger i grotter. De ble nevnt allerede på 300-tallet før vår tid, og det bor fremdeles folk i dem.",
+      "sources": [
+        "snl-kunst-i-tunisia"
+      ]
+    },
+    {
+      "id": "tunisia-5",
+      "title": "Afrikas nordligste punkt",
+      "text": "Helt nord i Tunisia stikker Ras ben Sakka ut i Middelhavet. Lenger nord kommer man ikke i Afrika. Byen Bizerte like ved er den nordligste i verdensdelen.",
+      "sources": [
+        "snl-tunisia"
+      ]
+    },
+    {
+      "id": "tunisia-6",
+      "title": "Fredspris til fire sammen",
+      "text": "I 2015 gikk Nobels fredspris til fire organisasjoner i Tunisia som hadde slått seg sammen. De hadde meglet i konflikter og hjulpet demokratiet på vei.",
+      "sources": [
+        "snl-tunisias-samtidshistorie",
+        "snl-nobels-fredspris"
+      ]
+    },
+    {
+      "id": "tunisia-7",
+      "title": "Jasminrevolusjonen",
+      "text": "I 2010 tente en ung grønnsakselger på seg selv i protest mot politiet. Folk gikk ut i gatene, og presidenten måtte gå. Opprøret spredte seg til flere arabiske land.",
+      "sources": [
+        "snl-tunisias-samtidshistorie",
+        "snl-tunisia"
+      ]
+    },
+    {
+      "id": "tunisia-8",
+      "title": "Øya med en lang demning",
+      "text": "Djerba er den største øya i Nord-Afrika, nesten tre ganger så stor som Karmøy. En seks kilometer lang demning med vei binder den til fastlandet.",
+      "sources": [
+        "snl-djerba",
+        "snl-karmoy"
+      ],
+      "note": "514 : 176,8 = 2,9"
+    },
+    {
+      "id": "tunisia-9",
+      "title": "Den gamle synagogen",
+      "text": "På øya Djerba står El Griba, den eldste synagogen i den arabiske verden. Den skal ha blitt bygd i 596 før vår tid. Nesten alle i Tunisia er ellers muslimer.",
+      "sources": [
+        "snl-djerba",
+        "snl-tunisia"
+      ]
+    },
+    {
+      "id": "tunisia-10",
+      "title": "Tårnet fra 730",
+      "text": "Byen Kairouan ble anlagt for soldater i år 670. Moskeen der har et tårn fra 730 som er 31,5 meter høyt. Det regnes for å være verdens eldste minaret.",
+      "sources": [
+        "snl-kairouan"
+      ]
+    },
+    {
+      "id": "tunisia-11",
+      "title": "Romernes spisskammer",
+      "text": "Romerne tok over Tunisia og hentet store mengder korn her. Spor etter mer enn 200 romerske bosetninger er funnet, blant annet et enormt amfiteater i El Djem.",
+      "sources": [
+        "snl-tunisia",
+        "snl-kunst-i-tunisia"
+      ]
+    },
+    {
+      "id": "tunisia-12",
+      "title": "Teater og bad i Dougga",
+      "text": "Dougga er en av de best bevarte romerske byene i Afrika. Der kan man se et tempel, triumfbuer, et teater og et badeanlegg. Byen er eldre enn romerne selv.",
+      "sources": [
+        "snl-dougga"
+      ],
+      "note": "Etablert ca. 600 fvt., under romersk kontroll fra det første århundre fvt."
+    },
+    {
+      "id": "tunisia-13",
+      "title": "Et flagg etter et sjøslag",
+      "text": "I 1827 tapte den osmanske flåten et stort sjøslag. Etterpå fikk Tunisia sitt eget flagg, så ingen skulle ta skipene deres for å være noen andres.",
+      "sources": [
+        "snl-tunisias-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "tunisia-14",
+      "title": "Måner fra Karthago",
+      "text": "Halvmånen i Tunisias flagg står for islam. Men allerede Karthagos hær brukte figurer av sol og måne på felttegnene sine, for rundt 2500 år siden.",
+      "sources": [
+        "snl-tunisias-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "tunisia-15",
+      "title": "Sterk saus til couscous",
+      "text": "Harissa er en tykk, sterk saus av paprika, chili, hvitløk, olje og krydder. Den passer til couscous, en nordafrikansk rett av knust hvetegryn med kjøtt og grønnsaker.",
+      "sources": [
+        "snl-harissa",
+        "snl-couscous"
+      ]
+    },
+    {
+      "id": "tunisia-16",
+      "title": "Rovfugler på rekke og rad",
+      "text": "Når fuglene er på trekk, flyr titusenvis av rovfugler over halvøya Kapp Bon i Tunisia. De hører til 23 ulike arter. Storker og traner tar samme vei.",
+      "sources": [
+        "snl-dyreliv-i-tunisia"
+      ]
+    },
+    {
+      "id": "tunisia-17",
+      "title": "Dyr som ble borte",
+      "text": "Løver og geparder fantes en gang i Tunisia, men er nå forsvunnet. Gullsjakal og rev lever der fortsatt, og nær 80 arter pattedyr er registrert.",
+      "sources": [
+        "snl-tunisia",
+        "snl-dyreliv-i-tunisia"
+      ]
+    },
+    {
+      "id": "tunisia-18",
+      "title": "Dronning Didos by",
+      "text": "Ifølge sagnet ble Karthago grunnlagt av dronning Dido. De første som bodde der, var fønikere fra byen Tyros. Det skal ha skjedd rundt år 800 før vår tid.",
+      "sources": [
+        "snl-karthago"
+      ],
+      "note": "Tradisjonen sier 814–803 fvt."
+    },
+    {
+      "id": "tunisia-19",
+      "title": "Historikeren fra Tunis",
+      "text": "Ibn Khaldun ble født i Tunis på 1300-tallet. Han regnes som en av de største arabiske historikerne. Mye av det vi vet om Nord-Afrikas folk, har vi fra bøkene hans.",
+      "sources": [
+        "snl-ibn-khaldun"
+      ]
+    },
+    {
+      "id": "tunisia-20",
+      "title": "Oljen fra trærne",
+      "text": "Langs østkysten vokser det oliventrær. Tunisia er verdens fjerde største produsent av olivenolje, og 80 prosent av den selges til andre land.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-tunisia"
+      ]
+    },
+    {
+      "id": "tunisia-21",
+      "title": "Kabler fra Tunisia",
+      "text": "Elektriske kabler og ledninger er det Tunisia selger mest av til andre land. Landet lager også mange klær, blant annet bukser av bomull.",
+      "sources": [
+        "wits-tun"
+      ]
+    },
+    {
+      "id": "tunisia-22",
+      "title": "Norges ambassade i Tunis",
+      "text": "Norge hjalp til med fredssamtaler mellom Israel og palestinerne. Palestinernes organisasjon, PLO, holdt til i Tunis, så i 1994 åpnet Norge en ambassade der.",
+      "sources": [
+        "snl-tunisia"
+      ]
+    },
+    {
+      "id": "tunisia-23",
+      "title": "Slaveriet som ble avskaffet",
+      "text": "Herskeren Ahmad bey, som styrte fra 1837 til 1855, avskaffet slaveriet i Tunisia. I 1861 fikk landet den første grunnloven i den arabiske verden.",
+      "sources": [
+        "snl-tunisias-historie"
+      ]
+    }
+  ]
+}

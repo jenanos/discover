@@ -1,0 +1,228 @@
+{
+  "id": "liberia",
+  "order": 145,
+  "name": "Liberia",
+  "label": "Land i Vest-Afrika",
+  "place": "liberia",
+  "status": "draft",
+  "accent": "#f0b8c4",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Monrovia",
+      "sources": [
+        "snl-monrovia"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "5,7 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "111 370 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Kystlinje",
+      "value": "570 km",
+      "sources": [
+        "snl-liberia"
+      ]
+    },
+    {
+      "label": "Andel skog",
+      "value": "79 prosent",
+      "sources": [
+        "snl-liberia"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-liberia.webp",
+    "caption": "Regnskogen dekker det meste av landet bak den lave kysten.",
+    "credit": "atlas-kart-terreng"
+  },
+  "facts": [
+    {
+      "id": "liberia-1",
+      "title": "Landet for dem som ble fri",
+      "text": "Navnet Liberia kommer av det latinske ordet for fri. I 1822 fikk frigitte slaver fra USA et område her. Til sammen reiste rundt 19 000 over havet.",
+      "sources": [
+        "snl-liberia"
+      ]
+    },
+    {
+      "id": "liberia-2",
+      "title": "Eldst av Afrikas republikker",
+      "text": "Liberia ble en selvstendig republikk i 1847. Det er den eldste i Afrika. Landet har aldri vært koloni, men har hatt tette bånd til USA.",
+      "sources": [
+        "snl-liberia"
+      ]
+    },
+    {
+      "id": "liberia-3",
+      "title": "USA i miniatyr",
+      "text": "Flagget ligner på USAs, men har bare én stjerne. De elleve stripene står for de elleve som skrev under da landet ble selvstendig.",
+      "sources": [
+        "snl-liberias-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "liberia-4",
+      "title": "Byen med en presidents navn",
+      "text": "Hovedstaden Monrovia er oppkalt etter James Monroe, som var president i USA fra 1817 til 1825. Først kalte innflytterne stedet Christopolis.",
+      "sources": [
+        "snl-liberia"
+      ]
+    },
+    {
+      "id": "liberia-5",
+      "title": "Fotballstjernen som ble president",
+      "text": "George Weah ble kåret til verdens beste fotballspiller i 1995, som første afrikaner. Fra 2018 til 2024 var han president i Liberia.",
+      "sources": [
+        "snl-george-weah"
+      ]
+    },
+    {
+      "id": "liberia-6",
+      "title": "Afrikas første kvinnelige president",
+      "text": "Ellen Johnson Sirleaf ble president i 2006. Hun var den første kvinnen i Afrika som folket valgte til å lede et land. I 2011 fikk hun Nobels fredspris.",
+      "sources": [
+        "snl-ellen-johnson-sirleaf"
+      ]
+    },
+    {
+      "id": "liberia-7",
+      "title": "Skip med Liberias flagg",
+      "text": "Mange utenlandske skip seiler med Liberias flagg, fordi avgiftene er lave. Derfor har landet en av verdens største handelsflåter. Skipene eies av folk i andre land.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-liberia",
+        "snl-bekvemmelighetsflagg"
+      ]
+    },
+    {
+      "id": "liberia-8",
+      "title": "Skriften fra 1830-årene",
+      "text": "Vaifolket har sitt eget skriftspråk. Momolu Duwalu Bukere laget det i 1830-årene. Hvert tegn er en stavelse, og folk bruker det fortsatt i brev.",
+      "sources": [
+        "snl-vai"
+      ]
+    },
+    {
+      "id": "liberia-9",
+      "title": "Gummi til bildekk",
+      "text": "I 1926 skrev dekkfirmaet Firestone en avtale med Liberia for hundre år. Der ble det en av verdens største gummiplantasjer. Gummi er fortsatt en viktig vare.",
+      "sources": [
+        "snl-liberia",
+        "snl-okonomi-og-naringsliv-i-liberia"
+      ]
+    },
+    {
+      "id": "liberia-10",
+      "title": "Pepperkysten",
+      "text": "Før ble kysten her kalt Pepperkysten. Sjøfolk fra Europa kom for å kjøpe paradiskorn, et krydder. Planten er i slekt med ingefær.",
+      "sources": [
+        "snl-pepperkysten",
+        "snl-paradiskorn"
+      ]
+    },
+    {
+      "id": "liberia-11",
+      "title": "Dyret med Liberia i navnet",
+      "text": "I regnskogen i Liberia lever dvergflodhesten. På latin heter den Choeropsis liberiensis, altså med navnet på landet. Den veier høyst 270 kilo.",
+      "sources": [
+        "snl-dyreliv-i-liberia",
+        "snl-flodhest"
+      ]
+    },
+    {
+      "id": "liberia-12",
+      "title": "Elefanter i regnskogen",
+      "text": "Liberia har en av de siste store bestandene av skogselefant. Det er også sett nesten 700 fuglearter og 193 arter av pattedyr i landet.",
+      "sources": [
+        "snl-dyreliv-i-liberia"
+      ]
+    },
+    {
+      "id": "liberia-13",
+      "title": "Dyktige sjøfolk",
+      "text": "Krufolket har vært kjent som dyktige sjømenn. De bor ved kysten av Liberia og Elfenbenskysten, og mange lever av fiske og jordbruk.",
+      "sources": [
+        "snl-kru"
+      ]
+    },
+    {
+      "id": "liberia-14",
+      "title": "Trommesjefen",
+      "text": "Hos kpellefolket ledes orkesteret av en mestertrommeslager. Både de som spiller, og de som hører på, har sine faste oppgaver når det er musikk.",
+      "sources": [
+        "snl-musikk-i-liberia"
+      ]
+    },
+    {
+      "id": "liberia-15",
+      "title": "Grensefjellet",
+      "text": "Nimba er det høyeste fjellet i området, 1752 meter. Det ligger på grensen, nær stedet der Liberia, Guinea og Elfenbenskysten møtes.",
+      "sources": [
+        "snl-liberia",
+        "snl-comoi"
+      ]
+    },
+    {
+      "id": "liberia-16",
+      "title": "Skuta og dua i våpenet",
+      "text": "Riksvåpenet viser et seilskip, en palme, en plog og en due med brev i nebbet. Det står: «Kjærlighet til frihet brakte oss hit.»",
+      "sources": [
+        "snl-liberias-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "liberia-17",
+      "title": "Frie, men ikke alle",
+      "text": "De som kom fra USA, tok makten i Liberia. Folkene som bodde der fra før, fikk ikke stemme før i 1964.",
+      "sources": [
+        "snl-liberia"
+      ]
+    },
+    {
+      "id": "liberia-18",
+      "title": "Fred etter lang krig",
+      "text": "Liberia hadde lange borgerkriger, men i 2003 ble det fred. FN-soldater var i landet i nesten 15 år for å passe på, til mars 2018.",
+      "sources": [
+        "snl-liberia"
+      ]
+    },
+    {
+      "id": "liberia-19",
+      "title": "Ebola",
+      "text": "I 2014 og 2015 ble Liberia rammet av sykdommen ebola. Mer enn 10 000 mennesker ble smittet, og nesten halvparten av dem døde.",
+      "sources": [
+        "snl-liberia"
+      ],
+      "note": "10 675 smittet, 4809 døde"
+    },
+    {
+      "id": "liberia-20",
+      "title": "Våtest på sommeren",
+      "text": "Regntida varer fra april til september. Det regner mest i juli og august. Langs kysten er det laguner og tett mangroveskog.",
+      "sources": [
+        "snl-liberia"
+      ]
+    },
+    {
+      "id": "liberia-21",
+      "title": "Et gammelt universitet",
+      "text": "University of Liberia startet som en høyskole i 1863. Det er blant de eldste lærestedene i Vest-Afrika og ligger i hovedstaden Monrovia.",
+      "sources": [
+        "snl-monrovia"
+      ]
+    }
+  ]
+}

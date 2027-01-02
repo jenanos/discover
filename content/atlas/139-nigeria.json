@@ -1,0 +1,235 @@
+{
+  "id": "nigeria",
+  "order": 139,
+  "name": "Nigeria",
+  "label": "Land i Vest-Afrika",
+  "place": "nigeria",
+  "status": "draft",
+  "accent": "#93e2a8",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Abuja",
+      "sources": [
+        "snl-abuja"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "237,5 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "923 768 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Chappal Waddi, 2419 m",
+      "sources": [
+        "snl-nigeria"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Råolje",
+      "sources": [
+        "wits-nga"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-nigeria.webp",
+    "caption": "Elvene Niger og Benue møtes midt i landet og renner ut i et stort delta.",
+    "credit": "atlas-kart-terreng"
+  },
+  "facts": [
+    {
+      "id": "nigeria-1",
+      "title": "Flere folk enn noe annet sted i Afrika",
+      "text": "I 2025 bodde det 237,5 millioner mennesker i Nigeria. Det er omtrent 42 ganger så mange som i Norge, og flest av alle land i Afrika.",
+      "sources": [
+        "vb-folketall",
+        "snl-nigeria"
+      ],
+      "note": "237,5 : 5,6 = 42"
+    },
+    {
+      "id": "nigeria-2",
+      "title": "Filmlandet Nollywood",
+      "text": "I Nigeria lages det rundt 2500 filmer i året. Det er flere enn i Hollywood. Filmbransjen kalles Nollywood og gir arbeid til rundt én million mennesker.",
+      "sources": [
+        "snl-nollywood"
+      ]
+    },
+    {
+      "id": "nigeria-3",
+      "title": "Første afrikaner med litteraturprisen",
+      "text": "I 1986 fikk Wole Soyinka Nobelprisen i litteratur. Han var den første afrikaneren som fikk den. Mye av det han har skrevet, handler om Nigeria.",
+      "sources": [
+        "snl-wole-soyinka"
+      ]
+    },
+    {
+      "id": "nigeria-4",
+      "title": "Musikken som ergret makta",
+      "text": "Fela Kuti laget dansemusikk som heter afrobeat. Tekstene kritiserte dem som styrte. I 1977 brant huset hans ned da politiet stormet det.",
+      "sources": [
+        "snl-fela-kuti"
+      ]
+    },
+    {
+      "id": "nigeria-5",
+      "title": "Hoder av brent leire",
+      "text": "For over 2000 år siden laget nokfolket figurer av brent leire, særlig hoder av mennesker. De er den eldste kjente kunsten fra Nigeria.",
+      "sources": [
+        "snl-kunst-i-nigeria"
+      ]
+    },
+    {
+      "id": "nigeria-6",
+      "title": "Flere enn 200 språk",
+      "text": "I Nigeria snakkes det et sted mellom 200 og 500 språk. Ingen vet helt hvor mange. Engelsk brukes som felles språk.",
+      "sources": [
+        "snl-nigeria"
+      ]
+    },
+    {
+      "id": "nigeria-7",
+      "title": "Byen med 15 millioner",
+      "text": "Lagos har om lag 15 millioner innbyggere i 2026. Det er nesten tre ganger så mange som i hele Norge. Byen ligger dels på øyer, med lange broer imellom.",
+      "sources": [
+        "snl-lagos-by-i-nigeria",
+        "vb-folketall"
+      ]
+    },
+    {
+      "id": "nigeria-8",
+      "title": "Ny hovedstad",
+      "text": "Abuja ble bygd for å være hovedstad og overtok etter Lagos i 1991. Byen ligger 360 meter over havet, og der er det kjøligere og tørrere enn i Lagos.",
+      "sources": [
+        "snl-abuja",
+        "snl-lagos-by-i-nigeria"
+      ]
+    },
+    {
+      "id": "nigeria-9",
+      "title": "Sola som ble borte",
+      "text": "Taiwo Akinkunmi vant konkurransen om å tegne flagget i 1959. Han hadde med en rød sol i midten, men den tok juryen bort.",
+      "sources": [
+        "snl-nigerias-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "nigeria-10",
+      "title": "Grønt delta",
+      "text": "Der elva Niger møter havet, deler den seg i mange armer. Deltaet er på 36 000 kvadratkilometer og har store sumper med mangrovetrær.",
+      "sources": [
+        "snl-nigerdeltaet"
+      ]
+    },
+    {
+      "id": "nigeria-11",
+      "title": "Oljen som forurenser",
+      "text": "Nigeria selger mest olje. Den hentes opp i Nigerdeltaet, og der har den ødelagt mye natur. Det går ut over både fiskere og bønder.",
+      "sources": [
+        "wits-nga",
+        "snl-nigeria"
+      ]
+    },
+    {
+      "id": "nigeria-12",
+      "title": "Norge tjente også på oljen",
+      "text": "Det norske oljeselskapet Statoil kom til Nigeria i 1992. Selskapet heter nå Equinor, og solgte seg ut av landet i 2024.",
+      "sources": [
+        "snl-nigeria"
+      ]
+    },
+    {
+      "id": "nigeria-13",
+      "title": "Mønsteret rakner",
+      "text": "Chinua Achebe er en av Afrikas mest kjente forfattere. Romanen Mønsteret rakner kom i 1958. I 2007 fikk han den store Man Booker-prisen.",
+      "sources": [
+        "snl-chinua-achebe"
+      ]
+    },
+    {
+      "id": "nigeria-14",
+      "title": "En stemme fra scenen",
+      "text": "Forfatteren Chimamanda Ngozi Adichie ble kjent i mange land for foredraget We Should All Be Feminists. Hun kommer fra byen Enugu i Nigeria.",
+      "sources": [
+        "snl-chimamanda-ngozi-adichie"
+      ]
+    },
+    {
+      "id": "nigeria-15",
+      "title": "Landet som varte i tre år",
+      "text": "I 1967 erklærte ibofolket at Biafra, sørøst i landet, var en egen stat. Det ble krig. I 1970 ble området en del av Nigeria igjen.",
+      "sources": [
+        "snl-nigeria"
+      ]
+    },
+    {
+      "id": "nigeria-16",
+      "title": "Over 900 slags fugler",
+      "text": "I Nigeria er det sett mer enn 940 fuglearter. I skogen kryper den store goliatbillen, og nordpå går det løver og sjiraffer på savannen.",
+      "sources": [
+        "snl-dyreliv-i-nigeria"
+      ]
+    },
+    {
+      "id": "nigeria-17",
+      "title": "Trommen formet som et timeglass",
+      "text": "Mange folk i Nigeria spiller på trommer som er smale på midten. Hausafolket kaller dem kalangu, og jorubafolket har en type som heter dundun.",
+      "sources": [
+        "snl-musikk-i-nigeria"
+      ]
+    },
+    {
+      "id": "nigeria-18",
+      "title": "Teater med masker",
+      "text": "Jorubafolket i Nigeria er kjent for et teater der skuespillerne bruker masker. Nord i landet er det store opptog ved emirenes hoff.",
+      "sources": [
+        "snl-nigeria"
+      ]
+    },
+    {
+      "id": "nigeria-19",
+      "title": "To årstider",
+      "text": "Nigeria har bare to årstider. Fra mai til oktober er det regntid. Fra november til april er det tørt. Lengst nord er det halvørken.",
+      "sources": [
+        "snl-nigeria"
+      ]
+    },
+    {
+      "id": "nigeria-20",
+      "title": "Fra tre til 36",
+      "text": "Da Nigeria ble selvstendig i 1960, var landet delt i tre. Nå er det 36 delstater. Hver av dem har en guvernør som folket har valgt.",
+      "sources": [
+        "snl-nigeria"
+      ]
+    },
+    {
+      "id": "nigeria-21",
+      "title": "Nigerianere i Norge",
+      "text": "I 2025 bodde det 2526 mennesker i Norge som hadde innvandret fra Nigeria. I tillegg hadde 1879 tilknytning til landet gjennom foreldrene sine.",
+      "sources": [
+        "snl-nigeria"
+      ]
+    },
+    {
+      "id": "nigeria-22",
+      "title": "Kristne i sør og muslimer i nord",
+      "text": "De fleste kristne i Nigeria bor i sør, og de fleste muslimer i nord. Ingen vet sikkert hvor mange det er av hver, for tallene er omstridte.",
+      "sources": [
+        "snl-nigeria"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,238 @@
+{
+  "id": "kamerun",
+  "order": 135,
+  "name": "Kamerun",
+  "label": "Land i Sentral-Afrika",
+  "place": "kamerun",
+  "status": "draft",
+  "accent": "#a6e0b4",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Yaoundé",
+      "sources": [
+        "snl-yaoundi"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "29,9 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "475 442 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Kamerunfjellet, 4095 m",
+      "sources": [
+        "snl-kamerun"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Råolje",
+      "sources": [
+        "wits-cmr"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-kamerun.webp",
+    "caption": "Landet strekker seg fra Guineabukta i sør til Tsjadsjøen i nord.",
+    "credit": "atlas-kart-terreng"
+  },
+  "facts": [
+    {
+      "id": "kamerun-1",
+      "title": "Verdens største frosk",
+      "text": "Goliatfrosken lever i regnskogen i Kamerun og nabolandet Ekvatorial-Guinea. Den kan bli 32 centimeter lang og veie over tre kilo. Den er sterkt truet.",
+      "sources": [
+        "snl-goliatfrosk"
+      ]
+    },
+    {
+      "id": "kamerun-2",
+      "title": "Landet som heter Reke",
+      "text": "Da portugisere kom til kysten, var en av elvene full av reker. De kalte den rekeelva, Rio dos Camarões. Av det ble navnet Kamerun til.",
+      "sources": [
+        "snl-kamerun"
+      ]
+    },
+    {
+      "id": "kamerun-3",
+      "title": "Målet til en 42-åring",
+      "text": "Roger Milla var 42 år da han scoret for Kamerun i fotball-VM i 1994. Ingen eldre hadde scoret i VM. Fire år før tok han laget til kvartfinalen.",
+      "sources": [
+        "snl-roger-milla"
+      ]
+    },
+    {
+      "id": "kamerun-4",
+      "title": "Løpet rundt vulkanen",
+      "text": "Kamerunfjellet er en vulkan som fortsatt har utbrudd, sist i 2012. Hvert år løper folk om kapp der. Turen tar omtrent fire og en halv time.",
+      "sources": [
+        "snl-kamerunfjellet"
+      ]
+    },
+    {
+      "id": "kamerun-5",
+      "title": "Lava i havet",
+      "text": "I 1922 rant det lava fra Kamerunfjellet helt ut i Atlanterhavet. Oppdageren Hanno fortalte om et utbrudd allerede 400 år før vår tid.",
+      "sources": [
+        "snl-kamerunfjellet"
+      ]
+    },
+    {
+      "id": "kamerun-6",
+      "title": "Ti meter regn",
+      "text": "Ved foten av Kamerunfjellet ligger Debundscha. Der kommer det rundt 10 000 millimeter regn i året. Det er omtrent fire ganger så mye som i Bergen.",
+      "sources": [
+        "snl-klima-i-kamerun",
+        "snl-bergen"
+      ],
+      "note": "Bergen: rundt 2500 mm. 10 000 : 2500 = 4"
+    },
+    {
+      "id": "kamerun-7",
+      "title": "Kongen som laget skrift",
+      "text": "Kong Njoya av bamunfolket laget et eget skriftspråk for rundt hundre år siden. Det ble brukt til å skrive ned historien, lage kart og beskrive planter som medisin.",
+      "sources": [
+        "snl-bamun"
+      ]
+    },
+    {
+      "id": "kamerun-8",
+      "title": "Saksofonen som ble kopiert",
+      "text": "Manu Dibango hadde suksess i mange land med Soul Makossa i 1973. En bit av sangen ble brukt av både Michael Jackson og Rihanna. I 2009 saksøkte Dibango Jackson.",
+      "sources": [
+        "snl-manu-dibango"
+      ]
+    },
+    {
+      "id": "kamerun-9",
+      "title": "To presidenter på over 60 år",
+      "text": "Siden 1961 har Kamerun bare hatt to presidenter. Paul Biya overtok i 1982. I 2025 var han fremdeles president, etter mer enn 40 år.",
+      "sources": [
+        "snl-kamerun",
+        "snl-paul-biya"
+      ]
+    },
+    {
+      "id": "kamerun-10",
+      "title": "Stjernene som ble til én",
+      "text": "Fra 1961 hadde flagget to stjerner, for landet var satt sammen av en fransk og en britisk del. I 1975 ble de byttet ut med én stjerne i midten.",
+      "sources": [
+        "snl-kameruns-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "kamerun-11",
+      "title": "Engelsk og fransk på skolen",
+      "text": "Kamerun har to offisielle språk. Barna lærer både engelsk og fransk på skolen. Mange snakker dessuten et afrikansk morsmål, altså minst tre språk.",
+      "sources": [
+        "snl-kamerun"
+      ]
+    },
+    {
+      "id": "kamerun-12",
+      "title": "Afrika i miniatyr",
+      "text": "Kamerun kalles «Afrika i miniatyr». Her er det både kyst, regnskog, savanne, vulkaner og tørr steppe. Det bor også svært mange ulike folkegrupper i landet.",
+      "sources": [
+        "snl-kamerun",
+        "snl-planteliv-i-kamerun"
+      ]
+    },
+    {
+      "id": "kamerun-13",
+      "title": "25 slags aper og halvaper",
+      "text": "I regnskogen lever gorillaer, sjimpanser og mandriller. Til sammen er det 25 arter aper og halvaper i Kamerun. Flere enn 900 fuglearter holder også til i landet.",
+      "sources": [
+        "snl-dyreliv-i-kamerun"
+      ]
+    },
+    {
+      "id": "kamerun-14",
+      "title": "Trær på 60 meter",
+      "text": "I regnskogen i sør blir trærne over 60 meter høye. Det er høyere enn et hus med 15 etasjer. Her vokser mahogni, ibenholt og mange slags orkideer.",
+      "sources": [
+        "snl-planteliv-i-kamerun"
+      ],
+      "note": "15 etasjer à 3 m = 45 m"
+    },
+    {
+      "id": "kamerun-15",
+      "title": "Tysk koloni i 35 år",
+      "text": "Tyskland tok Kamerun som koloni i 1884. Da tyskerne tapte første verdenskrig, delte Storbritannia og Frankrike landet mellom seg. Frankrike fikk mest.",
+      "sources": [
+        "snl-kamerun"
+      ],
+      "note": "1884–1919"
+    },
+    {
+      "id": "kamerun-16",
+      "title": "Festen i Douala",
+      "text": "Douala er den store havnebyen i Kamerun. Byen er kjent for festivalen Ngondo. I 2025 kom den på Unescos liste over levende kulturarv.",
+      "sources": [
+        "snl-douala"
+      ]
+    },
+    {
+      "id": "kamerun-17",
+      "title": "Høvdingenes folk",
+      "text": "Bamileke er en av de største folkegruppene i Kamerun. Før var de delt i rundt 90 høvdingedømmer, hvert med sin leder. De er kjent for perler, veving og treskjæring.",
+      "sources": [
+        "snl-bamileke"
+      ]
+    },
+    {
+      "id": "kamerun-18",
+      "title": "Sang, dans og spill i ett",
+      "text": "Mvet er et strengeinstrument med klangbunn av kalebass. Det er også navnet på forestillingen der det brukes: fortelling, dans og pantomime på en gang.",
+      "sources": [
+        "snl-musikk-i-kamerun"
+      ]
+    },
+    {
+      "id": "kamerun-19",
+      "title": "Olje, gass og kakao",
+      "text": "Råolje, gass og kakao er det Kamerun selger mest av. Likevel jobbet nær halvparten av dem som var i arbeid, i jordbruket i 2019.",
+      "sources": [
+        "wits-cmr",
+        "snl-okonomi-og-naringsliv-i-kamerun"
+      ]
+    },
+    {
+      "id": "kamerun-20",
+      "title": "Da folk stemte om land",
+      "text": "I 1961 stemte folk i det britiske Kamerun over hvor de ville høre til. Nord valgte Nigeria. Sør valgte å bli en del av Kamerun.",
+      "sources": [
+        "snl-kamerun",
+        "snl-kameruns-historie"
+      ]
+    },
+    {
+      "id": "kamerun-21",
+      "title": "En strid om språk",
+      "text": "Mange i den engelsktalende delen av Kamerun mener at fransk har fått for stor plass. Siden 2017 har noen kjempet med våpen for å få sitt eget land.",
+      "sources": [
+        "snl-kamerun"
+      ]
+    },
+    {
+      "id": "kamerun-22",
+      "title": "Folket ved Tsjadsjøen",
+      "text": "Nord i Kamerun levde Sao-folket i rundt 2000 år, fra omkring 600 før vår tid. De bodde sør for Tsjadsjøen. Kulturen deres forsvant rundt år 1500.",
+      "sources": [
+        "snl-kamerun"
+      ]
+    }
+  ]
+}

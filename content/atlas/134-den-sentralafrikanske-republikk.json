@@ -1,0 +1,239 @@
+{
+  "id": "den-sentralafrikanske-republikk",
+  "order": 134,
+  "name": "Sentral-Afrika",
+  "label": "Den sentralafrikanske republikk",
+  "place": "den-sentralafrikanske-republikk",
+  "status": "draft",
+  "accent": "#a9cdf5",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Bangui",
+      "sources": [
+        "snl-bangui"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "5,5 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "622 980 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Mont Ngaoui, 1410 m",
+      "sources": [
+        "snl-den-sentralafrikanske-republikk"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Gull og diamanter",
+      "sources": [
+        "wits-caf"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-den-sentralafrikanske-republikk.webp",
+    "caption": "Landet ligger midt i Afrika, langt fra alle hav.",
+    "credit": "atlas-kart-terreng"
+  },
+  "facts": [
+    {
+      "id": "den-sentralafrikanske-republikk-1",
+      "title": "Presidenten som ble keiser",
+      "text": "I 1977 lot president Jean-Bédel Bokassa seg krone til keiser. Festen kostet mer enn det staten brukte på et helt år. To år senere ble han styrtet.",
+      "sources": [
+        "snl-jean-bidel-bokassa"
+      ]
+    },
+    {
+      "id": "den-sentralafrikanske-republikk-2",
+      "title": "Sang på mange stemmer",
+      "text": "Akafolket i skogen er kjent for sangen sin. Mange ulike stemmer flettes i hverandre, og innimellom høres en fløyte med bare en eller to toner. Sangen er verdensarv.",
+      "sources": [
+        "snl-musikk-i-den-sentralafrikanske-republikk",
+        "snl-aka"
+      ]
+    },
+    {
+      "id": "den-sentralafrikanske-republikk-3",
+      "title": "Skogens stripete antilope",
+      "text": "Bongoen er en rødbrun antilope med 11–14 hvite striper. Den lever i regnskog, og hornene kan bli over en meter. Landet har flere slags antiloper.",
+      "sources": [
+        "snl-bongo",
+        "snl-den-sentralafrikanske-republikk"
+      ]
+    },
+    {
+      "id": "den-sentralafrikanske-republikk-4",
+      "title": "Steinene i Bouar",
+      "text": "Vest i landet, ved byen Bouar, står det store steiner som folk satte der i steinalderen. De viser at det fantes avanserte samfunn her allerede da.",
+      "sources": [
+        "snl-den-sentralafrikanske-republikks-historie"
+      ]
+    },
+    {
+      "id": "den-sentralafrikanske-republikk-5",
+      "title": "Språket alle kan",
+      "text": "Sango startet som et enkelt språk folk brukte for å forstå hverandre ved elva Ubangi. Nå snakker de fleste i landet det, ved siden av sitt eget morsmål.",
+      "sources": [
+        "snl-sango"
+      ]
+    },
+    {
+      "id": "den-sentralafrikanske-republikk-6",
+      "title": "Et menneske er et menneske",
+      "text": "På riksvåpenet står det «Zo Kwe Zo» på språket sango. Det betyr «Et menneske er et menneske». Der er det også et elefanthode, et tre og en oppgående sol.",
+      "sources": [
+        "snl-den-sentralafrikanske-republikks-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "den-sentralafrikanske-republikk-7",
+      "title": "Flagget med alle fargene",
+      "text": "Flagget ble tegnet av Barthélemy Boganda, landets første statsminister. Det har fire striper på langs og en rød på tvers. Han døde i en flyulykke i 1959.",
+      "sources": [
+        "snl-den-sentralafrikanske-republikks-flagg-og-vapen",
+        "snl-den-sentralafrikanske-republikk"
+      ]
+    },
+    {
+      "id": "den-sentralafrikanske-republikk-8",
+      "title": "Datapenger som landets penger",
+      "text": "I april 2022 ble landet det andre i verden som gjorde bitcoin til offisiell valuta. Bare elleve prosent av folket hadde tilgang til internett.",
+      "sources": [
+        "snl-den-sentralafrikanske-republikk"
+      ]
+    },
+    {
+      "id": "den-sentralafrikanske-republikk-9",
+      "title": "Midt i Afrika",
+      "text": "Landet har seks naboer og ligger omtrent midt i Afrika. Det har ingen kyst. Varer til og fra havet må fraktes lang vei gjennom andre land.",
+      "sources": [
+        "snl-den-sentralafrikanske-republikk",
+        "snl-okonomi-og-naringsliv-i-den-sentralafrikanske-republikk"
+      ],
+      "note": "Tsjad, Sudan, Sør-Sudan, DR Kongo, Kongo, Kamerun"
+    },
+    {
+      "id": "den-sentralafrikanske-republikk-10",
+      "title": "Like mange som i Norge",
+      "text": "I 2025 bodde det 5,5 millioner mennesker i landet, omtrent som i Norge. De har nesten dobbelt så mye plass: 622 980 kvadratkilometer.",
+      "sources": [
+        "vb-folketall",
+        "vb-areal"
+      ],
+      "note": "622 980 : 323 807 = 1,92"
+    },
+    {
+      "id": "den-sentralafrikanske-republikk-11",
+      "title": "Diamanter i smug",
+      "text": "Diamanter er det hardeste av alle stoffer, og landet har mange av dem. Opp mot halvparten av dem som selges ut av landet, blir smuglet.",
+      "sources": [
+        "snl-diamant",
+        "snl-den-sentralafrikanske-republikk"
+      ]
+    },
+    {
+      "id": "den-sentralafrikanske-republikk-12",
+      "title": "Giftig middagsmat",
+      "text": "Maniok er en av de viktigste plantene folk dyrker. Rotknollene er giftige når de er rå. Giften ødelegges når de kokes, dampes eller stekes.",
+      "sources": [
+        "snl-maniok",
+        "snl-den-sentralafrikanske-republikk"
+      ]
+    },
+    {
+      "id": "den-sentralafrikanske-republikk-13",
+      "title": "Byen ved elva",
+      "text": "Hovedstaden Bangui ligger ved elva Ubangi. På den andre siden ligger byen Zongo i Kongo-Kinshasa, og det går ferge mellom dem.",
+      "sources": [
+        "snl-bangui"
+      ]
+    },
+    {
+      "id": "den-sentralafrikanske-republikk-14",
+      "title": "Et navn fra to elver",
+      "text": "Før landet ble selvstendig, het det Ubangi-Chari. Det er navnene på to elver. Høydene midt i landet skiller vannet som renner til hver av dem.",
+      "sources": [
+        "snl-den-sentralafrikanske-republikk"
+      ]
+    },
+    {
+      "id": "den-sentralafrikanske-republikk-15",
+      "title": "Nomadene i skogen",
+      "text": "Akafolket jakter, sanker mat og flytter rundt i regnskogen. Under kolonitida prøvde Frankrike å tvinge dem til å bo i landsbyer. De fleste rømte tilbake til skogen.",
+      "sources": [
+        "snl-aka"
+      ]
+    },
+    {
+      "id": "den-sentralafrikanske-republikk-16",
+      "title": "Når regnet stenger veien",
+      "text": "Nordøst i landet regner det mest fra mars til mai og fra juli til oktober. Da vokser elvene, og sørøst i landet er det nesten umulig å komme fram.",
+      "sources": [
+        "snl-den-sentralafrikanske-republikk"
+      ]
+    },
+    {
+      "id": "den-sentralafrikanske-republikk-17",
+      "title": "Ingen sommer og vinter",
+      "text": "Gjennomsnittet er 24–27 grader hele året. Forskjellen på den varmeste og den kaldeste måneden er bare noen få grader. I Norge er den mye større.",
+      "sources": [
+        "snl-den-sentralafrikanske-republikk"
+      ]
+    },
+    {
+      "id": "den-sentralafrikanske-republikk-18",
+      "title": "Omtrent 800 fuglearter",
+      "text": "Det er sett rundt 800 fuglearter her i landet. Mange av dem er råker, hornfugler, skjeggfugler, solfugler og vevere. Gribber og andre rovfugler finnes det også mange av.",
+      "sources": [
+        "snl-dyreliv-i-den-sentralafrikanske-republikk"
+      ]
+    },
+    {
+      "id": "den-sentralafrikanske-republikk-19",
+      "title": "Elefantene som ble færre",
+      "text": "På savannen og i skogen lever løver, sjiraffer og sjimpanser. Men krypskyttere har tatt mange av elefantene, og neshornene er nesten borte.",
+      "sources": [
+        "snl-den-sentralafrikanske-republikk"
+      ]
+    },
+    {
+      "id": "den-sentralafrikanske-republikk-20",
+      "title": "Byttet bort av Frankrike",
+      "text": "I 1911 ga Frankrike fra seg en del av landet til Tyskland. I bytte fikk franskmennene gjøre som de ville i Marokko. Under første verdenskrig tok de området tilbake.",
+      "sources": [
+        "snl-den-sentralafrikanske-republikks-historie"
+      ]
+    },
+    {
+      "id": "den-sentralafrikanske-republikk-21",
+      "title": "Kvinnen som styrte i en krise",
+      "text": "I 2013 ble regjeringen styrtet, og landet falt ut i voldelig konflikt. Catherine Samba-Panza var midlertidig president til det ble holdt valg i 2016.",
+      "sources": [
+        "snl-den-sentralafrikanske-republikk"
+      ]
+    },
+    {
+      "id": "den-sentralafrikanske-republikk-22",
+      "title": "Gutten som ble foreldreløs",
+      "text": "Keiser Bokassa mistet begge foreldrene da han var seks år. Faren ble slått i hjel etter å ha nektet å hjelpe franskmennene med å organisere tvangsarbeid.",
+      "sources": [
+        "snl-jean-bidel-bokassa"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,219 @@
+{
+  "id": "guinea-bissau",
+  "order": 148,
+  "name": "Guinea-Bissau",
+  "label": "Land i Vest-Afrika",
+  "place": "guinea-bissau",
+  "status": "draft",
+  "accent": "#f6d98b",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Bissau",
+      "sources": [
+        "snl-bissau"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "2,2 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "36 125 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "262 m, uten navn",
+      "sources": [
+        "snl-guinea-bissau"
+      ]
+    },
+    {
+      "label": "Mest eksport (2018)",
+      "value": "Cashewnøtter",
+      "sources": [
+        "wits-gnb"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-guinea-bissau.webp",
+    "caption": "Elvene møter havet i brede munninger, og utenfor ligger mange øyer.",
+    "credit": "atlas-kart-terreng"
+  },
+  "facts": [
+    {
+      "id": "guinea-bissau-1",
+      "title": "Toppen uten navn",
+      "text": "Det høyeste punktet i Guinea-Bissau er bare 262 meter over havet, og det har ikke noe navn. Galdhøpiggen er over ni ganger så høy.",
+      "sources": [
+        "snl-guinea-bissau",
+        "snl-galdhopiggen"
+      ],
+      "note": "2469 : 262 = 9,4"
+    },
+    {
+      "id": "guinea-bissau-2",
+      "title": "88 øyer",
+      "text": "Bijagósøyene ligger 48 kilometer fra land. Det er 15 store og 73 små øyer. Folk bor hele året på bare 20 av dem.",
+      "sources": [
+        "snl-bijagosoyene"
+      ]
+    },
+    {
+      "id": "guinea-bissau-3",
+      "title": "Biosfæren i havet",
+      "text": "Bijagósøyene har et rikt fugleliv. Derfor kom øyene i 1998 på Unescos liste over biosfæreområder, der naturen skal tas vare på.",
+      "sources": [
+        "snl-bijagosoyene"
+      ]
+    },
+    {
+      "id": "guinea-bissau-4",
+      "title": "Nøtter på toppen",
+      "text": "I 2018 var cashewnøtter det Guinea-Bissau solgte mest av til andre land. De sitter inne i et skall og kan spises både rå og ristet.",
+      "sources": [
+        "wits-gnb",
+        "snl-cashewnotter"
+      ]
+    },
+    {
+      "id": "guinea-bissau-5",
+      "title": "Helten som ble drept",
+      "text": "Amílcar Cabral ledet kampen mot kolonimakten Portugal. Han ble drept i 1973. Året etter ble broren Luís president i landet.",
+      "sources": [
+        "snl-amelcar-cabral"
+      ]
+    },
+    {
+      "id": "guinea-bissau-6",
+      "title": "Felles språk",
+      "text": "Bare 27 prosent snakker portugisisk, som er offisielt språk. 90 prosent snakker crioulo, en blanding av portugisisk og afrikanske språk.",
+      "sources": [
+        "snl-guinea-bissau"
+      ]
+    },
+    {
+      "id": "guinea-bissau-7",
+      "title": "Stjerne og muslingskall",
+      "text": "Flagget har en svart stjerne på rødt. Den samme stjernen er i riksvåpenet, sammen med to palmegrener og et muslingskall.",
+      "sources": [
+        "snl-guinea-bissaus-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "guinea-bissau-8",
+      "title": "Litt mindre enn Nordland",
+      "text": "Guinea-Bissau er litt mindre enn Nordland fylke. I 2025 bodde det 2,2 millioner mennesker i landet. I hele Norge bor det 5,6 millioner.",
+      "sources": [
+        "snl-guinea-bissau",
+        "vb-folketall"
+      ]
+    },
+    {
+      "id": "guinea-bissau-9",
+      "title": "Når elvene går over",
+      "text": "I regntida fra juni til oktober går elvene over breddene. Da blir den lave sletta ved kysten til en svær sump.",
+      "sources": [
+        "snl-guinea-bissau"
+      ]
+    },
+    {
+      "id": "guinea-bissau-10",
+      "title": "Fugler fra Europa",
+      "text": "I sumpene med mangrovetrær overvintrer vadefugler fra Europa. Der lever også hegrer, isfugler og rosenpelikaner. Nesten 450 fuglearter er sett i landet.",
+      "sources": [
+        "snl-guinea-bissau"
+      ]
+    },
+    {
+      "id": "guinea-bissau-11",
+      "title": "Sjøkuer og delfiner",
+      "text": "Ved kysten av Guinea-Bissau svømmer det flere arter av delfiner. Der lever også senegalmanaten, som er en sjøku. I elvene er det krokodiller.",
+      "sources": [
+        "snl-guinea-bissau"
+      ]
+    },
+    {
+      "id": "guinea-bissau-12",
+      "title": "Under kongen i Mali",
+      "text": "Fra 1200-tallet til 1500-tallet hørte området under det store Maliriket. Portugiserne kom i 1446 og brukte stedet som base da de tok Kapp Verde.",
+      "sources": [
+        "snl-guinea-bissau"
+      ]
+    },
+    {
+      "id": "guinea-bissau-13",
+      "title": "Fortet fra 1696",
+      "text": "Midt i hovedstaden Bissau ligger et fort som portugiserne bygde i 1696. Nå er graven til frihetshelten Amílcar Cabral der.",
+      "sources": [
+        "snl-bissau"
+      ]
+    },
+    {
+      "id": "guinea-bissau-14",
+      "title": "Den første hovedstaden",
+      "text": "Fra 1879 til 1941 var Bolama hovedstad i kolonien. Byen ligger på en øy og er størst i hele øygruppen, med litt over 6000 innbyggere.",
+      "sources": [
+        "snl-bolama"
+      ]
+    },
+    {
+      "id": "guinea-bissau-15",
+      "title": "Skummelt skall",
+      "text": "Før cashewnøtter kan spises, må de ristes og skallet fjernes. Skallet har nemlig stoffer som etser. De brukes til å lage plast.",
+      "sources": [
+        "snl-cashewnotter"
+      ]
+    },
+    {
+      "id": "guinea-bissau-16",
+      "title": "To land som nesten ble ett",
+      "text": "Guinea-Bissau og Kapp Verde kjempet sammen for frihet. De planla å bli ett land, men et kupp i 1980 satte stopp for det.",
+      "sources": [
+        "snl-kapp-verde",
+        "snl-guinea-bissau"
+      ]
+    },
+    {
+      "id": "guinea-bissau-17",
+      "title": "Kupp etter kupp",
+      "text": "João Bernardo Vieira tok makten med et kupp i 1980. Han ble selv kastet i 1999, vant valget i 2005 og ble drept i 2009.",
+      "sources": [
+        "snl-guinea-bissau"
+      ]
+    },
+    {
+      "id": "guinea-bissau-18",
+      "title": "Strøm til en av tre",
+      "text": "I 2021 hadde 36 av 100 innbyggere i Guinea-Bissau strøm. På landsbygda var det enda færre, bare 16 av 100.",
+      "sources": [
+        "snl-guinea-bissau"
+      ]
+    },
+    {
+      "id": "guinea-bissau-19",
+      "title": "Små gårder, ikke plantasjer",
+      "text": "Portugal bygde ikke opp store plantasjer i Guinea-Bissau. Derfor er det småbønder som driver jorda. Ris er den viktigste maten.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-guinea-bissau"
+      ]
+    },
+    {
+      "id": "guinea-bissau-20",
+      "title": "Nitten språk",
+      "text": "Det er 19 språk i Guinea-Bissau. Balante er størst. Folkegruppen som snakker det, utgjorde 22,5 prosent i 2018 og bor langs kysten.",
+      "sources": [
+        "snl-guinea-bissau"
+      ]
+    }
+  ]
+}

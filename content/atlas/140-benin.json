@@ -1,0 +1,239 @@
+{
+  "id": "benin",
+  "order": 140,
+  "name": "Benin",
+  "label": "Land i Vest-Afrika",
+  "place": "benin",
+  "status": "draft",
+  "accent": "#f5de7a",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Porto-Novo",
+      "sources": [
+        "snl-porto-novo"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "14,8 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "114 760 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Mont Sokbaro, 658 m",
+      "sources": [
+        "snl-benin"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Bomull",
+      "sources": [
+        "wits-ben"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-benin.webp",
+    "caption": "Et smalt land som strekker seg fra Guineabukta til elva Niger.",
+    "credit": "atlas-kart-terreng"
+  },
+  "facts": [
+    {
+      "id": "benin-1",
+      "title": "Slangetempelet og katedralen",
+      "text": "I byen Ouidah ligger det et tempel med pytonslanger. Rett over gata står en katolsk katedral. Folk med ulik tro lever fredelig sammen her.",
+      "sources": [
+        "snl-benin"
+      ]
+    },
+    {
+      "id": "benin-2",
+      "title": "Herfra kommer voodoo",
+      "text": "Voudon er den gamle religionen i Benin. Den fulgte med slaver over havet til Haiti og Brasil. Der ble den til det vi kjenner som voodoo.",
+      "sources": [
+        "snl-benin"
+      ]
+    },
+    {
+      "id": "benin-3",
+      "title": "Kongenes palasser",
+      "text": "I byen Abomey bygde kongene palasser i nesten 300 år. De styrte riket Dahomey. I dag står palassene på Unescos verdensarvliste.",
+      "sources": [
+        "snl-abomey"
+      ],
+      "note": "1625–1900"
+    },
+    {
+      "id": "benin-4",
+      "title": "Landet som lånte navn",
+      "text": "Landet het Dahomey til 1975. Så ble det hetende Benin. Men det gamle riket Benin lå et annet sted, i det som nå er Nigeria.",
+      "sources": [
+        "snl-benin"
+      ]
+    },
+    {
+      "id": "benin-5",
+      "title": "Stemmen fra Benin",
+      "text": "Sangeren Angélique Kidjo har vunnet flere Grammy-priser. Hun synger på blant annet fon, yoruba, fransk og engelsk, og blander musikk fra Benin med soul og salsa.",
+      "sources": [
+        "snl-angilique-kidjo"
+      ]
+    },
+    {
+      "id": "benin-6",
+      "title": "Fra Benin til Hollywood",
+      "text": "Skuespilleren Djimon Hounsou ble født i Benin og flyttet til Frankrike da han var tolv. Han er med i filmen Gladiator og har vært nominert til Oscar to ganger.",
+      "sources": [
+        "snl-djimon-hounsou"
+      ]
+    },
+    {
+      "id": "benin-7",
+      "title": "Gjelda til Norge",
+      "text": "På 1980-tallet lette det norske selskapet Saga etter olje utenfor Benin. Det gikk galt, og Benin satt igjen med stor gjeld til Norge. Resten ble slettet i 2003.",
+      "sources": [
+        "snl-benin"
+      ]
+    },
+    {
+      "id": "benin-8",
+      "title": "Norsk fort eller ikke",
+      "text": "I Ouidah forteller folk at det lå et dansk-norsk slavefort der. Forskere har ikke funnet bevis for det. De tror det skyldes en feil i en oversettelse.",
+      "sources": [
+        "snl-benin"
+      ]
+    },
+    {
+      "id": "benin-9",
+      "title": "Historie på stoff",
+      "text": "Benin har ikke noe gammelt eget skriftspråk. Fortellinger om kongene og mange ordspråk er i stedet blitt tatt vare på som bilder på stoff.",
+      "sources": [
+        "snl-benin"
+      ]
+    },
+    {
+      "id": "benin-10",
+      "title": "To byer deler på jobben",
+      "text": "Porto-Novo er hovedstad, men presidenten og regjeringen holder til i Cotonou, fire mil unna. Cotonou er også den største byen i landet.",
+      "sources": [
+        "snl-cotonou",
+        "snl-porto-novo"
+      ]
+    },
+    {
+      "id": "benin-11",
+      "title": "Byen ved dødens elv",
+      "text": "Navnet Cotonou betyr «dødens elv» på språket fon. I 2025 bodde det rundt 750 000 mennesker i byen, og 2,5 millioner med områdene rundt.",
+      "sources": [
+        "snl-cotonou"
+      ]
+    },
+    {
+      "id": "benin-12",
+      "title": "Taxi på to hjul",
+      "text": "Motorsykkel er en vanlig taxi i Benins to største byer, Cotonou og Porto-Novo. Der har de til og med et eget navn: zemijan.",
+      "sources": [
+        "snl-cotonou",
+        "snl-porto-novo"
+      ]
+    },
+    {
+      "id": "benin-13",
+      "title": "Bondens beste slange",
+      "text": "Kongepytonen lever i gresset i Vest-Afrika. Den er ikke giftig og blir bare litt over en meter. Bønder har satt pris på den fordi den spiser mus og rotter.",
+      "sources": [
+        "snl-kongepyton"
+      ]
+    },
+    {
+      "id": "benin-14",
+      "title": "Smalt og langt",
+      "text": "Fra kysten til grensen i nord er det 700 kilometer. Ved havet er landet bare rundt 120 kilometer bredt. Det er litt mer enn en tredel så stort som Fastlands-Norge.",
+      "sources": [
+        "snl-benin",
+        "vb-areal"
+      ],
+      "note": "114 760 : 323 807 = 0,35"
+    },
+    {
+      "id": "benin-15",
+      "title": "Leoparden og løven",
+      "text": "To leoparder holder riksvåpenet til Benin. Leoparden er landets dyr. Nord i landet finnes de ennå, sammen med løver og elefanter.",
+      "sources": [
+        "snl-benins-flagg-og-vapen",
+        "snl-benin"
+      ]
+    },
+    {
+      "id": "benin-16",
+      "title": "Borgen i våpenet",
+      "text": "Det er en borg av gull i riksvåpenet til Benin. Den er bygd slik sombafolket i landet tradisjonelt har bygd husene sine.",
+      "sources": [
+        "snl-benins-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "benin-17",
+      "title": "Flagget som kom tilbake",
+      "text": "Flagget fra 1959 ble byttet ut i 1975, da landet ble en kommunistisk folkerepublikk. I 1990 kom det gamle flagget tilbake.",
+      "sources": [
+        "snl-benins-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "benin-18",
+      "title": "Fire fredelige skifter",
+      "text": "Siden 1989 har makten i Benin skiftet hender fire ganger uten konflikt. I nabolandene Niger og Burkina Faso har militære tatt makten flere ganger.",
+      "sources": [
+        "snl-benin",
+        "snl-niger",
+        "snl-burkina-faso"
+      ]
+    },
+    {
+      "id": "benin-19",
+      "title": "Bomull og nøtter",
+      "text": "Bomull er det landet selger mest av til utlandet, og cashewnøtter kommer på andreplass. Over halvparten av folket arbeider på åkeren.",
+      "sources": [
+        "wits-ben",
+        "snl-okonomi-og-naringsliv-i-benin"
+      ]
+    },
+    {
+      "id": "benin-20",
+      "title": "Mange barn",
+      "text": "I 2023 var 45 av 100 innbyggere i Benin under 15 år. Barna har plikt til å gå på skole fra de er seks til de er tolv.",
+      "sources": [
+        "snl-benin"
+      ]
+    },
+    {
+      "id": "benin-21",
+      "title": "Slavekysten",
+      "text": "På 1700-tallet kalte europeerne denne kysten Slavekysten. Riket Dahomey tok folk til fange i krig og solgte dem til handelsmenn fra Europa.",
+      "sources": [
+        "snl-dahomey"
+      ]
+    },
+    {
+      "id": "benin-22",
+      "title": "Hvite klær på stranda",
+      "text": "Celestinerne er en kristen kirke i Benin. De går i hvite kjoler og hodeplagg, og møtes ofte på stranda for å be og rense seg.",
+      "sources": [
+        "snl-benin"
+      ]
+    }
+  ]
+}

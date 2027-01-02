@@ -23,7 +23,7 @@ by_url = {v['url']: k for k, v in shared.items()}
 TODAY = os.environ.get('DATO') or __import__('datetime').date.today().isoformat()
 errors = []
 # Land med lite=True i tools/images/atlas_land.py er tegnet med andre data.
-SMALL = {'vatikanet', 'monaco', 'andorra', 'san-marino', 'malta', 'liechtenstein', 'bahrain', 'singapore', 'seychellene', 'mauritius', 'komorene'}
+SMALL = {'vatikanet', 'monaco', 'andorra', 'san-marino', 'malta', 'liechtenstein', 'bahrain', 'singapore', 'seychellene', 'mauritius', 'komorene', 'sao-tome-og-principe', 'kapp-verde'}
 
 
 def source(ref, where):

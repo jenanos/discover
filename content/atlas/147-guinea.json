@@ -1,0 +1,226 @@
+{
+  "id": "guinea",
+  "order": 147,
+  "name": "Guinea",
+  "label": "Land i Vest-Afrika",
+  "place": "guinea",
+  "status": "draft",
+  "accent": "#f5cf7c",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Conakry",
+      "sources": [
+        "snl-conakry"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "15,1 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "245 857 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Mont Nimba, 1752 m",
+      "sources": [
+        "snl-guinea"
+      ]
+    },
+    {
+      "label": "Viktig råvare",
+      "value": "Bauxitt",
+      "sources": [
+        "snl-bauxitt"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-guinea.webp",
+    "caption": "Tre av de største elvene i Vest-Afrika starter i fjellene her.",
+    "credit": "atlas-kart-terreng"
+  },
+  "facts": [
+    {
+      "id": "guinea-1",
+      "title": "Landet som er tre elvers mor",
+      "text": "Tre av de største elvene i Vest-Afrika starter i Guinea: Niger, Gambia og Senegal. Alle kommer fra fjellområdet Fouta Djalon.",
+      "sources": [
+        "snl-guinea"
+      ]
+    },
+    {
+      "id": "guinea-2",
+      "title": "Trommen med skinn av geit",
+      "text": "En djembe er en tromme som er formet som et beger. Den lages av et uthult stykke tre og har skinn fra geit. Nå spilles den også i Europa.",
+      "sources": [
+        "snl-djembe"
+      ]
+    },
+    {
+      "id": "guinea-3",
+      "title": "Landet som sa nei",
+      "text": "I 1958 spurte Frankrike koloniene sine om de ville bli med i et fransk fellesskap. Bare Guinea sa nei, og ble selvstendig samme år.",
+      "sources": [
+        "snl-guinea",
+        "snl-guineas-historie"
+      ]
+    },
+    {
+      "id": "guinea-4",
+      "title": "Mest bauxitt i verden",
+      "text": "Aluminium lages av bergarten bauxitt. Ingen land har større reserver enn Guinea: nesten en firedel av all bauxitten i verden i 2023.",
+      "sources": [
+        "snl-bauxitt",
+        "snl-okonomi-og-naringsliv-i-guinea"
+      ]
+    },
+    {
+      "id": "guinea-5",
+      "title": "Koraen på dansegulvet",
+      "text": "Mory Kanté vokste opp i en familie av griots og spilte kora, en vestafrikansk harpe. I 1988 fikk han en stor hit i mange land med Yéké Yéké.",
+      "sources": [
+        "snl-mory-kanti"
+      ]
+    },
+    {
+      "id": "guinea-6",
+      "title": "Mekanikeren som ble forfatter",
+      "text": "Camara Laye utdannet seg til bilmekaniker. Så skrev han romaner som gjorde ham til en av grunnleggerne av moderne afrikansk litteratur på fransk.",
+      "sources": [
+        "snl-camara-laye"
+      ]
+    },
+    {
+      "id": "guinea-7",
+      "title": "Kjempemoskeen i Conakry",
+      "text": "Den store moskeen i Conakry åpnet i 1982. Ingen moské sør for Sahara er større. I hele Afrika er det bare tre som er større.",
+      "sources": [
+        "snl-conakry"
+      ]
+    },
+    {
+      "id": "guinea-8",
+      "title": "Hovedstad på øy og halvøy",
+      "text": "En del av Conakry ligger på en liten øy, og resten på en halvøy. En bro binder dem sammen. I 2023 bodde det rundt to millioner mennesker der.",
+      "sources": [
+        "snl-conakry"
+      ]
+    },
+    {
+      "id": "guinea-9",
+      "title": "Stjerne fra Sør-Afrika",
+      "text": "Sangeren Miriam Makeba er kjent for Pata Pata og for kampen mot apartheid i Sør-Afrika. Fra begynnelsen av 1970-årene bodde hun i Guinea.",
+      "sources": [
+        "snl-miriam-makeba"
+      ]
+    },
+    {
+      "id": "guinea-10",
+      "title": "Speilbildet til Mali",
+      "text": "Flaggene til Guinea og Mali har de samme tre fargene, men i omvendt rekkefølge. Fargene rødt, gult og grønt går igjen i mange afrikanske flagg.",
+      "sources": [
+        "snl-guineas-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "guinea-11",
+      "title": "Et riktig navn",
+      "text": "Navnet Guinea kommer kanskje fra et rike på 1300-tallet og kan bety «det aktede folket». Landet blir også kalt Guinea-Conakry, etter hovedstaden.",
+      "sources": [
+        "snl-guinea"
+      ]
+    },
+    {
+      "id": "guinea-12",
+      "title": "Duen fikk bli",
+      "text": "Riksvåpenet har en fredsdue med en olivengren. Våpenet fra 1984 hadde også sverd og gevær, men de er tatt bort. Det første hadde en elefant.",
+      "sources": [
+        "snl-guineas-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "guinea-13",
+      "title": "Gruve og naturreservat",
+      "text": "På Mont Nimba ble det utvunnet jern til 1989. Et område med regnskog og savanne er naturreservat og står på Unescos verdensarvliste.",
+      "sources": [
+        "snl-mont-nimba"
+      ]
+    },
+    {
+      "id": "guinea-14",
+      "title": "Gamle riker",
+      "text": "For rundt tusen år siden var Guinea en del av Ghanariket. Musikken til malinkefolket i øst har røtter tilbake til det mektige Maliriket på 1300-tallet.",
+      "sources": [
+        "snl-guinea",
+        "snl-musikk-i-guinea"
+      ]
+    },
+    {
+      "id": "guinea-15",
+      "title": "Sjøku i elvene",
+      "text": "I elvene i Guinea lever flodhester, krokodiller og senegalmanater, som er sjøkuer. På savannene går det elefanter, vortesvin og flekkhyener.",
+      "sources": [
+        "snl-dyreliv-i-guinea"
+      ]
+    },
+    {
+      "id": "guinea-16",
+      "title": "Varm ørkenvind",
+      "text": "Lengst inne i landet kan varm vind fra ørkenen gi over 40 grader. Der kan det også være svært stor forskjell på dag og natt.",
+      "sources": [
+        "snl-guinea"
+      ]
+    },
+    {
+      "id": "guinea-17",
+      "title": "Mer gull enn bauxitt",
+      "text": "I 2016 var gull det Guinea solgte mest av til andre land. Bauxitt kom på andreplass. Landet har også jernmalm og diamanter.",
+      "sources": [
+        "wits-gin",
+        "snl-okonomi-og-naringsliv-i-guinea"
+      ]
+    },
+    {
+      "id": "guinea-18",
+      "title": "Stor familie av folk",
+      "text": "Fulani er den største folkegruppen med en tredel av innbyggerne (2018). Malinke og susu kommer etter. Susu holder til ved kysten.",
+      "sources": [
+        "snl-guinea"
+      ]
+    },
+    {
+      "id": "guinea-19",
+      "title": "Hevnen fra Frankrike",
+      "text": "Da Guinea sa nei til Frankrike, ble all hjelp stanset. De franske ekspertene måtte hjem, og utstyr og anlegg ble ødelagt.",
+      "sources": [
+        "snl-guinea"
+      ]
+    },
+    {
+      "id": "guinea-20",
+      "title": "Kupp i 2021",
+      "text": "I september 2021 tok militæret makten i Guinea. Lederen var Mamady Doumbouya. Etter kuppet ble landet utestengt fra Den afrikanske union.",
+      "sources": [
+        "snl-guinea"
+      ]
+    },
+    {
+      "id": "guinea-21",
+      "title": "Ebola kom tilbake",
+      "text": "I 2014 ble Guinea rammet av sykdommen ebola. Året etter ble landet erklært fritt for viruset, men våren 2016 kom det et nytt, mindre utbrudd.",
+      "sources": [
+        "snl-guinea"
+      ]
+    }
+  ]
+}
