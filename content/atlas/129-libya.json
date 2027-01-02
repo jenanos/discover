@@ -4,7 +4,7 @@
   "name": "Libya",
   "label": "Ørkenland ved Middelhavet",
   "place": "libya",
-  "status": "draft",
+  "status": "published",
   "accent": "#f2c98a",
   "background": "#07121c",
   "properties": [
@@ -24,7 +24,7 @@
     },
     {
       "label": "Areal",
-      "value": "1,76 mill. km²",
+      "value": "1,76 millioner km²",
       "sources": [
         "vb-areal"
       ]

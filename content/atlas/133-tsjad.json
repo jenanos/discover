@@ -4,7 +4,7 @@
   "name": "Tsjad",
   "label": "Innlandsland i Sentral-Afrika",
   "place": "tsjad",
-  "status": "draft",
+  "status": "published",
   "accent": "#a9c4f7",
   "background": "#07121c",
   "properties": [
@@ -24,7 +24,7 @@
     },
     {
       "label": "Areal",
-      "value": "1,28 mill. km²",
+      "value": "1,28 millioner km²",
       "sources": [
         "vb-areal"
       ]

@@ -1403,10 +1403,22 @@
     "url": "https://snl.no/Benin",
     "checked": "2027-01-02"
   },
+  "snl-benins-befolkning": {
+    "title": "Benins befolkning",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Benins_befolkning",
+    "checked": "2027-01-02"
+  },
   "snl-benins-flagg-og-vapen": {
     "title": "Benins flagg og våpen",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Benins_flagg_og_v%C3%A5pen",
+    "checked": "2027-01-02"
+  },
+  "snl-benins-historie": {
+    "title": "Benins historie",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Benins_historie",
     "checked": "2027-01-02"
   },
   "snl-beograd": {
@@ -3467,6 +3479,12 @@
     "url": "https://snl.no/Elfenbenskysten",
     "checked": "2027-01-02"
   },
+  "snl-elfenbenskystens-befolkning": {
+    "title": "Elfenbenskystens befolkning",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Elfenbenskystens_befolkning",
+    "checked": "2027-01-02"
+  },
   "snl-elfenbenskystens-flagg-og-vapen": {
     "title": "Elfenbenskystens flagg og våpen",
     "publisher": "Store norske leksikon",
@@ -4191,6 +4209,12 @@
     "title": "Gabon",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Gabon",
+    "checked": "2027-01-02"
+  },
+  "snl-gabons-befolkning": {
+    "title": "Gabons befolkning",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Gabons_befolkning",
     "checked": "2027-01-02"
   },
   "snl-gabons-flagg-og-vapen": {
@@ -7413,6 +7437,12 @@
     "title": "Liberias flagg og våpen",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Liberias_flagg_og_v%C3%A5pen",
+    "checked": "2027-01-02"
+  },
+  "snl-liberias-historie": {
+    "title": "Liberias historie",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Liberias_historie",
     "checked": "2027-01-02"
   },
   "snl-libreville": {
@@ -12287,6 +12317,12 @@
     "url": "https://snl.no/Sierra_Leone",
     "checked": "2027-01-02"
   },
+  "snl-sierra-leones-befolkning": {
+    "title": "Sierra Leones befolkning",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Sierra_Leones_befolkning",
+    "checked": "2027-01-02"
+  },
   "snl-sierra-leones-flagg-og-vapen": {
     "title": "Sierra Leones flagg og våpen",
     "publisher": "Store norske leksikon",
@@ -12508,6 +12544,12 @@
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Skole_og_utdanning_i_Mongolia",
     "checked": "2026-12-30"
+  },
+  "snl-skole-og-utdanning-i-sierra-leone": {
+    "title": "Skole og utdanning i Sierra Leone",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Skole_og_utdanning_i_Sierra_Leone",
+    "checked": "2027-01-02"
   },
   "snl-skole-og-utdanning-i-singapore": {
     "title": "Skole og utdanning i Singapore",

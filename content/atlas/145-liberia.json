@@ -4,7 +4,7 @@
   "name": "Liberia",
   "label": "Land i Vest-Afrika",
   "place": "liberia",
-  "status": "draft",
+  "status": "published",
   "accent": "#f0b8c4",
   "background": "#07121c",
   "properties": [
@@ -92,7 +92,7 @@
     },
     {
       "id": "liberia-6",
-      "title": "Afrikas første kvinnelige president",
+      "title": "Den første kvinnen folket valgte",
       "text": "Ellen Johnson Sirleaf ble president i 2006. Hun var den første kvinnen i Afrika som folket valgte til å lede et land. I 2011 fikk hun Nobels fredspris.",
       "sources": [
         "snl-ellen-johnson-sirleaf"
@@ -110,7 +110,7 @@
     {
       "id": "liberia-8",
       "title": "Skriften fra 1830-årene",
-      "text": "Vaifolket har sitt eget skriftspråk. Momolu Duwalu Bukere laget det i 1830-årene. Hvert tegn er en stavelse, og folk bruker det fortsatt i brev.",
+      "text": "Vaifolket har sin egen skrift. Momolu Duwalu Bukere laget den i 1830-årene. Hvert tegn er en stavelse, og folk bruker den fortsatt i brev.",
       "sources": [
         "snl-vai"
       ]
@@ -127,10 +127,11 @@
     {
       "id": "liberia-10",
       "title": "Pepperkysten",
-      "text": "Før ble kysten her kalt Pepperkysten. Sjøfolk fra Europa kom for å kjøpe paradiskorn, et krydder. Planten er i slekt med ingefær.",
+      "text": "Før ble kysten her kalt Pepperkysten. Portugisere kom i 1461 og handlet etter hvert med pepperkorn herfra. De kalles paradiskorn og er i slekt med ingefær.",
       "sources": [
         "snl-pepperkysten",
-        "snl-paradiskorn"
+        "snl-paradiskorn",
+        "snl-liberias-historie"
       ]
     },
     {
@@ -153,7 +154,7 @@
     {
       "id": "liberia-13",
       "title": "Dyktige sjøfolk",
-      "text": "Krufolket har vært kjent som dyktige sjømenn. De bor ved kysten av Liberia og Elfenbenskysten, og mange lever av fiske og jordbruk.",
+      "text": "Krufolket var kjent som dyktige sjøfolk. De holder til sørøst i Liberia og sørvest i Elfenbenskysten, og mange lever av jordbruk og fiske.",
       "sources": [
         "snl-kru"
       ]
@@ -169,8 +170,9 @@
     {
       "id": "liberia-15",
       "title": "Grensefjellet",
-      "text": "Nimba er det høyeste fjellet i området, 1752 meter. Det ligger på grensen, nær stedet der Liberia, Guinea og Elfenbenskysten møtes.",
+      "text": "Fjellet Nimba er 1752 meter høyt. Toppen ligger på grensen mellom Guinea og Elfenbenskysten, like ved Liberia. De tre landene møtes i dette området.",
       "sources": [
+        "snl-mont-nimba",
         "snl-liberia",
         "snl-comoi"
       ]

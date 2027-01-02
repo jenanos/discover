@@ -4,7 +4,7 @@
   "name": "Gabon",
   "label": "Land i Sentral-Afrika",
   "place": "gabon",
-  "status": "draft",
+  "status": "published",
   "accent": "#9fe3b5",
   "background": "#07121c",
   "properties": [
@@ -111,7 +111,7 @@
     },
     {
       "id": "gabon-8",
-      "title": "Skog, hav og en linje",
+      "title": "Grønt, gult og blått",
       "text": "Flagget til Gabon har tre striper: grønt øverst, gult i midten og blått nederst. Det ble tatt i bruk da landet ble selvstendig i 1960.",
       "sources": [
         "snl-gabons-flagg-og-vapen"
@@ -136,8 +136,8 @@
     },
     {
       "id": "gabon-11",
-      "title": "En av verdens raskeste spisser",
-      "text": "Fotballspilleren Pierre-Emerick Aubameyang er kjent for farten sin. I 2015 ble han kåret til årets spiller i Afrika. Han har spilt for både Arsenal, Chelsea og Barcelona.",
+      "title": "Lynrask spiss",
+      "text": "Fotballspilleren Pierre-Emerick Aubameyang var kjent for farten sin. I 2015 ble han kåret til årets spiller i Afrika. Han har spilt for både Arsenal, Chelsea og Barcelona.",
       "sources": [
         "snl-pierre-emerick-aubameyang"
       ]
@@ -145,14 +145,14 @@
     {
       "id": "gabon-12",
       "title": "Skilpadda som tåler kulde",
-      "text": "Havlærskilpadda er verdens største skilpadde og kan veie 700 kilo. Den legger egg på tropiske strender. Noen ganger svømmer den helt opp til norske farvann.",
+      "text": "Havlærskilpadda er verdens største skilpadde og kan veie 700 kilo. Strendene i Gabon er blant de viktigste der den legger egg. Noen ganger svømmer den helt til Norge.",
       "sources": [
         "snl-havlarskilpadde"
       ]
     },
     {
       "id": "gabon-13",
-      "title": "Sang i to rom",
+      "title": "Stemmer som hermer etter hverandre",
       "text": "Bakafolket i regnskogen er kjent for å synge flerstemt og jodle. Den ene stemmen hermer etter den andre, så sangene veves sammen.",
       "sources": [
         "snl-musikk-i-gabon"
@@ -176,8 +176,8 @@
     },
     {
       "id": "gabon-16",
-      "title": "Glissent med folk",
-      "text": "I 2025 bodde det 2,6 millioner mennesker i Gabon, under halvparten så mange som i Norge. Likevel er landet bare litt mindre enn Fastlands-Norge.",
+      "title": "Få folk, mye plass",
+      "text": "I 2025 bodde det 2,6 millioner mennesker i Gabon, under halvparten så mange som i Norge. Likevel er landet over fire femdeler så stort som Fastlands-Norge.",
       "sources": [
         "vb-folketall",
         "vb-areal"
@@ -187,7 +187,7 @@
     {
       "id": "gabon-17",
       "title": "En tredel i én by",
-      "text": "Rundt 900 000 mennesker bodde i Libreville i 2025. Det er omtrent hver tredje innbygger i landet. De fleste andre bor ved kysten eller langs elvene.",
+      "text": "Rundt 900 000 mennesker bodde i Libreville i 2025. Det er omtrent hver tredje innbygger i landet. De fleste i Gabon bor ved kysten eller langs de store elvene.",
       "sources": [
         "snl-libreville",
         "snl-gabon"
@@ -196,10 +196,11 @@
     {
       "id": "gabon-18",
       "title": "Olje gir penger",
-      "text": "Olje er det viktigste Gabon selger til utlandet. Landet er et av de rikeste i Afrika, men omtrent en tredel av folket er likevel fattige.",
+      "text": "I 2023 var olje det Gabon solgte mest av til utlandet. Landet er et av de rikeste i Afrika, men omtrent en tredel av folket var likevel fattige i 2024.",
       "sources": [
         "wits-gab",
-        "snl-gabon"
+        "snl-gabon",
+        "snl-gabons-befolkning"
       ]
     },
     {

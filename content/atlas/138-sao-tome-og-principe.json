@@ -8,7 +8,7 @@
     "place": "hitra",
     "name": "Hitra"
   },
-  "status": "draft",
+  "status": "published",
   "accent": "#f3dc86",
   "background": "#07121c",
   "properties": [
@@ -65,7 +65,7 @@
     {
       "id": "sao-tome-og-principe-2",
       "title": "Prinsens øy",
-      "text": "Den minste øya heter Príncipe, som betyr prins. Den er oppkalt etter prinsen av Portugal. Han fikk avgiftene fra sukkeret som ble solgt derfra.",
+      "text": "Den minste av de to hovedøyene heter Príncipe, som betyr prins. Den er oppkalt etter prinsen av Portugal. Han fikk avgiftene fra sukkeret som ble solgt derfra.",
       "sources": [
         "snl-s-o-tomi-og-prencipe"
       ]
@@ -89,7 +89,7 @@
     {
       "id": "sao-tome-og-principe-5",
       "title": "Falken og papegøyen",
-      "text": "En falk og en grå papegøye holder riksvåpenet. Papegøyen er en jako, en av fuglene som er flinkest til å herme etter lyder.",
+      "text": "En falk og en grå papegøye holder riksvåpenet. Papegøyen er en jako, en fugl som er veldig flink til å herme etter lyder.",
       "sources": [
         "snl-s-o-tomi-og-prencipes-flagg-og-vapen",
         "snl-jako"
@@ -119,7 +119,7 @@
     {
       "id": "sao-tome-og-principe-8",
       "title": "Øyer uten folk",
-      "text": "Da portugiserne kom til øyene, var de trolig helt uten folk. Mange av dem som bor her nå, stammer fra slaver fra det afrikanske fastlandet.",
+      "text": "Da portugiserne kom til øyene, var de trolig helt uten folk. Mange av dem som bor her nå, stammer fra slaver som ble hentet til øyene fra fastlandet.",
       "sources": [
         "snl-s-o-tomi-og-prencipe"
       ]
@@ -127,7 +127,7 @@
     {
       "id": "sao-tome-og-principe-9",
       "title": "De første plantasjene i tropene",
-      "text": "Portugiserne satte i gang store plantasjer med sukkerrør her. Det var de første i tropene. Arbeidet ble gjort av slaver fra det afrikanske fastlandet.",
+      "text": "Portugiserne satte i gang store plantasjer med sukkerrør på øyene. Det var de første plantasjene i tropene. Slaver måtte gjøre arbeidet.",
       "sources": [
         "snl-s-o-tomi-og-prencipe",
         "snl-s-o-tomi-og-prencipes-historie"
@@ -144,7 +144,7 @@
     {
       "id": "sao-tome-og-principe-11",
       "title": "Kakao er fortsatt viktigst",
-      "text": "Kakao er det landet selger mest av til utlandet. Et kakaotre blir opptil 15 meter høyt, og fruktene vokser rett ut av stammen.",
+      "text": "I 2023 var kakao det landet solgte mest av til utlandet. Et kakaotre blir opptil 15 meter høyt, og fruktene vokser rett ut av stammen.",
       "sources": [
         "wits-stp",
         "snl-kakao"
@@ -160,7 +160,7 @@
     },
     {
       "id": "sao-tome-og-principe-13",
-      "title": "Hvert sitt dansetrinn",
+      "title": "Hver sin rytme",
       "text": "De to øyene har hver sin musikk. På São Tomé danser folk til rytmene ússua og socopé. På Príncipe heter rytmen dêxa.",
       "sources": [
         "snl-s-o-tomi-og-prencipe"
@@ -193,11 +193,11 @@
     {
       "id": "sao-tome-og-principe-17",
       "title": "To ulike naboer",
-      "text": "Av hundre innbyggere bor omtrent 95 på øya São Tomé. Til naboøya Príncipe er det rundt 140 kilometer, tvers over havet.",
+      "text": "De aller fleste, omtrent 95 av hundre, bor på øya São Tomé. Til naboøya Príncipe er det rundt 140 kilometer, tvers over havet.",
       "sources": [
         "snl-s-o-tomi-og-prencipe"
       ],
-      "note": "95,5 prosent (artikkelens tall fra 2023)"
+      "note": "95,5 prosent, uten årstall i kilden"
     },
     {
       "id": "sao-tome-og-principe-18",

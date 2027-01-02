@@ -4,7 +4,7 @@
   "name": "Benin",
   "label": "Land i Vest-Afrika",
   "place": "benin",
-  "status": "draft",
+  "status": "published",
   "accent": "#f5de7a",
   "background": "#07121c",
   "properties": [
@@ -194,18 +194,17 @@
     },
     {
       "id": "benin-18",
-      "title": "Fire fredelige skifter",
-      "text": "Siden 1989 har makten i Benin skiftet hender fire ganger uten konflikt. I nabolandene Niger og Burkina Faso har militære tatt makten flere ganger.",
+      "title": "Fredelig bytte, men lite valg",
+      "text": "Siden 1989 har Benin byttet president fredelig flere ganger. Men i 2026 fikk bare én motkandidat stille mot Romuald Wadagni, som vant med 94 prosent av stemmene.",
       "sources": [
         "snl-benin",
-        "snl-niger",
-        "snl-burkina-faso"
+        "snl-benins-historie"
       ]
     },
     {
       "id": "benin-19",
       "title": "Bomull og nøtter",
-      "text": "Bomull er det landet selger mest av til utlandet, og cashewnøtter kommer på andreplass. Over halvparten av folket arbeider på åkeren.",
+      "text": "I 2023 var bomull det landet solgte mest av til utlandet, og cashewnøtter kom på andreplass. Over halvparten av folket arbeider i jordbruket.",
       "sources": [
         "wits-ben",
         "snl-okonomi-og-naringsliv-i-benin"
@@ -214,8 +213,9 @@
     {
       "id": "benin-20",
       "title": "Mange barn",
-      "text": "I 2023 var 45 av 100 innbyggere i Benin under 15 år. Barna har plikt til å gå på skole fra de er seks til de er tolv.",
+      "text": "I 2025 var rundt 41 av 100 innbyggere i Benin under 15 år. Barna har plikt til å gå på skole fra de er seks til de er tolv.",
       "sources": [
+        "snl-benins-befolkning",
         "snl-benin"
       ]
     },

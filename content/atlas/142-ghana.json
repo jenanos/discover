@@ -4,7 +4,7 @@
   "name": "Ghana",
   "label": "Land i Vest-Afrika",
   "place": "ghana",
-  "status": "draft",
+  "status": "published",
   "accent": "#f7d774",
   "background": "#07121c",
   "properties": [
@@ -53,7 +53,7 @@
     {
       "id": "ghana-1",
       "title": "Nordmenn målte fjellene på nytt",
-      "text": "I 2019 målte noen nordmenn Ghanas høyeste fjell. Det viste seg å være mye lavere enn folk trodde. De fant at fjellet Lakleta er høyest, med 907 meter.",
+      "text": "I 2019 målte noen nordmenn fjellene i Ghana. Toppen som offisielt er høyest, var mye lavere enn folk trodde. De fant at Lakleta er høyest, med 907 meter.",
       "sources": [
         "snl-ghana"
       ]
@@ -97,7 +97,7 @@
     {
       "id": "ghana-6",
       "title": "Den svarte stjernen",
-      "text": "Midt på flagget er det en svart stjerne. Den har navn etter et rederi som skulle binde sammen svarte i USA og Afrika. Landslaget i fotball heter The Black Stars.",
+      "text": "Midt på flagget er det en svart stjerne. Rederiet Black Star Line, som skulle binde sammen svarte i USA og Afrika, hadde også en. Landslaget i fotball heter The Black Stars.",
       "sources": [
         "snl-ghanas-flagg-og-vapen"
       ]
@@ -147,7 +147,7 @@
     {
       "id": "ghana-12",
       "title": "Bønnene i sjokoladen",
-      "text": "Ghana er blant de tre landene som selger mest kakaobønner til andre land. Ashantifolket dyrker mye av det i området rundt byen Kumasi.",
+      "text": "Kakao er viktig for Ghana, som er blant de tre landene som selger mest kakaobønner til andre land. Ashantifolket dyrker mye kakao rundt byen Kumasi.",
       "sources": [
         "snl-ghana",
         "snl-ashanti"
@@ -207,7 +207,7 @@
     {
       "id": "ghana-19",
       "title": "75 folk i ett land",
-      "text": "Det finnes nærmere 75 folkeslag i Ghana, og de fleste av dem er svært små. Engelsk er felles språk, men hjemme snakker nesten alle et afrikansk språk.",
+      "text": "Det finnes nærmere 75 folkeslag i Ghana, og de fleste av dem er svært små. Engelsk er felles språk, men nesten alle snakker et afrikansk språk.",
       "sources": [
         "snl-ghana"
       ]
@@ -215,10 +215,11 @@
     {
       "id": "ghana-20",
       "title": "En million måtte reise",
-      "text": "I 1982 ble en million ghanesere kastet ut av Nigeria. Det var et av mange vanskelige år i Ghana, for landet hadde flere statskupp i den tida.",
+      "text": "På begynnelsen av 1980-tallet ble en million ghanesere kastet ut av Nigeria. Ghana har også hatt flere statskupp etter at landet ble selvstendig.",
       "sources": [
         "snl-ghana"
-      ]
+      ],
+      "note": "Leksikonet sier 1982"
     },
     {
       "id": "ghana-21",

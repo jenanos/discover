@@ -4,7 +4,7 @@
   "name": "Guinea-Bissau",
   "label": "Land i Vest-Afrika",
   "place": "guinea-bissau",
-  "status": "draft",
+  "status": "published",
   "accent": "#f6d98b",
   "background": "#07121c",
   "properties": [
@@ -79,7 +79,7 @@
     {
       "id": "guinea-bissau-4",
       "title": "Nøtter på toppen",
-      "text": "I 2018 var cashewnøtter det Guinea-Bissau solgte mest av til andre land. De sitter inne i et skall og kan spises både rå og ristet.",
+      "text": "I 2018 var cashewnøtter det Guinea-Bissau solgte mest av til andre land. Nøttene er frø fra cashewtreet, og hvert frø ligger inne i et skall.",
       "sources": [
         "wits-gnb",
         "snl-cashewnotter"
@@ -96,7 +96,7 @@
     {
       "id": "guinea-bissau-6",
       "title": "Felles språk",
-      "text": "Bare 27 prosent snakker portugisisk, som er offisielt språk. 90 prosent snakker crioulo, en blanding av portugisisk og afrikanske språk.",
+      "text": "Portugisisk er offisielt språk, men bare rundt en firedel av folket snakker det. Nesten alle snakker crioulo, en blanding av portugisisk og afrikanske språk.",
       "sources": [
         "snl-guinea-bissau"
       ]
@@ -112,7 +112,7 @@
     {
       "id": "guinea-bissau-8",
       "title": "Litt mindre enn Nordland",
-      "text": "Guinea-Bissau er litt mindre enn Nordland fylke. I 2025 bodde det 2,2 millioner mennesker i landet. I hele Norge bor det 5,6 millioner.",
+      "text": "Guinea-Bissau er litt mindre enn Nordland fylke. I 2025 bodde det 2,2 millioner mennesker i landet, mot 5,6 millioner i hele Norge.",
       "sources": [
         "snl-guinea-bissau",
         "vb-folketall"
@@ -153,15 +153,16 @@
     {
       "id": "guinea-bissau-13",
       "title": "Fortet fra 1696",
-      "text": "Midt i hovedstaden Bissau ligger et fort som portugiserne bygde i 1696. Nå er graven til frihetshelten Amílcar Cabral der.",
+      "text": "I hovedstaden Bissau ligger et fort som portugiserne bygde i 1696. Der er også gravstedet til frihetshelten Amílcar Cabral, som ble drept i 1973.",
       "sources": [
-        "snl-bissau"
+        "snl-bissau",
+        "snl-amelcar-cabral"
       ]
     },
     {
       "id": "guinea-bissau-14",
       "title": "Den første hovedstaden",
-      "text": "Fra 1879 til 1941 var Bolama hovedstad i kolonien. Byen ligger på en øy og er størst i hele øygruppen, med litt over 6000 innbyggere.",
+      "text": "Fra 1879 til 1941 var Bolama hovedstad i kolonien. Byen ligger på en av Bijagósøyene og er den største i øygruppen, med litt over 6000 innbyggere.",
       "sources": [
         "snl-bolama"
       ]
@@ -169,7 +170,7 @@
     {
       "id": "guinea-bissau-15",
       "title": "Skummelt skall",
-      "text": "Før cashewnøtter kan spises, må de ristes og skallet fjernes. Skallet har nemlig stoffer som etser. De brukes til å lage plast.",
+      "text": "Skallet rundt cashewnøtter har stoffer som etser. Derfor blir nøttene ristet før skallet fjernes. Stoffene i skallet brukes blant annet til å lage plast.",
       "sources": [
         "snl-cashewnotter"
       ]
@@ -210,7 +211,7 @@
     {
       "id": "guinea-bissau-20",
       "title": "Nitten språk",
-      "text": "Det er 19 språk i Guinea-Bissau. Balante er størst. Folkegruppen som snakker det, utgjorde 22,5 prosent i 2018 og bor langs kysten.",
+      "text": "Det er 19 språk i Guinea-Bissau. Et av de mest utbredte er balante. Folkegruppen som snakker det, bor ved kysten og utgjorde 22,5 prosent i 2018.",
       "sources": [
         "snl-guinea-bissau"
       ]

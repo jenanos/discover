@@ -8,7 +8,7 @@
     "place": "hinnoya",
     "name": "Hinnøya"
   },
-  "status": "draft",
+  "status": "published",
   "accent": "#9fd6f5",
   "background": "#07121c",
   "properties": [
@@ -41,7 +41,7 @@
       ]
     },
     {
-      "label": "Viktigste eksport",
+      "label": "Viktig eksportvare",
       "value": "Fisk",
       "sources": [
         "snl-kapp-verde"
@@ -65,7 +65,7 @@
     {
       "id": "kapp-verde-2",
       "title": "Den barfotede divaen",
-      "text": "Sangeren Cesária Évora sang ofte uten sko. Hun gjorde musikken morna kjent i hele verden. Hun opptrådte flere ganger i Norge, sist i Oslo i 2007.",
+      "text": "Sangeren Cesária Évora sang ofte uten sko. Hun var den fremste stjernen i musikken morna og ble kjent i mange land. Hun sang i Norge flere ganger, sist i 2007.",
       "sources": [
         "snl-cesaria-ivora"
       ]
@@ -125,7 +125,7 @@
     },
     {
       "id": "kapp-verde-9",
-      "title": "Nesten all maten kommer med båt",
+      "title": "Nesten all maten kommer utenfra",
       "text": "Mindre enn en tidel av landet egner seg til åkrer. Mer enn 90 prosent av maten må kjøpes fra andre land.",
       "sources": [
         "snl-kapp-verde"
@@ -143,7 +143,7 @@
     {
       "id": "kapp-verde-11",
       "title": "Stort som Østfold",
-      "text": "Kapp Verde er omtrent like stort som Østfold. Men landet består av ti store og åtte små øyer. Det går fly og ferger mellom flere av dem.",
+      "text": "Kapp Verde er omtrent like stort som Østfold. Men landet består av ti store og åtte små øyer. Mellom hovedstaden og øya Fogo går det både fly og ferge.",
       "sources": [
         "snl-kapp-verde",
         "snl-fogo"

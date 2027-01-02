@@ -4,7 +4,7 @@
   "name": "Nigeria",
   "label": "Land i Vest-Afrika",
   "place": "nigeria",
-  "status": "draft",
+  "status": "published",
   "accent": "#93e2a8",
   "background": "#07121c",
   "properties": [
@@ -103,7 +103,7 @@
     {
       "id": "nigeria-7",
       "title": "Byen med 15 millioner",
-      "text": "Lagos har om lag 15 millioner innbyggere i 2026. Det er nesten tre ganger så mange som i hele Norge. Byen ligger dels på øyer, med lange broer imellom.",
+      "text": "Lagos har om lag 15 millioner innbyggere i 2026. Det er nesten tre ganger så mange som i hele Norge. Byen ligger dels på øyer, med broer imellom.",
       "sources": [
         "snl-lagos-by-i-nigeria",
         "vb-folketall"
@@ -137,7 +137,7 @@
     {
       "id": "nigeria-11",
       "title": "Oljen som forurenser",
-      "text": "Nigeria selger mest olje. Den hentes opp i Nigerdeltaet, og der har den ødelagt mye natur. Det går ut over både fiskere og bønder.",
+      "text": "Olje er det Nigeria selger mest av til utlandet. Den hentes opp i Nigerdeltaet, og der har den ødelagt mye natur. Det går ut over både fiskere og bønder.",
       "sources": [
         "wits-nga",
         "snl-nigeria"
@@ -145,7 +145,7 @@
     },
     {
       "id": "nigeria-12",
-      "title": "Norge tjente også på oljen",
+      "title": "Norsk oljeselskap i Nigeria",
       "text": "Det norske oljeselskapet Statoil kom til Nigeria i 1992. Selskapet heter nå Equinor, og solgte seg ut av landet i 2024.",
       "sources": [
         "snl-nigeria"
@@ -154,7 +154,7 @@
     {
       "id": "nigeria-13",
       "title": "Mønsteret rakner",
-      "text": "Chinua Achebe er en av Afrikas mest kjente forfattere. Romanen Mønsteret rakner kom i 1958. I 2007 fikk han den store Man Booker-prisen.",
+      "text": "Chinua Achebe er særlig kjent for romanen Mønsteret rakner fra 1958. I 2007 fikk han Man Booker International Prize, en stor pris for hele forfatterskapet.",
       "sources": [
         "snl-chinua-achebe"
       ]

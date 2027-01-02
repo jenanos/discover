@@ -4,7 +4,7 @@
   "name": "Guinea",
   "label": "Land i Vest-Afrika",
   "place": "guinea",
-  "status": "draft",
+  "status": "published",
   "accent": "#f5cf7c",
   "background": "#07121c",
   "properties": [
@@ -52,7 +52,7 @@
   "facts": [
     {
       "id": "guinea-1",
-      "title": "Landet som er tre elvers mor",
+      "title": "Her starter tre store elver",
       "text": "Tre av de største elvene i Vest-Afrika starter i Guinea: Niger, Gambia og Senegal. Alle kommer fra fjellområdet Fouta Djalon.",
       "sources": [
         "snl-guinea"
@@ -61,7 +61,7 @@
     {
       "id": "guinea-2",
       "title": "Trommen med skinn av geit",
-      "text": "En djembe er en tromme som er formet som et beger. Den lages av et uthult stykke tre og har skinn fra geit. Nå spilles den også i Europa.",
+      "text": "En djembe er formet som et beger, laget av uthult tre med skinn fra geit. Dansegruppen Les Ballets Africains fra Guinea var med på å gjøre den kjent i verden.",
       "sources": [
         "snl-djembe"
       ]
@@ -102,10 +102,11 @@
     },
     {
       "id": "guinea-7",
-      "title": "Kjempemoskeen i Conakry",
-      "text": "Den store moskeen i Conakry åpnet i 1982. Ingen moské sør for Sahara er større. I hele Afrika er det bare tre som er større.",
+      "title": "Den store moskeen i Conakry",
+      "text": "Den store moskeen i Conakry åpnet i 1982 og er en av de største i Afrika sør for Sahara. I 2018 var nesten ni av ti i Guinea muslimer.",
       "sources": [
-        "snl-conakry"
+        "snl-conakry",
+        "snl-guinea"
       ]
     },
     {
@@ -134,7 +135,7 @@
     },
     {
       "id": "guinea-11",
-      "title": "Et riktig navn",
+      "title": "Det aktede folket",
       "text": "Navnet Guinea kommer kanskje fra et rike på 1300-tallet og kan bety «det aktede folket». Landet blir også kalt Guinea-Conakry, etter hovedstaden.",
       "sources": [
         "snl-guinea"
@@ -183,7 +184,7 @@
     },
     {
       "id": "guinea-17",
-      "title": "Mer gull enn bauxitt",
+      "title": "Da gull slo bauxitt",
       "text": "I 2016 var gull det Guinea solgte mest av til andre land. Bauxitt kom på andreplass. Landet har også jernmalm og diamanter.",
       "sources": [
         "wits-gin",
@@ -192,8 +193,8 @@
     },
     {
       "id": "guinea-18",
-      "title": "Stor familie av folk",
-      "text": "Fulani er den største folkegruppen med en tredel av innbyggerne (2018). Malinke og susu kommer etter. Susu holder til ved kysten.",
+      "title": "Seksten folkegrupper",
+      "text": "Det er rundt 16 folkegrupper i Guinea. Fulani er størst, med en tredel av innbyggerne i 2018. Så kommer malinke og susu. Susu holder til ved kysten.",
       "sources": [
         "snl-guinea"
       ]
@@ -209,7 +210,7 @@
     {
       "id": "guinea-20",
       "title": "Kupp i 2021",
-      "text": "I september 2021 tok militæret makten i Guinea. Lederen var Mamady Doumbouya. Etter kuppet ble landet utestengt fra Den afrikanske union.",
+      "text": "I september 2021 tok militæret makten i Guinea, ledet av Mamady Doumbouya. Like etter kuppet ble landet utestengt fra Den afrikanske union.",
       "sources": [
         "snl-guinea"
       ]

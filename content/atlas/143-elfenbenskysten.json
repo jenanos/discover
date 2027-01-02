@@ -4,7 +4,7 @@
   "name": "Elfenbenskysten",
   "label": "Land i Vest-Afrika",
   "place": "elfenbenskysten",
-  "status": "draft",
+  "status": "published",
   "accent": "#f7c08a",
   "background": "#07121c",
   "properties": [
@@ -112,7 +112,7 @@
     {
       "id": "elfenbenskysten-8",
       "title": "Kakao til sjokolade",
-      "text": "Kakao er det landet selger mest av til utlandet. Den dyrkes mest av småbønder. Av kakaobønnene lages det sjokolade, både mørk, lys og hvit.",
+      "text": "I 2023 var kakao det landet solgte mest av til utlandet. Den dyrkes mest av småbønder. Av kakaobønnene lages det sjokolade, både mørk, lys og hvit.",
       "sources": [
         "wits-civ",
         "snl-okonomi-og-naringsliv-i-elfenbenskysten",
@@ -225,9 +225,10 @@
     {
       "id": "elfenbenskysten-21",
       "title": "Over 60 folk",
-      "text": "Det finnes mer enn 60 folkegrupper i Elfenbenskysten. Noen kom fra det som nå er Ghana, andre fra Mali i nord. Fransk brukes som felles språk.",
+      "text": "Det finnes mer enn 60 folkegrupper i Elfenbenskysten. Noen kom fra det som nå er Ghana, andre fra Mali i nord. Fransk snakkes over hele landet.",
       "sources": [
-        "snl-elfenbenskysten"
+        "snl-elfenbenskysten",
+        "snl-elfenbenskystens-befolkning"
       ]
     }
   ]

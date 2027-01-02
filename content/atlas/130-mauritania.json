@@ -4,7 +4,7 @@
   "name": "Mauritania",
   "label": "Ørkenland i Vest-Afrika",
   "place": "mauritania",
-  "status": "draft",
+  "status": "published",
   "accent": "#f0d58a",
   "background": "#07121c",
   "properties": [
@@ -24,7 +24,7 @@
     },
     {
       "label": "Areal",
-      "value": "1,03 mill. km²",
+      "value": "1,03 millioner km²",
       "sources": [
         "vb-areal"
       ]

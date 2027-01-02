@@ -4,7 +4,7 @@
   "name": "Gambia",
   "label": "Land i Vest-Afrika",
   "place": "gambia",
-  "status": "draft",
+  "status": "published",
   "accent": "#a9d4f5",
   "background": "#07121c",
   "properties": [
@@ -70,7 +70,7 @@
     {
       "id": "gambia-3",
       "title": "Fiskeørna på vinterferie",
-      "text": "Fiskeørna fra Nord-Europa tilbringer vinteren i Gambia, blant andre steder. Vingespennet er på rundt halvannen meter. Den ene tåa kan vris bakover, så fisken sitter godt.",
+      "text": "Fiskeørn fra Nord-Europa tilbringer vinteren blant annet i Gambia. Vingespennet er på rundt halvannen meter. Den ene tåa kan vris bakover, så fisken sitter godt.",
       "sources": [
         "snl-dyreliv-i-gambia",
         "snl-fiskeorn"
@@ -189,7 +189,7 @@
     {
       "id": "gambia-17",
       "title": "To naboer, samme musikk",
-      "text": "Mbalax er dansemusikk som oppsto i Senegal på 1970-tallet. Den er svært populær i Gambia også, og bygger på trommer fra woloffolket.",
+      "text": "Mbalax er dansemusikk som oppsto i Senegal på 1970-tallet. Den har også satt stort preg på musikken i Gambia, og bygger på trommer fra woloffolket.",
       "sources": [
         "snl-musikk-i-gambia"
       ]
@@ -204,7 +204,7 @@
     },
     {
       "id": "gambia-19",
-      "title": "Smått, men langt",
+      "title": "Lite, men langt",
       "text": "Gambia får plass 28 ganger i Fastlands-Norge. Men landet er langt og smalt: Det følger elva i omtrent 475 kilometer.",
       "sources": [
         "vb-areal",

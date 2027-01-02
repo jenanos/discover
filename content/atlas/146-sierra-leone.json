@@ -4,7 +4,7 @@
   "name": "Sierra Leone",
   "label": "Land i Vest-Afrika",
   "place": "sierra-leone",
-  "status": "draft",
+  "status": "published",
   "accent": "#a7dfae",
   "background": "#07121c",
   "properties": [
@@ -78,10 +78,11 @@
     },
     {
       "id": "sierra-leone-4",
-      "title": "Alle forstår krio",
-      "text": "Krio er et språk som bygger på engelsk. Bare ti prosent har det som morsmål, men rundt 95 prosent av folket forstår det.",
+      "title": "Nesten alle forstår krio",
+      "text": "Krio er et språk som bygger på engelsk. Få har det som morsmål, men nesten alle i landet forstår det. Derfor fungerer det som fellesspråk.",
       "sources": [
-        "snl-sierra-leone"
+        "snl-sierra-leone",
+        "snl-sierra-leones-befolkning"
       ]
     },
     {
@@ -160,10 +161,11 @@
     {
       "id": "sierra-leone-14",
       "title": "Tusenvis døde av ebola",
-      "text": "I 2014 og 2015 var det stort utbrudd av sykdommen ebola i Sierra Leone. Flere tusen mennesker døde. Nabolandet Guinea ble også rammet.",
+      "text": "I 2014 og 2015 var det et stort utbrudd av sykdommen ebola i Sierra Leone. Flere tusen mennesker døde. Nabolandene Guinea og Liberia ble også rammet.",
       "sources": [
         "snl-sierra-leone",
-        "snl-guinea"
+        "snl-guinea",
+        "snl-liberia"
       ]
     },
     {
@@ -192,15 +194,15 @@
     },
     {
       "id": "sierra-leone-18",
-      "title": "Halvparten kan lese",
-      "text": "Rundt halvparten av de voksne i Sierra Leone kan ikke lese og skrive. Mange barn går heller ikke på skole.",
+      "title": "Halvparten kan ikke lese",
+      "text": "I 2022 kunne rundt halvparten av de voksne i Sierra Leone ikke lese og skrive. I 2018 var det 22 av 100 barn som ikke gikk på skole.",
       "sources": [
-        "snl-sierra-leone"
+        "snl-skole-og-utdanning-i-sierra-leone"
       ]
     },
     {
       "id": "sierra-leone-19",
-      "title": "Regn halve året",
+      "title": "Regn i sju måneder",
       "text": "Regntida varer fra mai til november. Fra desember til mai er det tørrere, men det kommer litt regn da også.",
       "sources": [
         "snl-sierra-leone"
@@ -217,7 +219,7 @@
     {
       "id": "sierra-leone-21",
       "title": "Høvdinger i parlamentet",
-      "text": "I nasjonalforsamlingen sitter det 124 representanter. Tolv av dem er høvdinger fra hvert sitt distrikt. Resten blir valgt av folket.",
+      "text": "I nasjonalforsamlingen sitter det også høvdinger. Distriktene velger dem i egne valg. Resten av medlemmene blir valgt av folket på vanlig måte.",
       "sources": [
         "snl-sierra-leone"
       ]

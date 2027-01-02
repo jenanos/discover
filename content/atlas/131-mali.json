@@ -4,7 +4,7 @@
   "name": "Mali",
   "label": "Innlandsland i Vest-Afrika",
   "place": "mali",
-  "status": "draft",
+  "status": "published",
   "accent": "#9fe0a0",
   "background": "#07121c",
   "properties": [
@@ -24,7 +24,7 @@
     },
     {
       "label": "Areal",
-      "value": "1,24 mill. km²",
+      "value": "1,24 millioner km²",
       "sources": [
         "vb-areal"
       ]

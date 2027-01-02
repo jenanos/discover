@@ -1,5 +1,42 @@
 # Rapport
 
+## Atlas: Afrika del 2, 2. januar 2027
+
+26 nye land, fra Marokko til Kapp Verde. Atlas har nå 151 land og 3066 faktatekster. Afrika er ferdig, og 45 land gjenstår i planen.
+
+### Kontroll
+
+@@KONTROLL@@
+
+### Kart og navn
+
+- **Vest-Sahara** er skilt fra Marokko med stiplet linje og har eget navn på kartene. Natural Earth regner det Marokko styrer, til Marokko, men det gjør ikke FN. Bildeteksten til Marokko sier at området er omstridt. `DELT` i `atlas_land.py` styrer dette.
+- NOAA var fortsatt nede, så høydene kommer fra reservekilden, som i del 1.
+- To navn er for lange for overskriften. Den sentralafrikanske republikk står som «Sentral-Afrika» og São Tomé og Príncipe som «São Tomé», med det fulle navnet i linja under.
+- Øya Annobón ligger for langt unna til å være med på kartet over Ekvatorial-Guinea. Bildeteksten sier det.
+- São Tomé og Príncipe sammenlignes med Hitra, Kapp Verde med Hinnøya.
+- Omrisset av Liberia og Guinea-Bissau er mindre enn det oppgitte arealet, trolig fordi Verdensbanken regner med vann. De har unntak i omrisstesten.
+
+### Der kildene er uenige eller tar feil
+
+| Tema | Det vi valgte |
+| --- | --- |
+| Skog i Gabon | 94 og 85 prosent. Vi bruker 94, som er nærmest Verdensbanken |
+| Kamerunfjellet | 4095 og 4040 m. Vi bruker 4095 |
+| Kroningen av Bokassa | 1976 og 1977. Flere artikler sier 1977 |
+| Høyeste punkt i Ghana | 885 og 907 m. Vi bruker 907, fra målingen i 2019 |
+| Slottet Elmina i Ghana | 1482 og 1483. Vi bruker 1482 |
+| Høyeste punkt i Liberia, Guinea og Elfenbenskysten | Alle deler Nimba-fjellet. Toppen på 1752 m ligger på grensen mellom Guinea og Elfenbenskysten |
+| Fuglearter i Den sentralafrikanske republikk | 800 og 600 |
+| Fuglearter i Gambia | 560 og 600 |
+| Folketallet i Accra, Conakry og Porto-Novo | Spriker etter hvor mye av byen som regnes med. Årstallet står i teksten |
+
+### Verdt å vite
+
+- **Eksport** er for 2023, unntatt Algerie (2017), Libya og Mali (2019), Guinea (2016) og Guinea-Bissau (2018). Ekvatorial-Guinea, Tsjad, Sierra Leone og Liberia har ikke brukbare tall i WITS, så der står det noe annet.
+- Flagget til Mauritania er det fra 2017, med røde striper.
+- Styret i Mali, Niger, Burkina Faso, Guinea og Gabon har skiftet ved kupp de siste årene, så de tekstene kan bli foreldet fort.
+
 ## Atlas: Afrika del 1, 2. januar 2027
 
 26 nye land, fra Lesotho til Kongo-Brazzaville. Atlas har nå 125 land og 2500 faktatekster. 71 land gjenstår i planen.

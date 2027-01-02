@@ -4,7 +4,7 @@
   "name": "Burkina Faso",
   "label": "Innlandsland i Vest-Afrika",
   "place": "burkina-faso",
-  "status": "draft",
+  "status": "published",
   "accent": "#f3b3a4",
   "background": "#07121c",
   "properties": [
@@ -53,7 +53,7 @@
     {
       "id": "burkina-faso-1",
       "title": "De ærliges land",
-      "text": "Navnet Burkina Faso betyr «de ærlige menns land». Før 1984 het landet Øvre Volta, etter elva Volta. Da skiftet det navn og flagg i samme år.",
+      "text": "Før 1984 het landet Øvre Volta, etter elva Volta. Da fikk det både nytt navn og nytt flagg. Burkina Faso betyr «de ærlige menns land».",
       "sources": [
         "snl-burkina-faso"
       ]
@@ -69,7 +69,7 @@
     {
       "id": "burkina-faso-3",
       "title": "Hus med håndlagd pynt",
-      "text": "Landsbyen Tiébélé er kjent for husene sine. De er bygd på tradisjonelt vis og dekorert for hånd. I landet finnes også mange gamle masketradisjoner.",
+      "text": "Landsbyen Tiebele i Burkina Faso er kjent for husene sine. De er bygd på tradisjonelt vis, og pynten på dem er laget for hånd.",
       "sources": [
         "snl-burkina-faso"
       ]
@@ -92,24 +92,16 @@
     },
     {
       "id": "burkina-faso-6",
-      "title": "Trestaver og kalebasser",
-      "text": "En balafon ligner på en xylofon. Under trestavene henger det tomme kalebasser som gjør lyden sterkere. Den spilles av grioter, som både er musikere og historiefortellere.",
-      "sources": [
-        "snl-balafon"
-      ]
-    },
-    {
-      "id": "burkina-faso-7",
       "title": "Mossifolkets kongeriker",
-      "text": "Mossifolket hadde egne kongeriker i rundt 700 år, til franskmennene kom på slutten av 1800-tallet. Ett av dem hadde hovedstad i Ouagadougou.",
+      "text": "Mossifolket hadde egne kongeriker i mange hundre år, til franskmennene kom på slutten av 1800-tallet. Ett av dem hadde hovedstad i Ouagadougou.",
       "sources": [
         "snl-mossi",
         "snl-ouagadougou"
       ],
-      "note": "1200-tallet til 1896"
+      "note": "1200- eller 1300-tallet til 1896"
     },
     {
-      "id": "burkina-faso-8",
+      "id": "burkina-faso-7",
       "title": "Jazz i hovedstaden",
       "text": "Hvert år er det jazzfestival i hovedstaden Ouagadougou. Den heter Jazz à Ouaga og startet i 1992. Kora og n’goni er gamle strengeinstrumenter i landet.",
       "sources": [
@@ -117,7 +109,7 @@
       ]
     },
     {
-      "id": "burkina-faso-9",
+      "id": "burkina-faso-8",
       "title": "Åpen bok i våpenet",
       "text": "I riksvåpenet til Burkina Faso ligger det en åpen bok. Over den er det to lanser, en stjerne og to hvite hester.",
       "sources": [
@@ -125,7 +117,7 @@
       ]
     },
     {
-      "id": "burkina-faso-10",
+      "id": "burkina-faso-9",
       "title": "Masker i mange former",
       "text": "Masker er en viktig kunst hos flere av folkene i Burkina Faso, blant annet mossi, bwa, winiama og bobo. Suzanne Ouedraogo er en kjent moderne kunstner.",
       "sources": [
@@ -133,7 +125,7 @@
       ]
     },
     {
-      "id": "burkina-faso-11",
+      "id": "burkina-faso-10",
       "title": "Tre elver med farger",
       "text": "Gjennom landet renner det tre elver som heter Hvite, Røde og Svarte Volta. De har også nyere navn: Nakambé, Nazinon og Mouhoun.",
       "sources": [
@@ -141,7 +133,7 @@
       ]
     },
     {
-      "id": "burkina-faso-12",
+      "id": "burkina-faso-11",
       "title": "Et flatt land",
       "text": "Det meste av landet er et platå 200–300 meter over havet. Det høyeste punktet er en ås på 747 meter, lengst i vest.",
       "sources": [
@@ -149,7 +141,7 @@
       ]
     },
     {
-      "id": "burkina-faso-13",
+      "id": "burkina-faso-12",
       "title": "Gull på toppen",
       "text": "I 2023 solgte landet gull for 3,5 milliarder dollar. Det var 14 ganger så mye som for bomull, som var på andreplass.",
       "sources": [
@@ -158,7 +150,7 @@
       "note": "3511 : 249 = 14"
     },
     {
-      "id": "burkina-faso-14",
+      "id": "burkina-faso-13",
       "title": "Arbeid i nabolandet",
       "text": "Flere hundre tusen mennesker fra Burkina Faso arbeider i nabolandene, mest i Elfenbenskysten og Ghana. Pengene de sender hjem, er viktige for landet.",
       "sources": [
@@ -166,7 +158,7 @@
       ]
     },
     {
-      "id": "burkina-faso-15",
+      "id": "burkina-faso-14",
       "title": "Flodhester og krokodiller",
       "text": "De største dyrene her er flodhest og kafferbøffel. Det finnes også løver, leoparder og geparder. I elvene må man se opp for krokodiller.",
       "sources": [
@@ -174,7 +166,7 @@
       ]
     },
     {
-      "id": "burkina-faso-16",
+      "id": "burkina-faso-15",
       "title": "Første roman i 1962",
       "text": "Fortellinger går fra munn til munn i Burkina Faso, og det påvirker forfatterne også i dag. Landets første roman ble skrevet av Nazi Boni i 1962.",
       "sources": [
@@ -182,7 +174,7 @@
       ]
     },
     {
-      "id": "burkina-faso-17",
+      "id": "burkina-faso-16",
       "title": "Halve året uten regn",
       "text": "I nord er det tørt fra november til april. Regntida er fra juni til september. Da blir savannen kledd i gress, og elver kan gå over breddene.",
       "sources": [
@@ -190,23 +182,23 @@
       ]
     },
     {
-      "id": "burkina-faso-18",
-      "title": "Skoler uten nok elever",
+      "id": "burkina-faso-17",
+      "title": "Mange barn går ikke på skole",
       "text": "I 2022 gikk 28 prosent av barna i barneskolealder ikke på skole. Flere gutter enn jenter får gå. Undervisningen er på fransk.",
       "sources": [
         "snl-burkina-faso"
       ]
     },
     {
-      "id": "burkina-faso-19",
+      "id": "burkina-faso-18",
       "title": "På flukt fra vold",
-      "text": "Siden 2015 har væpnede grupper angrepet byer og landsbyer. Mange mennesker har måttet flykte. Militære tok makten to ganger i 2022.",
+      "text": "Siden 2015 har væpnede grupper utført flere terrorangrep. I 2023 var 1,4 millioner mennesker på flukt i sitt eget land. Militære tok makten to ganger i 2022.",
       "sources": [
         "snl-burkina-faso"
       ]
     },
     {
-      "id": "burkina-faso-20",
+      "id": "burkina-faso-19",
       "title": "27 år ved makten",
       "text": "Blaise Compaoré styrte landet i 27 år. I 2014 gikk folk ut i gatene for å protestere, og han måtte gå av.",
       "sources": [
@@ -214,7 +206,7 @@
       ]
     },
     {
-      "id": "burkina-faso-21",
+      "id": "burkina-faso-20",
       "title": "Den korte krigen",
       "text": "I 1985 var det krig mellom Burkina Faso og nabolandet Mali. Den var kortvarig. Fra 2022 har begge landene vært styrt av militære.",
       "sources": [

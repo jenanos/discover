@@ -4,7 +4,7 @@
   "name": "Ekvatorial-Guinea",
   "label": "Land i Sentral-Afrika",
   "place": "ekvatorial-guinea",
-  "status": "draft",
+  "status": "published",
   "accent": "#a5dcc8",
   "background": "#07121c",
   "properties": [
@@ -88,7 +88,7 @@
     {
       "id": "ekvatorial-guinea-5",
       "title": "Frosk på størrelse med en linjal",
-      "text": "Goliatfrosken finnes bare i Kamerun og Ekvatorial-Guinea, ved elver med strie stryk. Kroppen kan bli 32 centimeter lang. Ingen frosk i verden er større.",
+      "text": "Goliatfrosken finnes bare i Kamerun og Ekvatorial-Guinea, ved elver som renner fort. Kroppen kan bli 32 centimeter lang. Ingen frosk i verden er større.",
       "sources": [
         "snl-goliatfrosk"
       ]
@@ -119,8 +119,8 @@
     },
     {
       "id": "ekvatorial-guinea-9",
-      "title": "Verdens lengstsittende president",
-      "text": "Teodoro Obiang tok makten fra onkelen sin i 1979, og har styrt siden. Ingen annen diktator i verden har sittet lenger. Opposisjon er ikke tillatt.",
+      "title": "Lengst ved makten",
+      "text": "Teodoro Obiang tok makten fra onkelen sin i 1979, og har styrt siden. Ingen diktator som sitter i dag, har styrt lenger. Opposisjon er ikke tillatt.",
       "sources": [
         "snl-teodoro-obiang-nguema-mbasogo",
         "snl-ekvatorial-guinea"
@@ -146,7 +146,7 @@
     {
       "id": "ekvatorial-guinea-12",
       "title": "Gorillaer i regnskogen",
-      "text": "På fastlandet lever det gorillaer, sjimpanser, mandriller og skogselefanter. På øya Bioko finnes det ikke så store dyr, men flere slags aper.",
+      "text": "I regnskogen på fastlandet lever det gorillaer, sjimpanser og mandriller. På øya Bioko finnes det ikke så store dyr, men flere slags aper.",
       "sources": [
         "snl-ekvatorial-guinea"
       ]
@@ -173,7 +173,7 @@
     {
       "id": "ekvatorial-guinea-15",
       "title": "Tørt her, vått der",
-      "text": "Fra juni til august er det tørketid på fastlandet og regntid på øya Bioko. Om vinteren er det motsatt. Alle måneder er varmere enn 26 grader.",
+      "text": "Fra juni til august er det tørketid på fastlandet og regntid på øya Bioko. Fra desember til februar er det motsatt. Det er varmt hele året.",
       "sources": [
         "snl-ekvatorial-guinea"
       ]
@@ -197,16 +197,17 @@
     {
       "id": "ekvatorial-guinea-18",
       "title": "Olje og store forskjeller",
-      "text": "I 1996 ble det funnet mye olje og gass i havet utenfor landet. Det ga store penger, men i 2018 var 44 prosent av folket fortsatt fattige.",
+      "text": "I 1996 ble det funnet mye olje og gass i havet utenfor landet. Det ga store penger, men i 2022 levde likevel halvparten av folket i fattigdom.",
       "sources": [
         "snl-malabo",
-        "snl-ekvatorial-guinea"
+        "snl-ekvatorial-guinea",
+        "snl-okonomi-og-naringsliv-i-ekvatorial-guinea"
       ],
-      "note": "43,7 prosent"
+      "note": "50,7 prosent"
     },
     {
       "id": "ekvatorial-guinea-19",
-      "title": "Året de fleste ville bort",
+      "title": "Da en tredel av folket flyktet",
       "text": "Fra 1968 til 1979 styrte president Macías med terror. I den tida flyktet omtrent en tredel av folket fra landet.",
       "sources": [
         "snl-ekvatorial-guinea"
@@ -214,7 +215,7 @@
     },
     {
       "id": "ekvatorial-guinea-20",
-      "title": "Spansk kirke på en øy",
+      "title": "Katedralen på øya",
       "text": "I Malabo på øya Bioko står en katedral fra 1916. Det tok nesten 20 år å bygge den. Malabo var hovedstad til 2026.",
       "sources": [
         "snl-malabo"

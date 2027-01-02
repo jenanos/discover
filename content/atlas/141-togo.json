@@ -4,7 +4,7 @@
   "name": "Togo",
   "label": "Land i Vest-Afrika",
   "place": "togo",
-  "status": "draft",
+  "status": "published",
   "accent": "#f2d976",
   "background": "#07121c",
   "properties": [
@@ -46,7 +46,7 @@
   ],
   "image": {
     "file": "atlas-togo.webp",
-    "caption": "Togo er langt og smalt, med bare 56 kilometer kyst.",
+    "caption": "Togo er et langt og smalt land mellom Ghana og Benin.",
     "credit": "atlas-kart-terreng"
   },
   "facts": [
@@ -144,7 +144,7 @@
     {
       "id": "togo-12",
       "title": "Nesten 700 fuglearter",
-      "text": "Det er sett 676 fuglearter i Togo. Av dem er 45 rovfugler. Ellers finnes det mange isfugler, hornfugler, solfugler og vevere.",
+      "text": "Det er sett 676 fuglearter i Togo. Av dem er 45 rovfugler. Blant de andre er isfugler, hornfugler, solfugler og vevere.",
       "sources": [
         "snl-dyreliv-i-togo"
       ]
@@ -161,7 +161,7 @@
     },
     {
       "id": "togo-14",
-      "title": "Såper og kremer",
+      "title": "Sminke og kremer",
       "text": "Skjønnhetsprodukter er en av de største varene Togo selger til utlandet. I 2023 kom de på fjerdeplass, etter fosfat, drivstoff og soyakake.",
       "sources": [
         "wits-tgo"
