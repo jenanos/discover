@@ -1,0 +1,223 @@
+{
+  "id": "mosambik",
+  "order": 107,
+  "name": "Mosambik",
+  "label": "Langs kysten sørøst i Afrika",
+  "place": "mosambik",
+  "status": "draft",
+  "accent": "#8fe0c0",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Maputo",
+      "sources": [
+        "snl-maputo"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "35,6 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "799 380 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Kystlinje",
+      "value": "2470 km",
+      "sources": [
+        "snl-mosambik"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Kull",
+      "sources": [
+        "wits-moz"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-mosambik.webp",
+    "caption": "Langs den lange kysten er det flatt. Fjellene ligger inne i landet.",
+    "credit": "atlas-kart-terreng"
+  },
+  "facts": [
+    {
+      "id": "mosambik-1",
+      "title": "Øya som ga navn til landet",
+      "text": "Landet har navn etter en liten øy av koraller, som igjen kanskje er oppkalt etter herskeren Ali Musa Mbiki. En hel by fra 1500-tallet dekker øya.",
+      "sources": [
+        "snl-mosambik-by",
+        "snl-mosambik"
+      ]
+    },
+    {
+      "id": "mosambik-2",
+      "title": "Orklas grunnlegger i Afrika",
+      "text": "Christian Thams, som grunnla det norske selskapet Orkla, var også en av de store plantasjeeierne i Mosambik. Det var i tiden da Portugal styrte landet.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-mosambik"
+      ]
+    },
+    {
+      "id": "mosambik-3",
+      "title": "Et gevær på flagget",
+      "text": "Flagget til Mosambik har en bok, en hakke og et automatgevær. Geværet er av typen AK-47. Hakka er for dem som dyrker jorda.",
+      "sources": [
+        "snl-mosambiks-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "mosambik-4",
+      "title": "Fotballstjernen fra Maputo",
+      "text": "Fotballspilleren Eusébio ble født i Maputo i 1942. Han vokste opp i fattigdom og spilte for Portugal og Benfica. Som 16-åring løp han 100 meter på elleve sekunder.",
+      "sources": [
+        "snl-eusibio"
+      ]
+    },
+    {
+      "id": "mosambik-5",
+      "title": "Gull på 800 meter",
+      "text": "Maria Mutola fra Mosambik vant OL-gull på 800 meter i 2000. Hun ble også verdensmester ute tre ganger og inne sju ganger.",
+      "sources": [
+        "snl-maria-de-lurdes-mutola"
+      ]
+    },
+    {
+      "id": "mosambik-6",
+      "title": "Kua i havet",
+      "text": "Utenfor kysten av Mosambik lever sjøkuer. Dugongen kan bli fire meter lang og veie 400 kilo. Den lever av sjøgress og holder til på grunt vann.",
+      "sources": [
+        "snl-dugong",
+        "snl-mosambik"
+      ]
+    },
+    {
+      "id": "mosambik-7",
+      "title": "Et orkester av tre",
+      "text": "Chopi-folket i Mosambik spiller på timbila, som ligner xylofoner. Et orkester kan ha opptil 30 av dem i fem størrelser, og danserne synger også.",
+      "sources": [
+        "snl-musikk-i-mosambik"
+      ]
+    },
+    {
+      "id": "mosambik-8",
+      "title": "Den lange kysten",
+      "text": "Mosambik har 2470 kilometer kyst mot Indiahavet. I nord er det klipper og koralløyer. I sør er det lange sandstrender.",
+      "sources": [
+        "snl-mosambik"
+      ]
+    },
+    {
+      "id": "mosambik-9",
+      "title": "Verdens eldste kornspisere",
+      "text": "Redskaper fra Mosambik viser at mennesker spiste vilt korn for rundt 100 000 år siden. Det er de eldste sporene vi kjenner etter at folk brukte korn.",
+      "sources": [
+        "snl-mosambik"
+      ]
+    },
+    {
+      "id": "mosambik-10",
+      "title": "Sykepleieren som ble president",
+      "text": "Samora Machel jobbet som sykepleier i ti år før han ble med i kampen for frihet. I 1975 ble han den første presidenten i Mosambik.",
+      "sources": [
+        "snl-samora-moises-machel"
+      ]
+    },
+    {
+      "id": "mosambik-11",
+      "title": "Portugisisk i Afrika",
+      "text": "Portugal styrte Mosambik til 1975. Portugisisk er fortsatt det eneste offisielle språket, men det snakkes rundt 20 andre språk i landet.",
+      "sources": [
+        "snl-mosambik",
+        "snl-mosambiks-historie"
+      ]
+    },
+    {
+      "id": "mosambik-12",
+      "title": "Nøtta under eplet",
+      "text": "Kasjunøtter er en av de viktige varene fra jordbruket i Mosambik. Nøtta har form som en nyre og vokser på et tre.",
+      "sources": [
+        "snl-mosambik",
+        "snl-kasjunotter"
+      ]
+    },
+    {
+      "id": "mosambik-13",
+      "title": "Norges hjelp siden 1977",
+      "text": "Norge har gitt Mosambik hjelp siden 1977. Fram til 2018 var det trolig blitt minst 15 milliarder kroner. Norge har også ambassade i Maputo.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-mosambik",
+        "snl-mosambik"
+      ]
+    },
+    {
+      "id": "mosambik-14",
+      "title": "Vasco da Gama kom i 1498",
+      "text": "Vasco da Gama stoppet ved Mosambikøya i 1498 på vei til India. Der møtte han arabiske handelsfolk, som hadde vært på kysten i hundrevis av år.",
+      "sources": [
+        "snl-mosambik-by",
+        "snl-mosambik"
+      ]
+    },
+    {
+      "id": "mosambik-15",
+      "title": "Bergen på øya",
+      "text": "Mosambikøya kom på UNESCOs verdensarvliste i 1991. Etterpå samarbeidet folkene der med Bergen kommune, som også har gamle hus å ta vare på.",
+      "sources": [
+        "snl-mosambik-by",
+        "snl-bryggen-i-bergen"
+      ]
+    },
+    {
+      "id": "mosambik-16",
+      "title": "Maskene som ble brent",
+      "text": "Makondefolket nord i Mosambik er kjent for masker og figurer i tre. Maskene ble brukt i seremonier, og etterpå brente de dem. Mange er likevel tatt vare på.",
+      "sources": [
+        "snl-makonde"
+      ]
+    },
+    {
+      "id": "mosambik-17",
+      "title": "Biologen som skriver",
+      "text": "Mia Couto er både biolog og en av de mest kjente forfatterne i Mosambik. Han lager nye ord på portugisisk, inspirert av fortellinger fra Afrika.",
+      "sources": [
+        "snl-mia-couto"
+      ]
+    },
+    {
+      "id": "mosambik-18",
+      "title": "Slutten på krigen",
+      "text": "Rett etter at Mosambik ble fritt, begynte en borgerkrig. Den varte i rundt 15 år. I 1992 ble det endelig fred.",
+      "sources": [
+        "snl-mosambik"
+      ],
+      "note": "1977-1992 = 15"
+    },
+    {
+      "id": "mosambik-19",
+      "title": "Her møter Zambezi havet",
+      "text": "Zambezi er 2736 kilometer lang og den fjerde lengste elva i Afrika. Den renner ut i Mosambik, i et delta på 880 kvadratkilometer.",
+      "sources": [
+        "snl-zambezi"
+      ]
+    },
+    {
+      "id": "mosambik-20",
+      "title": "Kull og gass",
+      "text": "I 2023 solgte Mosambik mest kull og naturgass til andre land. I 2010 ble det funnet et svært stort gassfelt under havbunnen utenfor kysten.",
+      "sources": [
+        "wits-moz",
+        "snl-mosambik"
+      ]
+    }
+  ]
+}

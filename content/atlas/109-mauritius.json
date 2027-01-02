@@ -1,0 +1,226 @@
+{
+  "id": "mauritius",
+  "order": 109,
+  "name": "Mauritius",
+  "label": "Øyrike i Indiahavet",
+  "place": "mauritius",
+  "compare": {
+    "place": "hinnoya",
+    "name": "Hinnøya"
+  },
+  "status": "draft",
+  "accent": "#9be0c4",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Port Louis",
+      "sources": [
+        "snl-port-louis"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "1,2 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "2010 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "828 m",
+      "sources": [
+        "snl-mauritius"
+      ]
+    },
+    {
+      "label": "Selvstendig",
+      "value": "1968",
+      "sources": [
+        "snl-mauritius-historie"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-mauritius.webp",
+    "caption": "Hovedøya er en gammel vulkan med korallrev rundt.",
+    "credit": "atlas-kart-terreng-smaa"
+  },
+  "facts": [
+    {
+      "id": "mauritius-1",
+      "title": "Dodoens øy",
+      "text": "Dodoen var en stor fugl som ikke kunne fly. Den levde bare på Mauritius. På 1600-tallet døde den ut, trolig på grunn av dyr som menneskene tok med seg.",
+      "sources": [
+        "snl-dodo"
+      ]
+    },
+    {
+      "id": "mauritius-2",
+      "title": "Vi vet lite om dodoen",
+      "text": "Ingen vet helt hvordan den så ut. Bildene bygger på gamle tegninger, og det finnes få bein. Noen av dem ligger på et museum i København, andre i Oxford i England.",
+      "sources": [
+        "snl-dodo"
+      ]
+    },
+    {
+      "id": "mauritius-3",
+      "title": "Øya var tom",
+      "text": "Da nederlenderne tok Mauritius i 1598, bodde det trolig ingen på øya. Alle som bor der i dag, har familie som kom fra et annet sted.",
+      "sources": [
+        "snl-mauritius",
+        "snl-mauritius-historie"
+      ]
+    },
+    {
+      "id": "mauritius-4",
+      "title": "Oppkalt etter en prins",
+      "text": "Nederlenderne kalte øya opp etter prins Maurits. Senere tok franskmennene over og kalte den Île de France. Britene ga den tilbake det gamle navnet.",
+      "sources": [
+        "snl-mauritius"
+      ]
+    },
+    {
+      "id": "mauritius-5",
+      "title": "Trangest i Afrika",
+      "text": "Mauritius er det tettest befolkede landet i Afrika. I 2025 bodde det 1,2 millioner mennesker her, på et areal som er litt mindre enn Hinnøya.",
+      "sources": [
+        "snl-mauritius",
+        "vb-folketall",
+        "vb-areal",
+        "snl-norges-storste-oyer"
+      ]
+    },
+    {
+      "id": "mauritius-6",
+      "title": "Fra India til Mauritius",
+      "text": "Etter at slaveriet ble forbudt i 1835, hentet britene arbeidere fra India til sukkerplantasjene. De fleste på øya har fortsatt familie som kom derfra.",
+      "sources": [
+        "snl-mauritius-historie"
+      ]
+    },
+    {
+      "id": "mauritius-7",
+      "title": "Slavene på sukkerplantasjene",
+      "text": "På 1700-tallet ble folk fra Øst-Afrika og Madagaskar ført til Mauritius som slaver. De måtte arbeide på plantasjene der franskmennene dyrket sukker.",
+      "sources": [
+        "snl-mauritius-historie"
+      ]
+    },
+    {
+      "id": "mauritius-8",
+      "title": "Sukker overalt",
+      "text": "Rundt 90 prosent av åkrene på Mauritius brukes til sukkerrør. Det er et gress som kan bli sju meter høyt. Saften inne i stengelen blir til sukker.",
+      "sources": [
+        "snl-mauritius",
+        "snl-sukkerror"
+      ]
+    },
+    {
+      "id": "mauritius-9",
+      "title": "Engelsk som nesten ingen bruker",
+      "text": "Engelsk er det offisielle språket på Mauritius. Men under én av hundre snakker det til vanlig. De fleste bruker et kreolspråk som bygger på fransk.",
+      "sources": [
+        "snl-mauritius"
+      ]
+    },
+    {
+      "id": "mauritius-10",
+      "title": "Fire striper",
+      "text": "Flagget til Mauritius har fire like brede striper i rødt, blått, gult og grønt. På fransk kalles det rett og slett «de fire stripene».",
+      "sources": [
+        "snl-mauritius-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "mauritius-11",
+      "title": "Et land uten hær",
+      "text": "Mauritius har ingen vanlig hær. Det er politiet som har ansvaret for forsvaret, sammen med en sikkerhetsstyrke og en grensevakt.",
+      "sources": [
+        "snl-mauritius"
+      ]
+    },
+    {
+      "id": "mauritius-12",
+      "title": "Frimerker før Frankrike",
+      "text": "Mauritius laget frimerker allerede i 1847. Det var bare sju år etter at Storbritannia fant dem opp, og to år før Frankrike fikk sine første.",
+      "sources": [
+        "snl-frimerker"
+      ]
+    },
+    {
+      "id": "mauritius-13",
+      "title": "Flaggermus og hval",
+      "text": "Flaggermus og hvaler er de eneste pattedyrene som kom til Mauritius av seg selv. Hjorter, mungoer, rotter og griser har menneskene tatt med.",
+      "sources": [
+        "snl-mauritius"
+      ]
+    },
+    {
+      "id": "mauritius-14",
+      "title": "Lillesøster i øst",
+      "text": "Øya Rodrigues hører til Mauritius, men ligger 560 kilometer unna. Det går en ferge dit én gang i uka. Også der har det levd en stor fugl som døde ut.",
+      "sources": [
+        "snl-rodrigues",
+        "snl-port-louis",
+        "snl-mauritius"
+      ]
+    },
+    {
+      "id": "mauritius-15",
+      "title": "Øyer de vil ha tilbake",
+      "text": "Mauritius krever Chagosøyene, som ligger langt ute i Indiahavet. Britene styrer dem og har en flybase der. Alle som bodde på øyene, måtte flytte rundt 1970.",
+      "sources": [
+        "snl-chagosoyene"
+      ]
+    },
+    {
+      "id": "mauritius-16",
+      "title": "Dobbelt så mye regn i høyden",
+      "text": "Midt på Mauritius ligger en høyslette der det er mye kjøligere enn ved stranda. Det kan regne dobbelt så mye der som nede ved kysten.",
+      "sources": [
+        "snl-mauritius"
+      ]
+    },
+    {
+      "id": "mauritius-17",
+      "title": "Nesten halvparten er hinduer",
+      "text": "På Mauritius lever hinduer, kristne og muslimer side om side. I 2011 var nesten halvparten av innbyggerne hinduer, og omtrent en tredel var kristne.",
+      "sources": [
+        "snl-mauritius"
+      ]
+    },
+    {
+      "id": "mauritius-18",
+      "title": "Tunfisk på boks",
+      "text": "Hermetisk tunfisk og sukker var blant de viktigste varene Mauritius solgte til utlandet i 2023. Øya har ingen kjente mineraler å grave etter.",
+      "sources": [
+        "wits-mus",
+        "snl-mauritius"
+      ]
+    },
+    {
+      "id": "mauritius-19",
+      "title": "Bestselger fra 1788",
+      "text": "Romanen «Paul et Virginie» fra 1788 handler om livet på Mauritius. Boka gjorde naturen og kulturen på øya kjent i hele Frankrike.",
+      "sources": [
+        "snl-mauritius-litteratur"
+      ]
+    },
+    {
+      "id": "mauritius-20",
+      "title": "Juli er vinter",
+      "text": "På Mauritius er juli og august de kaldeste månedene. Likevel er det 21–22 grader i snitt. Det er varmest i januar og februar.",
+      "sources": [
+        "snl-klima-pa-mauritius"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,222 @@
+{
+  "id": "zambia",
+  "order": 112,
+  "name": "Zambia",
+  "label": "Land i det sørlige Afrika",
+  "place": "zambia",
+  "status": "draft",
+  "accent": "#8fe0a0",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Lusaka",
+      "sources": [
+        "snl-lusaka"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "21,9 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "752 612 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "2329 m",
+      "sources": [
+        "snl-zambia"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Kobber",
+      "sources": [
+        "wits-zmb"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-zambia.webp",
+    "caption": "Det meste er høyslette. Zambezi renner langs grensen i sør.",
+    "credit": "atlas-kart-terreng"
+  },
+  "facts": [
+    {
+      "id": "zambia-1",
+      "title": "Røyken som tordner",
+      "text": "Victoriafallene ligger på grensen mellom Zambia og Zimbabwe. Folk der kalte fossen Mosi-oa-Tunya, som betyr «røyken som tordner». Vannet faller over hundre meter rett ned i en kløft.",
+      "sources": [
+        "snl-zambia",
+        "snl-victoriafallene"
+      ]
+    },
+    {
+      "id": "zambia-2",
+      "title": "Verdens eldste maling",
+      "text": "I en hule ved Lusaka har forskere funnet fargestoff som er 350 000–400 000 år gammelt. Kanskje brukte fortidsmenneskene det til å male kroppen eller veggene.",
+      "sources": [
+        "snl-zambia"
+      ]
+    },
+    {
+      "id": "zambia-3",
+      "title": "Hodeskallen fra Kabwe",
+      "text": "I 1921 ble det funnet en svært gammel hodeskalle i byen Kabwe. Trolig er den mellom 125 000 og 200 000 år gammel. Den kalles rhodesiamennesket.",
+      "sources": [
+        "snl-kabwe"
+      ]
+    },
+    {
+      "id": "zambia-4",
+      "title": "Landet fikk navn etter elva",
+      "text": "Zambia har navn etter Zambezi, den fjerde lengste elva i Afrika. Den er 2736 kilometer lang og renner helt til Indiahavet.",
+      "sources": [
+        "snl-zambia",
+        "snl-zambezi"
+      ]
+    },
+    {
+      "id": "zambia-5",
+      "title": "750 fugler, én helt egen",
+      "text": "Det er sett over 750 fuglearter i Zambia. Men bare én av dem finnes ingen andre steder. Den heter fregneskjeggfugl.",
+      "sources": [
+        "snl-dyreliv-i-zambia"
+      ]
+    },
+    {
+      "id": "zambia-6",
+      "title": "Rock fra gruvebyene",
+      "text": "På 1970-tallet laget ungdom i gruvebyene i Zambia sin egen rock. Den heter zamrock og har høye gitarer. Et av bandene heter Witch, som betyr heks.",
+      "sources": [
+        "snl-zambia"
+      ]
+    },
+    {
+      "id": "zambia-7",
+      "title": "Ett land, 72 folk",
+      "text": "«Ett Zambia, ett folk» står det i våpenet til Zambia. Det skal minne landets 72 folkegrupper på at de må holde sammen.",
+      "sources": [
+        "snl-zambias-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "zambia-8",
+      "title": "Ørnen i hjørnet",
+      "text": "På de fleste flagg er symbolet i midten eller ved stanga. I Zambia flyr en fiskeørn ytterst til høyre, over striper i rødt, svart og oransje.",
+      "sources": [
+        "snl-zambias-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "zambia-9",
+      "title": "Kobber i hundrevis av år",
+      "text": "I Zambia har folk hentet kobber ut av jorda siden rundt år 500. I 2023 var kobber fortsatt den største varen landet solgte til utlandet.",
+      "sources": [
+        "snl-zambias-historie",
+        "wits-zmb"
+      ]
+    },
+    {
+      "id": "zambia-10",
+      "title": "En innsjø laget av mennesker",
+      "text": "Demningen Kariba er 128 meter høy og stenger elva Zambezi. Bak den ligger en innsjø på 280 kilometer. Nesten 60 000 mennesker måtte flytte da den ble laget.",
+      "sources": [
+        "snl-kariba"
+      ]
+    },
+    {
+      "id": "zambia-11",
+      "title": "Verdensmester i hekk",
+      "text": "Samuel Matete fra Zambia ble verdensmester på 400 meter hekk i 1991. Det er det samme løpet som Karsten Warholm har vunnet i VM tre ganger.",
+      "sources": [
+        "snl-friidrett-verdensmestere-menn",
+        "snl-karsten-warholm"
+      ]
+    },
+    {
+      "id": "zambia-12",
+      "title": "Antilopen som går på myra",
+      "text": "Sitatungaen er en antilope som lever i sumper i Zambia. Den har lange, spredte klauver, så den ikke synker ned i den bløte bakken.",
+      "sources": [
+        "snl-sitatunga",
+        "snl-dyreliv-i-zambia"
+      ]
+    },
+    {
+      "id": "zambia-13",
+      "title": "Park større enn et fylke",
+      "text": "Kafue nasjonalpark er på 22 400 kvadratkilometer. Det er mye større enn hele Møre og Romsdal. Elva Kafue renner gjennom parken, og dyrelivet er rikt.",
+      "sources": [
+        "snl-kafue",
+        "snl-more-og-romsdal"
+      ]
+    },
+    {
+      "id": "zambia-14",
+      "title": "Mannen fra Skottland",
+      "text": "I 1855 så David Livingstone den store fossen i Zambezi. Han kalte den opp etter dronning Victoria. Byen like ved fossen heter Livingstone.",
+      "sources": [
+        "snl-zambia",
+        "snl-livingstone"
+      ]
+    },
+    {
+      "id": "zambia-15",
+      "title": "Norges venn siden 1967",
+      "text": "Zambia er et av landene Norge har gitt hjelp lengst. Det startet i 1967. Norge har blant annet hjulpet landet med å bygge ut strøm fra vannkraft.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-zambia"
+      ]
+    },
+    {
+      "id": "zambia-16",
+      "title": "Åtte naboer",
+      "text": "Zambia har ikke kyst, men grenser til åtte andre land. Den korteste grensen, mot Botswana, er bare rundt 150 meter lang.",
+      "sources": [
+        "snl-zambia"
+      ]
+    },
+    {
+      "id": "zambia-17",
+      "title": "President i 27 år",
+      "text": "Kenneth Kaunda var lærer før han ble Zambias første president i 1964. Han styrte til 1991. Da tapte han et fritt valg og gikk av.",
+      "sources": [
+        "snl-kenneth-kaunda"
+      ],
+      "note": "1991-1964 = 27"
+    },
+    {
+      "id": "zambia-18",
+      "title": "Navn fra en høvding",
+      "text": "Hovedstaden Lusaka har navn etter en høvding og landsbyen hans. Byen begynte som et lite stoppested på jernbanen nordover fra Sør-Afrika.",
+      "sources": [
+        "snl-lusaka"
+      ]
+    },
+    {
+      "id": "zambia-19",
+      "title": "Svaret kommer fra alle",
+      "text": "I mange sanger fra Zambia synger én person en linje, og så svarer alle de andre i neste linje. Trommer hører også med.",
+      "sources": [
+        "snl-zambia"
+      ]
+    },
+    {
+      "id": "zambia-20",
+      "title": "Svalt om vinteren",
+      "text": "Zambia ligger i tropene, men mesteparten av landet er høyslette. Derfor er det ganske kjølig her fra mai til august.",
+      "sources": [
+        "snl-zambia"
+      ]
+    }
+  ]
+}

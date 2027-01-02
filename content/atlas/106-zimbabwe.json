@@ -1,0 +1,225 @@
+{
+  "id": "zimbabwe",
+  "order": 106,
+  "name": "Zimbabwe",
+  "label": "Land i det sørlige Afrika",
+  "place": "zimbabwe",
+  "status": "draft",
+  "accent": "#f6d36b",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Harare",
+      "sources": [
+        "snl-harare"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "17 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "390 760 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "2592 m",
+      "sources": [
+        "snl-zimbabwe"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Gull",
+      "sources": [
+        "wits-zwe"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-zimbabwe.webp",
+    "caption": "Elva Zambezi er grense i nord. De høyeste fjellene ligger i øst.",
+    "credit": "atlas-kart-terreng"
+  },
+  "facts": [
+    {
+      "id": "zimbabwe-1",
+      "title": "Byen som ga navn til landet",
+      "text": "Store Zimbabwe er ruinene av en gammel by. Murene er opptil ni meter høye og er bygd av granitt uten mørtel. De fleste er fra 1300- og 1400-tallet.",
+      "sources": [
+        "snl-zimbabwe-ruinsted"
+      ]
+    },
+    {
+      "id": "zimbabwe-2",
+      "title": "Røyken som buldrer",
+      "text": "Victoriafallene ligger på grensen mellom Zimbabwe og Zambia. Vannet faller 108 meter. Folk der kaller fossen «Mosi-oa-tunya», som betyr buldrende røyk.",
+      "sources": [
+        "snl-victoriafallene"
+      ]
+    },
+    {
+      "id": "zimbabwe-3",
+      "title": "Fra svømmehallen til toppen av OL",
+      "text": "Kirsty Coventry fra Zimbabwe vant OL-gull i svømming i 2004 og 2008. I 2025 ble hun sjef for hele OL, som første kvinne og første afrikaner.",
+      "sources": [
+        "snl-den-internasjonale-olympiske-komiti",
+        "snl-svomming-olympiske-mestere"
+      ]
+    },
+    {
+      "id": "zimbabwe-4",
+      "title": "Fuglen på flagget",
+      "text": "På flagget til Zimbabwe sitter en gul fugl. Den er laget etter gamle fugler skåret i kleberstein, som ble funnet i ruinene av Store Zimbabwe.",
+      "sources": [
+        "snl-zimbabwes-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "zimbabwe-5",
+      "title": "Da pengene mistet verdien",
+      "text": "Fra 2005 til 2009 steg prisene i Zimbabwe så fort at pengene nesten ble verdiløse. Til slutt tok landet i bruk amerikanske dollar i stedet.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-zimbabwe"
+      ]
+    },
+    {
+      "id": "zimbabwe-6",
+      "title": "Piano for tomlene",
+      "text": "Mbira er et lite instrument med tynne metalltunger på et trestykke. Du spiller med tomlene. Shonafolket i Zimbabwe er kjent for å være svært gode på det.",
+      "sources": [
+        "snl-mbira",
+        "snl-musikk-i-zimbabwe"
+      ]
+    },
+    {
+      "id": "zimbabwe-7",
+      "title": "En sjø laget av mennesker",
+      "text": "Karibademningen er 128 meter høy. Bak den ligger en innsjø som er 280 kilometer lang. Zimbabwe og Zambia har hvert sitt kraftverk der.",
+      "sources": [
+        "snl-kariba"
+      ]
+    },
+    {
+      "id": "zimbabwe-8",
+      "title": "Seksten offisielle språk",
+      "text": "Zimbabwe fikk ny grunnlov i 2013. Den sier at landet har 16 offisielle språk. De største er engelsk, shona og ndebele.",
+      "sources": [
+        "snl-zimbabwe"
+      ],
+      "note": "3+13 = 16"
+    },
+    {
+      "id": "zimbabwe-9",
+      "title": "Forfatteren fra farmen",
+      "text": "Doris Lessing vokste opp på en farm i det som nå er Zimbabwe. Hun skrev romaner om livet der og fikk Nobelprisen i litteratur i 2007.",
+      "sources": [
+        "snl-doris-lessing"
+      ]
+    },
+    {
+      "id": "zimbabwe-10",
+      "title": "Fra helt til enehersker",
+      "text": "Robert Mugabe kjempet for et fritt Zimbabwe og ble leder i 1980. Han satt i 37 år og slo hardt ned på motstandere. I 2017 tvang militæret ham til å gå.",
+      "sources": [
+        "snl-robert-mugabe",
+        "snl-zimbabwe"
+      ],
+      "note": "2017-1980 = 37"
+    },
+    {
+      "id": "zimbabwe-11",
+      "title": "Steinhoggerne",
+      "text": "Siden 1950-tallet har kunstnere fra shonafolket blitt berømte for skulpturer i stein. Mange har store hoder og hender og runde, myke former.",
+      "sources": [
+        "snl-shona",
+        "snl-kunst-i-zimbabwe"
+      ]
+    },
+    {
+      "id": "zimbabwe-12",
+      "title": "Malerier på fjellveggen",
+      "text": "San-folket har malt bilder i huler i Zimbabwe. De eldste er over 5000 år gamle, eldre enn pyramidene i Egypt.",
+      "sources": [
+        "snl-zimbabwe",
+        "snl-pyramidene"
+      ]
+    },
+    {
+      "id": "zimbabwe-13",
+      "title": "Runde hus",
+      "text": "På landet i Zimbabwe bor mange familier i en klynge med runde leirhus. Hvert hus er ett rom. Ett kan være kjøkken og et annet soverom.",
+      "sources": [
+        "snl-kunst-i-zimbabwe"
+      ]
+    },
+    {
+      "id": "zimbabwe-14",
+      "title": "Landet som het noe annet",
+      "text": "Før 1980 het landet Rhodesia, etter Cecil Rhodes, som ville ha mest mulig av Afrika for Storbritannia. Et lite, hvitt mindretall styrte.",
+      "sources": [
+        "snl-zimbabwe",
+        "snl-cecil-rhodes"
+      ]
+    },
+    {
+      "id": "zimbabwe-15",
+      "title": "Norge støttet kampen",
+      "text": "Norge ga mye penger til dem som kjempet for et fritt Zimbabwe. Året etter at landet ble selvstendig, åpnet Norge ambassade i Harare.",
+      "sources": [
+        "snl-zimbabwe"
+      ]
+    },
+    {
+      "id": "zimbabwe-16",
+      "title": "Over 600 fugler",
+      "text": "I Zimbabwe er det sett mer enn 660 fuglearter. Her lever også elefanter, sjiraffer og løver, og 180 arter av krypdyr.",
+      "sources": [
+        "snl-dyreliv-i-zimbabwe"
+      ]
+    },
+    {
+      "id": "zimbabwe-17",
+      "title": "Tobakk og gull",
+      "text": "I 2023 solgte Zimbabwe mest gull til utlandet, og nest mest tobakk. Landet er et av dem som dyrker mest tobakk i verden.",
+      "sources": [
+        "wits-zwe",
+        "snl-zimbabwe"
+      ]
+    },
+    {
+      "id": "zimbabwe-18",
+      "title": "Kjølig i tropene",
+      "text": "Zimbabwe ligger i tropene, men så høyt at det sjelden blir svært varmt. I Harare er snittet 18 grader gjennom året. Byen ligger 1490 meter over havet.",
+      "sources": [
+        "snl-harare",
+        "snl-zimbabwe"
+      ]
+    },
+    {
+      "id": "zimbabwe-19",
+      "title": "Boka om Tambu",
+      "text": "Tsitsi Dangarembga fra Zimbabwe har skrevet tre bøker om jenta Tambu, som kjemper for å få gå på skole og bli seg selv. Den første kom i 1988.",
+      "sources": [
+        "snl-tsitsi-dangarembga"
+      ]
+    },
+    {
+      "id": "zimbabwe-20",
+      "title": "Folket fra sør",
+      "text": "Nesten alle i Zimbabwe er shona eller ndebele. Ndebelene kom fra Sør-Afrika på 1830-tallet og er i slekt med zuluene.",
+      "sources": [
+        "snl-zimbabwe",
+        "snl-matabeleland"
+      ]
+    }
+  ]
+}

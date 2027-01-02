@@ -1,0 +1,225 @@
+{
+  "id": "angola",
+  "order": 113,
+  "name": "Angola",
+  "label": "Land på vestkysten av Afrika",
+  "place": "angola",
+  "status": "draft",
+  "accent": "#ffc97a",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Luanda",
+      "sources": [
+        "snl-luanda"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "39,0 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "1 246 700 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Språk",
+      "value": "Portugisisk",
+      "sources": [
+        "snl-angola"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Olje",
+      "sources": [
+        "wits-ago"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-angola.webp",
+    "caption": "Det lille området lengst nord er Cabinda, som også hører til Angola.",
+    "credit": "atlas-kart-terreng"
+  },
+  "facts": [
+    {
+      "id": "angola-1",
+      "title": "Dronningen som aldri ga seg",
+      "text": "Dronning Nzinga kjempet mot portugiserne i rundt tretti år på 1600-tallet. De tok folket hennes som slaver. Da hun ble jaget bort, tok hun makten i naboriket.",
+      "sources": [
+        "snl-nzinga"
+      ]
+    },
+    {
+      "id": "angola-2",
+      "title": "Norsk olje i Angola",
+      "text": "Angola lever av olje, og norske selskaper har lett etter olje der siden 1990-tallet. I 2018 hentet Equinor opp rundt 200 000 fat om dagen utenfor kysten.",
+      "sources": [
+        "snl-angola",
+        "snl-okonomi-og-naringsliv-i-angola"
+      ]
+    },
+    {
+      "id": "angola-3",
+      "title": "Nasjonaldyret med sabel",
+      "text": "Den store sabelantilopen finnes bare i Angola. Hornene er krumme som en sabel og kan bli over halvannen meter. Det er trolig bare noen hundre igjen.",
+      "sources": [
+        "snl-angola",
+        "snl-sabelantilope"
+      ]
+    },
+    {
+      "id": "angola-4",
+      "title": "Samba kommer herfra",
+      "text": "Slaver fra Angola tok med seg musikken sin over Atlanterhavet. Derfor er det spor av Angola i samba fra Brasil, og i kampdansen capoeira.",
+      "sources": [
+        "snl-musikk-i-angola",
+        "snl-capoeira"
+      ]
+    },
+    {
+      "id": "angola-5",
+      "title": "Norsk klippfisk på bordet",
+      "text": "Norge har solgt mye sjømat til Angola, og særlig klippfisk. Portugiserne styrte landet lenge, og også i Portugal er klippfisk mye brukt.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-angola",
+        "snl-angola",
+        "snl-klippfisk"
+      ]
+    },
+    {
+      "id": "angola-6",
+      "title": "Miner i jorda",
+      "text": "Etter krigen lå det mange miner igjen i jorda i Angola. Norsk Folkehjelp har vært med på å finne dem og ta dem bort.",
+      "sources": [
+        "snl-angola"
+      ]
+    },
+    {
+      "id": "angola-7",
+      "title": "Krig i 27 år",
+      "text": "Angola ble fritt fra Portugal i 1975. Men så begynte de som hadde kjempet for friheten, å krige mot hverandre. Først i 2002 ble det fred.",
+      "sources": [
+        "snl-angola",
+        "snl-angolas-historie"
+      ],
+      "note": "2002-1975 = 27"
+    },
+    {
+      "id": "angola-8",
+      "title": "En bit for seg selv",
+      "text": "Cabinda hører til Angola, men ligger atskilt fra resten av landet. Mellom ligger en 32 kilometer bred stripe av Kongo. Utenfor kysten ble det funnet olje i 1967.",
+      "sources": [
+        "snl-cabinda"
+      ]
+    },
+    {
+      "id": "angola-9",
+      "title": "Arbeidsredskap på flagget",
+      "text": "På flagget til Angola er det et halvt tannhjul og en stor kniv som kalles machete. De står for arbeiderne og bøndene.",
+      "sources": [
+        "snl-angolas-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "angola-10",
+      "title": "En by som vokste og vokste",
+      "text": "I og rundt hovedstaden Luanda bodde det rundt 10 millioner mennesker i 2025. Under den lange krigen flyttet svært mange til byene.",
+      "sources": [
+        "snl-luanda",
+        "snl-angola"
+      ]
+    },
+    {
+      "id": "angola-11",
+      "title": "Et misforstått navn",
+      "text": "«Ngola» var tittelen til en konge i området. Portugiserne trodde det var navnet på landet. Slik ble det hetende Angola.",
+      "sources": [
+        "snl-angola"
+      ]
+    },
+    {
+      "id": "angola-12",
+      "title": "Et mektig kongerike",
+      "text": "Kongeriket Kongo var stort og mektig da portugiserne kom i 1482. Hovedstaden lå nord i dagens Angola. Kongen ble kristen i 1491.",
+      "sources": [
+        "snl-kongeriket-kongo",
+        "snl-angola"
+      ]
+    },
+    {
+      "id": "angola-13",
+      "title": "Lege og første president",
+      "text": "Agostinho Neto var lege og ledet kampen for frihet. Da de siste portugisiske soldatene reiste i november 1975, ble han Angolas første president.",
+      "sources": [
+        "snl-agostinho-neto"
+      ]
+    },
+    {
+      "id": "angola-14",
+      "title": "Elefantene flytter tilbake",
+      "text": "Under krigen ble det nesten tomt for ville dyr i Angola. Etterpå har folk prøvd å få elefanter og andre dyr tilbake.",
+      "sources": [
+        "snl-angola"
+      ]
+    },
+    {
+      "id": "angola-15",
+      "title": "Planten som lever i tusen år",
+      "text": "Sør i Angola vokser welwitschia. Den tåler ørkenen fordi den får fukt fra tåke. Den har bare to blader, og de vokser så lenge planten lever.",
+      "sources": [
+        "snl-welwitschia"
+      ]
+    },
+    {
+      "id": "angola-16",
+      "title": "Regnskog og ørken",
+      "text": "Helt nord i Angola er det regnskog, og helt sør er det ørken. Midt i landet ligger en stor høyslette der det er mildere vær.",
+      "sources": [
+        "snl-angola"
+      ]
+    },
+    {
+      "id": "angola-17",
+      "title": "Over tjue språk",
+      "text": "Portugisisk er det offisielle språket i Angola, men folk snakker også minst tjue andre språk. Umbundu er det største av dem.",
+      "sources": [
+        "snl-angola"
+      ]
+    },
+    {
+      "id": "angola-18",
+      "title": "President i 38 år",
+      "text": "José Eduardo dos Santos var president i Angola fra 1979 til 2017. Da han gikk av, hadde få presidenter i verden sittet lenger.",
+      "sources": [
+        "snl-josi-eduardo-dos-santos"
+      ],
+      "note": "2017-1979 = 38"
+    },
+    {
+      "id": "angola-19",
+      "title": "Diamanter i skyggen av oljen",
+      "text": "Angola selger også naturgass og diamanter til andre land. Men olje var den klart største varen i 2023, så alt avhenger av oljeprisen.",
+      "sources": [
+        "wits-ago",
+        "snl-okonomi-og-naringsliv-i-angola"
+      ]
+    },
+    {
+      "id": "angola-20",
+      "title": "Nesten annenhver er et barn",
+      "text": "I 2025 var 44 prosent av dem som bodde i Angola, under 15 år. Det vil si at nesten annenhver person du møter der, er et barn.",
+      "sources": [
+        "vb-under-15"
+      ]
+    }
+  ]
+}

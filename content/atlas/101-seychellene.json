@@ -1,0 +1,224 @@
+{
+  "id": "seychellene",
+  "order": 101,
+  "name": "Seychellene",
+  "label": "Øyrike i Indiahavet",
+  "place": "seychellene",
+  "compare": {
+    "place": "hitra",
+    "name": "Hitra"
+  },
+  "status": "draft",
+  "accent": "#f7d774",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Victoria",
+      "sources": [
+        "snl-victoria-seychellene"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "123 000",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "457 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "905 m",
+      "sources": [
+        "snl-seychellene"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Tunfisk på boks",
+      "sources": [
+        "wits-syc"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-seychellene.webp",
+    "caption": "Kartet viser øyene rundt Mahé. De andre ligger lenger sørvest.",
+    "credit": "atlas-kart-terreng-smaa"
+  },
+  "facts": [
+    {
+      "id": "seychellene-1",
+      "title": "Verdens største frø",
+      "text": "Seychellpalmen har de største frøene i hele planteriket. De kan bli en halv meter lange og veie opptil 30 kilo. Det tar sju til åtte år før de er modne.",
+      "sources": [
+        "snl-coco-de-mer",
+        "snl-seychellpalme"
+      ]
+    },
+    {
+      "id": "seychellene-2",
+      "title": "Nøtta fra havets bunn",
+      "text": "Lenge før noen fant seychellpalmen, drev de store frøene i land i India. Folk trodde at de kom fra et tre på havets bunn. Derfor heter de «coco de mer», kokosnøtt fra havet.",
+      "sources": [
+        "snl-coco-de-mer"
+      ]
+    },
+    {
+      "id": "seychellene-3",
+      "title": "Skilpadda som tygger gress",
+      "text": "På Aldabraøyene lever kjempeskilpadder som kan veie 250 kilo. De spiser gress og urter. En av dem ble minst 188 år gammel i fangenskap.",
+      "sources": [
+        "snl-aldabrakjempeskilpadde"
+      ]
+    },
+    {
+      "id": "seychellene-4",
+      "title": "Drev 500 kilometer til havs",
+      "text": "En kjempeskilpadde fra Aldabraøyene har drevet helt til kysten av Tanzania. Det er rundt 500 kilometer, og den overlevde turen.",
+      "sources": [
+        "snl-aldabrakjempeskilpadde"
+      ]
+    },
+    {
+      "id": "seychellene-5",
+      "title": "Minst i Afrika",
+      "text": "Seychellene er det minste landet i Afrika, både i areal og folketall. Det bodde 123 000 mennesker der i 2025. Norge hadde 45 ganger så mange.",
+      "sources": [
+        "snl-seychellene",
+        "vb-folketall"
+      ],
+      "note": "5,6 mill/0,1227 mill = 45"
+    },
+    {
+      "id": "seychellene-6",
+      "title": "Oppkalt etter en finansminister",
+      "text": "Seychellene har navn etter Jean Moreau de Séchelles. Han passet på pengene til den franske kongen Ludvig 15. på 1700-tallet.",
+      "sources": [
+        "snl-seychellene"
+      ]
+    },
+    {
+      "id": "seychellene-7",
+      "title": "Øyer av granitt",
+      "text": "De største øyene på Seychellene er av granitt, med fjell midt på og lyse strender rundt. De andre er lave øyer av korall, og mange av dem mangler drikkevann.",
+      "sources": [
+        "snl-seychellene"
+      ]
+    },
+    {
+      "id": "seychellene-8",
+      "title": "Den minste hovedstaden",
+      "text": "Victoria er den minste hovedstaden i Afrika. Den fikk navnet i 1838, etter dronningen i Storbritannia. Det bodde under 30 000 der i 2022.",
+      "sources": [
+        "snl-victoria-seychellene"
+      ]
+    },
+    {
+      "id": "seychellene-9",
+      "title": "Fem stråler på flagget",
+      "text": "Flagget til Seychellene har fem farger som stråler ut fra det ene hjørnet. Fargene kommer fra landets to viktigste politiske partier.",
+      "sources": [
+        "snl-seychellenes-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "seychellene-10",
+      "title": "Ingen bodde her",
+      "text": "Det bodde ingen på Seychellene før Frankrike slo seg ned der på 1700-tallet. Mange som bor der nå, stammer fra slaver som ble tatt med fra Afrika.",
+      "sources": [
+        "snl-seychellenes-historie",
+        "snl-seychellene"
+      ]
+    },
+    {
+      "id": "seychellene-11",
+      "title": "Pirater på besøk",
+      "text": "Før Frankrike tok øyene i 1756, ble Seychellene brukt av pirater. Sjøfolk fra Arabia kjente trolig til øyene lenge før europeerne kom.",
+      "sources": [
+        "snl-seychellene"
+      ]
+    },
+    {
+      "id": "seychellene-12",
+      "title": "Frosker på én centimeter",
+      "text": "De minste seychellfroskene er bare én centimeter lange. De finnes ingen andre steder. Hos noen av dem rir rumpetrollene på ryggen til de voksne.",
+      "sources": [
+        "snl-seychellfrosker"
+      ]
+    },
+    {
+      "id": "seychellene-13",
+      "title": "Flaggermus var de eneste",
+      "text": "Flaggermus er de eneste pattedyrene som kom til Seychellene uten hjelp fra mennesker. Siden kom katter og rotter med skipene og utryddet flere dyr.",
+      "sources": [
+        "snl-seychellene"
+      ]
+    },
+    {
+      "id": "seychellene-14",
+      "title": "Det egne språket",
+      "text": "Nesten alle på Seychellene snakker seselwa. Det er et kreolspråk, og barna lærer på seselwa de første årene på skolen. Engelsk og fransk er også offisielle språk.",
+      "sources": [
+        "snl-seychellene"
+      ]
+    },
+    {
+      "id": "seychellene-15",
+      "title": "Egne penger",
+      "text": "Seychellene er det minste landet i verden som har sine egne penger. De heter seychelliske rupi. I 2025 bodde det bare 123 000 mennesker i landet.",
+      "sources": [
+        "snl-seychellene",
+        "vb-folketall"
+      ]
+    },
+    {
+      "id": "seychellene-16",
+      "title": "Rikest per innbygger",
+      "text": "Folk reiser til Seychellene for å bade og se naturen. Turisme og tunfisk gjorde at landet i 2026 var ventet å være det rikeste i Afrika, målt per innbygger.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-pa-seychellene"
+      ]
+    },
+    {
+      "id": "seychellene-17",
+      "title": "En av de store fugleflokkene",
+      "text": "På Seychellene er noen av verdens største kolonier av sjøfugl. Her hekker suler, fregattfugler og tropikkfugler. Over 200 fuglearter er sett på øyene.",
+      "sources": [
+        "snl-seychellene"
+      ]
+    },
+    {
+      "id": "seychellene-18",
+      "title": "Fredet i 1890",
+      "text": "Seychellpalmen holdt på å bli hogd og brent bort. Derfor ble en del av skogen på øya Praslin fredet så tidlig som i 1890. Nå vokser palmen vilt på bare to øyer.",
+      "sources": [
+        "snl-seychellpalme"
+      ]
+    },
+    {
+      "id": "seychellene-19",
+      "title": "Sega og polka",
+      "text": "I musikken på Seychellene møtes rytmer fra Afrika, India og Europa. Folk danser både sega og polka, og kreolkulturen feires med en egen festival hvert år.",
+      "sources": [
+        "snl-seychellene"
+      ]
+    },
+    {
+      "id": "seychellene-20",
+      "title": "Nesten alle på én øy",
+      "text": "I 2022 bodde 88 prosent av folket på Seychellene på øya Mahé. Den er 26 kilometer lang og har landets høyeste fjell, på 905 meter.",
+      "sources": [
+        "snl-seychellene",
+        "snl-mahi"
+      ]
+    }
+  ]
+}

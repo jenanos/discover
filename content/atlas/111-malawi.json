@@ -1,0 +1,222 @@
+{
+  "id": "malawi",
+  "order": 111,
+  "name": "Malawi",
+  "label": "Land sørøst i Afrika",
+  "place": "malawi",
+  "status": "draft",
+  "accent": "#ff9f8a",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Lilongwe",
+      "sources": [
+        "snl-lilongwe"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "22,2 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "118 484 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Største innsjø",
+      "value": "Malawisjøen",
+      "sources": [
+        "snl-malawisjoen"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Tobakk",
+      "sources": [
+        "wits-mwi"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-malawi.webp",
+    "caption": "Malawisjøen følger hele østsiden av landet.",
+    "credit": "atlas-kart-terreng"
+  },
+  "facts": [
+    {
+      "id": "malawi-1",
+      "title": "Landet som heter flammer",
+      "text": "Navnet Malawi betyr «flammene». Det handler om lyset som glitrer i Malawisjøen. Den er så stor at den fyller omtrent en femdel av landet.",
+      "sources": [
+        "snl-malawi"
+      ]
+    },
+    {
+      "id": "malawi-2",
+      "title": "Dypere enn havet",
+      "text": "Malawisjøen ligger 474 meter over havet, men er 704 meter dyp. Bunnen ligger altså godt under havnivå. Bare én innsjø i Afrika er dypere.",
+      "sources": [
+        "snl-malawisjoen",
+        "snl-malawis-geografi"
+      ],
+      "note": "704-474 = 230"
+    },
+    {
+      "id": "malawi-3",
+      "title": "Nesten bare egne fisker",
+      "text": "I Malawisjøen har det utviklet seg flere hundre fiskearter som ikke finnes andre steder. Mange er ciklider, som også er populære akvariefisker i Norge.",
+      "sources": [
+        "snl-ciklider"
+      ]
+    },
+    {
+      "id": "malawi-4",
+      "title": "Mor passer på",
+      "text": "Ciklidene er kjent for å ta godt vare på ungene sine. Som regel er det hunnen som gjør mest av jobben med egg og yngel.",
+      "sources": [
+        "snl-ciklider"
+      ]
+    },
+    {
+      "id": "malawi-5",
+      "title": "Gikk for å få gå på skole",
+      "text": "Legson Kayira fra Malawi gikk til fots helt til Sudan fordi han ville ta utdanning i USA. I 1965 kom boka hans om turen, «I Will Try».",
+      "sources": [
+        "snl-malawis-litteratur"
+      ]
+    },
+    {
+      "id": "malawi-6",
+      "title": "Tobakk, te og peanøtter",
+      "text": "Tobakk var den største varen Malawi solgte til utlandet i 2023. Te og peanøtter er også viktige. De fleste i landet lever av å dyrke jorda.",
+      "sources": [
+        "wits-mwi",
+        "snl-malawi"
+      ]
+    },
+    {
+      "id": "malawi-7",
+      "title": "Sola står opp på flagget",
+      "text": "Flagget til Malawi har en rød sol som er på vei opp. I 2010 ble den byttet med en hel sol for å vise at landet hadde kommet langt. To år senere var den gamle tilbake.",
+      "sources": [
+        "snl-malawis-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "malawi-8",
+      "title": "President over natta",
+      "text": "Joyce Banda ble president i Malawi i 2012, da presidenten plutselig døde. Hun er den første kvinnen i jobben, og satt til 2014.",
+      "sources": [
+        "snl-malawi",
+        "snl-joyce-banda"
+      ]
+    },
+    {
+      "id": "malawi-9",
+      "title": "Hjem etter 40 år",
+      "text": "Hastings Banda bodde over 40 år i utlandet og ble lege. Så reiste han hjem til Malawi og ble landets første president. Han styrte strengt helt til 1994.",
+      "sources": [
+        "snl-hastings-kamuzu-banda"
+      ]
+    },
+    {
+      "id": "malawi-10",
+      "title": "Alle måtte være medlem",
+      "text": "Under president Banda fantes det bare ett lovlig parti i Malawi. Alle voksne måtte være medlemmer og gå med medlemskortet på seg.",
+      "sources": [
+        "snl-hastings-kamuzu-banda"
+      ]
+    },
+    {
+      "id": "malawi-11",
+      "title": "To øyer hos naboen",
+      "text": "Øyene Likoma og Chizumulu ligger i den delen av Malawisjøen som hører til Mosambik. Likevel er de en del av Malawi.",
+      "sources": [
+        "snl-malawi"
+      ]
+    },
+    {
+      "id": "malawi-12",
+      "title": "Uenige om en innsjø",
+      "text": "Malawi og Tanzania er uenige om hvor grensen går i Malawisjøen. Tanzania vil ha den midt i sjøen. Malawi mener den følger stranda på den andre siden.",
+      "sources": [
+        "snl-malawi"
+      ]
+    },
+    {
+      "id": "malawi-13",
+      "title": "En norsk ambassade",
+      "text": "Norge åpnet ambassade i hovedstaden Lilongwe i 1996. Norge har gitt mye hjelp til skoler og helse i Malawi, og særlig til at jenter får gå på skole.",
+      "sources": [
+        "snl-malawi"
+      ]
+    },
+    {
+      "id": "malawi-14",
+      "title": "Halvparten er barn",
+      "text": "Omtrent halvparten av alle som bodde i Malawi i 2026, var under 18 år. Landet er også et av de tettest befolkede i Afrika.",
+      "sources": [
+        "snl-malawi"
+      ]
+    },
+    {
+      "id": "malawi-15",
+      "title": "Tilbake på skolebenken",
+      "text": "I 2015 fikk Malawi strengere lover mot at barn gifter seg. Etter det har hundretusener av barn fått ekteskapet opphevet og kommet tilbake på skolen.",
+      "sources": [
+        "snl-malawi"
+      ]
+    },
+    {
+      "id": "malawi-16",
+      "title": "Livingstone ved sjøen",
+      "text": "Den skotske oppdageren David Livingstone kom til Malawisjøen i 1859. Etter ham fulgte skotske misjonærer, og i 1907 ble landet kalt Nyasaland av britene.",
+      "sources": [
+        "snl-malawis-historie",
+        "snl-malawi"
+      ]
+    },
+    {
+      "id": "malawi-17",
+      "title": "Sju hundre fugler",
+      "text": "Det er sett rundt 700 fuglearter i Malawi. En av dem er sekretærfuglen, en rovfugl med lange bein som jakter til fots.",
+      "sources": [
+        "snl-dyreliv-i-malawi",
+        "snl-sekretarfugl"
+      ]
+    },
+    {
+      "id": "malawi-18",
+      "title": "Musikk med tomlene",
+      "text": "I Malawi spiller folk på kalimba. Det er et lite instrument av tre med tunger av metall som du knipser på med tomlene.",
+      "sources": [
+        "snl-musikk-i-malawi",
+        "snl-mbira"
+      ]
+    },
+    {
+      "id": "malawi-19",
+      "title": "Et fjell midt på sletta",
+      "text": "Mulanje er det høyeste fjellet i Malawi. Toppen Sapitwa er over 3000 meter høy, altså høyere enn noe fjell i Norge.",
+      "sources": [
+        "snl-malawis-geografi",
+        "snl-galdhopiggen"
+      ]
+    },
+    {
+      "id": "malawi-20",
+      "title": "Fossefall blir strøm",
+      "text": "Elva Shire renner ut av Malawisjøen og faller nesten 400 meter på veien sørover. Kraftverk i elva lager strøm av vannet, slik vi gjør i Norge.",
+      "sources": [
+        "snl-malawis-geografi"
+      ]
+    }
+  ]
+}

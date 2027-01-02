@@ -1,0 +1,220 @@
+{
+  "id": "madagaskar",
+  "order": 108,
+  "name": "Madagaskar",
+  "label": "Øyrike i Indiahavet",
+  "place": "madagaskar",
+  "status": "draft",
+  "accent": "#f2a58c",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Antananarivo",
+      "sources": [
+        "snl-antananarivo"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "32,7 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "591 896 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Lemurarter",
+      "value": "Over 100",
+      "sources": [
+        "snl-lemurer"
+      ]
+    },
+    {
+      "label": "Største rovdyr",
+      "value": "Fossa",
+      "sources": [
+        "snl-fossa"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-madagaskar.webp",
+    "caption": "Regnskogen ligger i øst. Der er også kysten nesten helt rett.",
+    "credit": "atlas-kart-terreng"
+  },
+  "facts": [
+    {
+      "id": "madagaskar-1",
+      "title": "Her bor lemurene",
+      "text": "Lemurer finnes naturlig bare på Madagaskar. Det er over 100 arter av dem. De har utviklet seg her i 65 millioner år, langt unna alle andre aper.",
+      "sources": [
+        "snl-lemurer"
+      ]
+    },
+    {
+      "id": "madagaskar-2",
+      "title": "Tre meter høy fugl",
+      "text": "På Madagaskar levde det elefantfugler som var tre meter høye og veide rundt 640 kilo. De er de største fuglene vi kjenner. Mennesker utryddet dem for omtrent 1000 år siden.",
+      "sources": [
+        "snl-elefantfugler"
+      ]
+    },
+    {
+      "id": "madagaskar-3",
+      "title": "Et egg som 160 egg",
+      "text": "Det største egget vi kjenner fra en elefantfugl rommet rundt ni liter. Det er like mye som 160 hønseegg. To slike egg har trolig flytt helt til Australia.",
+      "sources": [
+        "snl-elefantfugler"
+      ]
+    },
+    {
+      "id": "madagaskar-4",
+      "title": "Saksofon i skogen",
+      "text": "Indrien er den største lemuren. Ropet minner om flere saksofoner som spiller samtidig, og det kan høres to til tre kilometer unna.",
+      "sources": [
+        "snl-dyreliv-pa-madagaskar"
+      ]
+    },
+    {
+      "id": "madagaskar-5",
+      "title": "Verdens minste primat",
+      "text": "Den minste muselemuren veier rundt 30 gram og er seks centimeter lang, uten halen. Apene, lemurene og vi mennesker er primater, og ingen er mindre enn den.",
+      "sources": [
+        "snl-lemurer"
+      ]
+    },
+    {
+      "id": "madagaskar-6",
+      "title": "Banker etter mat",
+      "text": "Fingerdyret banker på greiner med en lang finger og lytter etter ganger der insekter bor. Så gnager det hull og drar maten ut med den samme fingeren.",
+      "sources": [
+        "snl-fingerdyr"
+      ]
+    },
+    {
+      "id": "madagaskar-7",
+      "title": "Vanilje for hånd",
+      "text": "Madagaskar dyrker mest vanilje i verden. Hver blomst må bestøves for hånd. Så skal fruktene tørke og gjære lenge før de smaker slik vi kjenner fra isen.",
+      "sources": [
+        "snl-madagaskar",
+        "snl-vanilje"
+      ]
+    },
+    {
+      "id": "madagaskar-8",
+      "title": "Nesten alt er eget",
+      "text": "Rundt 80 prosent av dyrene og plantene på Madagaskar finnes ikke noe annet sted. Øya har ligget for seg selv så lenge at livet har gått sin egen vei.",
+      "sources": [
+        "snl-dyreliv-pa-madagaskar"
+      ]
+    },
+    {
+      "id": "madagaskar-9",
+      "title": "De første kom fra Asia",
+      "text": "Madagaskar ligger ved Afrika, men de som først slo seg ned her, kom særlig fra Indonesia og Malaysia. De seilte tvers over Indiahavet.",
+      "sources": [
+        "snl-madagaskars-historie"
+      ]
+    },
+    {
+      "id": "madagaskar-10",
+      "title": "Språket er fra andre siden av havet",
+      "text": "Nesten alle på Madagaskar snakker gassisk. Det er i slekt med språk i Sørøst-Asia, ikke med språkene på fastlandet i Afrika.",
+      "sources": [
+        "snl-gassisk",
+        "snl-madagaskars-historie"
+      ]
+    },
+    {
+      "id": "madagaskar-11",
+      "title": "Fjerde størst i verden",
+      "text": "Madagaskar er den fjerde største øya i verden. Den er 1600 kilometer lang og over halvannen gang så stor som Fastlands-Norge.",
+      "sources": [
+        "snl-madagaskars-geografi",
+        "vb-areal",
+        "kartverket-areal"
+      ],
+      "note": "591896/323807 = 1,83"
+    },
+    {
+      "id": "madagaskar-12",
+      "title": "Norske misjonærer",
+      "text": "Norske misjonærer har reist til Madagaskar siden 1867. Den norske organisasjonen NMS samarbeider fortsatt med en kirke på øya om å utdanne prester.",
+      "sources": [
+        "snl-madagaskar"
+      ]
+    },
+    {
+      "id": "madagaskar-13",
+      "title": "Skog av stein",
+      "text": "Tsingy de Bemaraha er en skog av spiss kalkstein med dype kløfter. Der lever det lemurer. Området har stått på Unescos verdensarvliste siden 1990.",
+      "sources": [
+        "snl-tsingy-de-bemaraha"
+      ]
+    },
+    {
+      "id": "madagaskar-14",
+      "title": "Kameleoner i to størrelser",
+      "text": "Madagaskar har både en av verdens største og en av verdens minste kameleoner. Arten Brookesia nana er blant de minste av dem alle.",
+      "sources": [
+        "snl-kameleoner"
+      ]
+    },
+    {
+      "id": "madagaskar-15",
+      "title": "Opp-ned-treet",
+      "text": "Baobaben lagrer vann i den tykke stammen. Når det er tørt, mister den bladene. Da ser den ut som et tre som står på hodet med røttene i været.",
+      "sources": [
+        "snl-apebrodtre",
+        "snl-madagaskar"
+      ]
+    },
+    {
+      "id": "madagaskar-16",
+      "title": "Jaktet som en katt",
+      "text": "Fossaen er det største rovdyret på Madagaskar. Den ser ut som en katt, men er det ikke. Med halen er den halvannen meter lang, og den lever mye i trærne.",
+      "sources": [
+        "snl-fossa"
+      ]
+    },
+    {
+      "id": "madagaskar-17",
+      "title": "Musikk av bambus",
+      "text": "Nasjonalinstrumentet valiha er et rør av bambus med strenger rundt. Instrumentet kom opprinnelig fra Indonesia. Musikeren Justin Vali har spilt på det i mange land.",
+      "sources": [
+        "snl-musikk-pa-madagaskar"
+      ]
+    },
+    {
+      "id": "madagaskar-18",
+      "title": "Dansende lemurer",
+      "text": "Lemuren sifaka går på to bein når den skal over en åpen plass. Da hopper den sidelengs, så det ser ut som om den danser.",
+      "sources": [
+        "snl-dyreliv-pa-madagaskar"
+      ]
+    },
+    {
+      "id": "madagaskar-19",
+      "title": "Flagget vant en konkurranse",
+      "text": "Flagget til Madagaskar har hvitt ved stanga og rødt og grønt ved siden av. Det vant en konkurranse og ble tatt i bruk i 1958, to år før landet ble fritt.",
+      "sources": [
+        "snl-madagaskars-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "madagaskar-20",
+      "title": "Villsvinøya",
+      "text": "Øya skal ha hatt et eldre navn som betyr «villsvinøya». Navnet Madagaskar kom på kartet til den italienske reisende Marco Polo.",
+      "sources": [
+        "snl-madagaskar"
+      ]
+    }
+  ]
+}
