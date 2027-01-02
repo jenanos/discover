@@ -10,6 +10,7 @@
 - Noe av det agentene fant, bygget bare på egen kunnskap. Da er den usikre påstanden tatt ut eller dempet, ikke byttet med et nytt tall.
 - Innholdskontrollen, 401 enhetstester og 1164 nettlesertester er bestått.
 - Alle 26 oppslagene er sett på som skjermbilder på PC. Seychellene, Mauritius, Somalia og Kongo-Brazzaville er også sett på i Chromium 61. Oppslagene er **ikke prøvd på TV**.
+- Codex gikk gjennom pull requesten. Etter det er andeler og folketall uten årstall i kilden byttet med ord, og bildetekstene til Malawi og Tanzania nevner grensestriden.
 
 ### Kart og navn
 
@@ -18,6 +19,7 @@
 - Kartene følger Natural Earth. Somaliland er tegnet som en del av Somalia med stiplet linje, og Abyei mellom Sudan og Sør-Sudan er stiplet. Bildetekstene sier det.
 - Kartet og omrisset av Seychellene viser bare øyene rundt Mahé, for de andre ligger for langt unna. Seychellene og Komorene har derfor unntak i omrisstesten.
 - Seychellene sammenlignes med Hitra, Mauritius og Komorene med Hinnøya.
+- Malawi og Tanzania er uenige om grensen i Malawisjøen. Bildetekstene til begge sier det.
 
 ### Der kildene er uenige eller tar feil
 
@@ -47,6 +49,7 @@
 | Folketallet i Eritrea | Fra 3,6 til over 6 millioner. Vi bruker 3,6 fra Verdensbanken |
 | Sudd i Sør-Sudan | «Den største sumpen» eller «en av de største». Vi bruker det siste |
 | Skog i Kongo-Brazzaville | 55 og 65 prosent. Verdensbanken støtter det siste, så vi skriver «to tredeler» |
+| Skatten for eritreere i utlandet | Leksikonet sier 2,5 prosent, Landinfo skal oppgi 2 (vi fikk ikke åpnet siden). Satsen er ikke brukt |
 | Kongeriket Darfur | Fra 1100- eller 1200-tallet. Vi skriver «i middelalderen» |
 
 ### Verdt å vite

@@ -46,7 +46,7 @@
   ],
   "image": {
     "file": "atlas-tanzania.webp",
-    "caption": "Kilimanjaro ligger i nordøst. Øyene utenfor kysten er blant annet Zanzibar.",
+    "caption": "Kilimanjaro ligger i nordøst. Grensen i Malawisjøen er omstridt.",
     "credit": "atlas-kart-terreng"
   },
   "facts": [
@@ -142,7 +142,7 @@
     {
       "id": "tanzania-12",
       "title": "Et folk uten høvding",
-      "text": "Hadzaene er rundt tusen mennesker som har levd av å jakte og sanke. De har ingen leder og deler maten. Språket deres har klikkelyder, og ingen har funnet noe språk det er i slekt med.",
+      "text": "Hadzaene er et lite folk som har levd av å jakte og sanke. De har ingen leder og deler maten. Språket deres har klikkelyder, og ingen har funnet noe språk det er i slekt med.",
       "sources": [
         "snl-hadza"
       ]
