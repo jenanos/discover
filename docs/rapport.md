@@ -7,6 +7,7 @@
 ### Kontroll
 
 - Tre agenter uten forhistorie sjekket alle faktatekstene, egenskapene, bildetekstene og flaggene mot kildene. De fant rundt 130 ting. Rundt 30 var feil, blant annet titler uten dekning, utdaterte tall og eksport uten årstall. Det som hadde grunnlag, er rettet. De rettede tekstene er ikke sjekket av en ny agent.
+- Codex gikk gjennom pull requesten. Etter det er folketall og andeler uten årstall i kilden byttet med ord i ni land.
 - Noe av det agentene fant, bygget på egen kunnskap eller sider vi ikke kunne åpne. Da er påstanden tatt ut eller dempet, ikke byttet med et nytt tall.
 - Innholdskontrollen, 453 enhetstester og 1268 nettlesertester er bestått.
 - Alle 26 oppslagene er sett på som skjermbilder på PC. Marokko, Sentral-Afrika, São Tomé, Ekvatorial-Guinea, Gambia og Kapp Verde er også sett på i Chromium 61. Oppslagene er **ikke prøvd på TV**.

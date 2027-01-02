@@ -196,7 +196,7 @@
     {
       "id": "tsjad-18",
       "title": "Gjetere og bønder",
-      "text": "I nord gjeter mange dromedarer. I sør er mange småbønder som dyrker hirse, bønner og grønnsaker. Husdyr gir arbeid til omtrent 40 prosent av dem som jobber.",
+      "text": "I nord gjeter mange dromedarer. I sør er mange småbønder som dyrker hirse, bønner og grønnsaker. Husdyr gir arbeid til en stor del av folket.",
       "sources": [
         "snl-tsjad",
         "snl-okonomi-og-naringsliv-i-tsjad"
@@ -230,8 +230,8 @@
     },
     {
       "id": "tsjad-22",
-      "title": "Skoler for alle",
-      "text": "Tsjad har ti år med obligatorisk skole. Likevel kan bare 22 prosent av de voksne lese og skrive. Universitetet i hovedstaden ble åpnet i 1971.",
+      "title": "Skole i ti år",
+      "text": "Tsjad har ti år med obligatorisk skole. Likevel kan de fleste voksne ikke lese og skrive. Universitetet i hovedstaden ble åpnet i 1971.",
       "sources": [
         "snl-tsjad"
       ]
