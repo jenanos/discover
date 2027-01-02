@@ -53,11 +53,10 @@
     {
       "id": "mali-1",
       "title": "Mannen som senket gullprisen",
-      "text": "I 1324 reiste kong Mansa Musa fra Maliriket til Mekka. Han skal ha hatt med så mye gull at prisen på gull falt med over ti prosent i Kairo, der han stoppet underveis.",
+      "text": "I 1324 reiste kong Mansa Musa fra Maliriket til Mekka. Han skal ha hatt med så mye gull at prisen på gull falt med 10–12 prosent i Kairo, der han stoppet underveis.",
       "sources": [
         "snl-maliriket"
-      ],
-      "note": "Artikkelen oppgir 10–12 prosent fall."
+      ]
     },
     {
       "id": "mali-2",
@@ -87,7 +86,7 @@
     {
       "id": "mali-5",
       "title": "Harpen med kuskinn",
-      "text": "En kora er en vestafrikansk harpe. Den er laget av et tørt skall fra frukten kalebass med kuskinn spent over. Vanligvis har den 21 strenger.",
+      "text": "En kora er en vestafrikansk harpe. Den er laget av skallet til en kalebass, en stor frukt, med kuskinn spent over. Vanligvis har den 21 strenger.",
       "sources": [
         "snl-kora"
       ]
@@ -102,7 +101,7 @@
     },
     {
       "id": "mali-7",
-      "title": "Ti språk og en gitar",
+      "title": "Et dusin språk og en gitar",
       "text": "Ali Farka Touré sang på et dusin språk. Han blandet musikk fra Mali med amerikansk blues, og tre av platene hans vant Grammy-priser.",
       "sources": [
         "snl-ali-farka-touri"
@@ -203,7 +202,7 @@
     },
     {
       "id": "mali-19",
-      "title": "Et språk for hver anledning",
+      "title": "Mer enn 20 språk i daglig bruk",
       "text": "Flere enn 20 språk er i daglig bruk i Mali. I sør klarer de fleste seg med bambara. I nord snakker mange tamasheq eller songhai.",
       "sources": [
         "snl-mali-2"
@@ -212,7 +211,7 @@
     {
       "id": "mali-20",
       "title": "Gull og bomull",
-      "text": "Gull er det Mali selger mest av til andre land. På andreplass kommer bomull, som små gårder lengst sør i landet lever av.",
+      "text": "I 2019 var gull det Mali solgte mest av til andre land. På andreplass kom bomull, som er viktig for små gårder lengst sør i landet.",
       "sources": [
         "wits-mli",
         "snl-okonomi-og-naringsliv-i-mali"

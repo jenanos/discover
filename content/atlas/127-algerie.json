@@ -39,7 +39,7 @@
   ],
   "image": {
     "file": "atlas-algerie.webp",
-    "caption": "Nesten alle algeriere bor langs kysten. Lenger sør er det Sahara.",
+    "caption": "Nesten alle algeriere bor i nord. Lenger sør er det Sahara.",
     "credit": "atlas-kart-terreng"
   },
   "facts": [
@@ -72,12 +72,12 @@
     },
     {
       "id": "algerie-4",
-      "title": "Alle bor i nord",
+      "title": "Nesten alle bor i nord",
       "text": "Omtrent 95 prosent av algerierne holder til på de nordligste 10–12 prosentene av landet. I Sahara er det bare oasene som er bebodd.",
       "sources": [
         "snl-algerie"
       ],
-      "note": "Andelen er fra artikkelen om landet, som er holdt ved like."
+      "note": "Kilden har ikke årstall."
     },
     {
       "id": "algerie-5",
@@ -167,7 +167,7 @@
     {
       "id": "algerie-15",
       "title": "Hånden i riksvåpenet",
-      "text": "Midt i Algeries riksvåpen er det en hånd, Fatimas hånd. Bak den går sola opp over Atlasfjellene. Rundt er det korn, planter og en fabrikk.",
+      "text": "Øverst i Algeries riksvåpen er det en hånd, Fatimas hånd. Bak den går sola opp over Atlasfjellene. Rundt er det korn, planter og en fabrikk.",
       "sources": [
         "snl-algeries-flagg-og-vapen"
       ]

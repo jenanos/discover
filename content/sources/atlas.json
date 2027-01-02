@@ -1163,12 +1163,6 @@
     "url": "https://snl.no/Baku",
     "checked": "2026-12-28"
   },
-  "snl-balafon": {
-    "title": "balafon",
-    "publisher": "Store norske leksikon",
-    "url": "https://snl.no/balafon",
-    "checked": "2027-01-02"
-  },
   "snl-balaton": {
     "title": "Balaton",
     "publisher": "Store norske leksikon",
@@ -1654,12 +1648,6 @@
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Bollywood",
     "checked": "2026-12-28"
-  },
-  "snl-bongo": {
-    "title": "bongo",
-    "publisher": "Store norske leksikon",
-    "url": "https://snl.no/bongo",
-    "checked": "2027-01-02"
   },
   "snl-bonobo": {
     "title": "dvergsjimpanse",
@@ -15080,13 +15068,6 @@
     "publisher": "World Integrated Trade Solution, Verdensbanken",
     "url": "https://wits.worldbank.org/CountryProfile/en/Country/GIN/Year/LTST/Summarytext",
     "year": 2016,
-    "checked": "2027-01-02"
-  },
-  "wits-gmb": {
-    "title": "Gambia, The Trade Summary 2023",
-    "publisher": "World Integrated Trade Solution, Verdensbanken",
-    "url": "https://wits.worldbank.org/CountryProfile/en/Country/GMB/Year/LTST/Summarytext",
-    "year": 2023,
     "checked": "2027-01-02"
   },
   "wits-gnb": {

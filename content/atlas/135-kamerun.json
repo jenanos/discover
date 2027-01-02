@@ -2,7 +2,7 @@
   "id": "kamerun",
   "order": 135,
   "name": "Kamerun",
-  "label": "Land i Sentral-Afrika",
+  "label": "Land ved Guineabukta",
   "place": "kamerun",
   "status": "published",
   "accent": "#a6e0b4",
@@ -103,14 +103,14 @@
     {
       "id": "kamerun-7",
       "title": "Kongen som laget skrift",
-      "text": "Kong Njoya av bamunfolket laget et eget skriftspråk for rundt hundre år siden. Det ble brukt til å skrive ned historien, lage kart og beskrive planter som medisin.",
+      "text": "Kong Njoya av bamunfolket laget et eget skriftspråk for over hundre år siden. Det ble brukt til å skrive ned historien, lage kart og beskrive planter som medisin.",
       "sources": [
         "snl-bamun"
       ]
     },
     {
       "id": "kamerun-8",
-      "title": "Saksofonen som ble kopiert",
+      "title": "Sangen som ble kopiert",
       "text": "Manu Dibango hadde suksess i mange land med Soul Makossa i 1973. En bit av sangen ble brukt av både Michael Jackson og Rihanna. I 2009 saksøkte Dibango Jackson.",
       "sources": [
         "snl-manu-dibango"
@@ -161,7 +161,7 @@
     {
       "id": "kamerun-14",
       "title": "Trær på 60 meter",
-      "text": "I regnskogen i sør blir trærne over 60 meter høye. Det er høyere enn et hus med 15 etasjer. Her vokser mahogni, ibenholt og mange slags orkideer.",
+      "text": "I regnskogen i sør blir de høyeste trærne over 60 meter. Det er høyere enn et hus med 15 etasjer. Her vokser mahogni, ibenholt og mange slags orkideer.",
       "sources": [
         "snl-planteliv-i-kamerun"
       ],
@@ -187,7 +187,7 @@
     {
       "id": "kamerun-17",
       "title": "Høvdingenes folk",
-      "text": "Bamileke er en av de største folkegruppene i Kamerun. Før var de delt i rundt 90 høvdingedømmer, hvert med sin leder. De er kjent for perler, veving og treskjæring.",
+      "text": "Bamileke er en av de største folkegruppene i Kamerun. Før var de delt i rundt 90 høvdingedømmer, hvert med sin leder. De er kjent for perlearbeid, veving og treskjæring.",
       "sources": [
         "snl-bamileke"
       ]
@@ -195,7 +195,7 @@
     {
       "id": "kamerun-18",
       "title": "Sang, dans og spill i ett",
-      "text": "Mvet er et strengeinstrument med klangbunn av kalebass. Det er også navnet på forestillingen der det brukes: fortelling, dans og pantomime på en gang.",
+      "text": "Mvet er et strengeinstrument fra Kamerun med klangbunn av kalebass. Det er også navnet på forestillingen der det brukes: fortelling, dans og pantomime på en gang.",
       "sources": [
         "snl-musikk-i-kamerun"
       ]
@@ -203,7 +203,7 @@
     {
       "id": "kamerun-19",
       "title": "Olje, gass og kakao",
-      "text": "Råolje, gass og kakao er det Kamerun selger mest av. Likevel jobbet nær halvparten av dem som var i arbeid, i jordbruket i 2019.",
+      "text": "I 2023 var råolje, flytende gass og kakao det Kamerun solgte mest av til andre land. Likevel jobbet nær halvparten av dem som var i arbeid, i jordbruket i 2019.",
       "sources": [
         "wits-cmr",
         "snl-okonomi-og-naringsliv-i-kamerun"

@@ -52,6 +52,14 @@
   "facts": [
     {
       "id": "marokko-1",
+      "title": "Kardemomme by kom fra Marokko",
+      "text": "Thorbjørn Egner var på studiereise i byen Fès i 1949. Der fikk han ideen til Folk og røvere i Kardemomme by. Boka kom ut i 1955.",
+      "sources": [
+        "snl-f-s"
+      ]
+    },
+    {
+      "id": "marokko-2",
       "title": "Mannen som reiste i 29 år",
       "text": "I 1325 dro Ibn Battuta hjemmefra i Tanger for å besøke Mekka. Han reiste fram til 1354, nær 120 000 kilometer til sammen. Det er som tre ganger rundt jorda.",
       "sources": [
@@ -60,15 +68,15 @@
       "note": "1354 − 1325 = 29. 120 000 : 40 075 = 3,0"
     },
     {
-      "id": "marokko-2",
+      "id": "marokko-3",
       "title": "Atlasløvens siste spor",
-      "text": "Marokko hadde en gang sin egen løve, atlasløven. Folk fikk betalt for å skyte den, og bestanden ble mindre og mindre. Den siste ble felt i 1942.",
+      "text": "I Marokko levde det en gang løver, den såkalte atlasløven. Folk fikk betalt for å skyte den, og det ble færre og færre. Den siste vi vet sikkert om, ble felt i 1942.",
       "sources": [
         "snl-dyreliv-i-marokko"
       ]
     },
     {
-      "id": "marokko-3",
+      "id": "marokko-4",
       "title": "Fatimas universitet",
       "text": "I byen Fès ligger det som sies å være verdens eldste universitet. Fatima al-Fihri grunnla det i 859. Vikingtida var da så vidt i gang i Norge.",
       "sources": [
@@ -77,7 +85,7 @@
       "note": "Artikkelen skriver «sies å ha verdens eldste universitet». Vikingtida regnes fra rundt 800."
     },
     {
-      "id": "marokko-4",
+      "id": "marokko-5",
       "title": "En ape uten hale",
       "text": "Berberapen lever i fjellene i Marokko og Algerie. Den har ingen hale og veier 11–15 kilo. De andre makakene, slekten den tilhører, lever vilt bare i Asia.",
       "sources": [
@@ -86,7 +94,7 @@
       ]
     },
     {
-      "id": "marokko-5",
+      "id": "marokko-6",
       "title": "Landet med to hav",
       "text": "Marokko har kyst både mot Atlanterhavet og Middelhavet. Spania ligger rett over sundet, og har dessuten to byer på den marokkanske siden: Ceuta og Melilla.",
       "sources": [
@@ -94,7 +102,7 @@
       ]
     },
     {
-      "id": "marokko-6",
+      "id": "marokko-7",
       "title": "Landet som heter Vesten",
       "text": "Navnet Marokko kommer fra byen Marrakech, «den smykkede». På arabisk heter landet noe helt annet: al-Mamlaka al-Maghribiyya, som betyr «Vestens kongedømme».",
       "sources": [
@@ -102,15 +110,15 @@
       ]
     },
     {
-      "id": "marokko-7",
+      "id": "marokko-8",
       "title": "Olje fra jerntreet",
-      "text": "Argantreet vokser vilt nesten bare i Marokko. Veden er så hard at det også kalles marokkansk jerntre. Av frøene presser folk olje til mat og kosmetikk.",
+      "text": "Argantreet vokser vilt nesten bare i Marokko. Veden er tung og hard, og treet kalles også marokkansk jerntre. Av frøene presser folk olje til mat og kosmetikk.",
       "sources": [
         "snl-argantre"
       ]
     },
     {
-      "id": "marokko-8",
+      "id": "marokko-9",
       "title": "Dobbelt gull i Athen",
       "text": "Løperen Hicham El Guerrouj fra Marokko vant både 1500 og 5000 meter i OL i 2004. Det hadde ingen klart siden finnen Paavo Nurmi gjorde det i 1924.",
       "sources": [
@@ -119,7 +127,7 @@
       "note": "Artikkelen kaller det «en kopi av» Nurmis dobbeltseier i 1924."
     },
     {
-      "id": "marokko-9",
+      "id": "marokko-10",
       "title": "Snø i Atlasfjellene",
       "text": "Toubkal i Atlasfjellene er 4165 meter høyt. Det er nesten 1700 meter høyere enn Galdhøpiggen. I Marokko kommer nedbøren derfor både som regn og snø.",
       "sources": [
@@ -128,7 +136,7 @@
       "note": "4165 − 2469 = 1696"
     },
     {
-      "id": "marokko-10",
+      "id": "marokko-11",
       "title": "Hatten fra Fès",
       "text": "En fes er en hatt med samme navn som byen Fès i Marokko. Den ble opprinnelig farget med bær som vokste i området rundt byen.",
       "sources": [
@@ -136,7 +144,7 @@
       ]
     },
     {
-      "id": "marokko-11",
+      "id": "marokko-12",
       "title": "Gamlebyen i Fès",
       "text": "Gamlebyen i Fès er omgitt av murer og full av trange, kronglete gater. Der ligger også en moské med 14 porter, 275 søyler og plass til 20 000 mennesker.",
       "sources": [
@@ -144,15 +152,15 @@
       ]
     },
     {
-      "id": "marokko-12",
-      "title": "Filmen som gjorde byen berømt",
+      "id": "marokko-13",
+      "title": "Filmen med byens navn",
       "text": "Filmen Casablanca fra 1942 handler om folk på flukt fra nazistene. Den foregår i Marokko, fikk Oscar som beste film og regnes blant de beste filmene som er laget.",
       "sources": [
         "snl-casablanca-film"
       ]
     },
     {
-      "id": "marokko-13",
+      "id": "marokko-14",
       "title": "Nesten et helt Norge i én by",
       "text": "I og rundt Casablanca bodde det 5,09 millioner mennesker i 2022. Det er nesten like mange som i hele Norge. Byen er den største i Marokko.",
       "sources": [
@@ -160,7 +168,7 @@
       ]
     },
     {
-      "id": "marokko-14",
+      "id": "marokko-15",
       "title": "Minareten på 210 meter",
       "text": "Hassan 2.s moské i Casablanca åpnet i 1993. Tårnet er 210 meter høyt. Inne er det plass til 25 000 mennesker, og ute på plassen får 80 000 til plass.",
       "sources": [
@@ -168,25 +176,24 @@
       ]
     },
     {
-      "id": "marokko-15",
-      "title": "Flagget med de fem tagger",
+      "id": "marokko-16",
+      "title": "Flagget med de fem taggene",
       "text": "Fram til 1915 var Marokkos flagg helt rødt. Da kom den grønne stjernen. De fem taggene står for de fem søylene i islam, og rødfargen for profetens etterkommere.",
       "sources": [
         "snl-marokkos-flagg-og-vapen"
       ]
     },
     {
-      "id": "marokko-16",
-      "title": "Romernes ytterste by",
+      "id": "marokko-17",
+      "title": "Romerbyen ved Atlasfjellene",
       "text": "Ved foten av Atlasfjellene ligger ruinene av byen Volubilis. Den var en viktig handelsby da romerne styrte her. Der kan man se restene av en triumfbue fra år 217.",
       "sources": [
         "snl-volubilis",
         "snl-kunst-i-marokko"
-      ],
-      "note": "Marokko var den vestligste provinsen i Romerriket."
+      ]
     },
     {
-      "id": "marokko-17",
+      "id": "marokko-18",
       "title": "Spor etter tidlige mennesker",
       "text": "I Marokko har forskere funnet rundt 400 000 år gamle bein fra menneskets forfedre. Berberne, som også kalles imazighen, kom til landet for omtrent 5000 år siden.",
       "sources": [
@@ -194,7 +201,7 @@
       ]
     },
     {
-      "id": "marokko-18",
+      "id": "marokko-19",
       "title": "Berbernes språk",
       "text": "I 2011 ble tamazigh, språket til berberne, offisielt språk i Marokko ved siden av arabisk. Mange berbere bor i fjellene. Fransk og spansk er også i bruk.",
       "sources": [
@@ -202,7 +209,7 @@
       ]
     },
     {
-      "id": "marokko-19",
+      "id": "marokko-20",
       "title": "Fosfat til verdens åkrer",
       "text": "Fosfat brukes i kunstgjødsel. I 2021 regnet man med at Marokko hadde 70 prosent av alt fosfat i verden. Noe av det hentes i okkuperte Vest-Sahara.",
       "sources": [
@@ -210,7 +217,7 @@
       ]
     },
     {
-      "id": "marokko-20",
+      "id": "marokko-21",
       "title": "Mange sardiner",
       "text": "Utenfor Marokko er det mye fisk i Atlanterhavet, og mesteparten av det som tas opp, er sardiner. I 2020 var fangsten på 1,4 millioner tonn.",
       "sources": [
@@ -218,7 +225,7 @@
       ]
     },
     {
-      "id": "marokko-21",
+      "id": "marokko-22",
       "title": "Toget stopper ved grensen",
       "text": "Marokko har over 2000 kilometer jernbane, men ingen kan ta toget til nabolandet Algerie. Grensen er stengt, blant annet på grunn av striden om Vest-Sahara.",
       "sources": [
@@ -227,7 +234,7 @@
       ]
     },
     {
-      "id": "marokko-22",
+      "id": "marokko-23",
       "title": "Musikk med jernklapper",
       "text": "Noen av sangene i Marokko har røtter i Vest-Afrika. De synges til trommer og qraqeb, et klapreinstrument av jern. Hvert år er det folkemusikkfestival i Marrakech.",
       "sources": [
@@ -235,7 +242,7 @@
       ]
     },
     {
-      "id": "marokko-23",
+      "id": "marokko-24",
       "title": "Norske spor i Marokko",
       "text": "Flere norske bedrifter har etablert seg i Marokko. Blant dem er Jotun, som lager maling, og Elopak, som lager kartonger til melk og jus.",
       "sources": [
