@@ -4955,6 +4955,12 @@
     "url": "https://snl.no/jugendstil",
     "checked": "2026-12-28"
   },
+  "snl-jul": {
+    "title": "jul",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/jul",
+    "checked": "2027-01-02"
+  },
   "snl-julekrybbe": {
     "title": "julekrybbe",
     "publisher": "Store norske leksikon",
@@ -9941,6 +9947,12 @@
     "url": "https://snl.no/Raoul_Wallenberg",
     "checked": "2026-12-28"
   },
+  "snl-ras-dejen": {
+    "title": "Ras Dashen",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Ras_Dejen",
+    "checked": "2027-01-02"
+  },
   "snl-rastafari": {
     "title": "rastafari",
     "publisher": "Store norske leksikon",
@@ -10011,6 +10023,12 @@
     "title": "Republikken Kongos historie",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Republikken_Kongos_historie",
+    "checked": "2027-01-02"
+  },
+  "snl-rhodesiamennesket": {
+    "title": "rhodesiamennesket",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/rhodesiamennesket",
     "checked": "2027-01-02"
   },
   "snl-riga": {

@@ -4,7 +4,7 @@
   "name": "Somalia",
   "label": "Land på Afrikas horn",
   "place": "somalia",
-  "status": "draft",
+  "status": "published",
   "accent": "#8cc8ff",
   "background": "#07121c",
   "properties": [
@@ -31,9 +31,9 @@
     },
     {
       "label": "Høyeste fjell",
-      "value": "Shimber Berris, 2460 m",
+      "value": "Shimbiris, 2407 m",
       "sources": [
-        "snl-somalia"
+        "snl-somalias-geografi"
       ]
     },
     {
@@ -95,7 +95,7 @@
     {
       "id": "somalia-6",
       "title": "Ny måte å skrive på",
-      "text": "Somali fikk sitt offisielle skriftspråk først i 1972, og det bruker de samme bokstavene som vi gjør. Før det var det mest et talespråk.",
+      "text": "Somali fikk offisiell rettskriving først i 1972, med de samme bokstavene som vi bruker. Før det var det mest et talespråk, men noen skrev det med arabiske bokstaver.",
       "sources": [
         "snl-somalia",
         "snl-somali-sprak"
@@ -103,7 +103,7 @@
     },
     {
       "id": "somalia-7",
-      "title": "Landet ingen vil godkjenne",
+      "title": "Landet nesten ingen godkjenner",
       "text": "Somaliland i nord erklærte seg selvstendig i 1991. Det har egen hovedstad, president og valg. Bare Israel har godkjent det som land.",
       "sources": [
         "snl-somaliland"
@@ -136,7 +136,7 @@
     },
     {
       "id": "somalia-11",
-      "title": "Gasellen med giraffhals",
+      "title": "Gasellen med sjiraffhals",
       "text": "Gerenuken i Somalia kalles også sjiraffgaselle. På de samme tørre slettene lever villesler, og lenger sør finnes flodhester og løver.",
       "sources": [
         "snl-dyreliv-i-somalia"
@@ -152,7 +152,7 @@
     },
     {
       "id": "somalia-13",
-      "title": "Dyr på båt",
+      "title": "Selger levende dyr",
       "text": "Somalia selger geiter, sauer og kameler til landene på Den arabiske halvøy. Levende dyr gir mer enn halvparten av inntektene fra eksport.",
       "sources": [
         "snl-somalia",

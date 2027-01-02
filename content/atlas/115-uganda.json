@@ -4,7 +4,7 @@
   "name": "Uganda",
   "label": "Land i Øst-Afrika",
   "place": "uganda",
-  "status": "draft",
+  "status": "published",
   "accent": "#ffd966",
   "background": "#07121c",
   "properties": [
@@ -144,18 +144,19 @@
     },
     {
       "id": "uganda-12",
-      "title": "Fuglen med en tresko i ansiktet",
-      "text": "Treskonebben har et enormt nebb som ligner på en tresko. Fuglen er 1,2 meter høy og jakter på lungefisk i sumper, blant annet i Uganda. Det finnes bare noen få tusen igjen.",
+      "title": "To slags elefanter",
+      "text": "Det finnes to slags elefanter i Uganda. Den lille skogelefanten lever vest i landet. Den store savanneelefanten finnes i noen av nasjonalparkene.",
       "sources": [
-        "snl-treskonebb"
+        "snl-dyreliv-i-uganda"
       ]
     },
     {
       "id": "uganda-13",
       "title": "Redningen på flyplassen",
-      "text": "I 1976 ble et fly kapret og tatt til flyplassen Entebbe i Uganda. Israelske soldater fløy dit og befridde rundt 200 gisler. Det er laget flere filmer om det.",
+      "text": "I 1976 ble et fly kapret og tatt til flyplassen Entebbe i Uganda. Israelske soldater fløy dit i en spektakulær aksjon og befridde de fleste gislene. Det er laget flere filmer om det.",
       "sources": [
-        "snl-entebbe"
+        "snl-entebbe",
+        "snl-idi-amin"
       ]
     },
     {
@@ -185,7 +186,7 @@
     {
       "id": "uganda-17",
       "title": "Norsk hjelp til strømmen",
-      "text": "Kraftverket Kiira ved Nilen ble ferdig i 1999. Norge var med på å betale, og det norske selskapet Kværner laget maskinene.",
+      "text": "Kraftverket Kiira ved Nilen ble ferdig i 1999. Norge var med på å betale, og det norske selskapet Kværner leverte og satte inn maskinene.",
       "sources": [
         "snl-okonomi-og-naringsliv-i-uganda"
       ]
@@ -193,7 +194,7 @@
     {
       "id": "uganda-18",
       "title": "Byen på åsene",
-      "text": "Hovedstaden Kampala er bygget på mange åser med grønne sumper imellom. Den ligger 1200 meter over havet, så det er sjelden altfor varmt der.",
+      "text": "Hovedstaden Kampala er bygget på mange åser med grønne sumper imellom. Den ligger 1200 meter over havet, og like ved er den store Victoriasjøen.",
       "sources": [
         "snl-kampala"
       ]
@@ -201,7 +202,7 @@
     {
       "id": "uganda-19",
       "title": "Førti språk",
-      "text": "I Uganda snakkes det rundt førti språk. Derfor er engelsk det offisielle språket og det barna lærer på skolen. Mest utbredt ellers er luganda.",
+      "text": "I Uganda snakkes det rundt førti språk. Engelsk er offisielt språk og det barna lærer på skolen. Av de lokale språkene er luganda det mest utbredte.",
       "sources": [
         "snl-uganda"
       ]

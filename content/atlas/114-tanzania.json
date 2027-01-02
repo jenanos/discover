@@ -4,7 +4,7 @@
   "name": "Tanzania",
   "label": "Land i Øst-Afrika",
   "place": "tanzania",
-  "status": "draft",
+  "status": "published",
   "accent": "#a6e27c",
   "background": "#07121c",
   "properties": [
@@ -94,7 +94,7 @@
     {
       "id": "tanzania-6",
       "title": "Lyden av kubjeller",
-      "text": "Navnet Ngorongoro kommer fra masaiene. Det skal ligne på lyden av bjellene på kuene deres: ngoro-ngoro. Masaiene har lenge latt dyrene sine beite der.",
+      "text": "Navnet Ngorongoro kommer fra masaiene. Det skal ligne på lyden av bjellene på kuene deres: ngoro-ngoro. Siden 2009 har det vært forbudt for folk å bruke selve krateret til annet enn turisme.",
       "sources": [
         "snl-ngorongoro"
       ]
@@ -142,7 +142,7 @@
     {
       "id": "tanzania-12",
       "title": "Et folk uten høvding",
-      "text": "Hadzaene er rundt tusen mennesker som har levd av å jakte og sanke. De har ingen leder og deler maten. Språket deres ligner ikke på noe annet vi kjenner.",
+      "text": "Hadzaene er rundt tusen mennesker som har levd av å jakte og sanke. De har ingen leder og deler maten. Språket deres har klikkelyder, og ingen har funnet noe språk det er i slekt med.",
       "sources": [
         "snl-hadza"
       ]
@@ -157,7 +157,7 @@
     },
     {
       "id": "tanzania-14",
-      "title": "Flaggermus på halvannen meter",
+      "title": "Flaggermus med enormt vingespenn",
       "text": "På øya Pemba lever en flygehund som ikke finnes andre steder. Det er en stor flaggermus. Fra vingespiss til vingespiss måler den 1,6 meter.",
       "sources": [
         "snl-zanzibar"
@@ -174,7 +174,7 @@
     {
       "id": "tanzania-16",
       "title": "Nest dypest i verden",
-      "text": "Tanganyikasjøen er 1470 meter dyp. Bare Bajkalsjøen i Russland er dypere. Fire land deler innsjøen: Tanzania, Burundi, Zambia og Kongo.",
+      "text": "Tanganyikasjøen er 1470 meter dyp. Bare Bajkalsjøen i Russland er dypere. Fire land deler innsjøen: Tanzania, Burundi, Zambia og Kongo-Kinshasa.",
       "sources": [
         "snl-tanganyikasjoen"
       ]
@@ -190,7 +190,7 @@
     {
       "id": "tanzania-18",
       "title": "Melk til middag",
-      "text": "Masaiene lever tradisjonelt av kyr, sauer og geiter. De drikker mye melk. Iblant blandes den med litt blod som tappes fra oksene uten å slakte dem.",
+      "text": "Masaiene lever tradisjonelt av kyr, sauer og geiter. De drikker mye melk, ofte blandet med blod som tappes fra oksene. Det gjør de uten å slakte dyrene.",
       "sources": [
         "snl-masai"
       ]

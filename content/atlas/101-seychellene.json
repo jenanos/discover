@@ -8,7 +8,7 @@
     "place": "hitra",
     "name": "Hitra"
   },
-  "status": "draft",
+  "status": "published",
   "accent": "#f7d774",
   "background": "#07121c",
   "properties": [
@@ -90,7 +90,7 @@
     {
       "id": "seychellene-5",
       "title": "Minst i Afrika",
-      "text": "Seychellene er det minste landet i Afrika, både i areal og folketall. Det bodde 123 000 mennesker der i 2025. Norge hadde 45 ganger så mange.",
+      "text": "Seychellene er det minste landet i Afrika, både i areal og folketall. Det bodde 123 000 mennesker der i 2025. Norge hadde rundt 45 ganger så mange.",
       "sources": [
         "snl-seychellene",
         "vb-folketall"
@@ -108,7 +108,7 @@
     {
       "id": "seychellene-7",
       "title": "Øyer av granitt",
-      "text": "De største øyene på Seychellene er av granitt, med fjell midt på og lyse strender rundt. De andre er lave øyer av korall, og mange av dem mangler drikkevann.",
+      "text": "Øyene nord og midt på Seychellene er av granitt, med fjell i midten og lyse strender rundt. De andre er lave øyer av korall, og mange av dem mangler vann.",
       "sources": [
         "snl-seychellene"
       ]
@@ -156,8 +156,8 @@
     },
     {
       "id": "seychellene-13",
-      "title": "Flaggermus var de eneste",
-      "text": "Flaggermus er de eneste pattedyrene som kom til Seychellene uten hjelp fra mennesker. Siden kom katter og rotter med skipene og utryddet flere dyr.",
+      "title": "Bare flaggermusene er igjen",
+      "text": "Flaggermus er de eneste ville pattedyrene på Seychellene i dag som kom dit uten hjelp fra mennesker. Før var det også sjøkuer der, men de ble utryddet.",
       "sources": [
         "snl-seychellene"
       ]
@@ -173,7 +173,7 @@
     {
       "id": "seychellene-15",
       "title": "Egne penger",
-      "text": "Seychellene er det minste landet i verden som har sine egne penger. De heter seychelliske rupi. I 2025 bodde det bare 123 000 mennesker i landet.",
+      "text": "Seychellene er et av de minste landene i verden med sine egne penger. De heter seychelliske rupi. Engelsk, fransk og kreolspråket seselwa er offisielle språk.",
       "sources": [
         "snl-seychellene",
         "vb-folketall"
@@ -189,7 +189,7 @@
     },
     {
       "id": "seychellene-17",
-      "title": "En av de store fugleflokkene",
+      "title": "Øyene med alle sjøfuglene",
       "text": "På Seychellene er noen av verdens største kolonier av sjøfugl. Her hekker suler, fregattfugler og tropikkfugler. Over 200 fuglearter er sett på øyene.",
       "sources": [
         "snl-seychellene"

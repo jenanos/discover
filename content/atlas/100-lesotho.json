@@ -4,7 +4,7 @@
   "name": "Lesotho",
   "label": "Kongerike i sørlige Afrika",
   "place": "lesotho",
-  "status": "draft",
+  "status": "published",
   "accent": "#9ed8f5",
   "background": "#07121c",
   "properties": [
@@ -87,7 +87,7 @@
     {
       "id": "lesotho-5",
       "title": "Kongen som samlet folket",
-      "text": "På 1820-tallet kom krigere og røvere inn i fjellene. Høvdingen Moshoeshoe samlet mange klaner til ett folk. Slik begynte kongedømmet som nå er Lesotho.",
+      "text": "Rundt 1820 ble området herjet av krigere og røvere. Høvdingen Moshoeshoe samlet mange klaner til ett folk. Slik begynte kongedømmet som nå er Lesotho.",
       "sources": [
         "snl-lesothos-historie"
       ]
@@ -105,7 +105,7 @@
     {
       "id": "lesotho-7",
       "title": "Lavest i høyden",
-      "text": "Det laveste punktet i Lesotho ligger 1000 meter over havet. Mye av landet er sletter som ligger mellom 1500 og 2000 meter over havet.",
+      "text": "Selv slettene i Lesotho ligger høyt, mellom 1500 og 2000 meter over havet. Resten av landet er fjell. Det er rundt to tredeler.",
       "sources": [
         "snl-lesothos-geografi",
         "snl-lesotho"
@@ -172,7 +172,7 @@
     {
       "id": "lesotho-15",
       "title": "Et fristed i fjellene",
-      "text": "Mange flyktet fra apartheid i Sør-Afrika til Lesotho. Landet ga dem skole og et sted å bo. Derfor sendte Sør-Afrika soldater over grensen i 1982 og drepte 42 mennesker.",
+      "text": "Mange flyktet fra apartheid i Sør-Afrika til Lesotho. Noen av dem kjempet videre derfra. I 1982 sendte Sør-Afrika soldater over grensen, og 42 mennesker ble drept.",
       "sources": [
         "snl-lesotho"
       ]
@@ -196,7 +196,7 @@
     },
     {
       "id": "lesotho-18",
-      "title": "Kjoler og bukser til Amerika",
+      "title": "Bukser og T-skjorter til Amerika",
       "text": "Mange kvinner i hovedstaden Maseru syr klær på fabrikk. Mye blir solgt til Sør-Afrika og USA. Dette vokste fram etter år 2000.",
       "sources": [
         "snl-okonomi-og-naringsliv-i-lesotho",

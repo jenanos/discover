@@ -4,7 +4,7 @@
   "name": "Djibouti",
   "label": "Land på Afrikas horn",
   "place": "djibouti",
-  "status": "draft",
+  "status": "published",
   "accent": "#7fe0c8",
   "background": "#07121c",
   "properties": [
@@ -78,7 +78,7 @@
     {
       "id": "djibouti-4",
       "title": "En smal dør for verdens skip",
-      "text": "Ti prosent av all olje og alle containere som fraktes i verden, går gjennom sundet ved Djibouti. Det er en snarvei mellom Europa og Asia.",
+      "text": "I vanlige tider går ti prosent av all olje og alle containere som fraktes på havet, gjennom sundet ved Djibouti. Angrep på skip har de siste årene gitt mindre trafikk.",
       "sources": [
         "snl-bab-al-mandeb"
       ]
@@ -94,7 +94,7 @@
     {
       "id": "djibouti-6",
       "title": "Annenhver bor i byen",
-      "text": "Hovedstaden heter det samme som landet. Der bor det rundt 600 000 mennesker, og det er omtrent halvparten av alle innbyggerne i 2024.",
+      "text": "Hovedstaden heter det samme som landet. I 2024 bodde det rundt 600 000 mennesker der. Det var omtrent halvparten av alle innbyggerne i landet.",
       "sources": [
         "snl-djiboutis-befolkning"
       ],
@@ -110,8 +110,8 @@
     },
     {
       "id": "djibouti-8",
-      "title": "Frost i ørkenlandet",
-      "text": "Ved kysten av Djibouti kan det bli over 41 grader. Men i høylandet kan temperaturen falle helt ned til null i desember.",
+      "title": "Fra 41 grader til null",
+      "text": "Øst i Djibouti kan det bli over 41 grader. Men i høylandet kan temperaturen falle helt ned til null i desember.",
       "sources": [
         "snl-djibouti"
       ]

@@ -4,7 +4,7 @@
   "name": "Namibia",
   "label": "Land sørvest i Afrika",
   "place": "namibia",
-  "status": "draft",
+  "status": "published",
   "accent": "#ffb38a",
   "background": "#07121c",
   "properties": [
@@ -105,7 +105,7 @@
     {
       "id": "namibia-7",
       "title": "Sanddyner i verdensklasse",
-      "text": "De høyeste sanddynene i verden ligger i Namibia. Nasjonalparken rundt dem er på 50 000 kvadratkilometer. Det er større enn hele Danmark.",
+      "text": "Noen av de høyeste sanddynene i verden ligger i Namibia. Nasjonalparken rundt dem er på 50 000 kvadratkilometer. Det er større enn hele Danmark.",
       "sources": [
         "snl-dyreliv-i-namibia",
         "snl-danmark"
@@ -114,7 +114,7 @@
     {
       "id": "namibia-8",
       "title": "Folkemordet på hereroene",
-      "text": "Tyskland hadde Namibia som koloni. Fra 1904 til 1908 drepte tyske soldater rundt 80 prosent av hereroene, etter at folket hadde gjort opprør. Det regnes som århundrets første folkemord.",
+      "text": "Tyskland hadde Namibia som koloni. Fra 1904 til 1908 drepte tyske soldater rundt 80 prosent av hereroene, etter et opprør. Også mange namaer ble drept. Det regnes som århundrets første folkemord.",
       "sources": [
         "snl-folkemordet-i-namibia",
         "snl-herero"
@@ -123,7 +123,7 @@
     {
       "id": "namibia-9",
       "title": "Afrikas største kløft",
-      "text": "Fish River Canyon er 160 kilometer lang og opptil 550 meter dyp. Den er den største kløften i Afrika og den nest største i verden.",
+      "text": "Fish River Canyon er 160 kilometer lang og opptil 550 meter dyp. Den er den største kløften i Afrika og en av de største i verden.",
       "sources": [
         "snl-fish-river-canyon"
       ]
@@ -198,7 +198,7 @@
     {
       "id": "namibia-18",
       "title": "Et offisielt språk nesten ingen har hjemme",
-      "text": "Engelsk er det eneste offisielle språket i Namibia. Likevel er det bare én til to av hundre som snakker det hjemme. Flest snakker oshiwambo.",
+      "text": "Engelsk er det eneste offisielle språket i Namibia. Likevel er det svært få som snakker det hjemme. Flest snakker oshiwambo.",
       "sources": [
         "snl-namibia"
       ]

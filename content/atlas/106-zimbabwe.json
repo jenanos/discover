@@ -4,7 +4,7 @@
   "name": "Zimbabwe",
   "label": "Land i det sørlige Afrika",
   "place": "zimbabwe",
-  "status": "draft",
+  "status": "published",
   "accent": "#f6d36b",
   "background": "#07121c",
   "properties": [
@@ -69,7 +69,7 @@
     {
       "id": "zimbabwe-3",
       "title": "Fra svømmehallen til toppen av OL",
-      "text": "Kirsty Coventry fra Zimbabwe vant OL-gull i svømming i 2004 og 2008. I 2025 ble hun sjef for hele OL, som første kvinne og første afrikaner.",
+      "text": "Kirsty Coventry fra Zimbabwe vant OL-gull i svømming i 2004 og 2008. I 2025 ble hun leder for Den internasjonale olympiske komité, som første kvinne og første afrikaner.",
       "sources": [
         "snl-den-internasjonale-olympiske-komiti",
         "snl-svomming-olympiske-mestere"
@@ -111,7 +111,7 @@
     {
       "id": "zimbabwe-8",
       "title": "Seksten offisielle språk",
-      "text": "Zimbabwe fikk ny grunnlov i 2013. Den sier at landet har 16 offisielle språk. De største er engelsk, shona og ndebele.",
+      "text": "Zimbabwe fikk ny grunnlov i 2013. Den sier at landet har 16 offisielle språk. De viktigste er engelsk, shona og ndebele.",
       "sources": [
         "snl-zimbabwe"
       ],
@@ -173,7 +173,7 @@
     {
       "id": "zimbabwe-15",
       "title": "Norge støttet kampen",
-      "text": "Norge ga mye penger til dem som kjempet for et fritt Zimbabwe. Året etter at landet ble selvstendig, åpnet Norge ambassade i Harare.",
+      "text": "Norge ga mye penger til dem som kjempet for et fritt Zimbabwe. Året etter at landet ble selvstendig, åpnet Norge ambassade i Harare. Den ble lagt ned i 2016.",
       "sources": [
         "snl-zimbabwe"
       ]
@@ -198,7 +198,7 @@
     {
       "id": "zimbabwe-18",
       "title": "Kjølig i tropene",
-      "text": "Zimbabwe ligger i tropene, men så høyt at det sjelden blir svært varmt. I Harare er snittet 18 grader gjennom året. Byen ligger 1490 meter over havet.",
+      "text": "Zimbabwe ligger i tropene, men det meste av landet ligger så høyt at varmen dempes. I Harare er snittet 18 grader gjennom året. Byen ligger 1490 meter over havet.",
       "sources": [
         "snl-harare",
         "snl-zimbabwe"

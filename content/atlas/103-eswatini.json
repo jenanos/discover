@@ -4,7 +4,7 @@
   "name": "Eswatini",
   "label": "Før 2018 het det Swaziland",
   "place": "eswatini",
-  "status": "draft",
+  "status": "published",
   "accent": "#f9b4a8",
   "background": "#07121c",
   "properties": [
@@ -94,7 +94,7 @@
     {
       "id": "eswatini-6",
       "title": "Skjold og fjær",
-      "text": "På flagget til Eswatini ligger det et svart og hvitt kampskjold, to spyd og en stav. Spydene og staven er pyntet med fjær.",
+      "text": "På flagget til Eswatini ligger det et svart og hvitt kampskjold, to spyd og en stav. Staven og skjoldet er pyntet med blå fjær.",
       "sources": [
         "snl-eswatinis-flagg-og-vapen"
       ]
@@ -140,7 +140,7 @@
     {
       "id": "eswatini-11",
       "title": "Smaken av eksport",
-      "text": "Eswatini er et land mange ikke har hørt om. Likevel lages det smaksstoffer til mat og drikke der. I 2023 var det den største varen landet solgte til utlandet.",
+      "text": "I Eswatini lages det smaksstoffer til mat og drikke. I 2023 var det den største varen landet solgte til utlandet.",
       "sources": [
         "wits-swz"
       ]
@@ -148,7 +148,7 @@
     {
       "id": "eswatini-12",
       "title": "Skolen for alle",
-      "text": "I 1963 åpnet en skole i Eswatini for barn med alle hudfarger. Det var den første videregående i det sørlige Afrika. I nabolandet Sør-Afrika var det forbudt.",
+      "text": "I 1963 åpnet en videregående skole i Eswatini for elever med alle hudfarger. Det var den første av sitt slag i det sørlige Afrika. I nabolandet Sør-Afrika var det forbudt.",
       "sources": [
         "snl-eswatini",
         "snl-apartheid"
@@ -157,7 +157,7 @@
     {
       "id": "eswatini-13",
       "title": "Mot hiv",
-      "text": "Eswatini er det landet i verden der størst andel har hiv. Rundt 2000 levde folk til de var under 40 år i snitt. Med medisiner var det over 60 i 2023.",
+      "text": "Eswatini er det landet i verden der størst andel har hiv. Rundt år 2000 var forventet levealder under 40 år. Med medisiner var den over 60 i 2023.",
       "sources": [
         "snl-eswatini",
         "snl-eswatinis-befolkning"
@@ -174,7 +174,7 @@
     {
       "id": "eswatini-15",
       "title": "Eneste venn i Afrika",
-      "text": "Eswatini er det eneste landet i Afrika som har diplomatisk kontakt med Taiwan. Det anerkjenner ikke Folkerepublikken Kina, som styrer i Beijing.",
+      "text": "Eswatini er det eneste landet i Afrika som har diplomatisk kontakt med Taiwan. Eswatini anerkjenner ikke Folkerepublikken Kina, som styrer i Beijing.",
       "sources": [
         "snl-eswatini"
       ]
@@ -198,14 +198,14 @@
     {
       "id": "eswatini-18",
       "title": "Nesten samme folk",
-      "text": "I Eswatini er 84 av 100 innbyggere swazier. Så likt er det sjelden i Afrika, der de fleste land har mange folkegrupper.",
+      "text": "De aller fleste som bor i Eswatini, er swazier. Så likt er det sjelden i Afrika, der de fleste land har mange folkegrupper.",
       "sources": [
         "snl-eswatini"
       ]
     },
     {
       "id": "eswatini-19",
-      "title": "Himmelen av blomster",
+      "title": "2600 slags planter",
       "text": "I Eswatini vokser over 2600 arter av bregner og høyere planter. Mellom dem er orkideer, gladiolus og aloe. Tolv arter finnes ikke andre steder.",
       "sources": [
         "snl-eswatini"

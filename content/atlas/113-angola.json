@@ -4,7 +4,7 @@
   "name": "Angola",
   "label": "Land på vestkysten av Afrika",
   "place": "angola",
-  "status": "draft",
+  "status": "published",
   "accent": "#ffc97a",
   "background": "#07121c",
   "properties": [
@@ -100,7 +100,8 @@
       "title": "Miner i jorda",
       "text": "Etter krigen lå det mange miner igjen i jorda i Angola. Norsk Folkehjelp har vært med på å finne dem og ta dem bort.",
       "sources": [
-        "snl-angola"
+        "snl-angola",
+        "snl-angolas-historie"
       ]
     },
     {
@@ -116,7 +117,7 @@
     {
       "id": "angola-8",
       "title": "En bit for seg selv",
-      "text": "Cabinda hører til Angola, men ligger atskilt fra resten av landet. Mellom ligger en 32 kilometer bred stripe av Kongo. Utenfor kysten ble det funnet olje i 1967.",
+      "text": "Cabinda hører til Angola, men ligger atskilt fra resten av landet. Mellom ligger en 32 kilometer bred stripe av Kongo-Kinshasa. Utenfor kysten ble det funnet olje i 1967.",
       "sources": [
         "snl-cabinda"
       ]
@@ -165,8 +166,8 @@
     },
     {
       "id": "angola-14",
-      "title": "Elefantene flytter tilbake",
-      "text": "Under krigen ble det nesten tomt for ville dyr i Angola. Etterpå har folk prøvd å få elefanter og andre dyr tilbake.",
+      "title": "Vil ha elefantene tilbake",
+      "text": "Under krigen ble ville dyr sjeldne i Angola. Etter at det ble fred i 2002, har folk prøvd å få elefanter og andre dyr tilbake.",
       "sources": [
         "snl-angola"
       ]

@@ -8,7 +8,7 @@
     "place": "hinnoya",
     "name": "Hinnøya"
   },
-  "status": "draft",
+  "status": "published",
   "accent": "#a9e3a0",
   "background": "#07121c",
   "properties": [
@@ -65,7 +65,7 @@
     {
       "id": "komorene-2",
       "title": "Fisken som ikke var utdødd",
-      "text": "Blåfisken lever i dypet ved Komorene. Forskerne trodde at gruppen den hører til, døde ut for 70 millioner år siden. Så dukket det opp en på et fiskemarked i 1938.",
+      "text": "Blåfisken lever i dypet ved Komorene. Forskerne trodde at gruppen den hører til, døde ut for 70 millioner år siden. Så dukket det opp en på et fiskemarked i Sør-Afrika i 1938.",
       "sources": [
         "snl-blafisk"
       ]
@@ -90,7 +90,7 @@
     {
       "id": "komorene-5",
       "title": "Hovedstaden ved vulkanen",
-      "text": "Vulkanen Karthala er fortsatt aktiv. Den er 2361 meter høy, og hovedstaden Moroni med over 100 000 mennesker ligger bare ti kilometer unna.",
+      "text": "Vulkanen Karthala er fortsatt aktiv. Den er 2361 meter høy, og hovedstaden Moroni ligger bare ti kilometer unna. Byen er sentrum for både politikk og kultur i landet.",
       "sources": [
         "snl-moroni"
       ]
@@ -141,7 +141,7 @@
     {
       "id": "komorene-11",
       "title": "Flaggermus og halvaper",
-      "text": "Før menneskene kom, var det bare to slags pattedyr på land på Komorene: seks arter flaggermus og to arter halvaper. Resten er tatt med utenfra.",
+      "text": "På Komorene finnes det seks arter flaggermus og to arter halvaper. Mange andre pattedyr er tatt med av mennesker. Ett av dem er mangusten, et lite rovdyr.",
       "sources": [
         "snl-komorene"
       ]
@@ -209,8 +209,8 @@
     },
     {
       "id": "komorene-19",
-      "title": "Fjerdedelen som jobber på jorda",
-      "text": "Folk på Komorene dyrker mye av maten selv, som maniok, bananer, mais og ris. Den beste jorda brukes til kryddernellik, vanilje og ylang-ylang.",
+      "title": "Mat og krydder fra jorda",
+      "text": "Folk på Komorene dyrker mye av maten selv, som maniok, bananer, mais og ris. Den beste jorda brukes til kryddernellik, vanilje og ylang-ylang, som selges til andre land.",
       "sources": [
         "snl-komorene"
       ]

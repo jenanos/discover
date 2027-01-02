@@ -4,7 +4,7 @@
   "name": "Mosambik",
   "label": "Langs kysten sørøst i Afrika",
   "place": "mosambik",
-  "status": "draft",
+  "status": "published",
   "accent": "#8fe0c0",
   "background": "#07121c",
   "properties": [
@@ -143,8 +143,8 @@
     },
     {
       "id": "mosambik-12",
-      "title": "Nøtta under eplet",
-      "text": "Kasjunøtter er en av de viktige varene fra jordbruket i Mosambik. Nøtta har form som en nyre og vokser på et tre.",
+      "title": "Nøtta med etsende skall",
+      "text": "Kasjunøtter er en av de viktige varene fra jordbruket i Mosambik. Nøtta har form som en nyre. Skallet inneholder etsende stoffer og må fjernes før nøtta kan spises.",
       "sources": [
         "snl-mosambik",
         "snl-kasjunotter"
@@ -171,7 +171,7 @@
     {
       "id": "mosambik-15",
       "title": "Bergen på øya",
-      "text": "Mosambikøya kom på UNESCOs verdensarvliste i 1991. Etterpå samarbeidet folkene der med Bergen kommune, som også har gamle hus å ta vare på.",
+      "text": "Mosambikøya kom på Unescos verdensarvliste i 1991. I den forbindelse samarbeidet folkene der med Bergen kommune, som også har gamle hus å ta vare på.",
       "sources": [
         "snl-mosambik-by",
         "snl-bryggen-i-bergen"
@@ -188,7 +188,7 @@
     {
       "id": "mosambik-17",
       "title": "Biologen som skriver",
-      "text": "Mia Couto er både biolog og en av de mest kjente forfatterne i Mosambik. Han lager nye ord på portugisisk, inspirert av fortellinger fra Afrika.",
+      "text": "Mia Couto er både biolog og en av de mest kjente forfatterne i Mosambik. Han leker med det portugisiske språket og låner uttrykk fra afrikanske fortellinger.",
       "sources": [
         "snl-mia-couto"
       ]

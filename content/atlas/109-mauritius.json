@@ -8,7 +8,7 @@
     "place": "hinnoya",
     "name": "Hinnøya"
   },
-  "status": "draft",
+  "status": "published",
   "accent": "#9be0c4",
   "background": "#07121c",
   "properties": [
@@ -65,7 +65,7 @@
     {
       "id": "mauritius-2",
       "title": "Vi vet lite om dodoen",
-      "text": "Ingen vet helt hvordan den så ut. Bildene bygger på gamle tegninger, og det finnes få bein. Noen av dem ligger på et museum i København, andre i Oxford i England.",
+      "text": "Ingen vet helt hvordan dodoen så ut. Bildene bygger på gamle tegninger og beskrivelser. Mye av det vi vet, kommer fra rester av to fugler, på museer i København og i Oxford i England.",
       "sources": [
         "snl-dodo"
       ]
@@ -117,7 +117,7 @@
     {
       "id": "mauritius-8",
       "title": "Sukker overalt",
-      "text": "Rundt 90 prosent av åkrene på Mauritius brukes til sukkerrør. Det er et gress som kan bli sju meter høyt. Saften inne i stengelen blir til sukker.",
+      "text": "De fleste åkrene på Mauritius brukes til sukkerrør. Det er et gress som kan bli sju meter høyt. Saften inne i stengelen blir til sukker.",
       "sources": [
         "snl-mauritius",
         "snl-sukkerror"
@@ -126,7 +126,7 @@
     {
       "id": "mauritius-9",
       "title": "Engelsk som nesten ingen bruker",
-      "text": "Engelsk er det offisielle språket på Mauritius. Men under én av hundre snakker det til vanlig. De fleste bruker et kreolspråk som bygger på fransk.",
+      "text": "Engelsk er det offisielle språket på Mauritius. Men i 2011 snakket under én av hundre det til vanlig. De fleste bruker et kreolspråk som bygger på fransk.",
       "sources": [
         "snl-mauritius"
       ]
@@ -176,7 +176,7 @@
     {
       "id": "mauritius-15",
       "title": "Øyer de vil ha tilbake",
-      "text": "Mauritius krever Chagosøyene, som ligger langt ute i Indiahavet. Britene styrer dem og har en flybase der. Alle som bodde på øyene, måtte flytte rundt 1970.",
+      "text": "Mauritius krever Chagosøyene, langt ute i Indiahavet. Britene styrer dem. I 2025 ble landene enige om at Mauritius skal få øyene, men våren 2026 var avtalen ennå ikke godkjent i Storbritannia.",
       "sources": [
         "snl-chagosoyene"
       ]
@@ -208,8 +208,8 @@
     },
     {
       "id": "mauritius-19",
-      "title": "Bestselger fra 1788",
-      "text": "Romanen «Paul et Virginie» fra 1788 handler om livet på Mauritius. Boka gjorde naturen og kulturen på øya kjent i hele Frankrike.",
+      "title": "Kjent roman fra 1788",
+      "text": "Romanen «Paul et Virginie» fra 1788 handler om livet på Mauritius. Boka gjorde naturen og kulturen på øya kjent i Frankrike.",
       "sources": [
         "snl-mauritius-litteratur"
       ]

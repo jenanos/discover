@@ -4,7 +4,7 @@
   "name": "Sudan",
   "label": "Land i Nordøst-Afrika",
   "place": "sudan",
-  "status": "draft",
+  "status": "published",
   "accent": "#ffc46b",
   "background": "#07121c",
   "properties": [
@@ -53,7 +53,7 @@
     {
       "id": "sudan-1",
       "title": "Flere pyramider enn Giza",
-      "text": "Ved den gamle byen Meroë i Sudan står over 90 pyramider på tre gravplasser. Ikke noe annet sted i verden er det så mange samlet.",
+      "text": "Ved den gamle byen Meroë i Sudan står over 90 pyramider på tre gravplasser. Ingen andre steder i verden står det så mange samlet.",
       "sources": [
         "snl-mero"
       ]
@@ -163,7 +163,7 @@
     {
       "id": "sudan-14",
       "title": "Kongeriket Darfur",
-      "text": "Darfur betyr «landet til furfolket». Fra 1100-tallet var det et eget kongedømme. I 2003 begynte det en krig der, og millioner måtte flykte.",
+      "text": "Darfur betyr «landet til furfolket». I middelalderen ble det et eget kongedømme. I 2003 begynte det en krig der, og millioner måtte flykte.",
       "sources": [
         "snl-darfur"
       ]
@@ -203,7 +203,7 @@
     {
       "id": "sudan-19",
       "title": "Trekkfugler fra Europa",
-      "text": "Det er sett mer enn 1000 fuglearter i Sudan. Noen av dem er trekkfugler som kommer fra Europa og Asia. Glenter og gribber er vanlige.",
+      "text": "Mange av fuglene i Sudan er bare på besøk. De er trekkfugler som kommer fra Europa og Asia. Glenter, gribber, ørner og falker er vanlige å se.",
       "sources": [
         "snl-dyreliv-i-sudan"
       ]

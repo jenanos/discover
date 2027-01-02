@@ -8,9 +8,9 @@ Les [`AGENTS.md`](../AGENTS.md) først. Den har reglene og erfaringene. Denne fi
 | --- | --- | --- | --- |
 | Elements | 118 | 118 | 0 |
 | Cosmos | 40 | 40 | 0 |
-| Atlas | 99 | 196 | 97 |
+| Atlas | 125 | 196 | 71 |
 
-Planen begynte med 324 nye oppslag og rundt 2600 faktatekster, fordelt på elleve puljer med omtrent 30 oppslag i hver. Etter pulje 1–8 gjenstår 97. Etter TV-prøven er kravet til Atlas økt fra 8 til 20 fakta per land, se under. Da er det rundt 1900 nye faktatekster igjen.
+Planen begynte med 324 nye oppslag og rundt 2600 faktatekster, fordelt på elleve puljer med omtrent 30 oppslag i hver. Etter pulje 1–9 gjenstår 71. Etter TV-prøven er kravet til Atlas økt fra 8 til 20 fakta per land, se under. Da er det rundt 1400 nye faktatekster igjen.
 
 ## Valg som ligger til grunn
 
@@ -23,7 +23,7 @@ Eieren godkjente disse 26. desember 2026.
 - **Atlas er godkjent på TV.** Eieren så på kartene 28. desember 2026 og syntes de var veldig bra. Skriften på kartene endres ikke, og pulje 6–11 kan gjøres.
 - **Atlas skal ha minst 20 fakta per land** (ønske fra eieren 28. desember 2026). Et oppslag står i ti minutter og en tekst i 30 sekunder, så 20 tekster gir ingen gjentakelser. Med 8 begynte de på nytt etter fire minutter.
 - **Atlas hopper rundt i verden** (ønske fra eieren 30. desember 2026). To naboland skal ikke komme etter hverandre. Rekka regnes ut i `build/order.ts`, og `order` i filene er bare et løpenummer.
-- **Alle land i Atlas skal vise flagget sitt** (ønske fra eieren 30. desember 2026). Det står under navnet, der grunnstoffene har kjemisk symbol. De 99 første er ferdige. Pulje 9–11 lager flagg sammen med kartene.
+- **Alle land i Atlas skal vise flagget sitt** (ønske fra eieren 30. desember 2026). Det står under navnet, der grunnstoffene har kjemisk symbol. De 125 første er ferdige. Pulje 10–11 lager flagg sammen med kartene.
 - **Økonomi er fortsatt bra, men skal ikke dominere.** Velg det mest interessante om landet, se «Hva faktaene skal handle om».
 
 ## Fase 0: grunnarbeid (ferdig 26. desember 2026)
@@ -63,7 +63,10 @@ Hver pulje begynner med de vanskeligste oppslagene. Da kommer problemene fram f�
 - [x] **8. Atlas: resten av Asia** (27, ferdig 30. desember 2026). Nord-Korea, Maldivene, Kasakhstan, Usbekistan, Turkmenistan, Kirgisistan, Tadsjikistan, Afghanistan, Pakistan, Nepal, Bhutan, Bangladesh, Sri Lanka, Kina, Mongolia, Sør-Korea, Myanmar, Thailand, Laos, Kambodsja, Vietnam, Malaysia, Singapore, Brunei, Indonesia, Filippinene og Øst-Timor.
   - Maldivene er tegnet med atollene, for øyene er for små til å synes. Singapore sammenlignes med Karmøy.
   - Tre agenter uten forhistorie sjekket faktaene mot kildene. Se [rapporten](rapport.md).
-- [ ] **9. Atlas: Afrika, del 1** (26). Lesotho, Seychellene, Sør-Afrika, Eswatini, Namibia, Botswana, Zimbabwe, Mosambik, Madagaskar, Mauritius, Komorene, Malawi, Zambia, Angola, Tanzania, Uganda, Rwanda, Burundi, Etiopia, Eritrea, Djibouti, Somalia, Sudan, Sør-Sudan, Kongo (Kinshasa) og Kongo (Brazzaville).
+- [x] **9. Atlas: Afrika, del 1** (26, ferdig 2. januar 2027). Lesotho, Seychellene, Sør-Afrika, Eswatini, Namibia, Botswana, Zimbabwe, Mosambik, Madagaskar, Mauritius, Komorene, Malawi, Zambia, Angola, Tanzania, Uganda, Rwanda, Burundi, Etiopia, Eritrea, Djibouti, Somalia, Sudan, Sør-Sudan, Kongo-Kinshasa og Kongo-Brazzaville.
+  - Seychellene er tegnet med de indre øyene og sammenlignes med Hitra. Mauritius og Komorene sammenlignes med Hinnøya. Somaliland er en del av Somalia, med stiplet delelinje.
+  - Høydene er hentet fra en reservekilde, for NOAA var nede. Se [rapporten](rapport.md).
+  - Tre agenter uten forhistorie sjekket faktaene mot kildene.
 - [ ] **10. Atlas: Afrika, del 2** (26). Marokko, Algerie, Tunisia, Libya, Mauritania, Mali, Niger, Tsjad, Den sentralafrikanske republikk, Kamerun, Gabon, Ekvatorial-Guinea, São Tomé og Príncipe, Nigeria, Benin, Togo, Ghana, Elfenbenskysten, Burkina Faso, Liberia, Sierra Leone, Guinea, Guinea-Bissau, Senegal, Gambia og Kapp Verde.
 - [ ] **11. Atlas: Amerika og Oseania** (45). Fiji, Kiribati, Nauru, USA, Canada, Guatemala, Belize, Honduras, El Salvador, Nicaragua, Costa Rica, Panama, Cuba, Jamaica, Haiti, Den dominikanske republikk, Bahamas, Antigua og Barbuda, Barbados, Dominica, Grenada, Saint Kitts og Nevis, Saint Lucia, Saint Vincent og Grenadinene, Trinidad og Tobago, Colombia, Venezuela, Guyana, Surinam, Ecuador, Peru, Bolivia, Paraguay, Uruguay, Argentina, Australia, Papua Ny-Guinea, Salomonøyene, Vanuatu, Samoa, Tonga, Tuvalu, Marshalløyene, Mikronesiaføderasjonen og Palau. Fiji og Kiribati ligger over datolinja.
 

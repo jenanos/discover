@@ -4,7 +4,7 @@
   "name": "Kongo-Kinshasa",
   "label": "Kalles også DR Kongo",
   "place": "kongo-kinshasa",
-  "status": "draft",
+  "status": "published",
   "accent": "#8fc7ff",
   "background": "#07121c",
   "properties": [
@@ -94,7 +94,7 @@
     {
       "id": "kongo-kinshasa-6",
       "title": "Lava på 60 kilometer i timen",
-      "text": "Vulkanen Nyiragongo har hatt en sjø av lava i krateret. I 1977 rant den ut på under en time. Lavaen gikk i mer enn 60 kilometer i timen, og 600 mennesker døde.",
+      "text": "Vulkanen Nyiragongo har hatt en sjø av lava i krateret. I 1977 rant den ut på under en time. Lavaen gikk i mer enn 60 kilometer i timen, og rundt 600 mennesker døde.",
       "sources": [
         "snl-nyiragongo"
       ]
@@ -118,7 +118,7 @@
     {
       "id": "kongo-kinshasa-9",
       "title": "Landet som var en konges",
-      "text": "I 1885 ble Kongo den private kolonien til Leopold 2. av Belgia. Styret hans var så brutalt at folketallet kan ha blitt halvert før Belgia tok over i 1908.",
+      "text": "I 1885 ble Kongo den private kolonien til Leopold 2. av Belgia. Styret var svært brutalt, og millioner døde. Noen forskere tror folketallet ble halvert. I 1908 tok Belgia over.",
       "sources": [
         "snl-leopold-2-konge-av-belgia"
       ]
@@ -126,7 +126,7 @@
     {
       "id": "kongo-kinshasa-10",
       "title": "Metallet i den blå fargen",
-      "text": "Nesten tre firedeler av all kobolt i verden kommer fra Kongo-Kinshasa. Før ble kobolt brukt til å lage blåfarge, blant annet på Blaafarveværket på Modum.",
+      "text": "I 2023 kom nesten tre firedeler av all kobolt i verden fra Kongo-Kinshasa. Før ble kobolt brukt til å lage blåfarge, blant annet på Blaafarveværket på Modum.",
       "sources": [
         "snl-kobolt"
       ]
@@ -150,7 +150,7 @@
     {
       "id": "kongo-kinshasa-13",
       "title": "Da landet het Zaïre",
-      "text": "Fra 1971 til 1997 het landet Zaïre. Det var president Mobutu som fant på det. Nå heter det egentlig Den demokratiske republikken Kongo.",
+      "text": "Fra 1971 til 1997 het landet Zaïre. Det er også det portugisiske navnet på Kongoelva. Nå heter landet egentlig Den demokratiske republikken Kongo.",
       "sources": [
         "snl-za-re",
         "snl-mobutu-sese-seko"
@@ -212,7 +212,7 @@
     {
       "id": "kongo-kinshasa-20",
       "title": "Reisen inn i mørket",
-      "text": "Joseph Conrad skrev romanen «Mørkets hjerte» i 1899. Den er en av de mest kjente bøkene på engelsk. Sigurd Hoel oversatte den til norsk i 1929.",
+      "text": "Joseph Conrad var styrmann på en elvebåt på Kongoelva i 1890. Volden han så der, ble til romanen «Mørkets hjerte» fra 1899. Den er en av de mest kjente bøkene på engelsk.",
       "sources": [
         "snl-morkets-hjerte"
       ]

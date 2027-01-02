@@ -4,7 +4,7 @@
   "name": "Madagaskar",
   "label": "Øyrike i Indiahavet",
   "place": "madagaskar",
-  "status": "draft",
+  "status": "published",
   "accent": "#f2a58c",
   "background": "#07121c",
   "properties": [
@@ -53,7 +53,7 @@
     {
       "id": "madagaskar-1",
       "title": "Her bor lemurene",
-      "text": "Lemurer finnes naturlig bare på Madagaskar. Det er over 100 arter av dem. De har utviklet seg her i 65 millioner år, langt unna alle andre aper.",
+      "text": "Lemurer finnes naturlig bare på Madagaskar. De er halvaper, og det er over 100 arter av dem. De har utviklet seg for seg selv på øya i 65 millioner år.",
       "sources": [
         "snl-lemurer"
       ]
@@ -85,7 +85,7 @@
     {
       "id": "madagaskar-5",
       "title": "Verdens minste primat",
-      "text": "Den minste muselemuren veier rundt 30 gram og er seks centimeter lang, uten halen. Apene, lemurene og vi mennesker er primater, og ingen er mindre enn den.",
+      "text": "Den minste muselemuren veier bare rundt 30 gram. Apene, lemurene og vi mennesker er primater, og ingen av oss er mindre enn den.",
       "sources": [
         "snl-lemurer"
       ]
@@ -135,7 +135,7 @@
     {
       "id": "madagaskar-11",
       "title": "Fjerde størst i verden",
-      "text": "Madagaskar er den fjerde største øya i verden. Den er 1600 kilometer lang og over halvannen gang så stor som Fastlands-Norge.",
+      "text": "Madagaskar er den fjerde største øya i verden. Den er 1600 kilometer lang og nesten dobbelt så stor som Fastlands-Norge.",
       "sources": [
         "snl-madagaskars-geografi",
         "vb-areal",

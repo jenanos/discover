@@ -4,7 +4,7 @@
   "name": "Malawi",
   "label": "Land sørøst i Afrika",
   "place": "malawi",
-  "status": "draft",
+  "status": "published",
   "accent": "#ff9f8a",
   "background": "#07121c",
   "properties": [
@@ -46,7 +46,7 @@
   ],
   "image": {
     "file": "atlas-malawi.webp",
-    "caption": "Malawisjøen følger hele østsiden av landet.",
+    "caption": "Malawisjøen ligger langs grensen i øst.",
     "credit": "atlas-kart-terreng"
   },
   "facts": [
@@ -60,7 +60,7 @@
     },
     {
       "id": "malawi-2",
-      "title": "Dypere enn havet",
+      "title": "Bunnen ligger under havet",
       "text": "Malawisjøen ligger 474 meter over havet, men er 704 meter dyp. Bunnen ligger altså godt under havnivå. Bare én innsjø i Afrika er dypere.",
       "sources": [
         "snl-malawisjoen",
@@ -152,8 +152,8 @@
     },
     {
       "id": "malawi-13",
-      "title": "En norsk ambassade",
-      "text": "Norge åpnet ambassade i hovedstaden Lilongwe i 1996. Norge har gitt mye hjelp til skoler og helse i Malawi, og særlig til at jenter får gå på skole.",
+      "title": "Norsk hjelp til Malawi",
+      "text": "Norge har gitt mye hjelp til skoler og helse i Malawi, og særlig til at jenter får gå på skole. Norge har også ambassade i Lilongwe, men den skal etter planen legges ned i 2027.",
       "sources": [
         "snl-malawi"
       ]

@@ -4,7 +4,7 @@
   "name": "Sør-Afrika",
   "label": "Lengst sør i Afrika",
   "place": "sor-afrika",
-  "status": "draft",
+  "status": "published",
   "accent": "#ffc07a",
   "background": "#07121c",
   "properties": [
@@ -78,7 +78,7 @@
     {
       "id": "sor-afrika-4",
       "title": "Pingvinen som skryter",
-      "text": "På kysten av Sør-Afrika lever kappingvinen. Den er 70 centimeter høy og blir også kalt eselpingvin, fordi skriket ligner på lyden fra et esel.",
+      "text": "På kysten av Sør-Afrika lever kappingvinen. Den er 70 centimeter lang og blir også kalt eselpingvin, fordi skriket ligner på lyden fra et esel.",
       "sources": [
         "snl-kappingvin"
       ]
@@ -128,7 +128,7 @@
     {
       "id": "sor-afrika-10",
       "title": "Flat på toppen",
-      "text": "Table Mountain betyr bordfjellet. Det er tre kilometer langt og nesten helt flatt øverst, 1086 meter over Cape Town. En taubane går opp til toppen.",
+      "text": "Table Mountain i Cape Town betyr bordfjellet. Det er tre kilometer langt og nesten helt flatt øverst, 1086 meter over havet. En taubane går opp til toppen.",
       "sources": [
         "snl-table-mountain"
       ]
@@ -136,7 +136,7 @@
     {
       "id": "sor-afrika-11",
       "title": "Verdens eldste tegning",
-      "text": "I hulen Blombos er det funnet en tegning som er over 73 000 år gammel. Det er den eldste i verden som er laget av mennesker.",
+      "text": "I hulen Blombos er det funnet en tegning som er over 73 000 år gammel. Det er den eldste vi kjenner til som er laget av mennesker.",
       "sources": [
         "snl-blombos"
       ]
@@ -151,12 +151,11 @@
     },
     {
       "id": "sor-afrika-13",
-      "title": "Fire fredspriser til ett land",
-      "text": "Albert Luthuli, Desmond Tutu, Nelson Mandela og Frederik de Klerk fikk alle Nobels fredspris for å arbeide mot apartheid eller få slutt på det.",
+      "title": "Fem vinnere av fredsprisen",
+      "text": "Fem fra Sør-Afrika har fått Nobels fredspris. Albert Luthuli, Desmond Tutu, Nelson Mandela og Frederik de Klerk fikk den for arbeid mot apartheid. I 2026 fikk juristen Navi Pillay prisen.",
       "sources": [
-        "snl-nobels-fredspris",
-        "snl-desmond-tutu",
-        "snl-albert-luthuli"
+        "snl-sor-afrika",
+        "snl-nobels-fredspris"
       ]
     },
     {
@@ -203,7 +202,7 @@
     },
     {
       "id": "sor-afrika-19",
-      "title": "Størst på blomster i busker",
+      "title": "Busken med kjempeblomster",
       "text": "Protea er busker med store, fargerike blomsterhoder. Ni av ti arter finnes i det tørre krattet sørvest i Sør-Afrika, som heter fynbos.",
       "sources": [
         "snl-protea",
@@ -212,8 +211,8 @@
     },
     {
       "id": "sor-afrika-20",
-      "title": "Strøm av kull",
-      "text": "Sør-Afrika får over 70 prosent av energien sin fra kull (2024). Landet vil bygge ut mer fornybar kraft. I 2023 var kull også den største varen til utlandet.",
+      "title": "Energi fra kull",
+      "text": "Sør-Afrika får mesteparten av energien sin fra kull. Landet vil bygge ut mer fornybar kraft. I 2023 var kull også den varen landet solgte mest av til utlandet.",
       "sources": [
         "snl-sor-afrika",
         "wits-zaf"

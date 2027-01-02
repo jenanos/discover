@@ -4,7 +4,7 @@
   "name": "Zambia",
   "label": "Land i det sørlige Afrika",
   "place": "zambia",
-  "status": "draft",
+  "status": "published",
   "accent": "#8fe0a0",
   "background": "#07121c",
   "properties": [
@@ -70,9 +70,10 @@
     {
       "id": "zambia-3",
       "title": "Hodeskallen fra Kabwe",
-      "text": "I 1921 ble det funnet en svært gammel hodeskalle i byen Kabwe. Trolig er den mellom 125 000 og 200 000 år gammel. Den kalles rhodesiamennesket.",
+      "text": "I 1921 ble det funnet en svært gammel hodeskalle i byen Kabwe. Den har flat panne og kraftige øyenbryn. Den tilhører en tidlig menneskeart som kalles rhodesiamennesket.",
       "sources": [
-        "snl-kabwe"
+        "snl-kabwe",
+        "snl-rhodesiamennesket"
       ]
     },
     {
@@ -95,7 +96,7 @@
     {
       "id": "zambia-6",
       "title": "Rock fra gruvebyene",
-      "text": "På 1970-tallet laget ungdom i gruvebyene i Zambia sin egen rock. Den heter zamrock og har høye gitarer. Et av bandene heter Witch, som betyr heks.",
+      "text": "På 1970-tallet laget ungdom i gruvebyene i Zambia sin egen rock. Den heter zamrock, og gitaren er viktig. Et av bandene heter Witch, som betyr heks.",
       "sources": [
         "snl-zambia"
       ]
@@ -128,7 +129,7 @@
     {
       "id": "zambia-10",
       "title": "En innsjø laget av mennesker",
-      "text": "Demningen Kariba er 128 meter høy og stenger elva Zambezi. Bak den ligger en innsjø på 280 kilometer. Nesten 60 000 mennesker måtte flytte da den ble laget.",
+      "text": "Demningen Kariba er 128 meter høy og stenger elva Zambezi. Bak den ligger en innsjø som er 280 kilometer lang. Nesten 60 000 mennesker måtte flytte da den ble laget.",
       "sources": [
         "snl-kariba"
       ]

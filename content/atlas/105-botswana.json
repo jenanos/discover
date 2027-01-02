@@ -4,7 +4,7 @@
   "name": "Botswana",
   "label": "Land i det sørlige Afrika",
   "place": "botswana",
-  "status": "draft",
+  "status": "published",
   "accent": "#a8dcf7",
   "background": "#07121c",
   "properties": [
@@ -62,7 +62,7 @@
     {
       "id": "botswana-2",
       "title": "Fort som vinden",
-      "text": "I OL i Paris i 2024 vant Letsile Tebogo fra Botswana 200 meter. Han løp på 19,46 sekunder. Det er mer enn ti meter i sekundet, hele veien.",
+      "text": "I OL i Paris i 2024 vant Letsile Tebogo fra Botswana 200 meter. Han løp på 19,46 sekunder. Det er over ti meter i sekundet i snitt.",
       "sources": [
         "snl-friidrett-olympiske-mestere-menn"
       ]
@@ -95,7 +95,7 @@
     {
       "id": "botswana-6",
       "title": "En innsjø ble til salt",
-      "text": "Makgadikgadi er restene av en enorm innsjø. I dag er det en saltslette på størrelse med Sveits. Strutsen er det eneste store dyret som klarer seg her hele året.",
+      "text": "Makgadikgadi er restene av en enorm innsjø. I dag er det saltsletter og åpent land på et område så stort som Sveits. Strutsen er det eneste store dyret som klarer seg her hele året.",
       "sources": [
         "snl-makgadikgadi"
       ]
@@ -136,7 +136,7 @@
     {
       "id": "botswana-11",
       "title": "Hjemmet til san-folket",
-      "text": "Rundt 70 000 av san-folket bor i Botswana. De regnes som det eldste folket i det sørlige Afrika, og levde av å jakte og samle planter.",
+      "text": "Flere av san-folket bor i Botswana enn i noe annet land. De regnes som det eldste folket i det sørlige Afrika, og levde av å jakte og samle planter.",
       "sources": [
         "snl-san"
       ]
@@ -179,8 +179,8 @@
     },
     {
       "id": "botswana-16",
-      "title": "En landsby på 70 000",
-      "text": "Molepolole blir regnet som en landsby, enda det bor rundt 70 000 mennesker der. Hovedstaden Gaborone hadde 246 000 innbyggere i 2022.",
+      "title": "En landsby på størrelse med en by",
+      "text": "Molepolole er den største landsbyen i Botswana, og har mange tusen innbyggere. Hovedstaden Gaborone er mye større. Der bodde det 246 000 mennesker i 2022.",
       "sources": [
         "snl-botswana"
       ]
@@ -188,9 +188,10 @@
     {
       "id": "botswana-17",
       "title": "Hunder på jakt",
-      "text": "Den afrikanske villhunden jakter i flokk. Pelsen er flekket i gult, brunt, svart og hvitt, og ingen er helt like. Arten er sterkt truet.",
+      "text": "Den afrikanske villhunden lever blant annet i Botswana og jakter i flokk. Pelsen er flekket i gult, brunt, svart og hvitt, og ingen er helt like. Arten er sterkt truet.",
       "sources": [
-        "snl-afrikansk-villhund"
+        "snl-afrikansk-villhund",
+        "snl-makgadikgadi"
       ]
     },
     {
@@ -205,7 +206,7 @@
     {
       "id": "botswana-19",
       "title": "Nesten alt fra én stein",
-      "text": "Diamanter var den klart største varen Botswana solgte til andre land i 2023. Det er risikabelt å leve av nesten bare én ting.",
+      "text": "Diamanter var den klart største varen Botswana solgte til andre land i 2023. Men prisene har falt, blant annet fordi det nå lages kunstige diamanter.",
       "sources": [
         "wits-bwa",
         "snl-okonomi-og-naringsliv-i-botswana"

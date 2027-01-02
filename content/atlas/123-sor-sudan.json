@@ -4,7 +4,7 @@
   "name": "Sør-Sudan",
   "label": "Eget land siden 2011",
   "place": "sor-sudan",
-  "status": "draft",
+  "status": "published",
   "accent": "#7fdc9a",
   "background": "#07121c",
   "properties": [
@@ -60,7 +60,7 @@
     },
     {
       "id": "sor-sudan-2",
-      "title": "Sumpen Nilen forsvinner i",
+      "title": "En av verdens største sumper",
       "text": "Den hvite Nilen renner inn i Sudd, en av de største sumpene i verden. Den dekker i snitt 30 000 kvadratkilometer, nesten en tidel av Fastlands-Norge.",
       "sources": [
         "snl-sor-sudan",
@@ -80,7 +80,7 @@
     {
       "id": "sor-sudan-4",
       "title": "Norge meglet fred",
-      "text": "Hilde Frafjord Johnson fra Norge hjalp partene i krigen i Sudan med å bli enige. Fredsavtalen i 2005 førte til at Sør-Sudan ble et eget land.",
+      "text": "Hilde Frafjord Johnson fra Norge hjalp partene i Sudan med å bli enige om fred i 2005. Da Sør-Sudan ble et eget land i 2011, ble hun FNs øverste leder der. Hun hadde jobben til 2014.",
       "sources": [
         "snl-hilde-frafjord-johnson",
         "snl-sor-sudan"
@@ -88,8 +88,8 @@
     },
     {
       "id": "sor-sudan-5",
-      "title": "Norsk sjef for FN",
-      "text": "Da Sør-Sudan ble selvstendig i 2011, ble Hilde Frafjord Johnson FNs øverste leder i det nye landet. Hun hadde jobben til 2014.",
+      "title": "De første skolene",
+      "text": "Den første skolen i Sør-Sudan åpnet i byen Wau i 1903. Den var for sønner av soldater og embetsmenn. I 1920 var det fortsatt bare rundt 500 elever i hele området.",
       "sources": [
         "snl-sor-sudan"
       ]
@@ -105,7 +105,7 @@
     {
       "id": "sor-sudan-7",
       "title": "Ørnen i våpenet",
-      "text": "Riksvåpenet til Sør-Sudan viser en flodørn med skjold, spyd og spade. Ørnen er i slekt med havørna vår og lever mest av fisk.",
+      "text": "Riksvåpenet til Sør-Sudan viser en flodørn med skjold, spyd og spade. Flodørnen lever mest av fisk. Når den skriker, kaster den hodet bakover, og det høres ut som en måke.",
       "sources": [
         "snl-sor-sudans-flagg-og-vapen",
         "snl-flodorn"
@@ -113,10 +113,10 @@
     },
     {
       "id": "sor-sudan-8",
-      "title": "Skriker med bakoverbøyd hode",
-      "text": "Flodørnen kaster hodet bakover når den skriker, og det høres ut som en måke. Den holder til ved elver og innsjøer.",
+      "title": "De flytter etter vannet",
+      "text": "Nuerfolket bor ved de store sumpene langs Nilen. En del av året flytter de med dyrene, fordi elva flommer over slettene. De har aldri hatt noen felles leder.",
       "sources": [
-        "snl-flodorn"
+        "snl-nuer"
       ]
     },
     {
@@ -138,7 +138,7 @@
     {
       "id": "sor-sudan-11",
       "title": "Kongen hos shilluk",
-      "text": "Shillukfolket har tradisjonelt én konge. Han ble sett på som guddommelig, for folk trodde han bar i seg han som grunnla folket, Nyikang.",
+      "text": "Shillukfolket har tradisjonelt én konge. Før ble han sett på som guddommelig. Folk mente at Nyikang, som grunnla folket, levde videre i kongen.",
       "sources": [
         "snl-shilluk"
       ]
@@ -212,7 +212,7 @@
     {
       "id": "sor-sudan-20",
       "title": "To ganger Norge",
-      "text": "Sør-Sudan er dobbelt så stort som Fastlands-Norge og har et rikt dyreliv. Her lever både løver, leoparder, elefanter, sjiraffer, neshorn og krokodiller.",
+      "text": "Sør-Sudan er dobbelt så stort som Fastlands-Norge og har et rikt dyreliv. Her lever både løver, leoparder, geparder, elefanter, sjiraffer, sebraer, bøfler, flodhester og krokodiller.",
       "sources": [
         "snl-sor-sudan",
         "vb-areal",

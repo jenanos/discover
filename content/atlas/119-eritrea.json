@@ -4,7 +4,7 @@
   "name": "Eritrea",
   "label": "Land ved Rødehavet",
   "place": "eritrea",
-  "status": "draft",
+  "status": "published",
   "accent": "#ff9d7a",
   "background": "#07121c",
   "properties": [
@@ -87,9 +87,10 @@
     {
       "id": "eritrea-5",
       "title": "Jul i januar",
-      "text": "Mange i Eritrea følger en eldgammel kirkekalender. De feirer jul 6. januar, og det nye året begynner 11. eller 12. september.",
+      "text": "Mange i Eritrea følger en eldgammel kirkekalender. Etter vår kalender feirer de jul 7. januar, og det nye året begynner 11. eller 12. september.",
       "sources": [
-        "snl-eritrea"
+        "snl-eritrea",
+        "snl-jul"
       ]
     },
     {
@@ -179,7 +180,7 @@
     {
       "id": "eritrea-16",
       "title": "Struts og bieter",
-      "text": "Det er sett over 500 fuglearter i Eritrea. Her finnes både struts, ørner, blåråker og bietere, og det er mange slags gribber.",
+      "text": "Det er sett over 500 fuglearter i Eritrea. Her finnes både struts, ørner, blåråker og bietere, og det er mange gribber.",
       "sources": [
         "snl-dyreliv-i-eritrea"
       ]

@@ -4,7 +4,7 @@
   "name": "Etiopia",
   "label": "Land på Afrikas horn",
   "place": "etiopia",
-  "status": "draft",
+  "status": "published",
   "accent": "#ffd54a",
   "background": "#07121c",
   "properties": [
@@ -31,9 +31,9 @@
     },
     {
       "label": "Høyeste fjell",
-      "value": "Ras Dejen, 4620 m",
+      "value": "Ras Dejen, 4550 m",
       "sources": [
-        "snl-etiopia"
+        "snl-ras-dejen"
       ]
     },
     {
@@ -171,15 +171,16 @@
     {
       "id": "etiopia-15",
       "title": "Pannekake av surdeig",
-      "text": "Pannekaker finnes over hele verden. I Etiopia heter pannekaken injera. Den lages av surdeig og er en helt sentral del av maten i landet.",
+      "text": "I Etiopia spiser folk injera, en pannekake av surdeig. Den lages av mel fra teff. Deigen må stå og gjære i tre dager før den kan stekes.",
       "sources": [
-        "snl-pannekake"
+        "snl-pannekake",
+        "snl-teff"
       ]
     },
     {
       "id": "etiopia-16",
       "title": "Hovedstad i høyden",
-      "text": "Addis Abeba er bygd på høye åser. Det laveste stedet i byen er 2326 meter over havet. Det høyeste er nær 3000, og det er mye høyere enn Galdhøpiggen.",
+      "text": "Addis Abeba ligger på en kupert høyslette. Det laveste stedet i byen er 2326 meter over havet. Det høyeste er nær 3000, og det er mye høyere enn Galdhøpiggen.",
       "sources": [
         "snl-addis-abeba",
         "snl-galdhopiggen"

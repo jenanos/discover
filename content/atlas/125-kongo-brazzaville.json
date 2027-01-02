@@ -4,7 +4,7 @@
   "name": "Kongo-Brazzaville",
   "label": "Republikken Kongo",
   "place": "kongo-brazzaville",
-  "status": "draft",
+  "status": "published",
   "accent": "#b6e36a",
   "background": "#07121c",
   "properties": [
@@ -61,7 +61,7 @@
     {
       "id": "kongo-brazzaville-2",
       "title": "Gorillaenes land",
-      "text": "I sumpskogene i Kongo-Brazzaville lever rundt 125 000 gorillaer. Store deler av skogen er så våt at mennesker nesten ikke kommer fram.",
+      "text": "I Kongo-Brazzaville lever det rundt 125 000 gorillaer. Mange av dem holder til i sumpskogene, der det er så vått at mennesker nesten ikke kommer fram.",
       "sources": [
         "snl-dyreliv-i-republikken-kongo"
       ]
@@ -94,7 +94,7 @@
     {
       "id": "kongo-brazzaville-6",
       "title": "Først fram til elva",
-      "text": "I 1880 var to oppdagere på vei til samme sted ved Kongoelva. Pierre de Brazza kom dit rett før Stanley. Derfor ble landet en fransk koloni.",
+      "text": "I 1880 var to oppdagere på vei til samme sted ved Kongoelva. Pierre de Brazza kom dit rett før Stanley. Han fikk i stand avtaler med folk der, og landet ble en fransk koloni.",
       "sources": [
         "snl-pierre-savorgnan-de-brazza"
       ]
@@ -110,8 +110,8 @@
     },
     {
       "id": "kongo-brazzaville-8",
-      "title": "Aper i alle farger",
-      "text": "I regnskogen lever mandrillen, en stor og fargerik bavian. Her finnes også sjimpanser og flere slags aper som holder til i trærne.",
+      "title": "Den fargerike mandrillen",
+      "text": "I regnskogen lever mandrillen, en stor og fargerik ape. Her finnes også sjimpanser og flere slags aper som holder til i trærne.",
       "sources": [
         "snl-dyreliv-i-republikken-kongo"
       ]
@@ -151,8 +151,8 @@
     },
     {
       "id": "kongo-brazzaville-13",
-      "title": "Norsk leting",
-      "text": "Ved årtusenskiftet fant det norske selskapet Panoro Energy olje i flere brønner i landet. Fransk oljeindustri har ellers kontrollert det meste.",
+      "title": "Oljen og Frankrike",
+      "text": "Et fransk selskap har kontrollert det meste av oljen i Kongo-Brazzaville. Det norske selskapet Panoro Energy har også funnet olje der, men trakk seg siden ut av landet.",
       "sources": [
         "snl-kongo-brazzaville"
       ]
@@ -202,8 +202,8 @@
     },
     {
       "id": "kongo-brazzaville-19",
-      "title": "Nesten alle bor ved jernbanen",
-      "text": "En jernbane på 515 kilometer går fra Brazzaville til havnebyen Pointe-Noire. Rundt 70 prosent av folk bor i de to byene eller langs skinnene.",
+      "title": "De fleste bor ved jernbanen",
+      "text": "En jernbane på 515 kilometer går fra Brazzaville til havnebyen Pointe-Noire. De fleste i landet bor i en av de to byene eller langs skinnene mellom dem.",
       "sources": [
         "snl-republikken-kongos-befolkning",
         "snl-pointe-noire"

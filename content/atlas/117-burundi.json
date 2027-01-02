@@ -4,7 +4,7 @@
   "name": "Burundi",
   "label": "Land i Sentral-Afrika",
   "place": "burundi",
-  "status": "draft",
+  "status": "published",
   "accent": "#ff9a9a",
   "background": "#07121c",
   "properties": [
@@ -70,7 +70,7 @@
     },
     {
       "id": "burundi-3",
-      "title": "Gull etter krigen",
+      "title": "Gull midt i krigen",
       "text": "Vénuste Niyongabo fra Burundi vant OL-gull på 5000 meter i 1996. Han løp på 13 minutter og 7,96 sekunder. Hjemme i Burundi var det borgerkrig.",
       "sources": [
         "snl-friidrett-olympiske-mestere-menn",
@@ -97,7 +97,7 @@
     {
       "id": "burundi-6",
       "title": "Kaffe i høyden",
-      "text": "Kaffe er en av varene Burundi er mest kjent for. Sju av ti som jobber i landet, lager mat, og det meste av maten spiser de selv.",
+      "text": "Kaffe er en av varene Burundi er mest kjent for. De fleste i landet lever av å dyrke jorda, og det meste av maten spiser de selv.",
       "sources": [
         "snl-burundi"
       ]
@@ -131,7 +131,7 @@
     },
     {
       "id": "burundi-10",
-      "title": "To land som var ett",
+      "title": "Styrt sammen med Rwanda",
       "text": "Burundi og Rwanda ble styrt sammen av Belgia under navnet Ruanda-Urundi. I 1962 ble de fri og delt i to egne land.",
       "sources": [
         "snl-ruanda-urundi"
@@ -161,7 +161,7 @@
     {
       "id": "burundi-13",
       "title": "Flodhest og krokodille",
-      "text": "I Burundi lever det både flodhester, elefanter og leoparder. I elvene finnes det krokodiller, og i skogen lever det mange kameleoner.",
+      "text": "I Burundi lever det flodhester, leoparder og kafferbøfler. I elvene finnes det krokodiller, og det er mange kameleoner både i skogen og på savannen.",
       "sources": [
         "snl-dyreliv-i-burundi"
       ]
@@ -193,7 +193,7 @@
     {
       "id": "burundi-17",
       "title": "Alle snakker rundi",
-      "text": "De aller fleste i Burundi snakker rundi. Det er offisielt språk sammen med fransk. Både hutuer, tutsier og twa deler språk og kultur.",
+      "text": "De aller fleste i Burundi snakker rundi. Det er offisielt språk sammen med fransk. Hutuer og tutsier kalles ofte to folkegrupper, men de har samme språk og samme kultur.",
       "sources": [
         "snl-burundi"
       ]
@@ -209,9 +209,10 @@
     {
       "id": "burundi-19",
       "title": "Presidenten som døde i jobben",
-      "text": "Pierre Nkurunziza var president i Burundi fra 2005 til 2020. Han døde bare få uker før han skulle gå av.",
+      "text": "Pierre Nkurunziza var opprører i borgerkrigen og ble valgt til president i Burundi etterpå. Han styrte fra 2005 til han døde i 2020.",
       "sources": [
-        "snl-pierre-nkurunziza"
+        "snl-pierre-nkurunziza",
+        "snl-burundis-historie"
       ]
     },
     {

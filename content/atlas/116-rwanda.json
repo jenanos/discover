@@ -4,7 +4,7 @@
   "name": "Rwanda",
   "label": "Land i Sentral-Afrika",
   "place": "rwanda",
-  "status": "draft",
+  "status": "published",
   "accent": "#8fd0ff",
   "background": "#07121c",
   "properties": [
@@ -139,7 +139,7 @@
     {
       "id": "rwanda-11",
       "title": "Gull og te",
-      "text": "I 2022 var gull den største varen Rwanda solgte til utlandet. Te og kaffe er også viktig, for de fleste i landet jobber på jorda.",
+      "text": "I 2022 var gull den største varen Rwanda solgte til utlandet. Te og kaffe er også viktige varer, for de fleste i landet jobber på jorda.",
       "sources": [
         "wits-rwa",
         "snl-okonomi-og-naringsliv-i-rwanda"
