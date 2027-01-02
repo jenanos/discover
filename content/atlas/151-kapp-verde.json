@@ -1,0 +1,242 @@
+{
+  "id": "kapp-verde",
+  "order": 151,
+  "name": "Kapp Verde",
+  "label": "Øyrike i Atlanterhavet",
+  "place": "kapp-verde",
+  "compare": {
+    "place": "hinnoya",
+    "name": "Hinnøya"
+  },
+  "status": "published",
+  "accent": "#9fd6f5",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Praia",
+      "sources": [
+        "snl-praia"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "527 000",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "4030 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Pico de Fogo, 2829 m",
+      "sources": [
+        "snl-kapp-verde"
+      ]
+    },
+    {
+      "label": "Viktig eksportvare",
+      "value": "Fisk",
+      "sources": [
+        "snl-kapp-verde"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-kapp-verde.webp",
+    "caption": "Øyene danner en hestesko i havet, 450–640 kilometer vest for Afrika.",
+    "credit": "atlas-kart-terreng-smaa"
+  },
+  "facts": [
+    {
+      "id": "kapp-verde-1",
+      "title": "Flere ute enn hjemme",
+      "text": "I 2024 hadde 700 000 mennesker utvandret fra Kapp Verde. Det er flere enn de som bor der. Mange flyttet til USA eller Portugal.",
+      "sources": [
+        "snl-kapp-verde"
+      ]
+    },
+    {
+      "id": "kapp-verde-2",
+      "title": "Den barfotede divaen",
+      "text": "Sangeren Cesária Évora sang ofte uten sko. Hun var den fremste stjernen i musikken morna og ble kjent i mange land. Hun sang i Norge flere ganger, sist i 2007.",
+      "sources": [
+        "snl-cesaria-ivora"
+      ]
+    },
+    {
+      "id": "kapp-verde-3",
+      "title": "Vulkanen på Fogo",
+      "text": "Pico de Fogo er en vulkan som fortsatt er aktiv. Den er 2829 meter høy, mer enn 300 meter høyere enn Galdhøpiggen. På skråningene dyrkes det kaffe.",
+      "sources": [
+        "snl-fogo",
+        "snl-kapp-verde",
+        "snl-galdhopiggen"
+      ],
+      "note": "2829 − 2469 = 360"
+    },
+    {
+      "id": "kapp-verde-4",
+      "title": "Ti øyer, ti stjerner",
+      "text": "Flagget har ti gule stjerner i en ring. De står for de ti største øyene. Bare ni av dem har folk. Flagget er fra 1992.",
+      "sources": [
+        "snl-kapp-verdes-flagg-og-vapen",
+        "snl-kapp-verde"
+      ]
+    },
+    {
+      "id": "kapp-verde-5",
+      "title": "Øyer uten innbyggere",
+      "text": "Det bodde ingen på øyene da portugiserne kom i 1446. Ti år etter flyttet de første hit. I dag har de fleste røtter både i Portugal og Afrika.",
+      "sources": [
+        "snl-kapp-verde"
+      ]
+    },
+    {
+      "id": "kapp-verde-6",
+      "title": "Navnet er lånt",
+      "text": "Kapp Verde betyr «det grønne neset». Navnet kommer fra et nes på fastlandet i Senegal. Øyene selv er tørre, og bare en liten del er skog.",
+      "sources": [
+        "snl-kapp-verde"
+      ]
+    },
+    {
+      "id": "kapp-verde-7",
+      "title": "Salt fra havet",
+      "text": "På øyene Sal og Maio utvinner folk salt fra havet på store flater. Salt er en av de viktigste mineralressursene på Kapp Verde.",
+      "sources": [
+        "snl-kapp-verde"
+      ]
+    },
+    {
+      "id": "kapp-verde-8",
+      "title": "Her blir orkaner til",
+      "text": "I havet nær Kapp Verde dannes det orkaner. Orkan er den sterkeste vinden som finnes. I Norge er den sjelden, men Kråkenes ved Stad har hatt rundt 150.",
+      "sources": [
+        "snl-kapp-verde",
+        "snl-orkan"
+      ]
+    },
+    {
+      "id": "kapp-verde-9",
+      "title": "Nesten all maten kommer utenfra",
+      "text": "Lite av landet egner seg til åkrer, for det mangler både jord og ferskvann. Derfor må nesten all maten kjøpes fra andre land.",
+      "sources": [
+        "snl-kapp-verde"
+      ]
+    },
+    {
+      "id": "kapp-verde-10",
+      "title": "En million turister",
+      "text": "I 2024 kom det 981 000 turister til Kapp Verde, ny rekord. Det er nesten dobbelt så mange som dem som bor der.",
+      "sources": [
+        "snl-kapp-verde"
+      ],
+      "note": "981 000 : 524 877 = 1,87"
+    },
+    {
+      "id": "kapp-verde-11",
+      "title": "Stort som Østfold",
+      "text": "Kapp Verde er omtrent like stort som Østfold. Men landet består av ti store og åtte små øyer. Mellom hovedstaden og øya Fogo går det både fly og ferge.",
+      "sources": [
+        "snl-kapp-verde",
+        "snl-fogo"
+      ]
+    },
+    {
+      "id": "kapp-verde-12",
+      "title": "Lo og le",
+      "text": "Øyene har to grupper, og navnene handler om vind. «Øyene i lovart» ligger mot vinden. «Øyene i le» ligger i ly for den, og der regner det mer.",
+      "sources": [
+        "snl-kapp-verde"
+      ]
+    },
+    {
+      "id": "kapp-verde-13",
+      "title": "Regnet som uteblir",
+      "text": "Noen år kommer det ikke regn på Kapp Verde. Tørke og lite jord har gjort at mange har flyttet fra øyene.",
+      "sources": [
+        "snl-kapp-verde"
+      ]
+    },
+    {
+      "id": "kapp-verde-14",
+      "title": "Skog som plantes",
+      "text": "I 2023 dekket skogen knapt tolv prosent av Kapp Verde. Nå pågår det planting av trær på mange steder på øyene.",
+      "sources": [
+        "snl-kapp-verde"
+      ]
+    },
+    {
+      "id": "kapp-verde-15",
+      "title": "Dyr som bare finnes her",
+      "text": "På Kapp Verde finnes det fugler og krypdyr som ikke lever noe annet sted på jorda. Mange sjøfugler hekker her, og det er også flere korallrev.",
+      "sources": [
+        "snl-kapp-verde"
+      ]
+    },
+    {
+      "id": "kapp-verde-16",
+      "title": "Rom av sukkerrør",
+      "text": "Halvparten av jorda som dyrkes, brukes til sukkerrør. Av det lages det brennevin som heter rom. Bananer er den viktigste varen fra åkrene til utlandet.",
+      "sources": [
+        "snl-kapp-verde"
+      ]
+    },
+    {
+      "id": "kapp-verde-17",
+      "title": "Hermetikk av tunfisk",
+      "text": "Tunfisk og makrell er noe av det Kapp Verde selger mest av til utlandet. Fisken legges på boks på fabrikker på øyene.",
+      "sources": [
+        "snl-kapp-verde",
+        "wits-cpv"
+      ]
+    },
+    {
+      "id": "kapp-verde-18",
+      "title": "Flere lærte å lese",
+      "text": "I 1990 kunne 63 av 100 av dem over 15 år lese og skrive. I 2021 var det 91 av 100.",
+      "sources": [
+        "snl-kapp-verde"
+      ]
+    },
+    {
+      "id": "kapp-verde-19",
+      "title": "Stabilt demokrati",
+      "text": "Kapp Verde hadde det første valget med flere partier i 1991. Etterpå har valgene gått rolig for seg, og presidenter har skiftet fredelig.",
+      "sources": [
+        "snl-kapp-verde"
+      ]
+    },
+    {
+      "id": "kapp-verde-20",
+      "title": "To språk på øyene",
+      "text": "Portugisisk er offisielt språk på Kapp Verde. Til hverdags snakker folk crioulo, som er en blanding av portugisisk og språk fra Vest-Afrika.",
+      "sources": [
+        "snl-kapp-verde"
+      ]
+    },
+    {
+      "id": "kapp-verde-21",
+      "title": "Stopp på veien over havet",
+      "text": "I flere hundre år stoppet skip her på vei mellom Europa, Afrika og Sør-Amerika. Mange av dem hadde slaver om bord.",
+      "sources": [
+        "snl-kapp-verde"
+      ]
+    },
+    {
+      "id": "kapp-verde-22",
+      "title": "Strøm av vind og sol",
+      "text": "I 2023 kom 29 prosent av strømmen fra fornybare kilder. Målet er 50 prosent innen 2030. Det er mye vind og sol på øyene.",
+      "sources": [
+        "snl-kapp-verde"
+      ]
+    }
+  ]
+}

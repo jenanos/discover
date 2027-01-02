@@ -1,0 +1,241 @@
+{
+  "id": "mauritania",
+  "order": 130,
+  "name": "Mauritania",
+  "label": "Ørkenland i Vest-Afrika",
+  "place": "mauritania",
+  "status": "published",
+  "accent": "#f0d58a",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Nouakchott",
+      "sources": [
+        "snl-nouakchott"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "5,3 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "1,03 millioner km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Kediet ej-Jill, 915 m",
+      "sources": [
+        "snl-mauritania"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Gull og jernmalm",
+      "sources": [
+        "wits-mrt"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-mauritania.webp",
+    "caption": "I Mauritania går Sahara helt ut til Atlanterhavet.",
+    "credit": "atlas-kart-terreng"
+  },
+  "facts": [
+    {
+      "id": "mauritania-1",
+      "title": "Ringen man ser fra rommet",
+      "text": "I høylandet i Mauritania ligger Richat, en merkelig formasjon i berget. Den er rund som en sirkel og så stor at den er godt synlig fra verdensrommet.",
+      "sources": [
+        "snl-klima-i-mauritania"
+      ]
+    },
+    {
+      "id": "mauritania-2",
+      "title": "En million fugler på besøk",
+      "text": "Der ørkenen møter havet, ligger nasjonalparken Banc d’Arguin. Mer enn en million vadefugler tilbringer vinteren på de grunne tidevannsflatene der.",
+      "sources": [
+        "snl-mauritania",
+        "snl-banc-d-arguin"
+      ]
+    },
+    {
+      "id": "mauritania-3",
+      "title": "Ørkenen som flytter på seg",
+      "text": "Omtrent halvparten av Mauritania er dekket av sand som vinden flytter på. Noen av sanddynene er formet som halvmåner og vandrer sakte mot sørvest.",
+      "sources": [
+        "snl-klima-i-mauritania"
+      ]
+    },
+    {
+      "id": "mauritania-4",
+      "title": "Bare én elv",
+      "text": "Senegalelva er det eneste vassdraget i Mauritania som har vann hele året. Den danner grensen mot Senegal, og her bor nesten alle bøndene i landet.",
+      "sources": [
+        "snl-mauritania"
+      ]
+    },
+    {
+      "id": "mauritania-5",
+      "title": "Tre ganger Norge",
+      "text": "Mauritania er over tre ganger så stort som Fastlands-Norge. Likevel bodde det litt færre mennesker der enn i Norge i 2025, omtrent 5,3 millioner.",
+      "sources": [
+        "vb-areal",
+        "vb-folketall"
+      ],
+      "note": "1 030 700 : 323 807 = 3,2"
+    },
+    {
+      "id": "mauritania-6",
+      "title": "Røde striper i 2017",
+      "text": "I 2017 stemte folk i Mauritania over om flagget skulle endres. Det fikk to røde striper, en øverst og en nederst. Før det var flagget bare grønt og gult.",
+      "sources": [
+        "snl-mauritanias-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "mauritania-7",
+      "title": "Gult som sanden",
+      "text": "I flagget til Mauritania ligger halvmånen på ryggen med en stjerne over. Det grønne er islams farge, og det gule står for sanden i Sahara.",
+      "sources": [
+        "snl-mauritanias-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "mauritania-8",
+      "title": "Hovedstaden som var ny",
+      "text": "Nouakchott ble valgt til hovedstad rett før landet ble selvstendig i 1960. I 2024 bodde det rundt 1,5 millioner mennesker der, i utkanten av Sahara.",
+      "sources": [
+        "snl-nouakchott",
+        "snl-mauritanias-historie"
+      ]
+    },
+    {
+      "id": "mauritania-9",
+      "title": "Filmen om Timbuktu",
+      "text": "Abderrahmane Sissako fra Mauritania lagde filmen Timbuktu i 2014. Den handler om religiøs ekstremisme, og ble nominert til en Oscar.",
+      "sources": [
+        "snl-abderrahmane-sissako"
+      ]
+    },
+    {
+      "id": "mauritania-10",
+      "title": "Skaldene i Vest-Afrika",
+      "text": "En griot er både musiker, historieforteller og rådgiver. Yrket går i arv i familien. Griotene er blitt sammenlignet med de norrøne skaldene.",
+      "sources": [
+        "snl-griot",
+        "snl-musikk-i-mauritania"
+      ]
+    },
+    {
+      "id": "mauritania-11",
+      "title": "Stemmen til Dimi",
+      "text": "Dimi Mint Abba, som levde fra 1958 til 2011, er den mest kjente musikeren fra Mauritania. Landet har også andre kjente sangerinner.",
+      "sources": [
+        "snl-musikk-i-mauritania",
+        "snl-mauritania"
+      ]
+    },
+    {
+      "id": "mauritania-12",
+      "title": "Én streng er nok",
+      "text": "Gambra og rbab er to instrumenter som brukes i Mauritania. Det ene ligner en lutt og det andre en fele, men begge har bare en eneste streng.",
+      "sources": [
+        "snl-musikk-i-mauritania"
+      ]
+    },
+    {
+      "id": "mauritania-13",
+      "title": "Slaveri til 1980",
+      "text": "Mauritania forbød ikke slaveri før i 1980. Likevel forsvant det ikke. Fortsatt regner man med at en liten del av folket lever som slaver.",
+      "sources": [
+        "snl-mauritania",
+        "snl-mauritanias-historie"
+      ]
+    },
+    {
+      "id": "mauritania-14",
+      "title": "Maurernes land",
+      "text": "Mauritania betyr «maurernes land». Navnet er lånt fra et gammelt berberrike og en romersk provins som lå et annet sted. De fleste i landet er maurere.",
+      "sources": [
+        "snl-mauritania"
+      ]
+    },
+    {
+      "id": "mauritania-15",
+      "title": "Folk som følger dyrene",
+      "text": "Mange i Mauritania har vært nomader og flyttet med dyrene sine etter gress og vann. Husdyr er fremdeles det viktigste i jordbruket.",
+      "sources": [
+        "snl-mauritania",
+        "snl-okonomi-og-naringsliv-i-mauritania"
+      ]
+    },
+    {
+      "id": "mauritania-16",
+      "title": "Da ørkenen var grønn",
+      "text": "For 3500 år siden var Mauritania et fruktbart land med mange dyr og planter. Siden har det blitt tørrere, og ørkenen brer seg fortsatt.",
+      "sources": [
+        "snl-mauritania"
+      ]
+    },
+    {
+      "id": "mauritania-17",
+      "title": "Ørkenens store antilope",
+      "text": "Mendesantilopen er det eneste store pattedyret som lever ute i selve ørkenen i Mauritania. Den er nesten utryddet. Jakt er en av grunnene til at dyrelivet er truet.",
+      "sources": [
+        "snl-mauritania",
+        "snl-dyreliv-i-libya"
+      ]
+    },
+    {
+      "id": "mauritania-18",
+      "title": "Flodhester og struts",
+      "text": "Lengst sør i Mauritania er det savanne. Der finnes det flodhest og løve. Litt lenger nord, der det er tørrere, lever leoparder, gaseller, vortesvin og struts.",
+      "sources": [
+        "snl-mauritania"
+      ]
+    },
+    {
+      "id": "mauritania-19",
+      "title": "Sverm av gresshopper",
+      "text": "Iblant kommer det svære svermer med gresshopper over Mauritania. Sammen med tørken har de ødelagt mye for bøndene, og mange har flyttet til byene.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-mauritania"
+      ]
+    },
+    {
+      "id": "mauritania-20",
+      "title": "Gull, jern og fisk",
+      "text": "I 2023 var gull og jernmalm det Mauritania solgte mest av til andre land. Havet utenfor er også rikt på fisk, og i Nouakchott blir mye av den gjort klar for salg.",
+      "sources": [
+        "wits-mrt",
+        "snl-mauritania"
+      ],
+      "note": "2023: gull 1292 + 226 = 1518 mill. dollar, jernmalm 1410 mill. dollar"
+    },
+    {
+      "id": "mauritania-21",
+      "title": "Fortet på øya Arguin",
+      "text": "På 1440-tallet kom portugisiske sjøfolk til kysten av Mauritania og bygde et fort i Arguin. Senere handlet også nederlendere, franskmenn og briter her, blant annet med slaver.",
+      "sources": [
+        "snl-mauritanias-historie"
+      ]
+    },
+    {
+      "id": "mauritania-22",
+      "title": "Poesiens far",
+      "text": "Mauritania har lange tradisjoner for dikt. Ibn Razqa, som døde i 1731, blir regnet som den mauritanske poesiens far. I nyere tid er det også skrevet romaner.",
+      "sources": [
+        "snl-mauritania"
+      ]
+    }
+  ]
+}

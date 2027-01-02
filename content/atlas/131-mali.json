@@ -1,0 +1,248 @@
+{
+  "id": "mali",
+  "order": 131,
+  "name": "Mali",
+  "label": "Innlandsland i Vest-Afrika",
+  "place": "mali",
+  "status": "published",
+  "accent": "#9fe0a0",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Bamako",
+      "sources": [
+        "snl-bamako"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "25,2 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "1,24 millioner km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Hombori Tondo, 1155 m",
+      "sources": [
+        "snl-hombori-tondo"
+      ]
+    },
+    {
+      "label": "Mest eksport (2019)",
+      "value": "Gull",
+      "sources": [
+        "wits-mli"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-mali.webp",
+    "caption": "Elva Niger renner mot Sahara før den snur og finner veien til havet.",
+    "credit": "atlas-kart-terreng"
+  },
+  "facts": [
+    {
+      "id": "mali-1",
+      "title": "Mannen som senket gullprisen",
+      "text": "I 1324 reiste kong Mansa Musa fra Maliriket til Mekka. Han skal ha hatt med så mye gull at prisen på gull falt med 10–12 prosent i Kairo, der han stoppet underveis.",
+      "sources": [
+        "snl-maliriket"
+      ]
+    },
+    {
+      "id": "mali-2",
+      "title": "Moskeen av leire",
+      "text": "Den store moskeen i Djenné er bygd av leire. Den gamle var ødelagt under den franske erobringen, og denne sto ferdig i 1906. Den er med i Malis statsemblem.",
+      "sources": [
+        "snl-djenni",
+        "snl-malis-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "mali-3",
+      "title": "Byen alle har hørt om",
+      "text": "På 1300–1500-tallet var Timbuktu kjent som en av de rikeste byene i Afrika. Hit kom handelsfolk og lærde. Noen av leirhusene er helt fra 1300-tallet.",
+      "sources": [
+        "snl-timbuktu"
+      ]
+    },
+    {
+      "id": "mali-4",
+      "title": "Bøkene som ble reddet",
+      "text": "I Timbuktu finnes store samlinger av håndskrevne bøker fra middelalderen. Da væpnede grupper tok byen i 2012, var mange redde for dem. De fleste ble reddet.",
+      "sources": [
+        "snl-timbuktu"
+      ]
+    },
+    {
+      "id": "mali-5",
+      "title": "Harpen med kuskinn",
+      "text": "En kora er en vestafrikansk harpe. Den er laget av skallet til en kalebass, en stor frukt, med kuskinn spent over. Vanligvis har den 21 strenger.",
+      "sources": [
+        "snl-kora"
+      ]
+    },
+    {
+      "id": "mali-6",
+      "title": "Kongen av kora",
+      "text": "Toumani Diabaté fra Mali regnes som en av de beste koraspillerne i nyere tid. Han lærte av familien sin, og spilte blant annet sammen med Bjørk fra Island.",
+      "sources": [
+        "snl-toumani-diabati"
+      ]
+    },
+    {
+      "id": "mali-7",
+      "title": "Et dusin språk og en gitar",
+      "text": "Ali Farka Touré sang på et dusin språk. Han blandet musikk fra Mali med amerikansk blues, og tre av platene hans vant Grammy-priser.",
+      "sources": [
+        "snl-ali-farka-touri"
+      ]
+    },
+    {
+      "id": "mali-8",
+      "title": "Blues fra ørkenen",
+      "text": "Gruppen Tinariwen spiller det som kalles ørkenblues. Musikken bygger på tuaregenes gamle sanger og er blitt kjent langt utenfor Mali.",
+      "sources": [
+        "snl-musikk-i-mali"
+      ]
+    },
+    {
+      "id": "mali-9",
+      "title": "Masker på flere meter",
+      "text": "Dogonfolket bor i fjellene midt i Mali. Til ritualene sine skjærer de ut masker av tre, og noen er flere meter høye. Folket talte rundt 1,5 millioner i 2024.",
+      "sources": [
+        "snl-dogon"
+      ]
+    },
+    {
+      "id": "mali-10",
+      "title": "Elva som snur",
+      "text": "Elva Niger renner først mot nordøst, rett mot Sahara. Ved Timbuktu svinger den og renner mot sørøst i stedet. Til slutt når den havet i Nigeria.",
+      "sources": [
+        "snl-mali-2",
+        "snl-niger-elv"
+      ]
+    },
+    {
+      "id": "mali-11",
+      "title": "Et delta uten hav",
+      "text": "Midt i Mali brer elva Niger seg utover et område som er opptil 30 000 kvadratkilometer. Det er like stort som Belgia. Hundretusener av husdyr beiter der i tørketida.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-mali",
+        "vb-landareal"
+      ],
+      "note": "Belgias landareal er 30 494 km²."
+    },
+    {
+      "id": "mali-12",
+      "title": "Figuren som forsvant",
+      "text": "Det første flagget til Mali hadde en svart figur i midten, tegnet etter en maske fra dogonfolket. I 1961 ble den tatt bort, og bare de tre fargene er igjen.",
+      "sources": [
+        "snl-malis-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "mali-13",
+      "title": "Landet som varte i to måneder",
+      "text": "I 1960 ble Mali og Senegal selvstendige sammen som ett land. Det gikk i stykker etter to måneder. Samme høst ble Mali en egen republikk.",
+      "sources": [
+        "snl-mali-2"
+      ]
+    },
+    {
+      "id": "mali-14",
+      "title": "Bålet av våpen",
+      "text": "I 1996 endte et opprør nord i Mali med et fredsbål i Timbuktu. På bålet lå det geværer, ikke ved. Siden har det dessverre vært krig der igjen.",
+      "sources": [
+        "snl-timbuktu",
+        "snl-mali-2"
+      ]
+    },
+    {
+      "id": "mali-15",
+      "title": "Et urolig land",
+      "text": "I 2012 startet et nytt opprør i Mali, og siden har store deler av landet vært rammet av krig. Militære tok makten i et kupp i 2020.",
+      "sources": [
+        "snl-mali-2"
+      ]
+    },
+    {
+      "id": "mali-16",
+      "title": "Kjølige netter",
+      "text": "Nord i Mali kan det bli 50 grader midt på dagen i mai. Om natten faller temperaturen ned mot 20 grader. Det er som en varm sommerdag i Norge.",
+      "sources": [
+        "snl-mali-2"
+      ]
+    },
+    {
+      "id": "mali-17",
+      "title": "Et tre som gir smør",
+      "text": "På savannen i Mali vokser smørtreet. Folk presser fett ut av frøene. Det kalles sheasmør og brukes både i mat, såpe og hudkremer.",
+      "sources": [
+        "snl-mali-2",
+        "snl-sheasmor"
+      ]
+    },
+    {
+      "id": "mali-18",
+      "title": "Elefanter i tørt land",
+      "text": "Noen steder i Mali lever det elefanter, og i elvene er det flodhester og krokodiller. Mer enn 650 fuglearter er sett, og over 50 av dem er rovfugler.",
+      "sources": [
+        "snl-mali-2"
+      ]
+    },
+    {
+      "id": "mali-19",
+      "title": "Mer enn 20 språk i daglig bruk",
+      "text": "Flere enn 20 språk er i daglig bruk i Mali. I sør klarer de fleste seg med bambara. I nord snakker mange tamasheq eller songhai.",
+      "sources": [
+        "snl-mali-2"
+      ]
+    },
+    {
+      "id": "mali-20",
+      "title": "Gull og bomull",
+      "text": "I 2019 var gull det Mali solgte mest av til andre land. På andreplass kom bomull, som er viktig for små gårder lengst sør i landet.",
+      "sources": [
+        "wits-mli",
+        "snl-okonomi-og-naringsliv-i-mali"
+      ]
+    },
+    {
+      "id": "mali-21",
+      "title": "Nesten fire Norge",
+      "text": "Fastlands-Norge får plass nesten fire ganger i Mali. Over halvparten av landet er ørken. De fleste bor derfor i sør, nær de store elvene.",
+      "sources": [
+        "snl-mali-2",
+        "vb-areal"
+      ],
+      "note": "1 241 238 : 323 807 = 3,8"
+    },
+    {
+      "id": "mali-22",
+      "title": "Den gamle handelsbyen",
+      "text": "Gao ved elva Niger ble grunnlagt på 600-tallet og er en av de eldste handelsbyene i Vest-Afrika. I nesten 600 år var den hovedstad i et stort rike.",
+      "sources": [
+        "snl-gao"
+      ],
+      "note": "1010–1591 = 581 år"
+    },
+    {
+      "id": "mali-23",
+      "title": "Ørkenen trakk seg tilbake",
+      "text": "På 1970- og 1980-tallet var det store tørker i Mali. Siden har det regnet mer, og områder som lignet ørken, er blitt grønne igjen.",
+      "sources": [
+        "snl-mali-2"
+      ]
+    }
+  ]
+}

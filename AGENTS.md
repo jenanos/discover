@@ -60,6 +60,7 @@ Discover er en illustrert faktabok for TV. Homey caster nettsiden til en Chromec
 - `atlas.py` sier fra når et navn ligger utenfor den trygge delen av kartet. Navn under y = 700 treffer bildeteksten.
 - Natural Earth er for grovt til svært små land. Bruk `lite=True`, og `kyst=True` når kysten blir kantete.
 - Noen områder er egne land i Natural Earth. `SAMLET` i `atlas_land.py` slår dem sammen, og `deling` tegner delelinja, som på Kypros.
+- Vest-Sahara er skilt fra Marokko med `DELT` i samme fil. Den flytter det som ligger sør for en breddegrad, til et annet land, og bildeteksten sier at området er omstridt.
 - Skriftene har bare latinske standardtegn. Se etter bokstaver som ș og ă, og bruk norske navn som Bukarest.
 - En bildetekst i Atlas på over 80 tegn går over to linjer og treffer navn på kartet. Hold den under 75.
 - Flagget til et land står under navnet, der grunnstoffene har symbolet. Fila heter `content/flagg/<id>.webp` og lages med `tools/images/flagg.mjs`. Pakken det bygger på, er fra 2022, så les SNL-artikkelen «<land>s flagg og våpen» og se etter endringer og proporsjoner. Et nyere flagg legges som SVG i `tools/images/flagg/`. Flagget må stemme med det faktatekstene sier om det.
@@ -69,7 +70,7 @@ Discover er en illustrert faktabok for TV. Homey caster nettsiden til en Chromec
 ## Testing
 
 - `npm run check` og `npm run test:e2e` må være grønne før publisering. `OPPSLAG=10,japan` begrenser nettlesertestene mens du jobber.
-- I et skymiljø med ferdig installert Chromium: `export CHROMIUM=/opt/pw-browsers/chromium` før testene og `tools/sjekk/`.
+- I et skymiljø med ferdig installert Chromium: `export CHROMIUM=/opt/pw-browsers/chromium` før testene, `tools/sjekk/` og `flagg.mjs`.
 - Se alltid på skjermbildene også. Testene har oversett ting som var lett å se, for eksempel at gammelt bilde lå bak ny tekst midt i et bytte. Bruk `tools/sjekk/overgang.mjs` når visningen endres.
 - Chromium 61 kan også hentes i et skymiljø. Mangler `libgconf-2.so.4` eller `libdbus-glib-1.so.2`, pakk ut `libgconf-2-4` og `libdbus-glib-1-2` fra Ubuntu 22.04 i `.data/libs`.
 - Hver sjekk i `tools/sjekk/` tar under et minutt. Kjør dem gjerne samtidig.

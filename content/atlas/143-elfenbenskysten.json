@@ -1,0 +1,235 @@
+{
+  "id": "elfenbenskysten",
+  "order": 143,
+  "name": "Elfenbenskysten",
+  "label": "Land i Vest-Afrika",
+  "place": "elfenbenskysten",
+  "status": "published",
+  "accent": "#f7c08a",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Yamoussoukro",
+      "sources": [
+        "snl-yamoussoukro"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "32,7 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "322 460 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Mont Nimba, 1752 m",
+      "sources": [
+        "snl-elfenbenskysten"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Kakao",
+      "sources": [
+        "wits-civ"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-elfenbenskysten.webp",
+    "caption": "Regnskog og laguner i sør, savanne i nord.",
+    "credit": "atlas-kart-terreng"
+  },
+  "facts": [
+    {
+      "id": "elfenbenskysten-1",
+      "title": "Kirken som slår Peterskirken",
+      "text": "I Yamoussoukro står Afrikas største kirke. Den er 149 meter høy, høyere enn Peterskirken i Roma. Den ble bygd på 1980-tallet og innviet av paven i 1990.",
+      "sources": [
+        "snl-yamoussoukro",
+        "snl-kunst-i-elfenbenskysten"
+      ]
+    },
+    {
+      "id": "elfenbenskysten-2",
+      "title": "Presidenten i glassmaleriet",
+      "text": "I den store kirken er det glassmalerier fra Frankrike. Bare én av figurene er svart. Han kneler foran Jesus og ligner veldig på presidenten som fikk kirken bygd.",
+      "sources": [
+        "snl-kunst-i-elfenbenskysten"
+      ]
+    },
+    {
+      "id": "elfenbenskysten-3",
+      "title": "Flodhest i miniatyr",
+      "text": "Dvergflodhesten lever ved elver og sumper i Elfenbenskysten. Den er bare rundt én meter høy og veier høyst 270 kilo. En vanlig flodhest kan veie over fire tonn.",
+      "sources": [
+        "snl-dyreliv-i-elfenbenskysten",
+        "snl-flodhest"
+      ]
+    },
+    {
+      "id": "elfenbenskysten-4",
+      "title": "Irland baklengs",
+      "text": "Flaggene til Elfenbenskysten og Irland har de samme tre fargene. Men rekkefølgen er motsatt. Her kommer oransje først, innerst ved stangen.",
+      "sources": [
+        "snl-elfenbenskystens-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "elfenbenskysten-5",
+      "title": "Navnet kom fra tennene",
+      "text": "På 1600-tallet kjøpte europeere støttenner fra elefanter på denne kysten. Støttenner er laget av elfenben, og slik fikk landet navnet sitt.",
+      "sources": [
+        "snl-elfenbenskysten",
+        "snl-elfenben"
+      ]
+    },
+    {
+      "id": "elfenbenskysten-6",
+      "title": "Elefanten i våpenet",
+      "text": "Det er et elefanthode i sølv på riksvåpenet. Elefanten er symbolet for hele landet, fordi den er det største dyret på land og ga landet navn.",
+      "sources": [
+        "snl-elfenbenskystens-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "elfenbenskysten-7",
+      "title": "Didier Drogba",
+      "text": "Didier Drogba vant flere store titler med Chelsea og ble kåret til Afrikas beste fotballspiller to ganger. Han var også kaptein på landslaget.",
+      "sources": [
+        "snl-didier-drogba"
+      ]
+    },
+    {
+      "id": "elfenbenskysten-8",
+      "title": "Kakao til sjokolade",
+      "text": "I 2023 var kakao det landet solgte mest av til utlandet. Den dyrkes mest av småbønder. Av kakaobønnene lages det sjokolade, både mørk, lys og hvit.",
+      "sources": [
+        "wits-civ",
+        "snl-okonomi-og-naringsliv-i-elfenbenskysten",
+        "snl-sjokolade"
+      ]
+    },
+    {
+      "id": "elfenbenskysten-9",
+      "title": "Nøtten med giftig skall",
+      "text": "I 2019 dyrket Elfenbenskysten mer cashewnøtter enn noe annet land. Skallet inneholder stoffer som etser, så nøtten må ristes før den tas ut.",
+      "sources": [
+        "snl-cashewnotter"
+      ]
+    },
+    {
+      "id": "elfenbenskysten-10",
+      "title": "Masker som dyr",
+      "text": "Senufofolket nord i landet lager masker som ligner på dyr. De er også kjent for å skjære ut forfedre i tre. Mange masker ble laget til begravelser.",
+      "sources": [
+        "snl-kunst-i-elfenbenskysten",
+        "snl-senufo"
+      ]
+    },
+    {
+      "id": "elfenbenskysten-11",
+      "title": "30 instrumenter i ett folk",
+      "text": "Danfolket vest i landet bruker mer enn 30 ulike instrumenter. Noen av dem er horn laget av elfenben. Baulefolket har rundt 50 typer.",
+      "sources": [
+        "snl-musikk-i-elfenbenskysten"
+      ]
+    },
+    {
+      "id": "elfenbenskysten-12",
+      "title": "Hovedstad på papiret",
+      "text": "Yamoussoukro ble hovedstad i 1983. Presidenten som bestemte det, var født i byen. Men landet blir fortsatt styrt fra storbyen Abidjan.",
+      "sources": [
+        "snl-yamoussoukro"
+      ]
+    },
+    {
+      "id": "elfenbenskysten-13",
+      "title": "Krokodiller midt i byen",
+      "text": "I hovedstaden Yamoussoukro ligger det en dam full av krokodiller. Den er blitt et kjennetegn for byen, akkurat som den enorme kirken.",
+      "sources": [
+        "snl-yamoussoukro"
+      ]
+    },
+    {
+      "id": "elfenbenskysten-14",
+      "title": "Byen ved lagunen",
+      "text": "Abidjan ligger ved en stor lagune. Folk har gravd en kanal ut til havet, så store skip kan komme inn. I 2026 bor det rundt 5,6 millioner i byen.",
+      "sources": [
+        "snl-abidjan",
+        "snl-comoi"
+      ]
+    },
+    {
+      "id": "elfenbenskysten-15",
+      "title": "Like stort som Norge",
+      "text": "Elfenbenskysten og Fastlands-Norge er nesten nøyaktig like store. Men i Elfenbenskysten bor det nesten seks ganger så mange: 32,7 millioner i 2025.",
+      "sources": [
+        "vb-areal",
+        "vb-folketall"
+      ],
+      "note": "322 460 mot 323 807 km². 32,7 : 5,6 = 5,8"
+    },
+    {
+      "id": "elfenbenskysten-16",
+      "title": "Aper som knekker nøtter",
+      "text": "Sjimpanser bruker steiner til å knekke nøtter. De lever i det som er igjen av regnskogen i Elfenbenskysten. Mye av skogen er hogd.",
+      "sources": [
+        "snl-sjimpanse",
+        "snl-dyreliv-i-elfenbenskysten",
+        "snl-elfenbenskysten"
+      ]
+    },
+    {
+      "id": "elfenbenskysten-17",
+      "title": "Savannen som er verdensarv",
+      "text": "Comoé er en nasjonalpark på 11 500 kvadratkilometer. Her lever antiloper, apekatter og kattedyr. Etter borgerkrigen er det blitt flere dyr igjen.",
+      "sources": [
+        "snl-comoi-nasjonalpark"
+      ]
+    },
+    {
+      "id": "elfenbenskysten-18",
+      "title": "Vanskelig kyst for slaveskip",
+      "text": "Kysten har få gode havner for store skip. Derfor ble landet mindre rammet av slavehandelen enn andre land i området, for eksempel Ghana.",
+      "sources": [
+        "snl-elfenbenskysten",
+        "snl-comoi"
+      ]
+    },
+    {
+      "id": "elfenbenskysten-19",
+      "title": "Krigen etter valget",
+      "text": "I 2010 nektet presidenten å gå av da han tapte valget. Flere tusen mennesker ble drept før vinneren, Alassane Ouattara, kunne overta.",
+      "sources": [
+        "snl-elfenbenskysten"
+      ]
+    },
+    {
+      "id": "elfenbenskysten-20",
+      "title": "Alle kommer et sted fra",
+      "text": "De fleste i landet stammer fra folk som flyttet hit de siste 600 årene. Mange familier forteller fortsatt om hvordan slekta kom.",
+      "sources": [
+        "snl-elfenbenskysten"
+      ]
+    },
+    {
+      "id": "elfenbenskysten-21",
+      "title": "Over 60 folk",
+      "text": "Det finnes mer enn 60 folkegrupper i Elfenbenskysten. Noen kom fra det som nå er Ghana, andre fra Mali i nord. Fransk snakkes over hele landet.",
+      "sources": [
+        "snl-elfenbenskysten",
+        "snl-elfenbenskystens-befolkning"
+      ]
+    }
+  ]
+}

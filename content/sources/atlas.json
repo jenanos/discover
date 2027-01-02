@@ -137,6 +137,12 @@
     "url": "https://snl.no/ABBA",
     "checked": "2026-12-28"
   },
+  "snl-abderrahmane-sissako": {
+    "title": "Abderrahmane Sissako",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Abderrahmane_Sissako",
+    "checked": "2027-01-02"
+  },
   "snl-abdullah-2-bin-hussein": {
     "title": "Abdullah 2. bin Hussein",
     "publisher": "Store norske leksikon",
@@ -161,6 +167,18 @@
     "url": "https://snl.no/Abebe_Bikila",
     "checked": "2027-01-02"
   },
+  "snl-abichi": {
+    "title": "Abéché",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Ab%C3%A9ch%C3%A9",
+    "checked": "2027-01-02"
+  },
+  "snl-abidjan": {
+    "title": "Abidjan",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Abidjan",
+    "checked": "2027-01-02"
+  },
   "snl-abiy-ahmed": {
     "title": "Abiy Ahmed",
     "publisher": "Store norske leksikon",
@@ -172,6 +190,12 @@
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Abkhasia",
     "checked": "2026-12-28"
+  },
+  "snl-abomey": {
+    "title": "Abomey",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Abomey",
+    "checked": "2027-01-02"
   },
   "snl-abu-abdullah-jafar-rudaki": {
     "title": "Abu Abdullah Jafar Rudaki",
@@ -191,11 +215,29 @@
     "url": "https://snl.no/Abu_Simbel",
     "checked": "2026-12-28"
   },
+  "snl-abuja": {
+    "title": "Abuja",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Abuja",
+    "checked": "2027-01-02"
+  },
+  "snl-accra": {
+    "title": "Accra",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Accra",
+    "checked": "2027-01-02"
+  },
   "snl-adam-s-peak": {
     "title": "Adam's Peak",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Adam%27s_Peak",
     "checked": "2026-12-30"
+  },
+  "snl-adama-barrow": {
+    "title": "Adama Barrow",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Adama_Barrow",
+    "checked": "2027-01-02"
   },
   "snl-addis-abeba": {
     "title": "Addis Abeba",
@@ -311,6 +353,12 @@
     "url": "https://snl.no/Airbus",
     "checked": "2026-12-28"
   },
+  "snl-aka": {
+    "title": "aka",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/aka",
+    "checked": "2027-01-02"
+  },
   "snl-akropolis": {
     "title": "Akropolis",
     "publisher": "Store norske leksikon",
@@ -371,6 +419,12 @@
     "url": "https://snl.no/Albert_2._-_fyrste_av_Monaco",
     "checked": "2026-12-28"
   },
+  "snl-albert-camus": {
+    "title": "Albert Camus",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Albert_Camus",
+    "checked": "2027-01-02"
+  },
   "snl-albert-einstein": {
     "title": "Albert Einstein",
     "publisher": "Store norske leksikon",
@@ -381,6 +435,12 @@
     "title": "Albert Luthuli",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Albert_Luthuli",
+    "checked": "2027-01-02"
+  },
+  "snl-albert-schweitzer": {
+    "title": "Albert Schweitzer",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Albert_Schweitzer",
     "checked": "2027-01-02"
   },
   "snl-aldabrakjempeskilpadde": {
@@ -443,11 +503,41 @@
     "url": "https://snl.no/algebra",
     "checked": "2026-12-28"
   },
+  "snl-alger": {
+    "title": "Alger (hovedstad i Algerie)",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Alger",
+    "checked": "2027-01-02"
+  },
+  "snl-algerie": {
+    "title": "Algerie",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Algerie",
+    "checked": "2027-01-02"
+  },
+  "snl-algeries-flagg-og-vapen": {
+    "title": "Algeries flagg og våpen",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Algeries_flagg_og_v%C3%A5pen",
+    "checked": "2027-01-02"
+  },
+  "snl-algeries-historie": {
+    "title": "Algeries historie",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Algeries_historie",
+    "checked": "2027-01-02"
+  },
   "snl-alhambra": {
     "title": "Alhambra",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Alhambra",
     "checked": "2026-12-28"
+  },
+  "snl-ali-farka-touri": {
+    "title": "Ali Farka Touré",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Ali_Farka_Tour%C3%A9",
+    "checked": "2027-01-02"
   },
   "snl-aljaksandr-lukasjenka": {
     "title": "Aljaksandr Lukasjenka",
@@ -490,6 +580,12 @@
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Alvar_Aalto",
     "checked": "2026-12-28"
+  },
+  "snl-amelcar-cabral": {
+    "title": "Amílcar Cabral",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Am%C3%ADlcar_Cabral",
+    "checked": "2027-01-02"
   },
   "snl-amin-maalouf": {
     "title": "Amin Maalouf",
@@ -580,6 +676,12 @@
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Angela_Merkel",
     "checked": "2026-12-28"
+  },
+  "snl-angilique-kidjo": {
+    "title": "Angélique Kidjo",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Ang%C3%A9lique_Kidjo",
+    "checked": "2027-01-02"
   },
   "snl-angkor": {
     "title": "Angkor",
@@ -713,6 +815,12 @@
     "url": "https://snl.no/argalisau",
     "checked": "2026-12-30"
   },
+  "snl-argantre": {
+    "title": "argantre",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/argantre",
+    "checked": "2027-01-02"
+  },
   "snl-armenia": {
     "title": "Armenia",
     "publisher": "Store norske leksikon",
@@ -802,6 +910,12 @@
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Asghar_Farhadi",
     "checked": "2026-12-28"
+  },
+  "snl-ashanti": {
+    "title": "ashanti",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/ashanti",
+    "checked": "2027-01-02"
   },
   "snl-asir": {
     "title": "Asir",
@@ -953,6 +1067,12 @@
     "url": "https://snl.no/azulejos",
     "checked": "2026-12-28"
   },
+  "snl-baaba-maal": {
+    "title": "Baaba Maal",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Baaba_Maal",
+    "checked": "2027-01-02"
+  },
   "snl-baalbek": {
     "title": "Baalbek",
     "publisher": "Store norske leksikon",
@@ -1061,11 +1181,35 @@
     "url": "https://snl.no/baltiske_spr%C3%A5k",
     "checked": "2026-12-28"
   },
+  "snl-bamako": {
+    "title": "Bamako",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Bamako",
+    "checked": "2027-01-02"
+  },
   "snl-bamian": {
     "title": "Bamian",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Bamian",
     "checked": "2026-12-30"
+  },
+  "snl-bamileke": {
+    "title": "bamileke",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/bamileke",
+    "checked": "2027-01-02"
+  },
+  "snl-bamun": {
+    "title": "bamun",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/bamun",
+    "checked": "2027-01-02"
+  },
+  "snl-banc-d-arguin": {
+    "title": "Banc d’Arguin",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Banc_d%E2%80%99Arguin",
+    "checked": "2027-01-02"
   },
   "snl-bandar-seri-begawan": {
     "title": "Bandar Seri Begawan",
@@ -1103,6 +1247,18 @@
     "url": "https://snl.no/Bangladeshs_historie",
     "checked": "2026-12-30"
   },
+  "snl-bangui": {
+    "title": "Bangui",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Bangui",
+    "checked": "2027-01-02"
+  },
+  "snl-banjul": {
+    "title": "Banjul",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Banjul",
+    "checked": "2027-01-02"
+  },
   "snl-banska-tiavnica": {
     "title": "Banská Štiavnica",
     "publisher": "Store norske leksikon",
@@ -1127,6 +1283,12 @@
     "url": "https://snl.no/baskisk",
     "checked": "2026-12-28"
   },
+  "snl-bata": {
+    "title": "Bata",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Bata",
+    "checked": "2027-01-02"
+  },
   "snl-batikk": {
     "title": "batikk",
     "publisher": "Store norske leksikon",
@@ -1138,6 +1300,12 @@
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Batumi",
     "checked": "2026-12-28"
+  },
+  "snl-bauxitt": {
+    "title": "bauxitt",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/bauxitt",
+    "checked": "2027-01-02"
   },
   "snl-bed-ich-smetana": {
     "title": "Bedřich Smetana",
@@ -1162,6 +1330,12 @@
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Beirut",
     "checked": "2026-12-28"
+  },
+  "snl-bekvemmelighetsflagg": {
+    "title": "bekvemmelighetsflagg",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/bekvemmelighetsflagg",
+    "checked": "2027-01-02"
   },
   "snl-belarus": {
     "title": "Belarus",
@@ -1217,6 +1391,30 @@
     "url": "https://snl.no/bengali",
     "checked": "2026-12-30"
   },
+  "snl-benin": {
+    "title": "Benin",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Benin",
+    "checked": "2027-01-02"
+  },
+  "snl-benins-befolkning": {
+    "title": "Benins befolkning",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Benins_befolkning",
+    "checked": "2027-01-02"
+  },
+  "snl-benins-flagg-og-vapen": {
+    "title": "Benins flagg og våpen",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Benins_flagg_og_v%C3%A5pen",
+    "checked": "2027-01-02"
+  },
+  "snl-benins-historie": {
+    "title": "Benins historie",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Benins_historie",
+    "checked": "2027-01-02"
+  },
   "snl-beograd": {
     "title": "Beograd",
     "publisher": "Store norske leksikon",
@@ -1228,6 +1426,12 @@
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Berat",
     "checked": "2026-12-28"
+  },
+  "snl-berberape": {
+    "title": "berberape",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/berberape",
+    "checked": "2027-01-02"
   },
   "snl-bergen": {
     "title": "Bergen",
@@ -1319,6 +1523,12 @@
     "url": "https://snl.no/Bia%C5%82owieska-skogen",
     "checked": "2026-12-28"
   },
+  "snl-bietere": {
+    "title": "bietere",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/bietere",
+    "checked": "2027-01-02"
+  },
   "snl-big-ben": {
     "title": "Big Ben",
     "publisher": "Store norske leksikon",
@@ -1331,17 +1541,35 @@
     "url": "https://snl.no/Big_Hole",
     "checked": "2027-01-02"
   },
+  "snl-bijagosoyene": {
+    "title": "Bijagósøyene",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Bijag%C3%B3s%C3%B8yene",
+    "checked": "2027-01-02"
+  },
   "snl-bila-bartok": {
     "title": "Béla Bartók",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/B%C3%A9la_Bart%C3%B3k",
     "checked": "2026-12-28"
   },
+  "snl-bioko": {
+    "title": "Bioko",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Bioko",
+    "checked": "2027-01-02"
+  },
   "snl-bisjkek": {
     "title": "Bisjkek",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Bisjkek",
     "checked": "2026-12-30"
+  },
+  "snl-bissau": {
+    "title": "Bissau",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Bissau",
+    "checked": "2027-01-02"
   },
   "snl-bjork": {
     "title": "Björk",
@@ -1408,6 +1636,12 @@
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/boktrykkerkunst",
     "checked": "2026-12-30"
+  },
+  "snl-bolama": {
+    "title": "Bolama",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Bolama",
+    "checked": "2027-01-02"
   },
   "snl-bollywood": {
     "title": "Bollywood",
@@ -1480,6 +1714,12 @@
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Bosporos",
     "checked": "2026-12-28"
+  },
+  "snl-bosumtwi": {
+    "title": "Bosumtwi",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Bosumtwi",
+    "checked": "2027-01-02"
   },
   "snl-botswana": {
     "title": "Botswana",
@@ -1685,6 +1925,18 @@
     "url": "https://snl.no/Burj_Khalifa",
     "checked": "2026-12-28"
   },
+  "snl-burkina-faso": {
+    "title": "Burkina Faso",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Burkina_Faso",
+    "checked": "2027-01-02"
+  },
+  "snl-burkina-fasos-flagg-og-vapen": {
+    "title": "Burkina Fasos flagg og våpen",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Burkina_Fasos_flagg_og_v%C3%A5pen",
+    "checked": "2027-01-02"
+  },
   "snl-burmesisk": {
     "title": "burmesisk",
     "publisher": "Store norske leksikon",
@@ -1739,6 +1991,12 @@
     "url": "https://snl.no/Cabo_da_Roca",
     "checked": "2026-12-28"
   },
+  "snl-camara-laye": {
+    "title": "Camara Laye",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Camara_Laye",
+    "checked": "2027-01-02"
+  },
   "snl-capoeira": {
     "title": "capoeira",
     "publisher": "Store norske leksikon",
@@ -1763,6 +2021,24 @@
     "url": "https://snl.no/Carlos_Felipe_Ximenes_Belo",
     "checked": "2026-12-30"
   },
+  "snl-casablanca": {
+    "title": "Casablanca",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Casablanca",
+    "checked": "2027-01-02"
+  },
+  "snl-casablanca-film": {
+    "title": "Casablanca (film)",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Casablanca_-_film",
+    "checked": "2027-01-02"
+  },
+  "snl-cashewnotter": {
+    "title": "kasjunøtter",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/cashewn%C3%B8tter",
+    "checked": "2027-01-02"
+  },
   "snl-castel-gandolfo": {
     "title": "Castel Gandolfo",
     "publisher": "Store norske leksikon",
@@ -1786,6 +2062,12 @@
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/CERN",
     "checked": "2026-12-28"
+  },
+  "snl-cesaria-ivora": {
+    "title": "Cesária Évora",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Ces%C3%A1ria_%C3%89vora",
+    "checked": "2027-01-02"
   },
   "snl-cetinje": {
     "title": "Cetinje",
@@ -1889,6 +2171,18 @@
     "url": "https://snl.no/%C3%98konomi_og_n%C3%A6ringsliv_i_Chile",
     "checked": "2026-12-26"
   },
+  "snl-chimamanda-ngozi-adichie": {
+    "title": "Chimamanda Ngozi Adichie",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Chimamanda_Ngozi_Adichie",
+    "checked": "2027-01-02"
+  },
+  "snl-chinua-achebe": {
+    "title": "Chinua Achebe",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Chinua_Achebe",
+    "checked": "2027-01-02"
+  },
   "snl-christchurch": {
     "title": "Christchurch",
     "publisher": "Store norske leksikon",
@@ -1955,11 +2249,47 @@
     "url": "https://snl.no/Colosseum",
     "checked": "2026-12-28"
   },
+  "snl-comoi": {
+    "title": "Elfenbenskystens geografi",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Como%C3%A9",
+    "checked": "2027-01-02"
+  },
+  "snl-comoi-nasjonalpark": {
+    "title": "Comoé nasjonalpark",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Como%C3%A9_nasjonalpark",
+    "checked": "2027-01-02"
+  },
+  "snl-conakry": {
+    "title": "Conakry",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Conakry",
+    "checked": "2027-01-02"
+  },
+  "snl-constantine": {
+    "title": "Constantine",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Constantine",
+    "checked": "2027-01-02"
+  },
   "snl-corcovado": {
     "title": "Corcovado",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Corcovado",
     "checked": "2026-12-28"
+  },
+  "snl-cotonou": {
+    "title": "Cotonou",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Cotonou",
+    "checked": "2027-01-02"
+  },
+  "snl-couscous": {
+    "title": "couscous",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/couscous",
+    "checked": "2027-01-02"
   },
   "snl-cristiano-ronaldo": {
     "title": "Cristiano Ronaldo",
@@ -2001,6 +2331,18 @@
     "title": "Dahlak-arkipelet",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Dahlak-arkipelet",
+    "checked": "2027-01-02"
+  },
+  "snl-dahomey": {
+    "title": "Dahomey",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Dahomey",
+    "checked": "2027-01-02"
+  },
+  "snl-dakar": {
+    "title": "Dakar",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Dakar",
     "checked": "2027-01-02"
   },
   "snl-dalia-grybauskait": {
@@ -2183,6 +2525,24 @@
     "url": "https://snl.no/Den_norske_kirke",
     "checked": "2026-12-28"
   },
+  "snl-den-sentralafrikanske-republikk": {
+    "title": "Den sentralafrikanske republikk",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Den_sentralafrikanske_republikk",
+    "checked": "2027-01-02"
+  },
+  "snl-den-sentralafrikanske-republikks-flagg-og-vapen": {
+    "title": "Den sentralafrikanske republikks flagg og våpen",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Den_sentralafrikanske_republikks_flagg_og_v%C3%A5pen",
+    "checked": "2027-01-02"
+  },
+  "snl-den-sentralafrikanske-republikks-historie": {
+    "title": "Den sentralafrikanske republikks historie",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Den_sentralafrikanske_republikks_historie",
+    "checked": "2027-01-02"
+  },
   "snl-den-spanske-borgerkrig": {
     "title": "Den spanske borgerkrigen",
     "publisher": "Store norske leksikon",
@@ -2218,6 +2578,12 @@
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/det_gylne_skinn",
     "checked": "2026-12-28"
+  },
+  "snl-det-gylne-snitt": {
+    "title": "det gylne snitt",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/det_gylne_snitt",
+    "checked": "2027-01-02"
   },
   "snl-det-kyivske-riket": {
     "title": "Det kyivske riket",
@@ -2267,6 +2633,12 @@
     "url": "https://snl.no/diarki",
     "checked": "2026-12-28"
   },
+  "snl-didier-drogba": {
+    "title": "Didier Drogba",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Didier_Drogba",
+    "checked": "2027-01-02"
+  },
   "snl-dili": {
     "title": "Dili",
     "publisher": "Store norske leksikon",
@@ -2291,11 +2663,29 @@
     "url": "https://snl.no/Diokletians_palass",
     "checked": "2026-12-28"
   },
+  "snl-djembe": {
+    "title": "djembe",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/djembe",
+    "checked": "2027-01-02"
+  },
   "snl-djengis-khan": {
     "title": "Djengis khan",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Djengis_Khan",
     "checked": "2026-12-30"
+  },
+  "snl-djenni": {
+    "title": "Djenné",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Djenn%C3%A9",
+    "checked": "2027-01-02"
+  },
+  "snl-djerba": {
+    "title": "Djerba",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Djerba",
+    "checked": "2027-01-02"
   },
   "snl-djibouti": {
     "title": "Djibouti",
@@ -2327,6 +2717,12 @@
     "url": "https://snl.no/Djiboutis_historie",
     "checked": "2027-01-02"
   },
+  "snl-djimon-hounsou": {
+    "title": "Djimon Hounsou",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Djimon_Hounsou",
+    "checked": "2027-01-02"
+  },
   "snl-dodehavsrullene": {
     "title": "Dødehavsrullene",
     "publisher": "Store norske leksikon",
@@ -2345,6 +2741,12 @@
     "url": "https://snl.no/Dodoma",
     "checked": "2027-01-02"
   },
+  "snl-dogon": {
+    "title": "dogon",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/dogon",
+    "checked": "2027-01-02"
+  },
   "snl-doha": {
     "title": "Doha",
     "publisher": "Store norske leksikon",
@@ -2361,6 +2763,18 @@
     "title": "Doris Lessing",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Doris_Lessing",
+    "checked": "2027-01-02"
+  },
+  "snl-douala": {
+    "title": "Douala",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Douala",
+    "checked": "2027-01-02"
+  },
+  "snl-dougga": {
+    "title": "Dougga",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Dougga",
     "checked": "2027-01-02"
   },
   "snl-dr-kongos-flagg-og-vapen": {
@@ -2465,6 +2879,12 @@
     "url": "https://snl.no/Dyreliv_i_Albania",
     "checked": "2026-12-28"
   },
+  "snl-dyreliv-i-algerie": {
+    "title": "Dyreliv i Algerie",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Dyreliv_i_Algerie",
+    "checked": "2027-01-02"
+  },
   "snl-dyreliv-i-bangladesh": {
     "title": "Dyreliv i Bangladesh",
     "publisher": "Store norske leksikon",
@@ -2501,6 +2921,24 @@
     "url": "https://snl.no/Dyreliv_i_Chile",
     "checked": "2026-12-28"
   },
+  "snl-dyreliv-i-den-sentralafrikanske-republikk": {
+    "title": "Dyreliv i Den sentralafrikanske republikk",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Dyreliv_i_Den_sentralafrikanske_republikk",
+    "checked": "2027-01-02"
+  },
+  "snl-dyreliv-i-ekvatorial-guinea": {
+    "title": "Dyreliv i Ekvatorial-Guinea",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Dyreliv_i_Ekvatorial-Guinea",
+    "checked": "2027-01-02"
+  },
+  "snl-dyreliv-i-elfenbenskysten": {
+    "title": "Dyreliv i Elfenbenskysten",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Dyreliv_i_Elfenbenskysten",
+    "checked": "2027-01-02"
+  },
   "snl-dyreliv-i-eritrea": {
     "title": "Dyreliv i Eritrea",
     "publisher": "Store norske leksikon",
@@ -2519,11 +2957,29 @@
     "url": "https://snl.no/Dyreliv_i_Frankrike",
     "checked": "2026-12-28"
   },
+  "snl-dyreliv-i-gambia": {
+    "title": "Dyreliv i Gambia",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Dyreliv_i_Gambia",
+    "checked": "2027-01-02"
+  },
   "snl-dyreliv-i-georgia": {
     "title": "Dyreliv i Georgia",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Dyreliv_i_Georgia",
     "checked": "2026-12-28"
+  },
+  "snl-dyreliv-i-ghana": {
+    "title": "Dyreliv i Ghana",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Dyreliv_i_Ghana",
+    "checked": "2027-01-02"
+  },
+  "snl-dyreliv-i-guinea": {
+    "title": "Dyreliv i Guinea",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Dyreliv_i_Guinea",
+    "checked": "2027-01-02"
   },
   "snl-dyreliv-i-hellas": {
     "title": "Dyreliv i Hellas",
@@ -2567,6 +3023,12 @@
     "url": "https://snl.no/Dyreliv_i_Japan",
     "checked": "2026-12-28"
   },
+  "snl-dyreliv-i-kamerun": {
+    "title": "Dyreliv i Kamerun",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Dyreliv_i_Kamerun",
+    "checked": "2027-01-02"
+  },
   "snl-dyreliv-i-kasakhstan": {
     "title": "Dyreliv i Kasakhstan",
     "publisher": "Store norske leksikon",
@@ -2609,6 +3071,18 @@
     "url": "https://snl.no/Dyreliv_i_Latvia",
     "checked": "2026-12-28"
   },
+  "snl-dyreliv-i-liberia": {
+    "title": "Dyreliv i Liberia",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Dyreliv_i_Liberia",
+    "checked": "2027-01-02"
+  },
+  "snl-dyreliv-i-libya": {
+    "title": "Dyreliv i Libya",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Dyreliv_i_Libya",
+    "checked": "2027-01-02"
+  },
   "snl-dyreliv-i-litauen": {
     "title": "Dyreliv i Litauen",
     "publisher": "Store norske leksikon",
@@ -2626,6 +3100,12 @@
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Dyreliv_i_Malaysia",
     "checked": "2026-12-30"
+  },
+  "snl-dyreliv-i-marokko": {
+    "title": "Dyreliv i Marokko",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Dyreliv_i_Marokko",
+    "checked": "2027-01-02"
   },
   "snl-dyreliv-i-mongolia": {
     "title": "Dyreliv i Mongolia",
@@ -2650,6 +3130,12 @@
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Dyreliv_i_Nepal",
     "checked": "2026-12-30"
+  },
+  "snl-dyreliv-i-nigeria": {
+    "title": "Dyreliv i Nigeria",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Dyreliv_i_Nigeria",
+    "checked": "2027-01-02"
   },
   "snl-dyreliv-i-nord-korea": {
     "title": "Dyreliv i Nord-Korea",
@@ -2699,6 +3185,12 @@
     "url": "https://snl.no/Dyreliv_i_Saudi-Arabia",
     "checked": "2026-12-28"
   },
+  "snl-dyreliv-i-sierra-leone": {
+    "title": "Dyreliv i Sierra Leone",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Dyreliv_i_Sierra_Leone",
+    "checked": "2027-01-02"
+  },
   "snl-dyreliv-i-slovakia": {
     "title": "Dyreliv i Slovakia",
     "publisher": "Store norske leksikon",
@@ -2740,6 +3232,24 @@
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Dyreliv_i_Thailand",
     "checked": "2026-12-30"
+  },
+  "snl-dyreliv-i-togo": {
+    "title": "Dyreliv i Togo",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Dyreliv_i_Togo",
+    "checked": "2027-01-02"
+  },
+  "snl-dyreliv-i-tsjad": {
+    "title": "Dyreliv i Tsjad",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Dyreliv_i_Tsjad",
+    "checked": "2027-01-02"
+  },
+  "snl-dyreliv-i-tunisia": {
+    "title": "Dyreliv i Tunisia",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Dyreliv_i_Tunisia",
+    "checked": "2027-01-02"
   },
   "snl-dyreliv-i-turkmenistan": {
     "title": "Turkmenistan",
@@ -2897,6 +3407,24 @@
     "url": "https://snl.no/Ekofisk",
     "checked": "2026-12-30"
   },
+  "snl-ekvator": {
+    "title": "ekvator",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/ekvator",
+    "checked": "2027-01-02"
+  },
+  "snl-ekvatorial-guinea": {
+    "title": "Ekvatorial-Guinea",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Ekvatorial-Guinea",
+    "checked": "2027-01-02"
+  },
+  "snl-ekvatorial-guineas-flagg-og-vapen": {
+    "title": "Ekvatorial-Guineas flagg og våpen",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Ekvatorial-Guineas_flagg_og_v%C3%A5pen",
+    "checked": "2027-01-02"
+  },
   "snl-elbil": {
     "title": "elbil",
     "publisher": "Store norske leksikon",
@@ -2927,6 +3455,30 @@
     "url": "https://snl.no/elefantfugler",
     "checked": "2027-01-02"
   },
+  "snl-elfenben": {
+    "title": "elfenben",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/elfenben",
+    "checked": "2027-01-02"
+  },
+  "snl-elfenbenskysten": {
+    "title": "Elfenbenskysten",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Elfenbenskysten",
+    "checked": "2027-01-02"
+  },
+  "snl-elfenbenskystens-befolkning": {
+    "title": "Elfenbenskystens befolkning",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Elfenbenskystens_befolkning",
+    "checked": "2027-01-02"
+  },
+  "snl-elfenbenskystens-flagg-og-vapen": {
+    "title": "Elfenbenskystens flagg og våpen",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Elfenbenskystens_flagg_og_v%C3%A5pen",
+    "checked": "2027-01-02"
+  },
   "snl-eliezer-ben-yehuda": {
     "title": "Eliezer Ben-Yehuda",
     "publisher": "Store norske leksikon",
@@ -2939,11 +3491,23 @@
     "url": "https://snl.no/Elizabeth_2.",
     "checked": "2026-12-28"
   },
+  "snl-ellen-johnson-sirleaf": {
+    "title": "Ellen Johnson Sirleaf",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Ellen_Johnson_Sirleaf",
+    "checked": "2027-01-02"
+  },
   "snl-ellisiv-norsk-dronning": {
     "title": "Ellisiv (norsk dronning)",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Ellisiv_-_norsk_dronning",
     "checked": "2026-12-28"
+  },
+  "snl-elopak-asa": {
+    "title": "Elopak ASA",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Elopak_ASA",
+    "checked": "2027-01-02"
   },
   "snl-elvedelfiner": {
     "title": "elvedelfiner",
@@ -2962,6 +3526,12 @@
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Embraer",
     "checked": "2026-12-26"
+  },
+  "snl-emi-koussi": {
+    "title": "Emi Koussi",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Emi_Koussi",
+    "checked": "2027-01-02"
   },
   "snl-emil-zatopek": {
     "title": "Emil Zátopek",
@@ -3203,6 +3773,12 @@
     "url": "https://snl.no/%C4%87evap%C4%8Di%C4%87i",
     "checked": "2026-12-28"
   },
+  "snl-ewe": {
+    "title": "ewe",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/ewe",
+    "checked": "2027-01-02"
+  },
   "snl-eyjafjallajokull": {
     "title": "Eyjafjallajökull",
     "publisher": "Store norske leksikon",
@@ -3214,6 +3790,12 @@
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/F%C4%83g%C4%83ra%C5%9Ffjellene",
     "checked": "2026-12-28"
+  },
+  "snl-f-s": {
+    "title": "Fès",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/F%C3%A8s",
+    "checked": "2027-01-02"
   },
   "snl-fado": {
     "title": "fado",
@@ -3233,6 +3815,12 @@
     "url": "https://snl.no/falafel",
     "checked": "2026-12-28"
   },
+  "snl-fang": {
+    "title": "fang",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/fang",
+    "checked": "2027-01-02"
+  },
   "snl-faraohund": {
     "title": "faraohund",
     "publisher": "Store norske leksikon",
@@ -3244,6 +3832,18 @@
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/fartsgrense",
     "checked": "2026-12-28"
+  },
+  "snl-fela-kuti": {
+    "title": "Fela Kuti",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Fela_Kuti",
+    "checked": "2027-01-02"
+  },
+  "snl-fennek": {
+    "title": "fennek",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/fennek",
+    "checked": "2027-01-02"
   },
   "snl-ferdinand-magellan": {
     "title": "Ferdinand Magellan",
@@ -3359,11 +3959,23 @@
     "url": "https://snl.no/Fish_River_Canyon",
     "checked": "2027-01-02"
   },
+  "snl-fiskeorn": {
+    "title": "fiskeørn",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/fiske%C3%B8rn",
+    "checked": "2027-01-02"
+  },
   "snl-fjellrev": {
     "title": "fjellrev",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/fjellrev",
     "checked": "2026-12-28"
+  },
+  "snl-flaggermus": {
+    "title": "flaggermus",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/flaggermus",
+    "checked": "2027-01-02"
   },
   "snl-flamenco": {
     "title": "flamenco",
@@ -3383,6 +3995,12 @@
     "url": "https://snl.no/Flevoland",
     "checked": "2026-12-26"
   },
+  "snl-flodhest": {
+    "title": "flodhester",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/flodhest",
+    "checked": "2027-01-02"
+  },
   "snl-flodorn": {
     "title": "flodørn",
     "publisher": "Store norske leksikon",
@@ -3394,6 +4012,12 @@
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/fl%C3%B8yelsrevolusjonen",
     "checked": "2026-12-28"
+  },
+  "snl-fogo": {
+    "title": "Fogo",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Fogo",
+    "checked": "2027-01-02"
   },
   "snl-folkemordet-i-namibia": {
     "title": "Folkemordet i Namibia",
@@ -3424,6 +4048,12 @@
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/f%C3%B8rstegangstjeneste",
     "checked": "2026-12-30"
+  },
+  "snl-fosfater": {
+    "title": "fosfater",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/fosfater",
+    "checked": "2027-01-02"
   },
   "snl-fossa": {
     "title": "fossa",
@@ -3497,6 +4127,12 @@
     "url": "https://snl.no/Frederik_10.",
     "checked": "2026-12-28"
   },
+  "snl-freetown": {
+    "title": "Freetown",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Freetown",
+    "checked": "2027-01-02"
+  },
   "snl-frida-kahlo": {
     "title": "Frida Kahlo",
     "publisher": "Store norske leksikon",
@@ -3557,6 +4193,30 @@
     "url": "https://snl.no/fynbos",
     "checked": "2027-01-02"
   },
+  "snl-gabon": {
+    "title": "Gabon",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Gabon",
+    "checked": "2027-01-02"
+  },
+  "snl-gabons-befolkning": {
+    "title": "Gabons befolkning",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Gabons_befolkning",
+    "checked": "2027-01-02"
+  },
+  "snl-gabons-flagg-og-vapen": {
+    "title": "Gabons flagg og våpen",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Gabons_flagg_og_v%C3%A5pen",
+    "checked": "2027-01-02"
+  },
+  "snl-gabonviper": {
+    "title": "gabonviper",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/gabonviper",
+    "checked": "2027-01-02"
+  },
   "snl-gaborone": {
     "title": "Gaborone",
     "publisher": "Store norske leksikon",
@@ -3587,11 +4247,29 @@
     "url": "https://snl.no/Galileo_Galilei",
     "checked": "2026-12-28"
   },
+  "snl-gambia": {
+    "title": "Gambia",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Gambia",
+    "checked": "2027-01-02"
+  },
+  "snl-gambias-flagg-og-vapen": {
+    "title": "Gambias flagg og våpen",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Gambias_flagg_og_v%C3%A5pen",
+    "checked": "2027-01-02"
+  },
   "snl-ganges": {
     "title": "Ganges",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Ganges",
     "checked": "2026-12-28"
+  },
+  "snl-gao": {
+    "title": "Gao",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Gao",
+    "checked": "2027-01-02"
   },
   "snl-garri-kasparov": {
     "title": "Garri Kasparov",
@@ -3647,6 +4325,12 @@
     "url": "https://snl.no/George_Orwell",
     "checked": "2026-12-30"
   },
+  "snl-george-weah": {
+    "title": "George Weah",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/George_Weah",
+    "checked": "2027-01-02"
+  },
   "snl-georges-enescu": {
     "title": "Georges Enescu",
     "publisher": "Store norske leksikon",
@@ -3688,6 +4372,30 @@
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/gepard",
     "checked": "2026-12-28"
+  },
+  "snl-ghadames": {
+    "title": "Ghadamis",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Ghadames",
+    "checked": "2027-01-02"
+  },
+  "snl-ghana": {
+    "title": "Ghana",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Ghana",
+    "checked": "2027-01-02"
+  },
+  "snl-ghanas-flagg-og-vapen": {
+    "title": "Ghanas flagg og våpen",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Ghanas_flagg_og_v%C3%A5pen",
+    "checked": "2027-01-02"
+  },
+  "snl-ghanas-historie": {
+    "title": "Ghanas historie",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Ghanas_historie",
+    "checked": "2027-01-02"
   },
   "snl-ghawar": {
     "title": "Ghawar",
@@ -3749,6 +4457,12 @@
     "url": "https://snl.no/glagolittisk_skrift",
     "checked": "2026-12-28"
   },
+  "snl-glomma": {
+    "title": "Glomma",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Glomma",
+    "checked": "2027-01-02"
+  },
   "snl-gnu": {
     "title": "gnu",
     "publisher": "Store norske leksikon",
@@ -3767,11 +4481,23 @@
     "url": "https://snl.no/golem",
     "checked": "2026-12-28"
   },
+  "snl-goliatfrosk": {
+    "title": "goliatfrosk",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/goliatfrosk",
+    "checked": "2027-01-02"
+  },
   "snl-gori": {
     "title": "Gori",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Gori",
     "checked": "2026-12-28"
+  },
+  "snl-gorie": {
+    "title": "Gorée",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Gor%C3%A9e",
+    "checked": "2027-01-02"
   },
   "snl-gorillaer": {
     "title": "gorillaer",
@@ -3845,6 +4571,12 @@
     "url": "https://snl.no/Greta_Thunberg",
     "checked": "2026-12-28"
   },
+  "snl-griot": {
+    "title": "griot",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/griot",
+    "checked": "2027-01-02"
+  },
   "snl-gro-harlem-brundtland": {
     "title": "Gro Harlem Brundtland",
     "publisher": "Store norske leksikon",
@@ -3886,6 +4618,36 @@
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Guglielmo_Marconi",
     "checked": "2026-12-28"
+  },
+  "snl-guinea": {
+    "title": "Guinea",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Guinea",
+    "checked": "2027-01-02"
+  },
+  "snl-guinea-bissau": {
+    "title": "Guinea-Bissau",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Guinea-Bissau",
+    "checked": "2027-01-02"
+  },
+  "snl-guinea-bissaus-flagg-og-vapen": {
+    "title": "Guinea-Bissaus flagg og våpen",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Guinea-Bissaus_flagg_og_v%C3%A5pen",
+    "checked": "2027-01-02"
+  },
+  "snl-guineas-flagg-og-vapen": {
+    "title": "Guineas flagg og våpen",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Guineas_flagg_og_v%C3%A5pen",
+    "checked": "2027-01-02"
+  },
+  "snl-guineas-historie": {
+    "title": "Guineas historie",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Guineas_historie",
+    "checked": "2027-01-02"
   },
   "snl-guinness": {
     "title": "Guinness (drikkevarekonsern)",
@@ -4067,6 +4829,18 @@
     "url": "https://snl.no/Hardangervidda",
     "checked": "2026-12-28"
   },
+  "snl-harissa": {
+    "title": "harissa",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/harissa",
+    "checked": "2027-01-02"
+  },
+  "snl-harmattan": {
+    "title": "harmattan",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/harmattan",
+    "checked": "2027-01-02"
+  },
   "snl-harry-potter": {
     "title": "Harry Potter",
     "publisher": "Store norske leksikon",
@@ -4090,6 +4864,12 @@
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Hatshepsut",
     "checked": "2026-12-28"
+  },
+  "snl-havlarskilpadde": {
+    "title": "havlærskilpadde",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/havl%C3%A6rskilpadde",
+    "checked": "2027-01-02"
   },
   "snl-havskilpadder": {
     "title": "havskilpaddefamilien",
@@ -4157,11 +4937,23 @@
     "url": "https://snl.no/hest",
     "checked": "2026-12-30"
   },
+  "snl-hicham-el-guerrouj": {
+    "title": "Hicham El Guerrouj",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Hicham_El_Guerrouj",
+    "checked": "2027-01-02"
+  },
   "snl-hieroglyfer": {
     "title": "hieroglyfer",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/hieroglyfer",
     "checked": "2026-12-28"
+  },
+  "snl-highlife": {
+    "title": "highlife",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/highlife",
+    "checked": "2027-01-02"
   },
   "snl-hilde-frafjord-johnson": {
     "title": "Hilde Frafjord Johnson",
@@ -4222,6 +5014,12 @@
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Holodomor",
     "checked": "2026-12-28"
+  },
+  "snl-hombori-tondo": {
+    "title": "Hombori Tondo",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Hombori_Tondo",
+    "checked": "2027-01-02"
   },
   "snl-homo-floresiensis": {
     "title": "Homo floresiensis",
@@ -4323,6 +5121,18 @@
     "title": "Den hvite Nilen",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Hvitnilen",
+    "checked": "2027-01-02"
+  },
+  "snl-ibn-battuta": {
+    "title": "Ibn Battuta",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Ibn_Battuta",
+    "checked": "2027-01-02"
+  },
+  "snl-ibn-khaldun": {
+    "title": "Ibn Khaldun",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Ibn_Khaldun",
     "checked": "2027-01-02"
   },
   "snl-ibn-saud": {
@@ -4649,6 +5459,12 @@
     "url": "https://snl.no/Jakarta",
     "checked": "2026-12-30"
   },
+  "snl-jako": {
+    "title": "jako",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/jako",
+    "checked": "2027-01-02"
+  },
   "snl-jakobsveien": {
     "title": "Jakobsveien",
     "publisher": "Store norske leksikon",
@@ -4702,6 +5518,12 @@
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Javacheff_Christo",
     "checked": "2026-12-28"
+  },
+  "snl-jean-bidel-bokassa": {
+    "title": "Jean-Bédel Bokassa",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Jean-B%C3%A9del_Bokassa",
+    "checked": "2027-01-02"
   },
   "snl-jeanne-d-arc": {
     "title": "Jeanne d'Arc",
@@ -4913,6 +5735,12 @@
     "url": "https://snl.no/Josip_Broz_Tito",
     "checked": "2026-12-28"
   },
+  "snl-jotun": {
+    "title": "Jotun",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Jotun",
+    "checked": "2027-01-02"
+  },
   "snl-joy-adamson": {
     "title": "Joy Adamson",
     "publisher": "Store norske leksikon",
@@ -5063,6 +5891,12 @@
     "url": "https://snl.no/Kafue",
     "checked": "2027-01-02"
   },
+  "snl-kairouan": {
+    "title": "Kairouan",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Kairouan",
+    "checked": "2027-01-02"
+  },
   "snl-kakao": {
     "title": "kakao",
     "publisher": "Store norske leksikon",
@@ -5135,6 +5969,30 @@
     "url": "https://snl.no/kameleoner",
     "checked": "2027-01-02"
   },
+  "snl-kamerun": {
+    "title": "Kamerun",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Kamerun",
+    "checked": "2027-01-02"
+  },
+  "snl-kamerunfjellet": {
+    "title": "Kamerunfjellet",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Kamerunfjellet",
+    "checked": "2027-01-02"
+  },
+  "snl-kameruns-flagg-og-vapen": {
+    "title": "Kameruns flagg og våpen",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Kameruns_flagg_og_v%C3%A5pen",
+    "checked": "2027-01-02"
+  },
+  "snl-kameruns-historie": {
+    "title": "Kameruns historie før 1990",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Kameruns_historie",
+    "checked": "2027-01-02"
+  },
   "snl-kampala": {
     "title": "Kampala",
     "publisher": "Store norske leksikon",
@@ -5171,6 +6029,18 @@
     "url": "https://snl.no/kanel",
     "checked": "2026-12-30"
   },
+  "snl-kanem-bornu": {
+    "title": "Kanem-Bornu",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Kanem-Bornu",
+    "checked": "2027-01-02"
+  },
+  "snl-kapok": {
+    "title": "kapok",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/kapok",
+    "checked": "2027-01-02"
+  },
   "snl-kapp-det-gode-hap": {
     "title": "Kapp det gode håp",
     "publisher": "Store norske leksikon",
@@ -5182,6 +6052,18 @@
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Kapp_Horn",
     "checked": "2026-12-28"
+  },
+  "snl-kapp-verde": {
+    "title": "Kapp Verde",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Kapp_Verde",
+    "checked": "2027-01-02"
+  },
+  "snl-kapp-verdes-flagg-og-vapen": {
+    "title": "Kapp Verdes flagg og våpen",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Kapp_Verdes_flagg_og_v%C3%A5pen",
+    "checked": "2027-01-02"
   },
   "snl-kappadokia": {
     "title": "Kappadokia",
@@ -5289,6 +6171,12 @@
     "title": "Karsten Warholm",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Karsten_Warholm",
+    "checked": "2027-01-02"
+  },
+  "snl-karthago": {
+    "title": "Karthago",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Karthago",
     "checked": "2027-01-02"
   },
   "snl-kasakhere": {
@@ -5711,11 +6599,35 @@
     "url": "https://snl.no/klikkelyd",
     "checked": "2027-01-02"
   },
+  "snl-klima-i-ekvatorial-guinea": {
+    "title": "Ekvatorial-Guineas geografi",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Klima_i_Ekvatorial-Guinea",
+    "checked": "2027-01-02"
+  },
+  "snl-klima-i-kamerun": {
+    "title": "Klima i Kamerun",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Klima_i_Kamerun",
+    "checked": "2027-01-02"
+  },
   "snl-klima-i-kirgisistan": {
     "title": "Klima i Kirgisistan",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Klima_i_Kirgisistan",
     "checked": "2026-12-30"
+  },
+  "snl-klima-i-libya": {
+    "title": "Klima i Libya",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Klima_i_Libya",
+    "checked": "2027-01-02"
+  },
+  "snl-klima-i-mauritania": {
+    "title": "Mauritanias geografi",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Klima_i_Mauritania",
+    "checked": "2027-01-02"
   },
   "snl-klima-i-nepal": {
     "title": "Klima i Nepal",
@@ -5728,6 +6640,12 @@
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Klima_i_Pakistan",
     "checked": "2026-12-30"
+  },
+  "snl-klima-i-tsjad": {
+    "title": "Tsjads geografi",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Klima_i_Tsjad",
+    "checked": "2027-01-02"
   },
   "snl-klima-pa-mauritius": {
     "title": "Klima på Mauritius",
@@ -5758,6 +6676,12 @@
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/%C5%A0koda",
     "checked": "2026-12-28"
+  },
+  "snl-kofi-annan": {
+    "title": "Kofi Annan",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Kofi_Annan",
+    "checked": "2027-01-02"
   },
   "snl-kokospalme": {
     "title": "kokospalme",
@@ -5813,6 +6737,12 @@
     "url": "https://snl.no/Kon-Tiki-ekspedisjonen",
     "checked": "2026-12-28"
   },
+  "snl-kongepyton": {
+    "title": "kongepyton",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/kongepyton",
+    "checked": "2027-01-02"
+  },
   "snl-kongeriket-kongo": {
     "title": "Kongeriket Kongo",
     "publisher": "Store norske leksikon",
@@ -5848,6 +6778,12 @@
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Kor%C4%8Dula_-_%C3%B8y",
     "checked": "2026-12-28"
+  },
+  "snl-kora": {
+    "title": "kora",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/kora",
+    "checked": "2027-01-02"
   },
   "snl-korallbleking": {
     "title": "korallbleking",
@@ -5981,6 +6917,12 @@
     "url": "https://snl.no/kr%C3%B8llpelikan",
     "checked": "2026-12-28"
   },
+  "snl-kru": {
+    "title": "kru",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/kru",
+    "checked": "2027-01-02"
+  },
   "snl-kruger-national-park": {
     "title": "Kruger National Park",
     "publisher": "Store norske leksikon",
@@ -6011,6 +6953,12 @@
     "url": "https://snl.no/Kuala_Lumpur",
     "checked": "2026-12-30"
   },
+  "snl-kumasi": {
+    "title": "Kumasi",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Kumasi",
+    "checked": "2027-01-02"
+  },
   "snl-kumbh-mela": {
     "title": "Kumbh Mela",
     "publisher": "Store norske leksikon",
@@ -6029,10 +6977,46 @@
     "url": "https://snl.no/kumys",
     "checked": "2026-12-30"
   },
+  "snl-kunst-i-elfenbenskysten": {
+    "title": "Kunst i Elfenbenskysten",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Kunst_i_Elfenbenskysten",
+    "checked": "2027-01-02"
+  },
   "snl-kunst-i-lesotho": {
     "title": "Kunst i Lesotho",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Kunst_i_Lesotho",
+    "checked": "2027-01-02"
+  },
+  "snl-kunst-i-libya": {
+    "title": "Kunst i Libya",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Kunst_i_Libya",
+    "checked": "2027-01-02"
+  },
+  "snl-kunst-i-marokko": {
+    "title": "Kunst i Marokko",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Kunst_i_Marokko",
+    "checked": "2027-01-02"
+  },
+  "snl-kunst-i-niger": {
+    "title": "Kunst og arkitektur i Niger",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Kunst_i_Niger",
+    "checked": "2027-01-02"
+  },
+  "snl-kunst-i-nigeria": {
+    "title": "Kunst i Nigeria",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Kunst_i_Nigeria",
+    "checked": "2027-01-02"
+  },
+  "snl-kunst-i-tunisia": {
+    "title": "Kunst i Tunisia",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Kunst_i_Tunisia",
     "checked": "2027-01-02"
   },
   "snl-kunst-i-zimbabwe": {
@@ -6131,6 +7115,12 @@
     "url": "https://snl.no/Kvinners_rettigheter_i_Saudi-Arabia",
     "checked": "2026-12-28"
   },
+  "snl-kwame-nkrumah": {
+    "title": "Kwame Nkrumah",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Kwame_Nkrumah",
+    "checked": "2027-01-02"
+  },
   "snl-kyiv": {
     "title": "Kyiv",
     "publisher": "Store norske leksikon",
@@ -6167,6 +7157,12 @@
     "url": "https://snl.no/Kyros_2._den_store",
     "checked": "2026-12-28"
   },
+  "snl-lagos-by-i-nigeria": {
+    "title": "Lagos (by i Nigeria)",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Lagos_-_by_i_Nigeria",
+    "checked": "2027-01-02"
+  },
   "snl-laki": {
     "title": "Laki",
     "publisher": "Store norske leksikon",
@@ -6183,6 +7179,12 @@
     "title": "Lalibela",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Lalibela",
+    "checked": "2027-01-02"
+  },
+  "snl-lambarini": {
+    "title": "Lambaréné",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Lambar%C3%A9n%C3%A9",
     "checked": "2027-01-02"
   },
   "snl-lammegribb": {
@@ -6341,6 +7343,12 @@
     "url": "https://snl.no/leppebj%C3%B8rn",
     "checked": "2026-12-30"
   },
+  "snl-leptis-magna": {
+    "title": "Leptis Magna",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Leptis_Magna",
+    "checked": "2027-01-02"
+  },
   "snl-lesotho": {
     "title": "Lesotho",
     "publisher": "Store norske leksikon",
@@ -6407,6 +7415,48 @@
     "url": "https://snl.no/libanonseder",
     "checked": "2026-12-28"
   },
+  "snl-liberia": {
+    "title": "Liberia",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Liberia",
+    "checked": "2027-01-02"
+  },
+  "snl-liberias-flagg-og-vapen": {
+    "title": "Liberias flagg og våpen",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Liberias_flagg_og_v%C3%A5pen",
+    "checked": "2027-01-02"
+  },
+  "snl-liberias-historie": {
+    "title": "Liberias historie",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Liberias_historie",
+    "checked": "2027-01-02"
+  },
+  "snl-libreville": {
+    "title": "Libreville",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Libreville",
+    "checked": "2027-01-02"
+  },
+  "snl-libya": {
+    "title": "Libya",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Libya",
+    "checked": "2027-01-02"
+  },
+  "snl-libyas-flagg-og-vapen": {
+    "title": "Libyas flagg og våpen",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Libyas_flagg_og_v%C3%A5pen",
+    "checked": "2027-01-02"
+  },
+  "snl-libyas-historie": {
+    "title": "Libyas historie",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Libyas_historie",
+    "checked": "2027-01-02"
+  },
   "snl-liechtenstein": {
     "title": "Liechtenstein",
     "publisher": "Store norske leksikon",
@@ -6460,6 +7510,12 @@
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Linux",
     "checked": "2026-12-28"
+  },
+  "snl-liopold-sidar-senghor": {
+    "title": "Léopold Sédar Senghor",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/L%C3%A9opold_S%C3%A9dar_Senghor",
+    "checked": "2027-01-02"
   },
   "snl-lisboa": {
     "title": "Lisboa",
@@ -6533,11 +7589,23 @@
     "url": "https://snl.no/Loch_Ness",
     "checked": "2026-12-28"
   },
+  "snl-lomi": {
+    "title": "Lomé",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Lom%C3%A9",
+    "checked": "2027-01-02"
+  },
   "snl-london": {
     "title": "London",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/London",
     "checked": "2026-12-28"
+  },
+  "snl-lopi": {
+    "title": "Lopé",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Lop%C3%A9",
+    "checked": "2027-01-02"
   },
   "snl-louis-braille": {
     "title": "Louis Braille",
@@ -6598,6 +7666,12 @@
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Luka_Modri%C4%87",
     "checked": "2026-12-28"
+  },
+  "snl-lungefisker": {
+    "title": "lungefisker",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/lungefisker",
+    "checked": "2027-01-02"
   },
   "snl-lusaka": {
     "title": "Lusaka",
@@ -6719,6 +7793,12 @@
     "url": "https://snl.no/Magnus_Carlsen",
     "checked": "2026-12-28"
   },
+  "snl-mahamat-saleh-haroun": {
+    "title": "Mahamat-Saleh Haroun",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Mahamat-Saleh_Haroun",
+    "checked": "2027-01-02"
+  },
   "snl-mahatma-gandhi": {
     "title": "Mahatma Gandhi",
     "publisher": "Store norske leksikon",
@@ -6777,6 +7857,12 @@
     "title": "makonde",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/makonde",
+    "checked": "2027-01-02"
+  },
+  "snl-malabo": {
+    "title": "Malabo",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Malabo",
     "checked": "2027-01-02"
   },
   "snl-malala-yousafzai": {
@@ -6899,6 +7985,24 @@
     "url": "https://snl.no/Mal%C3%A9",
     "checked": "2026-12-30"
   },
+  "snl-mali-2": {
+    "title": "Mali",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Mali",
+    "checked": "2027-01-02"
+  },
+  "snl-maliriket": {
+    "title": "Maliriket",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Maliriket",
+    "checked": "2027-01-02"
+  },
+  "snl-malis-flagg-og-vapen": {
+    "title": "Malis flagg og våpen",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Malis_flagg_og_v%C3%A5pen",
+    "checked": "2027-01-02"
+  },
   "snl-malta": {
     "title": "Malta",
     "publisher": "Store norske leksikon",
@@ -6953,6 +8057,12 @@
     "url": "https://snl.no/Manama",
     "checked": "2026-12-28"
   },
+  "snl-mandrill": {
+    "title": "mandrill",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/mandrill",
+    "checked": "2027-01-02"
+  },
   "snl-manga": {
     "title": "manga",
     "publisher": "Store norske leksikon",
@@ -6971,6 +8081,12 @@
     "url": "https://snl.no/Manila",
     "checked": "2026-12-30"
   },
+  "snl-maniok": {
+    "title": "maniok",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/maniok",
+    "checked": "2027-01-02"
+  },
   "snl-manneken-pis": {
     "title": "Manneken Pis",
     "publisher": "Store norske leksikon",
@@ -6982,6 +8098,12 @@
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Manny_Pacquiao",
     "checked": "2026-12-30"
+  },
+  "snl-manu-dibango": {
+    "title": "Manu Dibango",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Manu_Dibango",
+    "checked": "2027-01-02"
   },
   "snl-mao-zedong": {
     "title": "Mao Zedong",
@@ -7073,6 +8195,18 @@
     "url": "https://snl.no/Marjane_Satrapi",
     "checked": "2026-12-28"
   },
+  "snl-marokko": {
+    "title": "Marokko",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Marokko",
+    "checked": "2027-01-02"
+  },
+  "snl-marokkos-flagg-og-vapen": {
+    "title": "Marokkos flagg og våpen",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Marokkos_flagg_og_v%C3%A5pen",
+    "checked": "2027-01-02"
+  },
   "snl-martin-luther": {
     "title": "Martin Luther",
     "publisher": "Store norske leksikon",
@@ -7120,6 +8254,24 @@
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Mau_Mau",
     "checked": "2026-12-28"
+  },
+  "snl-mauritania": {
+    "title": "Mauritania",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Mauritania",
+    "checked": "2027-01-02"
+  },
+  "snl-mauritanias-flagg-og-vapen": {
+    "title": "Mauritanias flagg og våpen",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Mauritanias_flagg_og_v%C3%A5pen",
+    "checked": "2027-01-02"
+  },
+  "snl-mauritanias-historie": {
+    "title": "Mauritanias historie",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Mauritanias_historie",
+    "checked": "2027-01-02"
   },
   "snl-mauritius": {
     "title": "Mauritius",
@@ -7234,6 +8386,12 @@
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Mekong",
     "checked": "2026-12-30"
+  },
+  "snl-mende": {
+    "title": "mende",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/mende",
+    "checked": "2027-01-02"
   },
   "snl-mennesket": {
     "title": "mennesket",
@@ -7517,11 +8675,23 @@
     "url": "https://snl.no/mongolsk",
     "checked": "2026-12-30"
   },
+  "snl-monrovia": {
+    "title": "Monrovia",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Monrovia",
+    "checked": "2027-01-02"
+  },
   "snl-mont-blanc": {
     "title": "Mont Blanc",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Mont_Blanc",
     "checked": "2026-12-28"
+  },
+  "snl-mont-nimba": {
+    "title": "Mont Nimba",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Mont_Nimba",
+    "checked": "2027-01-02"
   },
   "snl-monte-carlo": {
     "title": "Monte Carlo",
@@ -7583,6 +8753,12 @@
     "url": "https://snl.no/Moroni",
     "checked": "2027-01-02"
   },
+  "snl-mory-kanti": {
+    "title": "Mory Kanté",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Mory_Kant%C3%A9",
+    "checked": "2027-01-02"
+  },
   "snl-mosambik": {
     "title": "Mosambik",
     "publisher": "Store norske leksikon",
@@ -7619,6 +8795,12 @@
     "url": "https://snl.no/moselik",
     "checked": "2026-12-28"
   },
+  "snl-mossi": {
+    "title": "mossi",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/mossi",
+    "checked": "2027-01-02"
+  },
   "snl-mostar": {
     "title": "Mostar",
     "publisher": "Store norske leksikon",
@@ -7653,6 +8835,12 @@
     "title": "Mswati 3.",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Mswati_3",
+    "checked": "2027-01-02"
+  },
+  "snl-muammar-al-gaddafi": {
+    "title": "Muammar al-Gaddafi",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Muammar_al-Gaddafi",
     "checked": "2027-01-02"
   },
   "snl-muflon": {
@@ -7763,10 +8951,46 @@
     "url": "https://snl.no/Musikk_i_Burundi",
     "checked": "2027-01-02"
   },
+  "snl-musikk-i-den-sentralafrikanske-republikk": {
+    "title": "Musikk i Den sentralafrikanske republikk",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Musikk_i_Den_sentralafrikanske_republikk",
+    "checked": "2027-01-02"
+  },
   "snl-musikk-i-dr-kongo": {
     "title": "Musikk i DR Kongo",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Musikk_i_DR_Kongo",
+    "checked": "2027-01-02"
+  },
+  "snl-musikk-i-elfenbenskysten": {
+    "title": "Musikk i Elfenbenskysten",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Musikk_i_Elfenbenskysten",
+    "checked": "2027-01-02"
+  },
+  "snl-musikk-i-gabon": {
+    "title": "Musikk i Gabon",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Musikk_i_Gabon",
+    "checked": "2027-01-02"
+  },
+  "snl-musikk-i-gambia": {
+    "title": "Musikk i Gambia",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Musikk_i_Gambia",
+    "checked": "2027-01-02"
+  },
+  "snl-musikk-i-ghana": {
+    "title": "Musikk i Ghana",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Musikk_i_Ghana",
+    "checked": "2027-01-02"
+  },
+  "snl-musikk-i-guinea": {
+    "title": "Musikk i Guinea",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Musikk_i_Guinea",
     "checked": "2027-01-02"
   },
   "snl-musikk-i-indonesia": {
@@ -7786,6 +9010,12 @@
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Musikk_i_Kambodsja",
     "checked": "2026-12-30"
+  },
+  "snl-musikk-i-kamerun": {
+    "title": "Musikk i Kamerun",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Musikk_i_Kamerun",
+    "checked": "2027-01-02"
   },
   "snl-musikk-i-kasakhstan": {
     "title": "Musikk i Kasakhstan",
@@ -7823,6 +9053,12 @@
     "url": "https://snl.no/Musikk_i_Lesotho",
     "checked": "2027-01-02"
   },
+  "snl-musikk-i-liberia": {
+    "title": "Musikk i Liberia",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Musikk_i_Liberia",
+    "checked": "2027-01-02"
+  },
   "snl-musikk-i-luxembourg": {
     "title": "Musikk i Luxembourg",
     "publisher": "Store norske leksikon",
@@ -7833,6 +9069,24 @@
     "title": "Musikk i Malawi",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Musikk_i_Malawi",
+    "checked": "2027-01-02"
+  },
+  "snl-musikk-i-mali": {
+    "title": "Musikk i Mali",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Musikk_i_Mali",
+    "checked": "2027-01-02"
+  },
+  "snl-musikk-i-marokko": {
+    "title": "Musikk i Marokko",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Musikk_i_Marokko",
+    "checked": "2027-01-02"
+  },
+  "snl-musikk-i-mauritania": {
+    "title": "Musikk i Mauritania",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Musikk_i_Mauritania",
     "checked": "2027-01-02"
   },
   "snl-musikk-i-moldova": {
@@ -7864,6 +9118,18 @@
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Musikk_i_Nepal",
     "checked": "2026-12-30"
+  },
+  "snl-musikk-i-niger": {
+    "title": "Musikk i Niger",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Musikk_i_Niger",
+    "checked": "2027-01-02"
+  },
+  "snl-musikk-i-nigeria": {
+    "title": "Musikk i Nigeria",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Musikk_i_Nigeria",
+    "checked": "2027-01-02"
   },
   "snl-musikk-i-nord-makedonia": {
     "title": "Musikk i Nord-Makedonia",
@@ -7901,6 +9167,12 @@
     "url": "https://snl.no/Musikk_i_Saudi-Arabia",
     "checked": "2026-12-28"
   },
+  "snl-musikk-i-sierra-leone": {
+    "title": "Musikk i Sierra Leone",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Musikk_i_Sierra_Leone",
+    "checked": "2027-01-02"
+  },
   "snl-musikk-i-slovakia": {
     "title": "Musikk i Slovakia",
     "publisher": "Store norske leksikon",
@@ -7929,6 +9201,12 @@
     "title": "Musikk i Tanzania",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Musikk_i_Tanzania",
+    "checked": "2027-01-02"
+  },
+  "snl-musikk-i-tsjad": {
+    "title": "Musikk i Tsjad",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Musikk_i_Tsjad",
     "checked": "2027-01-02"
   },
   "snl-musikk-i-usbekistan": {
@@ -8087,6 +9365,12 @@
     "url": "https://snl.no/Naypyidaw",
     "checked": "2026-12-30"
   },
+  "snl-ndjamena": {
+    "title": "Ndjamena",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Ndjamena",
+    "checked": "2027-01-02"
+  },
   "snl-nederland": {
     "title": "Nederland",
     "publisher": "Store norske leksikon",
@@ -8195,6 +9479,12 @@
     "url": "https://snl.no/Ni%C5%A1",
     "checked": "2026-12-28"
   },
+  "snl-niamey": {
+    "title": "Niamey",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Niamey",
+    "checked": "2027-01-02"
+  },
   "snl-nicolae-ceau-escu": {
     "title": "Nicolae Ceauşescu",
     "publisher": "Store norske leksikon",
@@ -8206,6 +9496,48 @@
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Nicolaus_Copernicus",
     "checked": "2026-12-28"
+  },
+  "snl-niger": {
+    "title": "Niger",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Niger",
+    "checked": "2027-01-02"
+  },
+  "snl-niger-elv": {
+    "title": "Niger (elv)",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Niger_-_elv",
+    "checked": "2027-01-02"
+  },
+  "snl-nigerdeltaet": {
+    "title": "Nigerdeltaet",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Nigerdeltaet",
+    "checked": "2027-01-02"
+  },
+  "snl-nigeria": {
+    "title": "Nigeria",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Nigeria",
+    "checked": "2027-01-02"
+  },
+  "snl-nigerias-flagg-og-vapen": {
+    "title": "Nigerias flagg og våpen",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Nigerias_flagg_og_v%C3%A5pen",
+    "checked": "2027-01-02"
+  },
+  "snl-nigers-flagg-og-vapen": {
+    "title": "Nigers flagg og våpen",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Nigers_flagg_og_v%C3%A5pen",
+    "checked": "2027-01-02"
+  },
+  "snl-nigers-historie": {
+    "title": "Nigers historie",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Nigers_historie",
+    "checked": "2027-01-02"
   },
   "snl-nikita-mikhalkov": {
     "title": "Nikita Mikhalkov",
@@ -8249,6 +9581,12 @@
     "url": "https://snl.no/Nintendo",
     "checked": "2026-12-26"
   },
+  "snl-niokolo-koba": {
+    "title": "Niokolo-Koba",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Niokolo-Koba",
+    "checked": "2027-01-02"
+  },
   "snl-nobels-fredspris": {
     "title": "Nobels fredspris",
     "publisher": "Store norske leksikon",
@@ -8260,6 +9598,12 @@
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Nokia",
     "checked": "2026-12-28"
+  },
+  "snl-nollywood": {
+    "title": "Nollywood",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Nollywood",
+    "checked": "2027-01-02"
   },
   "snl-nona-gaprindasjvili": {
     "title": "Nona Gaprindasjvili",
@@ -8363,6 +9707,18 @@
     "url": "https://snl.no/Notre-Dame_-_katedral_i_Paris",
     "checked": "2026-12-28"
   },
+  "snl-nouakchott": {
+    "title": "Nouakchott",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Nouakchott",
+    "checked": "2027-01-02"
+  },
+  "snl-noureddine-morceli": {
+    "title": "Noureddine Morceli",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Noureddine_Morceli",
+    "checked": "2027-01-02"
+  },
   "snl-novak-djokovic": {
     "title": "Novak Djokovic",
     "publisher": "Store norske leksikon",
@@ -8423,6 +9779,12 @@
     "url": "https://snl.no/Nzinga",
     "checked": "2027-01-02"
   },
+  "snl-ogooui": {
+    "title": "Ogooué",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Ogoou%C3%A9",
+    "checked": "2027-01-02"
+  },
   "snl-ohrid": {
     "title": "Ohrid",
     "publisher": "Store norske leksikon",
@@ -8471,6 +9833,12 @@
     "url": "https://snl.no/%C3%98konomi_og_n%C3%A6ringsliv_i_Albania",
     "checked": "2026-12-28"
   },
+  "snl-okonomi-og-naringsliv-i-algerie": {
+    "title": "Økonomi og næringsliv i Algerie",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/%C3%98konomi_og_n%C3%A6ringsliv_i_Algerie",
+    "checked": "2027-01-02"
+  },
   "snl-okonomi-og-naringsliv-i-andorra": {
     "title": "Økonomi og næringsliv i Andorra",
     "publisher": "Store norske leksikon",
@@ -8506,6 +9874,12 @@
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/%C3%98konomi_og_n%C3%A6ringsliv_i_Belarus",
     "checked": "2026-12-28"
+  },
+  "snl-okonomi-og-naringsliv-i-benin": {
+    "title": "Økonomi og næringsliv i Benin",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/%C3%98konomi_og_n%C3%A6ringsliv_i_Benin",
+    "checked": "2027-01-02"
   },
   "snl-okonomi-og-naringsliv-i-bhutan": {
     "title": "Økonomi og næringsliv i Bhutan",
@@ -8549,10 +9923,28 @@
     "url": "https://snl.no/%C3%98konomi_og_n%C3%A6ringsliv_i_De_forente_arabiske_emirater",
     "checked": "2026-12-28"
   },
+  "snl-okonomi-og-naringsliv-i-den-sentralafrikanske-republikk": {
+    "title": "Økonomi og næringsliv i Den sentralafrikanske republikk",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/%C3%98konomi_og_n%C3%A6ringsliv_i_Den_sentralafrikanske_republikk",
+    "checked": "2027-01-02"
+  },
   "snl-okonomi-og-naringsliv-i-djibouti": {
     "title": "Økonomi og næringsliv i Djibouti",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/%C3%98konomi_og_n%C3%A6ringsliv_i_Djibouti",
+    "checked": "2027-01-02"
+  },
+  "snl-okonomi-og-naringsliv-i-ekvatorial-guinea": {
+    "title": "Økonomi og næringsliv i Ekvatorial-Guinea",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/%C3%98konomi_og_n%C3%A6ringsliv_i_Ekvatorial-Guinea",
+    "checked": "2027-01-02"
+  },
+  "snl-okonomi-og-naringsliv-i-elfenbenskysten": {
+    "title": "Økonomi og næringsliv i Elfenbenskysten",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/%C3%98konomi_og_n%C3%A6ringsliv_i_Elfenbenskysten",
     "checked": "2027-01-02"
   },
   "snl-okonomi-og-naringsliv-i-estland": {
@@ -8578,6 +9970,24 @@
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/%C3%98konomi_og_n%C3%A6ringsliv_i_Georgia",
     "checked": "2026-12-28"
+  },
+  "snl-okonomi-og-naringsliv-i-ghana": {
+    "title": "Økonomi og næringsliv i Ghana",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/%C3%98konomi_og_n%C3%A6ringsliv_i_Ghana",
+    "checked": "2027-01-02"
+  },
+  "snl-okonomi-og-naringsliv-i-guinea": {
+    "title": "Økonomi og næringsliv i Guinea",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/%C3%98konomi_og_n%C3%A6ringsliv_i_Guinea",
+    "checked": "2027-01-02"
+  },
+  "snl-okonomi-og-naringsliv-i-guinea-bissau": {
+    "title": "Økonomi og næringsliv i Guinea-Bissau",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/%C3%98konomi_og_n%C3%A6ringsliv_i_Guinea-Bissau",
+    "checked": "2027-01-02"
   },
   "snl-okonomi-og-naringsliv-i-hellas": {
     "title": "Økonomi og næringsliv i Hellas",
@@ -8614,6 +10024,12 @@
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/%C3%98konomi_og_n%C3%A6ringsliv_i_Kambodsja",
     "checked": "2026-12-30"
+  },
+  "snl-okonomi-og-naringsliv-i-kamerun": {
+    "title": "Økonomi og næringsliv i Kamerun",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/%C3%98konomi_og_n%C3%A6ringsliv_i_Kamerun",
+    "checked": "2027-01-02"
   },
   "snl-okonomi-og-naringsliv-i-kasakhstan": {
     "title": "Økonomi og næringsliv i Kasakhstan",
@@ -8669,6 +10085,18 @@
     "url": "https://snl.no/%C3%98konomi_og_n%C3%A6ringsliv_i_Libanon",
     "checked": "2026-12-28"
   },
+  "snl-okonomi-og-naringsliv-i-liberia": {
+    "title": "Økonomi og næringsliv i Liberia",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/%C3%98konomi_og_n%C3%A6ringsliv_i_Liberia",
+    "checked": "2027-01-02"
+  },
+  "snl-okonomi-og-naringsliv-i-libya": {
+    "title": "Økonomi og næringsliv i Libya",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/%C3%98konomi_og_n%C3%A6ringsliv_i_Libya",
+    "checked": "2027-01-02"
+  },
   "snl-okonomi-og-naringsliv-i-liechtenstein": {
     "title": "Økonomi og næringsliv i Liechtenstein",
     "publisher": "Store norske leksikon",
@@ -8692,6 +10120,24 @@
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/%C3%98konomi_og_n%C3%A6ringsliv_i_Malaysia",
     "checked": "2026-12-30"
+  },
+  "snl-okonomi-og-naringsliv-i-mali": {
+    "title": "Økonomi og næringsliv i Mali",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/%C3%98konomi_og_n%C3%A6ringsliv_i_Mali",
+    "checked": "2027-01-02"
+  },
+  "snl-okonomi-og-naringsliv-i-marokko": {
+    "title": "Økonomi og næringsliv i Marokko",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/%C3%98konomi_og_n%C3%A6ringsliv_i_Marokko",
+    "checked": "2027-01-02"
+  },
+  "snl-okonomi-og-naringsliv-i-mauritania": {
+    "title": "Økonomi og næringsliv i Mauritania",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/%C3%98konomi_og_n%C3%A6ringsliv_i_Mauritania",
+    "checked": "2027-01-02"
   },
   "snl-okonomi-og-naringsliv-i-moldova": {
     "title": "Økonomi og næringsliv i Moldova",
@@ -8727,6 +10173,12 @@
     "title": "Økonomi og næringsliv i Namibia",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/%C3%98konomi_og_n%C3%A6ringsliv_i_Namibia",
+    "checked": "2027-01-02"
+  },
+  "snl-okonomi-og-naringsliv-i-niger": {
+    "title": "Økonomi og næringsliv i Niger",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/%C3%98konomi_og_n%C3%A6ringsliv_i_Niger",
     "checked": "2027-01-02"
   },
   "snl-okonomi-og-naringsliv-i-nord-makedonia": {
@@ -8819,6 +10271,12 @@
     "url": "https://snl.no/%C3%98konomi_og_n%C3%A6ringsliv_i_Serbia",
     "checked": "2026-12-28"
   },
+  "snl-okonomi-og-naringsliv-i-sierra-leone": {
+    "title": "Økonomi og næringsliv i Sierra Leone",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/%C3%98konomi_og_n%C3%A6ringsliv_i_Sierra_Leone",
+    "checked": "2027-01-02"
+  },
   "snl-okonomi-og-naringsliv-i-singapore": {
     "title": "Økonomi og næringsliv i Singapore",
     "publisher": "Store norske leksikon",
@@ -8890,6 +10348,18 @@
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/%C3%98konomi_og_n%C3%A6ringsliv_i_Thailand",
     "checked": "2026-12-30"
+  },
+  "snl-okonomi-og-naringsliv-i-tsjad": {
+    "title": "Økonomi og næringsliv i Tsjad",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/%C3%98konomi_og_n%C3%A6ringsliv_i_Tsjad",
+    "checked": "2027-01-02"
+  },
+  "snl-okonomi-og-naringsliv-i-tunisia": {
+    "title": "Økonomi og næringsliv i Tunisia",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/%C3%98konomi_og_n%C3%A6ringsliv_i_Tunisia",
+    "checked": "2027-01-02"
   },
   "snl-okonomi-og-naringsliv-i-turkmenistan": {
     "title": "Økonomi og næringsliv i Turkmenistan",
@@ -9149,6 +10619,12 @@
     "url": "https://snl.no/Pico_de_Orizaba",
     "checked": "2026-12-26"
   },
+  "snl-orkan": {
+    "title": "orkan",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/orkan",
+    "checked": "2027-01-02"
+  },
   "snl-oryxantiloper": {
     "title": "oryxantiloper",
     "publisher": "Store norske leksikon",
@@ -9239,11 +10715,23 @@
     "url": "https://snl.no/%C3%98sterrikes_historie",
     "checked": "2026-12-28"
   },
+  "snl-ouagadougou": {
+    "title": "Ouagadougou",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Ouagadougou",
+    "checked": "2027-01-02"
+  },
   "snl-oud": {
     "title": "oud",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/oud",
     "checked": "2026-12-28"
+  },
+  "snl-ousmane-semb-ne": {
+    "title": "Ousmane Sembène",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Ousmane_Semb%C3%A8ne",
+    "checked": "2027-01-02"
   },
   "snl-paavo-nurmi": {
     "title": "Paavo Nurmi",
@@ -9401,6 +10889,12 @@
     "url": "https://snl.no/papyrus",
     "checked": "2026-12-26"
   },
+  "snl-paradiskorn": {
+    "title": "paradiskorn",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/paradiskorn",
+    "checked": "2027-01-02"
+  },
   "snl-paranotter": {
     "title": "paranøtter",
     "publisher": "Store norske leksikon",
@@ -9449,6 +10943,12 @@
     "url": "https://snl.no/Patrice_Lumumba",
     "checked": "2027-01-02"
   },
+  "snl-paul-biya": {
+    "title": "Paul Biya",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Paul_Biya",
+    "checked": "2027-01-02"
+  },
   "snl-paul-kagame": {
     "title": "Paul Kagame",
     "publisher": "Store norske leksikon",
@@ -9473,6 +10973,12 @@
     "url": "https://snl.no/Pe%C4%87",
     "checked": "2026-12-28"
   },
+  "snl-peanott": {
+    "title": "peanøtt",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/pean%C3%B8tt",
+    "checked": "2027-01-02"
+  },
   "snl-peipussjoen": {
     "title": "Peipussjøen",
     "publisher": "Store norske leksikon",
@@ -9484,6 +10990,12 @@
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Pel%C3%A9",
     "checked": "2026-12-28"
+  },
+  "snl-pepperkysten": {
+    "title": "Pepperkysten",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Pepperkysten",
+    "checked": "2027-01-02"
   },
   "snl-periodesystemet": {
     "title": "periodesystemet",
@@ -9575,6 +11087,12 @@
     "url": "https://snl.no/Phuket",
     "checked": "2026-12-30"
   },
+  "snl-pierre-emerick-aubameyang": {
+    "title": "Pierre-Emerick Aubameyang",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Pierre-Emerick_Aubameyang",
+    "checked": "2027-01-02"
+  },
   "snl-pierre-nkurunziza": {
     "title": "Pierre Nkurunziza",
     "publisher": "Store norske leksikon",
@@ -9634,6 +11152,18 @@
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Planica",
     "checked": "2026-12-28"
+  },
+  "snl-planteliv-i-kamerun": {
+    "title": "Planteliv i Kamerun",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Planteliv_i_Kamerun",
+    "checked": "2027-01-02"
+  },
+  "snl-planteliv-i-libya": {
+    "title": "Planteliv i Libya",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Planteliv_i_Libya",
+    "checked": "2027-01-02"
   },
   "snl-planteliv-i-turkmenistan": {
     "title": "Turkmenistan",
@@ -9731,6 +11261,12 @@
     "url": "https://snl.no/Porto_-_by",
     "checked": "2026-12-28"
   },
+  "snl-porto-novo": {
+    "title": "Porto-Novo",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Porto-Novo",
+    "checked": "2027-01-02"
+  },
   "snl-portugal": {
     "title": "Portugal",
     "publisher": "Store norske leksikon",
@@ -9778,6 +11314,12 @@
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Prahav%C3%A5ren",
     "checked": "2026-12-28"
+  },
+  "snl-praia": {
+    "title": "Praia",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Praia",
+    "checked": "2027-01-02"
   },
   "snl-prespasjoen": {
     "title": "Prespasjøen",
@@ -9911,6 +11453,12 @@
     "url": "https://snl.no/Qatars_samtidshistorie",
     "checked": "2026-12-28"
   },
+  "snl-rabat": {
+    "title": "Rabat",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Rabat",
+    "checked": "2027-01-02"
+  },
   "snl-radio-luxembourg": {
     "title": "Radio Luxembourg",
     "publisher": "Store norske leksikon",
@@ -9928,6 +11476,12 @@
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Raftoprisen",
     "checked": "2026-12-30"
+  },
+  "snl-rai": {
+    "title": "rai",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/rai",
+    "checked": "2027-01-02"
   },
   "snl-rainier-3": {
     "title": "Rainier 3.",
@@ -10121,6 +11675,12 @@
     "url": "https://snl.no/Roger_Federer",
     "checked": "2026-12-28"
   },
+  "snl-roger-milla": {
+    "title": "Roger Milla",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Roger_Milla",
+    "checked": "2027-01-02"
+  },
   "snl-rogun-demning": {
     "title": "Rogun (demning)",
     "publisher": "Store norske leksikon",
@@ -10229,6 +11789,12 @@
     "url": "https://snl.no/Russland",
     "checked": "2026-12-28"
   },
+  "snl-rutil": {
+    "title": "rutil",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/rutil",
+    "checked": "2027-01-02"
+  },
   "snl-ruwenzori": {
     "title": "Ruwenzori",
     "publisher": "Store norske leksikon",
@@ -10264,6 +11830,30 @@
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Ryanair",
     "checked": "2026-12-28"
+  },
+  "snl-s-o-tomi": {
+    "title": "São Tomé",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/S%C3%A3o_Tom%C3%A9",
+    "checked": "2027-01-02"
+  },
+  "snl-s-o-tomi-og-prencipe": {
+    "title": "São Tomé og Príncipe",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/S%C3%A3o_Tom%C3%A9_og_Pr%C3%ADncipe",
+    "checked": "2027-01-02"
+  },
+  "snl-s-o-tomi-og-prencipes-flagg-og-vapen": {
+    "title": "São Tomé og Príncipes flagg og våpen",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/S%C3%A3o_Tom%C3%A9_og_Pr%C3%ADncipes_flagg_og_v%C3%A5pen",
+    "checked": "2027-01-02"
+  },
+  "snl-s-o-tomi-og-prencipes-historie": {
+    "title": "São Tomé og Príncipes historie",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/S%C3%A3o_Tom%C3%A9_og_Pr%C3%ADncipes_historie",
+    "checked": "2027-01-02"
   },
   "snl-sa-a-stani-i": {
     "title": "Saša Stanišić",
@@ -10306,6 +11896,12 @@
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Sagrada_Familia",
     "checked": "2026-12-28"
+  },
+  "snl-sahara": {
+    "title": "Sahara",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Sahara",
+    "checked": "2027-01-02"
   },
   "snl-saiga": {
     "title": "saiga",
@@ -10439,6 +12035,12 @@
     "url": "https://snl.no/sandkatt",
     "checked": "2026-12-28"
   },
+  "snl-sango": {
+    "title": "sango",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/sango",
+    "checked": "2027-01-02"
+  },
   "snl-sankt-petersburg": {
     "title": "St. Petersburg",
     "publisher": "Store norske leksikon",
@@ -10522,6 +12124,36 @@
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Semej",
     "checked": "2026-12-30"
+  },
+  "snl-senegal": {
+    "title": "Senegal",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Senegal",
+    "checked": "2027-01-02"
+  },
+  "snl-senegalmanat": {
+    "title": "senegalmanat",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/senegalmanat",
+    "checked": "2027-01-02"
+  },
+  "snl-senegals-flagg-og-vapen": {
+    "title": "Senegals flagg og våpen",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Senegals_flagg_og_v%C3%A5pen",
+    "checked": "2027-01-02"
+  },
+  "snl-senegambia": {
+    "title": "Senegambia",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Senegambia",
+    "checked": "2027-01-02"
+  },
+  "snl-senufo": {
+    "title": "senufo",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/senufo",
+    "checked": "2027-01-02"
   },
   "snl-seoul": {
     "title": "Seoul",
@@ -10619,6 +12251,12 @@
     "url": "https://snl.no/Shanghai",
     "checked": "2026-12-30"
   },
+  "snl-sheasmor": {
+    "title": "bassiasmør",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/sheasm%C3%B8r",
+    "checked": "2027-01-02"
+  },
   "snl-sherpa": {
     "title": "sherpa",
     "publisher": "Store norske leksikon",
@@ -10660,6 +12298,30 @@
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Sibiu",
     "checked": "2026-12-28"
+  },
+  "snl-sierra-leone": {
+    "title": "Sierra Leone",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Sierra_Leone",
+    "checked": "2027-01-02"
+  },
+  "snl-sierra-leones-befolkning": {
+    "title": "Sierra Leones befolkning",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Sierra_Leones_befolkning",
+    "checked": "2027-01-02"
+  },
+  "snl-sierra-leones-flagg-og-vapen": {
+    "title": "Sierra Leones flagg og våpen",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Sierra_Leones_flagg_og_v%C3%A5pen",
+    "checked": "2027-01-02"
+  },
+  "snl-sierra-leones-historie": {
+    "title": "Sierra Leones historie",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Sierra_Leones_historie",
+    "checked": "2027-01-02"
   },
   "snl-sigmund-freud": {
     "title": "Sigmund Freud",
@@ -10757,11 +12419,35 @@
     "url": "https://snl.no/Sjakk-OL",
     "checked": "2026-12-28"
   },
+  "snl-sjimpanse": {
+    "title": "sjimpanse",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/sjimpanse",
+    "checked": "2027-01-02"
+  },
+  "snl-sjiraff": {
+    "title": "sjiraff",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/sjiraff",
+    "checked": "2027-01-02"
+  },
   "snl-sjirokko": {
     "title": "sjirokko",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/sjirokko",
     "checked": "2026-12-28"
+  },
+  "snl-sjokolade": {
+    "title": "sjokolade",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/sjokolade",
+    "checked": "2027-01-02"
+  },
+  "snl-sjokuer": {
+    "title": "sjøkuer",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/sj%C3%B8kuer",
+    "checked": "2027-01-02"
   },
   "snl-sjoroveri": {
     "title": "sjørøveri (rettslige forhold)",
@@ -10847,6 +12533,12 @@
     "url": "https://snl.no/Skole_og_utdanning_i_Mongolia",
     "checked": "2026-12-30"
   },
+  "snl-skole-og-utdanning-i-sierra-leone": {
+    "title": "Skole og utdanning i Sierra Leone",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Skole_og_utdanning_i_Sierra_Leone",
+    "checked": "2027-01-02"
+  },
   "snl-skole-og-utdanning-i-singapore": {
     "title": "Skole og utdanning i Singapore",
     "publisher": "Store norske leksikon",
@@ -10924,6 +12616,12 @@
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/slaget_ved_Waterloo",
     "checked": "2026-12-28"
+  },
+  "snl-slamkrypere": {
+    "title": "slamkrypere",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/slamkrypere",
+    "checked": "2027-01-02"
   },
   "snl-slamvulkan": {
     "title": "muddervulkan",
@@ -11261,6 +12959,12 @@
     "url": "https://snl.no/Stamford_Raffles",
     "checked": "2026-12-30"
   },
+  "snl-star-wars": {
+    "title": "Star Wars",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Star_Wars",
+    "checked": "2027-01-02"
+  },
   "snl-statens-pensjonsfond-utland": {
     "title": "Statens pensjonsfond utland",
     "publisher": "Store norske leksikon",
@@ -11543,6 +13247,12 @@
     "url": "https://snl.no/Tadej_Poga%C4%8Dar",
     "checked": "2026-12-28"
   },
+  "snl-tadrart-acacus": {
+    "title": "Tadrart Acacus",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Tadrart_Acacus",
+    "checked": "2027-01-02"
+  },
   "snl-tadsjikisk": {
     "title": "tadsjikisk",
     "publisher": "Store norske leksikon",
@@ -11663,6 +13373,12 @@
     "url": "https://snl.no/Tasjkent",
     "checked": "2026-12-30"
   },
+  "snl-tassili-n-ajjer": {
+    "title": "Tassili",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Tassili_n%27Ajjer",
+    "checked": "2027-01-02"
+  },
   "snl-tata": {
     "title": "Tata Group",
     "publisher": "Store norske leksikon",
@@ -11728,6 +13444,12 @@
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Tenzing_Norgay",
     "checked": "2026-12-30"
+  },
+  "snl-teodoro-obiang-nguema-mbasogo": {
+    "title": "Teodoro Obiang Nguema Mbasogo",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Teodoro_Obiang_Nguema_Mbasogo",
+    "checked": "2027-01-02"
   },
   "snl-teotihuacan": {
     "title": "Teotihuacán",
@@ -11831,11 +13553,23 @@
     "url": "https://snl.no/Thomas_Mofolo",
     "checked": "2027-01-02"
   },
+  "snl-thomas-sankara": {
+    "title": "Thomas Sankara",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Thomas_Sankara",
+    "checked": "2027-01-02"
+  },
   "snl-thor-heyerdahl": {
     "title": "Thor Heyerdahl",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Thor_Heyerdahl",
     "checked": "2026-12-28"
+  },
+  "snl-tibesti": {
+    "title": "Tibesti",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Tibesti",
+    "checked": "2027-01-02"
   },
   "snl-tibet": {
     "title": "Tibet",
@@ -11861,6 +13595,18 @@
     "url": "https://snl.no/Tim_Berners-Lee",
     "checked": "2026-12-28"
   },
+  "snl-timbuktu": {
+    "title": "Timbuktu",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Timbuktu",
+    "checked": "2027-01-02"
+  },
+  "snl-timgad": {
+    "title": "Timgad",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Timgad",
+    "checked": "2027-01-02"
+  },
   "snl-timor": {
     "title": "Timor",
     "publisher": "Store norske leksikon",
@@ -11878,6 +13624,12 @@
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Tina_Maze",
     "checked": "2026-12-28"
+  },
+  "snl-tiniri": {
+    "title": "Ténéré",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/T%C3%A9n%C3%A9r%C3%A9",
+    "checked": "2027-01-02"
   },
   "snl-tintin": {
     "title": "Tintin",
@@ -11903,6 +13655,18 @@
     "url": "https://snl.no/Tirich_Mir",
     "checked": "2026-12-30"
   },
+  "snl-togo": {
+    "title": "Togo",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Togo",
+    "checked": "2027-01-02"
+  },
+  "snl-togos-flagg-og-vapen": {
+    "title": "Togos flagg og våpen",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Togos_flagg_og_v%C3%A5pen",
+    "checked": "2027-01-02"
+  },
   "snl-tokyo": {
     "title": "Tokyo",
     "publisher": "Store norske leksikon",
@@ -11920,6 +13684,12 @@
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Tonl%C3%A9-Sap",
     "checked": "2026-12-30"
+  },
+  "snl-toumani-diabati": {
+    "title": "Toumani Diabaté",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Toumani_Diabat%C3%A9",
+    "checked": "2027-01-02"
   },
   "snl-tour-de-france-frankrike-rundt": {
     "title": "Tour de France (Frankrike rundt)",
@@ -11993,6 +13763,12 @@
     "url": "https://snl.no/Triglav",
     "checked": "2026-12-28"
   },
+  "snl-tripoli-libya": {
+    "title": "Tripoli (Libya)",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Tripoli_-_Libya",
+    "checked": "2027-01-02"
+  },
   "snl-troja": {
     "title": "Troja",
     "publisher": "Store norske leksikon",
@@ -12029,6 +13805,30 @@
     "url": "https://snl.no/Tsitsi_Dangarembga",
     "checked": "2027-01-02"
   },
+  "snl-tsjad": {
+    "title": "Tsjad",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Tsjad",
+    "checked": "2027-01-02"
+  },
+  "snl-tsjads-flagg-og-vapen": {
+    "title": "Tsjads flagg og våpen",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Tsjads_flagg_og_v%C3%A5pen",
+    "checked": "2027-01-02"
+  },
+  "snl-tsjads-historie": {
+    "title": "Tsjads historie",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Tsjads_historie",
+    "checked": "2027-01-02"
+  },
+  "snl-tsjadsjoen": {
+    "title": "Tsjadsjøen",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Tsjadsj%C3%B8en",
+    "checked": "2027-01-02"
+  },
   "snl-tsjekkia": {
     "title": "Tsjekkia",
     "publisher": "Store norske leksikon",
@@ -12059,6 +13859,12 @@
     "url": "https://snl.no/tsunami",
     "checked": "2026-12-30"
   },
+  "snl-tuareger": {
+    "title": "tuareger",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/tuareger",
+    "checked": "2027-01-02"
+  },
   "snl-tuatara": {
     "title": "broøgle",
     "publisher": "Store norske leksikon",
@@ -12076,6 +13882,36 @@
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Tunguska",
     "checked": "2026-12-28"
+  },
+  "snl-tunis": {
+    "title": "Tunis",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Tunis",
+    "checked": "2027-01-02"
+  },
+  "snl-tunisia": {
+    "title": "Tunisia",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Tunisia",
+    "checked": "2027-01-02"
+  },
+  "snl-tunisias-flagg-og-vapen": {
+    "title": "Tunisias flagg og våpen",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Tunisias_flagg_og_v%C3%A5pen",
+    "checked": "2027-01-02"
+  },
+  "snl-tunisias-historie": {
+    "title": "Tunisias nyere historie",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Tunisias_historie",
+    "checked": "2027-01-02"
+  },
+  "snl-tunisias-samtidshistorie": {
+    "title": "Tunisias samtidshistorie",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Tunisias_samtidshistorie",
+    "checked": "2027-01-02"
   },
   "snl-turisme-i-bulgaria": {
     "title": "Turisme i Bulgaria",
@@ -12335,6 +14171,12 @@
     "url": "https://snl.no/Vaduz",
     "checked": "2026-12-28"
   },
+  "snl-vai": {
+    "title": "vai",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/vai",
+    "checked": "2027-01-02"
+  },
   "snl-valletta": {
     "title": "Valletta",
     "publisher": "Store norske leksikon",
@@ -12527,6 +14369,12 @@
     "url": "https://snl.no/vindm%C3%B8lle",
     "checked": "2026-12-28"
   },
+  "snl-vinkekrabber": {
+    "title": "vinkekrabber",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/vinkekrabber",
+    "checked": "2027-01-02"
+  },
   "snl-vinter-ol-1984": {
     "title": "Vinter-OL i 1984",
     "publisher": "Store norske leksikon",
@@ -12580,6 +14428,18 @@
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Volodymyr_Zelenskyj",
     "checked": "2026-12-28"
+  },
+  "snl-voltasjoen": {
+    "title": "Voltasjøen",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Voltasj%C3%B8en",
+    "checked": "2027-01-02"
+  },
+  "snl-volubilis": {
+    "title": "Volubilis",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Volubilis",
+    "checked": "2027-01-02"
   },
   "snl-volvo": {
     "title": "Volvo",
@@ -12677,6 +14537,12 @@
     "url": "https://snl.no/Windhoek",
     "checked": "2027-01-02"
   },
+  "snl-wole-soyinka": {
+    "title": "Wole Soyinka",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Wole_Soyinka",
+    "checked": "2027-01-02"
+  },
   "snl-wolfgang-amadeus-mozart": {
     "title": "Wolfgang Amadeus Mozart",
     "publisher": "Store norske leksikon",
@@ -12695,16 +14561,40 @@
     "url": "https://snl.no/Yad_Vashem",
     "checked": "2026-12-28"
   },
+  "snl-yahya-jammeh": {
+    "title": "Yahya Jammeh",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Yahya_Jammeh",
+    "checked": "2027-01-02"
+  },
+  "snl-yamoussoukro": {
+    "title": "Yamoussoukro",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Yamoussoukro",
+    "checked": "2027-01-02"
+  },
   "snl-yangon": {
     "title": "Yangon",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/Yangon",
     "checked": "2026-12-30"
   },
+  "snl-yaoundi": {
+    "title": "Yaoundé",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Yaound%C3%A9",
+    "checked": "2027-01-02"
+  },
   "snl-ylang-ylang-tre": {
     "title": "ylang-ylang-tre",
     "publisher": "Store norske leksikon",
     "url": "https://snl.no/ylang-ylang-tre",
+    "checked": "2027-01-02"
+  },
+  "snl-youssou-n-dour": {
+    "title": "Youssou N'Dour",
+    "publisher": "Store norske leksikon",
+    "url": "https://snl.no/Youssou_N%27Dour",
     "checked": "2027-01-02"
   },
   "snl-yoweri-museveni": {
@@ -12921,6 +14811,20 @@
     "year": 2023,
     "checked": "2026-12-28"
   },
+  "wits-ben": {
+    "title": "Benin Trade Summary 2023",
+    "publisher": "World Integrated Trade Solution, Verdensbanken",
+    "url": "https://wits.worldbank.org/CountryProfile/en/Country/BEN/Year/LTST/Summarytext",
+    "year": 2023,
+    "checked": "2027-01-02"
+  },
+  "wits-bfa": {
+    "title": "Burkina Faso Trade Summary 2023",
+    "publisher": "World Integrated Trade Solution, Verdensbanken",
+    "url": "https://wits.worldbank.org/CountryProfile/en/Country/BFA/Year/LTST/Summarytext",
+    "year": 2023,
+    "checked": "2027-01-02"
+  },
   "wits-bgd": {
     "title": "Bangladesh Trade Summary 2015",
     "publisher": "World Integrated Trade Solution, Verdensbanken",
@@ -12984,6 +14888,13 @@
     "year": 2023,
     "checked": "2027-01-02"
   },
+  "wits-caf": {
+    "title": "Central African Republic Trade Summary 2023",
+    "publisher": "World Integrated Trade Solution, Verdensbanken",
+    "url": "https://wits.worldbank.org/CountryProfile/en/Country/CAF/Year/LTST/Summarytext",
+    "year": 2023,
+    "checked": "2027-01-02"
+  },
   "wits-che": {
     "title": "Switzerland Trade Summary 2023",
     "publisher": "World Integrated Trade Solution, Verdensbanken",
@@ -13005,6 +14916,20 @@
     "year": 2023,
     "checked": "2026-12-30"
   },
+  "wits-civ": {
+    "title": "Cote d'Ivoire Trade Summary 2023",
+    "publisher": "World Integrated Trade Solution, Verdensbanken",
+    "url": "https://wits.worldbank.org/CountryProfile/en/Country/CIV/Year/LTST/Summarytext",
+    "year": 2023,
+    "checked": "2027-01-02"
+  },
+  "wits-cmr": {
+    "title": "Cameroon Trade Summary 2023",
+    "publisher": "World Integrated Trade Solution, Verdensbanken",
+    "url": "https://wits.worldbank.org/CountryProfile/en/Country/CMR/Year/LTST/Summarytext",
+    "year": 2023,
+    "checked": "2027-01-02"
+  },
   "wits-cog": {
     "title": "Congo, Rep. Trade Summary 2023",
     "publisher": "World Integrated Trade Solution, Verdensbanken",
@@ -13017,6 +14942,13 @@
     "publisher": "World Integrated Trade Solution, Verdensbanken",
     "url": "https://wits.worldbank.org/CountryProfile/en/Country/COM/Year/LTST/Summarytext",
     "year": 2021,
+    "checked": "2027-01-02"
+  },
+  "wits-cpv": {
+    "title": "Cape Verde Trade Summary 2023",
+    "publisher": "World Integrated Trade Solution, Verdensbanken",
+    "url": "https://wits.worldbank.org/CountryProfile/en/Country/CPV/Year/LTST/Summarytext",
+    "year": 2023,
     "checked": "2027-01-02"
   },
   "wits-cyp": {
@@ -13053,6 +14985,13 @@
     "url": "https://wits.worldbank.org/CountryProfile/en/Country/DNK/Year/LTST/Summarytext",
     "year": 2023,
     "checked": "2026-12-28"
+  },
+  "wits-dza": {
+    "title": "Algeria Trade Summary 2017",
+    "publisher": "World Integrated Trade Solution, Verdensbanken",
+    "url": "https://wits.worldbank.org/CountryProfile/en/Country/DZA/Year/LTST/Summarytext",
+    "year": 2017,
+    "checked": "2027-01-02"
   },
   "wits-egy": {
     "title": "Egypt, Arab Rep. Trade Summary 2023",
@@ -13096,6 +15035,13 @@
     "year": 2023,
     "checked": "2026-12-28"
   },
+  "wits-gab": {
+    "title": "Gabon Trade Summary 2023",
+    "publisher": "World Integrated Trade Solution, Verdensbanken",
+    "url": "https://wits.worldbank.org/CountryProfile/en/Country/GAB/Year/LTST/Summarytext",
+    "year": 2023,
+    "checked": "2027-01-02"
+  },
   "wits-gbr": {
     "title": "United Kingdom Trade Summary 2023",
     "publisher": "World Integrated Trade Solution, Verdensbanken",
@@ -13109,6 +15055,27 @@
     "url": "https://wits.worldbank.org/CountryProfile/en/Country/GEO/Year/LTST/Summarytext",
     "year": 2023,
     "checked": "2026-12-28"
+  },
+  "wits-gha": {
+    "title": "Ghana Trade Summary 2023",
+    "publisher": "World Integrated Trade Solution, Verdensbanken",
+    "url": "https://wits.worldbank.org/CountryProfile/en/Country/GHA/Year/LTST/Summarytext",
+    "year": 2023,
+    "checked": "2027-01-02"
+  },
+  "wits-gin": {
+    "title": "Guinea Trade Summary 2016",
+    "publisher": "World Integrated Trade Solution, Verdensbanken",
+    "url": "https://wits.worldbank.org/CountryProfile/en/Country/GIN/Year/LTST/Summarytext",
+    "year": 2016,
+    "checked": "2027-01-02"
+  },
+  "wits-gnb": {
+    "title": "Guinea-Bissau Trade Summary 2018",
+    "publisher": "World Integrated Trade Solution, Verdensbanken",
+    "url": "https://wits.worldbank.org/CountryProfile/en/Country/GNB/Year/LTST/Summarytext",
+    "year": 2018,
+    "checked": "2027-01-02"
   },
   "wits-grc": {
     "title": "Greece Trade Summary 2023",
@@ -13257,6 +15224,13 @@
     "year": 2023,
     "checked": "2026-12-28"
   },
+  "wits-lby": {
+    "title": "Libya Trade Summary 2019",
+    "publisher": "World Integrated Trade Solution, Verdensbanken",
+    "url": "https://wits.worldbank.org/CountryProfile/en/Country/LBY/Year/LTST/Summarytext",
+    "year": 2019,
+    "checked": "2027-01-02"
+  },
   "wits-lka": {
     "title": "Sri Lanka Trade Summary 2023",
     "publisher": "World Integrated Trade Solution, Verdensbanken",
@@ -13291,6 +15265,13 @@
     "url": "https://wits.worldbank.org/CountryProfile/en/Country/LVA/Year/LTST/Summarytext",
     "year": 2023,
     "checked": "2026-12-28"
+  },
+  "wits-mar": {
+    "title": "Morocco Trade Summary 2023",
+    "publisher": "World Integrated Trade Solution, Verdensbanken",
+    "url": "https://wits.worldbank.org/CountryProfile/en/Country/MAR/Year/LTST/Summarytext",
+    "year": 2023,
+    "checked": "2027-01-02"
   },
   "wits-mda": {
     "title": "Moldova Trade Summary 2023",
@@ -13327,6 +15308,13 @@
     "year": 2023,
     "checked": "2026-12-28"
   },
+  "wits-mli": {
+    "title": "Mali Trade Summary 2019",
+    "publisher": "World Integrated Trade Solution, Verdensbanken",
+    "url": "https://wits.worldbank.org/CountryProfile/en/Country/MLI/Year/LTST/Summarytext",
+    "year": 2019,
+    "checked": "2027-01-02"
+  },
   "wits-mlt": {
     "title": "Malta Trade Summary 2023",
     "publisher": "World Integrated Trade Solution, Verdensbanken",
@@ -13362,6 +15350,13 @@
     "year": 2023,
     "checked": "2027-01-02"
   },
+  "wits-mrt": {
+    "title": "Mauritania Trade Summary 2023",
+    "publisher": "World Integrated Trade Solution, Verdensbanken",
+    "url": "https://wits.worldbank.org/CountryProfile/en/Country/MRT/Year/LTST/Summarytext",
+    "year": 2023,
+    "checked": "2027-01-02"
+  },
   "wits-mus": {
     "title": "Mauritius Trade Summary 2023",
     "publisher": "World Integrated Trade Solution, Verdensbanken",
@@ -13387,6 +15382,20 @@
     "title": "Namibia Trade Summary 2023",
     "publisher": "World Integrated Trade Solution, Verdensbanken",
     "url": "https://wits.worldbank.org/CountryProfile/en/Country/NAM/Year/LTST/Summarytext",
+    "year": 2023,
+    "checked": "2027-01-02"
+  },
+  "wits-ner": {
+    "title": "Niger Trade Summary 2023",
+    "publisher": "World Integrated Trade Solution, Verdensbanken",
+    "url": "https://wits.worldbank.org/CountryProfile/en/Country/NER/Year/LTST/Summarytext",
+    "year": 2023,
+    "checked": "2027-01-02"
+  },
+  "wits-nga": {
+    "title": "Nigeria Trade Summary 2023",
+    "publisher": "World Integrated Trade Solution, Verdensbanken",
+    "url": "https://wits.worldbank.org/CountryProfile/en/Country/NGA/Year/LTST/Summarytext",
     "year": 2023,
     "checked": "2027-01-02"
   },
@@ -13495,6 +15504,13 @@
     "year": 2023,
     "checked": "2026-12-28"
   },
+  "wits-sen": {
+    "title": "Senegal Trade Summary 2023",
+    "publisher": "World Integrated Trade Solution, Verdensbanken",
+    "url": "https://wits.worldbank.org/CountryProfile/en/Country/SEN/Year/LTST/Summarytext",
+    "year": 2023,
+    "checked": "2027-01-02"
+  },
   "wits-sgp": {
     "title": "Singapore Trade Summary 2023",
     "publisher": "World Integrated Trade Solution, Verdensbanken",
@@ -13508,6 +15524,13 @@
     "url": "https://wits.worldbank.org/CountryProfile/en/Country/SER/Year/LTST/Summarytext",
     "year": 2023,
     "checked": "2026-12-28"
+  },
+  "wits-stp": {
+    "title": "Sao Tome and Principe Trade Summary 2023",
+    "publisher": "World Integrated Trade Solution, Verdensbanken",
+    "url": "https://wits.worldbank.org/CountryProfile/en/Country/STP/Year/LTST/Summarytext",
+    "year": 2023,
+    "checked": "2027-01-02"
   },
   "wits-sud": {
     "title": "Sudan Trade Summary 2018",
@@ -13558,6 +15581,13 @@
     "year": 2010,
     "checked": "2026-12-28"
   },
+  "wits-tgo": {
+    "title": "Togo Trade Summary 2023",
+    "publisher": "World Integrated Trade Solution, Verdensbanken",
+    "url": "https://wits.worldbank.org/CountryProfile/en/Country/TGO/Year/LTST/Summarytext",
+    "year": 2023,
+    "checked": "2027-01-02"
+  },
   "wits-tha": {
     "title": "Thailand Trade Summary 2023",
     "publisher": "World Integrated Trade Solution, Verdensbanken",
@@ -13578,6 +15608,13 @@
     "url": "https://wits.worldbank.org/CountryProfile/en/Country/TMP/Year/LTST/Summarytext",
     "year": 2023,
     "checked": "2026-12-30"
+  },
+  "wits-tun": {
+    "title": "Tunisia Trade Summary 2023",
+    "publisher": "World Integrated Trade Solution, Verdensbanken",
+    "url": "https://wits.worldbank.org/CountryProfile/en/Country/TUN/Year/LTST/Summarytext",
+    "year": 2023,
+    "checked": "2027-01-02"
   },
   "wits-tur": {
     "title": "Turkey Trade Summary 2023",

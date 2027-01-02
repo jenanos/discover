@@ -1,0 +1,243 @@
+{
+  "id": "gabon",
+  "order": 136,
+  "name": "Gabon",
+  "label": "Land i Sentral-Afrika",
+  "place": "gabon",
+  "status": "published",
+  "accent": "#9fe3b5",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Libreville",
+      "sources": [
+        "snl-libreville"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "2,6 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "267 670 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Mont Iboundji, 972 m",
+      "sources": [
+        "snl-gabon"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Råolje",
+      "sources": [
+        "wits-gab"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-gabon.webp",
+    "caption": "Ekvator går tvers gjennom landet. Elva Ogooué renner ut i Atlanterhavet.",
+    "credit": "atlas-kart-terreng"
+  },
+  "facts": [
+    {
+      "id": "gabon-1",
+      "title": "Apen med malt ansikt",
+      "text": "Hannen til mandrillen har knallrød nese og lysende blå kinn. Ingen andre pattedyr har så mange farger. Mandriller lever i regnskogen i Gabon.",
+      "sources": [
+        "snl-mandrill",
+        "snl-gabon"
+      ]
+    },
+    {
+      "id": "gabon-2",
+      "title": "Slangen med de lengste tennene",
+      "text": "Gabonviperen har huggtenner på fem centimeter. Ingen slange har lengre. Den er så godt kamuflert at den nesten ikke synes mellom visne blader på bakken.",
+      "sources": [
+        "snl-gabonviper"
+      ]
+    },
+    {
+      "id": "gabon-3",
+      "title": "Landet som ble kalt en kappe",
+      "text": "På 1400-tallet kom portugisere til et elveutløp som lignet en kappe med hette. På portugisisk heter det gabão. Derfor heter landet Gabon.",
+      "sources": [
+        "snl-gabon"
+      ]
+    },
+    {
+      "id": "gabon-4",
+      "title": "Legen i Lambaréné",
+      "text": "I 1913 reiste Albert Schweitzer til Gabon og startet et sykehus i Lambaréné. Han fikk Nobels fredspris for 1952. Foredraget sitt holdt han i Norge i 1954.",
+      "sources": [
+        "snl-albert-schweitzer",
+        "snl-lambarini"
+      ]
+    },
+    {
+      "id": "gabon-5",
+      "title": "Frihetsbyen",
+      "text": "Hovedstaden heter Libreville, «Frihetsbyen». Den startet som et fristed for slaver som hadde rømt eller var satt fri. Byen fikk navnet i 1849.",
+      "sources": [
+        "snl-gabon"
+      ]
+    },
+    {
+      "id": "gabon-6",
+      "title": "Skog nesten overalt",
+      "text": "Trær dekker 94 prosent av Gabon. Omtrent tre firedeler av landet er tropisk regnskog, og der vokser det mer enn 3000 slags planter.",
+      "sources": [
+        "snl-gabon"
+      ]
+    },
+    {
+      "id": "gabon-7",
+      "title": "Treet i våpenet",
+      "text": "Riksvåpenet til Gabon viser et okoumé-tre av gull og et seilskip. Det blir holdt av to svarte pantere. Treet brukes til kryssfiner, og Gabon lager mest av det i verden.",
+      "sources": [
+        "snl-gabons-flagg-og-vapen",
+        "snl-gabon"
+      ]
+    },
+    {
+      "id": "gabon-8",
+      "title": "Grønt, gult og blått",
+      "text": "Flagget til Gabon har tre striper: grønt øverst, gult i midten og blått nederst. Det ble tatt i bruk da landet ble selvstendig i 1960.",
+      "sources": [
+        "snl-gabons-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "gabon-9",
+      "title": "Elva med fossene",
+      "text": "Ogooué er 1200 kilometer lang, omtrent dobbelt så lang som Glomma. Den har mange fossefall. Målt i vannmengde er den nummer fem i Afrika.",
+      "sources": [
+        "snl-ogooui",
+        "snl-glomma"
+      ]
+    },
+    {
+      "id": "gabon-10",
+      "title": "Spor etter et folk på vandring",
+      "text": "Lopé er en nasjonalpark der regnskog møter savanne. For lenge siden vandret bantufolk gjennom her langs elva. De hugget bilder i steinen og laget jern.",
+      "sources": [
+        "snl-lopi"
+      ]
+    },
+    {
+      "id": "gabon-11",
+      "title": "Lynrask spiss",
+      "text": "Fotballspilleren Pierre-Emerick Aubameyang var kjent for farten sin. I 2015 ble han kåret til årets spiller i Afrika. Han har spilt for både Arsenal, Chelsea og Barcelona.",
+      "sources": [
+        "snl-pierre-emerick-aubameyang"
+      ]
+    },
+    {
+      "id": "gabon-12",
+      "title": "Skilpadda som tåler kulde",
+      "text": "Havlærskilpadda er verdens største skilpadde og kan veie 700 kilo. Strendene i Gabon er blant de viktigste der den legger egg. Noen ganger svømmer den helt til Norge.",
+      "sources": [
+        "snl-havlarskilpadde"
+      ]
+    },
+    {
+      "id": "gabon-13",
+      "title": "Stemmer som hermer etter hverandre",
+      "text": "Bakafolket i regnskogen er kjent for å synge flerstemt og jodle. Den ene stemmen hermer etter den andre, så sangene veves sammen.",
+      "sources": [
+        "snl-musikk-i-gabon"
+      ]
+    },
+    {
+      "id": "gabon-14",
+      "title": "Harpe og tommelpiano",
+      "text": "Blant bantufolkene i Gabon spiller folk blant annet harpe og tommelpiano. For å få spille noen av instrumentene må man først gjennom en egen seremoni.",
+      "sources": [
+        "snl-musikk-i-gabon"
+      ]
+    },
+    {
+      "id": "gabon-15",
+      "title": "Over 50 år med én familie",
+      "text": "Omar Bongo ble president i 1967, og sønnen Ali tok over etter ham. Til sammen styrte de i over 55 år. I 2023 tok militæret makten.",
+      "sources": [
+        "snl-gabon"
+      ]
+    },
+    {
+      "id": "gabon-16",
+      "title": "Få folk, mye plass",
+      "text": "I 2025 bodde det 2,6 millioner mennesker i Gabon, under halvparten så mange som i Norge. Likevel er landet over fire femdeler så stort som Fastlands-Norge.",
+      "sources": [
+        "vb-folketall",
+        "vb-areal"
+      ],
+      "note": "267 670 : 323 807 = 0,83"
+    },
+    {
+      "id": "gabon-17",
+      "title": "En tredel i én by",
+      "text": "Rundt 900 000 mennesker bodde i Libreville i 2025. Det er omtrent hver tredje innbygger i landet. De fleste i Gabon bor ved kysten eller langs de store elvene.",
+      "sources": [
+        "snl-libreville",
+        "snl-gabon"
+      ]
+    },
+    {
+      "id": "gabon-18",
+      "title": "Olje gir penger",
+      "text": "I 2023 var olje det Gabon solgte mest av til utlandet. Landet er et av de rikeste i Afrika, men omtrent en tredel av folket var likevel fattige i 2024.",
+      "sources": [
+        "wits-gab",
+        "snl-gabon",
+        "snl-gabons-befolkning"
+      ]
+    },
+    {
+      "id": "gabon-19",
+      "title": "Metallet i stål",
+      "text": "Gabon selger mye mangan. Nesten alt stål har litt av dette metallet i seg. Det finnes også i Norges nasjonalstein, thulitt, og gir den rosa farge.",
+      "sources": [
+        "wits-gab",
+        "snl-mangan"
+      ]
+    },
+    {
+      "id": "gabon-20",
+      "title": "Flodhest og sjøku",
+      "text": "I elvene i Gabon lever det krokodiller, flodhester og senegalmanater. Manaten er en sjøku, et pattedyr som lever hele livet i vannet.",
+      "sources": [
+        "snl-gabon",
+        "snl-senegalmanat",
+        "snl-sjokuer"
+      ]
+    },
+    {
+      "id": "gabon-21",
+      "title": "Små gårder",
+      "text": "Jordbruket i Gabon er mest små gårder der folk dyrker maten selv, som maniok, taro og mais. Landet må likevel kjøpe mye mat fra andre land.",
+      "sources": [
+        "snl-gabon"
+      ]
+    },
+    {
+      "id": "gabon-22",
+      "title": "Folkene i landet",
+      "text": "Det finnes mer enn 40 folkegrupper i Gabon. Den største er fang, som er kjent for å skjære figurer i tre. Fransk er felles språk.",
+      "sources": [
+        "snl-gabon",
+        "snl-fang"
+      ]
+    }
+  ]
+}

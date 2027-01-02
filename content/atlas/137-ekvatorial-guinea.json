@@ -1,0 +1,242 @@
+{
+  "id": "ekvatorial-guinea",
+  "order": 137,
+  "name": "Ekvatorial-Guinea",
+  "label": "Land i Sentral-Afrika",
+  "place": "ekvatorial-guinea",
+  "status": "published",
+  "accent": "#a5dcc8",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Ciudad de la Paz",
+      "sources": [
+        "snl-ekvatorial-guinea"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "1,9 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "28 051 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Pico Basilé, 3011 m",
+      "sources": [
+        "snl-ekvatorial-guinea"
+      ]
+    },
+    {
+      "label": "Andel skog (2023)",
+      "value": "86 prosent",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-ekvatorial-guinea"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-ekvatorial-guinea.webp",
+    "caption": "Landet har en del på fastlandet og flere øyer. Annobón ligger utenfor kartet.",
+    "credit": "atlas-kart-terreng"
+  },
+  "facts": [
+    {
+      "id": "ekvatorial-guinea-1",
+      "title": "Navnet som lurer deg",
+      "text": "Ekvatorial-Guinea har navn etter ekvator, men ingen del av landet ligger på den. Ekvator går mellom øya Annobón i sør og resten av landet i nord.",
+      "sources": [
+        "snl-ekvatorial-guinea",
+        "snl-ekvator"
+      ]
+    },
+    {
+      "id": "ekvatorial-guinea-2",
+      "title": "Helt ny hovedstad",
+      "text": "I 2026 flyttet landet hovedstaden fra øya Bioko til fastlandet. Den nye byen heter Ciudad de la Paz. Navnet er spansk og betyr «Fredens by».",
+      "sources": [
+        "snl-ekvatorial-guinea"
+      ]
+    },
+    {
+      "id": "ekvatorial-guinea-3",
+      "title": "Spansk i Afrika",
+      "text": "Ekvatorial-Guinea er det eneste landet i Afrika der spansk er offisielt språk. Grunnen er at landet var en spansk koloni helt til 1968.",
+      "sources": [
+        "snl-ekvatorial-guinea"
+      ]
+    },
+    {
+      "id": "ekvatorial-guinea-4",
+      "title": "Fjellet på øya Bioko",
+      "text": "Pico Basilé på øya Bioko er 3011 meter høy. Det er over 500 meter høyere enn Galdhøpiggen. Øya er laget av vulkaner.",
+      "sources": [
+        "snl-ekvatorial-guinea",
+        "snl-galdhopiggen"
+      ],
+      "note": "3011 − 2469 = 542"
+    },
+    {
+      "id": "ekvatorial-guinea-5",
+      "title": "Frosk på størrelse med en linjal",
+      "text": "Goliatfrosken finnes bare i Kamerun og Ekvatorial-Guinea, ved elver som renner fort. Kroppen kan bli 32 centimeter lang. Ingen frosk i verden er større.",
+      "sources": [
+        "snl-goliatfrosk"
+      ]
+    },
+    {
+      "id": "ekvatorial-guinea-6",
+      "title": "Et tre på flagget",
+      "text": "Midt på flagget står et kapoktre. Det minner om stedet der en portugisisk sjøfarer og en lokal hersker skal ha inngått en avtale i 1472.",
+      "sources": [
+        "snl-ekvatorial-guineas-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "ekvatorial-guinea-7",
+      "title": "Seks stjerner for seks steder",
+      "text": "Over treet i riksvåpenet er det seks gule stjerner. Én står for fastlandet, og de andre fem er for øyene der det bor folk.",
+      "sources": [
+        "snl-ekvatorial-guineas-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "ekvatorial-guinea-8",
+      "title": "Norsk skip ble skutt på",
+      "text": "I 1997 var det norske forskningsskipet «Fridtjof Nansen» på oppdrag for FN utenfor kysten av Ekvatorial-Guinea. Da ble skipet beskutt.",
+      "sources": [
+        "snl-ekvatorial-guinea"
+      ]
+    },
+    {
+      "id": "ekvatorial-guinea-9",
+      "title": "Lengst ved makten",
+      "text": "Teodoro Obiang tok makten fra onkelen sin i 1979, og har styrt siden. Ingen diktator som sitter i dag, har styrt lenger. Opposisjon er ikke tillatt.",
+      "sources": [
+        "snl-teodoro-obiang-nguema-mbasogo",
+        "snl-ekvatorial-guinea"
+      ]
+    },
+    {
+      "id": "ekvatorial-guinea-10",
+      "title": "En øy langt til havs",
+      "text": "Øya Annobón er bare 17 kvadratkilometer. Den ligger 645 kilometer fra Bioko. Folk der snakker et blandingsspråk som kommer fra portugisisk.",
+      "sources": [
+        "snl-klima-i-ekvatorial-guinea",
+        "snl-ekvatorial-guinea"
+      ]
+    },
+    {
+      "id": "ekvatorial-guinea-11",
+      "title": "Flytemiddel fra et tre",
+      "text": "Frøene til kapoktreet ligger i myke fibre fulle av luft. De flyter så godt at de ble brukt i svømmevester, før plasten tok over på 1960-tallet.",
+      "sources": [
+        "snl-kapok"
+      ]
+    },
+    {
+      "id": "ekvatorial-guinea-12",
+      "title": "Gorillaer i regnskogen",
+      "text": "I regnskogen på fastlandet lever det gorillaer, sjimpanser og mandriller. På øya Bioko finnes det ikke så store dyr, men flere slags aper.",
+      "sources": [
+        "snl-ekvatorial-guinea"
+      ]
+    },
+    {
+      "id": "ekvatorial-guinea-13",
+      "title": "Over 800 fuglearter",
+      "text": "Det er sett omkring 835 fuglearter i Ekvatorial-Guinea. Det er mange for et lite land. Elleve slike land ville fått plass i Fastlands-Norge.",
+      "sources": [
+        "snl-ekvatorial-guinea",
+        "vb-areal"
+      ],
+      "note": "323 807 : 28 051 = 11,5"
+    },
+    {
+      "id": "ekvatorial-guinea-14",
+      "title": "Regn nok til to år",
+      "text": "På Bioko kan det regne over 5000 millimeter på ett år. Det er dobbelt så mye som i Bergen. I innlandet på fastlandet regner det mindre.",
+      "sources": [
+        "snl-ekvatorial-guinea",
+        "snl-bergen"
+      ]
+    },
+    {
+      "id": "ekvatorial-guinea-15",
+      "title": "Tørt her, vått der",
+      "text": "Fra juni til august er det tørketid på fastlandet og regntid på øya Bioko. Fra desember til februar er det motsatt. Det er varmt hele året.",
+      "sources": [
+        "snl-ekvatorial-guinea"
+      ]
+    },
+    {
+      "id": "ekvatorial-guinea-16",
+      "title": "Øya som skiftet navn",
+      "text": "Bioko het lenge Fernando Póo, etter sjøfareren som kom dit i 1472. På 1970-tallet ga presidenten øya sitt eget navn. Han ble styrtet, og øya ble hetende Bioko.",
+      "sources": [
+        "snl-bioko"
+      ]
+    },
+    {
+      "id": "ekvatorial-guinea-17",
+      "title": "Kakao fra Bioko",
+      "text": "Nesten all kakaoen i landet vokser på øya Bioko. Før var kakao svært viktig, men etter selvstendigheten i 1968 falt salget kraftig.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-ekvatorial-guinea"
+      ]
+    },
+    {
+      "id": "ekvatorial-guinea-18",
+      "title": "Olje og store forskjeller",
+      "text": "I 1996 ble det funnet mye olje og gass i havet utenfor landet. Det ga store penger, men i 2022 levde likevel halvparten av folket i fattigdom.",
+      "sources": [
+        "snl-malabo",
+        "snl-ekvatorial-guinea",
+        "snl-okonomi-og-naringsliv-i-ekvatorial-guinea"
+      ],
+      "note": "50,7 prosent"
+    },
+    {
+      "id": "ekvatorial-guinea-19",
+      "title": "Da en tredel av folket flyktet",
+      "text": "Fra 1968 til 1979 styrte president Macías med terror. I den tida flyktet omtrent en tredel av folket fra landet.",
+      "sources": [
+        "snl-ekvatorial-guinea"
+      ]
+    },
+    {
+      "id": "ekvatorial-guinea-20",
+      "title": "Katedralen på øya",
+      "text": "I Malabo på øya Bioko står en katedral fra 1916. Det tok nesten 20 år å bygge den. Malabo var hovedstad til 2026.",
+      "sources": [
+        "snl-malabo"
+      ],
+      "note": "1897–1916"
+    },
+    {
+      "id": "ekvatorial-guinea-21",
+      "title": "Byen som var hovedstad ett år",
+      "text": "Bata på fastlandet er den største byen. Da landet ble selvstendig i 1968, ble Bata hovedstad. Året etter overtok Malabo.",
+      "sources": [
+        "snl-bata"
+      ]
+    },
+    {
+      "id": "ekvatorial-guinea-22",
+      "title": "Dyrene i skogen",
+      "text": "Typiske savannedyr som løver, sebraer og sjiraffer mangler her. De største dyrene er skogselefanter og rødbøfler, som lever i regnskogen på fastlandet.",
+      "sources": [
+        "snl-dyreliv-i-ekvatorial-guinea"
+      ]
+    }
+  ]
+}

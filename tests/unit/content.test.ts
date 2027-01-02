@@ -216,6 +216,8 @@ describe('kartet i Atlas', () => {
     maldivene: 26_200, // Øyene er for små til å synes, så omrisset viser atollene med det grunne havet.
     seychellene: 224, // Omrisset viser bare de indre øyene. De ytre ligger for langt unna til å få plass.
     komorene: 1_646, // Øyene måler mindre enn det offisielle arealet. Tallet er fra omrisset.
+    liberia: 95_346, // Verdensbanken regner trolig med vann. Tallet er fra omrisset.
+    'guinea-bissau': 32_783, // Mye av arealet er elvemunninger som står under vann. Tallet er fra omrisset.
     pakistan: 873_365, // Verdensbanken regner ikke med den delen av Kashmir som Pakistan styrer. Tallet er fra omrisset.
   };
   const areaOf = (value: string): number => Number(/[\d ]+(,\d+)?/.exec(value)![0].replace(/ /g, '').replace(',', '.')) * (value.includes('million') ? 1e6 : 1);

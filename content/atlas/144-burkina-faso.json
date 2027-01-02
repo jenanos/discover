@@ -1,0 +1,218 @@
+{
+  "id": "burkina-faso",
+  "order": 144,
+  "name": "Burkina Faso",
+  "label": "Innlandsland i Vest-Afrika",
+  "place": "burkina-faso",
+  "status": "published",
+  "accent": "#f3b3a4",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Ouagadougou",
+      "sources": [
+        "snl-ouagadougou"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "24,1 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "274 200 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Tena Kourou, 747 m",
+      "sources": [
+        "snl-burkina-faso"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Gull",
+      "sources": [
+        "wits-bfa"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-burkina-faso.webp",
+    "caption": "Et flatt land på savannen sør for Sahara, uten kyst.",
+    "credit": "atlas-kart-terreng"
+  },
+  "facts": [
+    {
+      "id": "burkina-faso-1",
+      "title": "De ærliges land",
+      "text": "Før 1984 het landet Øvre Volta, etter elva Volta. Da fikk det både nytt navn og nytt flagg. Burkina Faso betyr «de ærlige menns land».",
+      "sources": [
+        "snl-burkina-faso"
+      ]
+    },
+    {
+      "id": "burkina-faso-2",
+      "title": "Filmfesten i Ouagadougou",
+      "text": "Annethvert år siden 1969 har hovedstaden Ouagadougou holdt festivalen FESPACO. Det er den største film- og tv-festivalen i Afrika sør for Sahara.",
+      "sources": [
+        "snl-ouagadougou"
+      ]
+    },
+    {
+      "id": "burkina-faso-3",
+      "title": "Hus med håndlagd pynt",
+      "text": "Landsbyen Tiebele i Burkina Faso er kjent for husene sine. De er bygd på tradisjonelt vis, og pynten på dem er laget for hånd.",
+      "sources": [
+        "snl-burkina-faso"
+      ]
+    },
+    {
+      "id": "burkina-faso-4",
+      "title": "47 grader",
+      "text": "Nord i Burkina Faso kan det bli opptil 47 grader. Varme vinder fra ørkenen gjør landet enda tørrere. Nedbøren minker jo lenger nord man kommer.",
+      "sources": [
+        "snl-burkina-faso"
+      ]
+    },
+    {
+      "id": "burkina-faso-5",
+      "title": "Kapteinen som ga landet navn",
+      "text": "Thomas Sankara ble president i 1983, etter et kupp. Han ga landet nytt navn. I 1987 ble han selv drept i et kupp.",
+      "sources": [
+        "snl-thomas-sankara"
+      ]
+    },
+    {
+      "id": "burkina-faso-6",
+      "title": "Mossifolkets kongeriker",
+      "text": "Mossifolket hadde egne kongeriker i mange hundre år, til franskmennene kom på slutten av 1800-tallet. Ett av dem hadde hovedstad i Ouagadougou.",
+      "sources": [
+        "snl-mossi",
+        "snl-ouagadougou"
+      ],
+      "note": "1200- eller 1300-tallet til 1896"
+    },
+    {
+      "id": "burkina-faso-7",
+      "title": "Jazz i hovedstaden",
+      "text": "Hvert år er det jazzfestival i hovedstaden Ouagadougou. Den heter Jazz à Ouaga og startet i 1992. Kora og n’goni er gamle strengeinstrumenter i landet.",
+      "sources": [
+        "snl-burkina-faso"
+      ]
+    },
+    {
+      "id": "burkina-faso-8",
+      "title": "Åpen bok i våpenet",
+      "text": "I riksvåpenet til Burkina Faso ligger det en åpen bok. Over den er det to lanser, en stjerne og to hvite hester.",
+      "sources": [
+        "snl-burkina-fasos-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "burkina-faso-9",
+      "title": "Masker i mange former",
+      "text": "Masker er en viktig kunst hos flere av folkene i Burkina Faso, blant annet mossi, bwa, winiama og bobo. Suzanne Ouedraogo er en kjent moderne kunstner.",
+      "sources": [
+        "snl-burkina-faso"
+      ]
+    },
+    {
+      "id": "burkina-faso-10",
+      "title": "Tre elver med farger",
+      "text": "Gjennom landet renner det tre elver som heter Hvite, Røde og Svarte Volta. De har også nyere navn: Nakambé, Nazinon og Mouhoun.",
+      "sources": [
+        "snl-burkina-faso"
+      ]
+    },
+    {
+      "id": "burkina-faso-11",
+      "title": "Et flatt land",
+      "text": "Det meste av landet er et platå 200–300 meter over havet. Det høyeste punktet er en ås på 747 meter, lengst i vest.",
+      "sources": [
+        "snl-burkina-faso"
+      ]
+    },
+    {
+      "id": "burkina-faso-12",
+      "title": "Gull på toppen",
+      "text": "I 2023 solgte landet gull for 3,5 milliarder dollar. Det var 14 ganger så mye som for bomull, som var på andreplass.",
+      "sources": [
+        "wits-bfa"
+      ],
+      "note": "3511 : 249 = 14"
+    },
+    {
+      "id": "burkina-faso-13",
+      "title": "Arbeid i nabolandet",
+      "text": "Flere hundre tusen mennesker fra Burkina Faso arbeider i nabolandene, mest i Elfenbenskysten og Ghana. Pengene de sender hjem, er viktige for landet.",
+      "sources": [
+        "snl-burkina-faso"
+      ]
+    },
+    {
+      "id": "burkina-faso-14",
+      "title": "Flodhester og krokodiller",
+      "text": "De største dyrene her er flodhest og kafferbøffel. Det finnes også løver, leoparder og geparder. I elvene må man se opp for krokodiller.",
+      "sources": [
+        "snl-burkina-faso"
+      ]
+    },
+    {
+      "id": "burkina-faso-15",
+      "title": "Første roman i 1962",
+      "text": "Fortellinger går fra munn til munn i Burkina Faso, og det påvirker forfatterne også i dag. Landets første roman ble skrevet av Nazi Boni i 1962.",
+      "sources": [
+        "snl-burkina-faso"
+      ]
+    },
+    {
+      "id": "burkina-faso-16",
+      "title": "Halve året uten regn",
+      "text": "I nord er det tørt fra november til april. Regntida er fra juni til september. Da blir savannen kledd i gress, og elver kan gå over breddene.",
+      "sources": [
+        "snl-burkina-faso"
+      ]
+    },
+    {
+      "id": "burkina-faso-17",
+      "title": "Mange barn går ikke på skole",
+      "text": "I 2022 gikk 28 prosent av barna i barneskolealder ikke på skole. Flere gutter enn jenter får gå. Undervisningen er på fransk.",
+      "sources": [
+        "snl-burkina-faso"
+      ]
+    },
+    {
+      "id": "burkina-faso-18",
+      "title": "På flukt fra vold",
+      "text": "Siden 2015 har væpnede grupper utført flere terrorangrep. I 2023 var 1,4 millioner mennesker på flukt i sitt eget land. Militære tok makten to ganger i 2022.",
+      "sources": [
+        "snl-burkina-faso"
+      ]
+    },
+    {
+      "id": "burkina-faso-19",
+      "title": "27 år ved makten",
+      "text": "Blaise Compaoré styrte landet i 27 år. I 2014 gikk folk ut i gatene for å protestere, og han måtte gå av.",
+      "sources": [
+        "snl-burkina-faso"
+      ]
+    },
+    {
+      "id": "burkina-faso-20",
+      "title": "Den korte krigen",
+      "text": "I 1985 var det krig mellom Burkina Faso og nabolandet Mali. Den var kortvarig. Fra 2022 har begge landene vært styrt av militære.",
+      "sources": [
+        "snl-burkina-faso",
+        "snl-mali-2"
+      ]
+    }
+  ]
+}

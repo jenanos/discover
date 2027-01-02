@@ -1,0 +1,236 @@
+{
+  "id": "sao-tome-og-principe",
+  "order": 138,
+  "name": "São Tomé",
+  "label": "São Tomé og Príncipe",
+  "place": "sao-tome-og-principe",
+  "compare": {
+    "place": "hitra",
+    "name": "Hitra"
+  },
+  "status": "published",
+  "accent": "#f3dc86",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "São Tomé",
+      "sources": [
+        "snl-s-o-tomi"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "240 000",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "960 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Pico de São Tomé, 2024 m",
+      "sources": [
+        "snl-s-o-tomi-og-prencipe"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Kakao",
+      "sources": [
+        "wits-stp"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-sao-tome-og-principe.webp",
+    "caption": "To grønne vulkanøyer i Guineabukta, omtrent på ekvator.",
+    "credit": "atlas-kart-terreng-smaa"
+  },
+  "facts": [
+    {
+      "id": "sao-tome-og-principe-1",
+      "title": "Oppdaget på en helgendag",
+      "text": "Portugisiske sjøfarere kom hit 21. desember i 1470. Det er dagen til den hellige Thomas. Derfor fikk øya navnet São Tomé, som er Thomas på portugisisk.",
+      "sources": [
+        "snl-s-o-tomi-og-prencipe"
+      ]
+    },
+    {
+      "id": "sao-tome-og-principe-2",
+      "title": "Prinsens øy",
+      "text": "Den minste av de to hovedøyene heter Príncipe, som betyr prins. Den er oppkalt etter prinsen av Portugal. Han fikk avgiftene fra sukkeret som ble solgt derfra.",
+      "sources": [
+        "snl-s-o-tomi-og-prencipe"
+      ]
+    },
+    {
+      "id": "sao-tome-og-principe-3",
+      "title": "Fugler som ikke finnes andre steder",
+      "text": "Minst 114 fuglearter er sett på øyene. Av dem finnes 26 ikke noe annet sted på jorda. Det samme gjelder alle de sju artene av amfibier.",
+      "sources": [
+        "snl-s-o-tomi-og-prencipe"
+      ]
+    },
+    {
+      "id": "sao-tome-og-principe-4",
+      "title": "To øyer, to stjerner",
+      "text": "Flagget har to svarte stjerner på en gul stripe. Det er én stjerne for hver av de to øyene som landet har navn etter.",
+      "sources": [
+        "snl-s-o-tomi-og-prencipes-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "sao-tome-og-principe-5",
+      "title": "Falken og papegøyen",
+      "text": "En falk og en grå papegøye holder riksvåpenet. Papegøyen er en jako, en fugl som er veldig flink til å herme etter lyder.",
+      "sources": [
+        "snl-s-o-tomi-og-prencipes-flagg-og-vapen",
+        "snl-jako"
+      ]
+    },
+    {
+      "id": "sao-tome-og-principe-6",
+      "title": "Nesten minst i Afrika",
+      "text": "São Tomé og Príncipe er det nest minste landet i Afrika. Bare Seychellene er mindre. Hele landet er litt over halvannen gang så stort som øya Hitra.",
+      "sources": [
+        "snl-s-o-tomi-og-prencipe",
+        "vb-areal",
+        "snl-hitra"
+      ],
+      "note": "960 : 569 = 1,7"
+    },
+    {
+      "id": "sao-tome-og-principe-7",
+      "title": "Høy topp på en liten øy",
+      "text": "Den høyeste toppen er 2024 meter over havet. Det er bare 445 meter lavere enn Galdhøpiggen. Begge de store øyene er vulkanske.",
+      "sources": [
+        "snl-s-o-tomi-og-prencipe",
+        "snl-galdhopiggen"
+      ],
+      "note": "2469 − 2024 = 445"
+    },
+    {
+      "id": "sao-tome-og-principe-8",
+      "title": "Øyer uten folk",
+      "text": "Da portugiserne kom til øyene, var de trolig helt uten folk. Mange av dem som bor her nå, stammer fra slaver som ble hentet til øyene fra fastlandet.",
+      "sources": [
+        "snl-s-o-tomi-og-prencipe"
+      ]
+    },
+    {
+      "id": "sao-tome-og-principe-9",
+      "title": "De første plantasjene i tropene",
+      "text": "Portugiserne satte i gang store plantasjer med sukkerrør på øyene. Det var de første plantasjene i tropene. Slaver måtte gjøre arbeidet.",
+      "sources": [
+        "snl-s-o-tomi-og-prencipe",
+        "snl-s-o-tomi-og-prencipes-historie"
+      ]
+    },
+    {
+      "id": "sao-tome-og-principe-10",
+      "title": "Sjokoladefabrikkene som sa nei",
+      "text": "I 1909 nektet sjokoladefabrikker i Storbritannia og Tyskland å kjøpe kakao herfra. Grunnen var at arbeiderne på plantasjene levde som slaver.",
+      "sources": [
+        "snl-s-o-tomi-og-prencipe"
+      ]
+    },
+    {
+      "id": "sao-tome-og-principe-11",
+      "title": "Kakao er fortsatt viktigst",
+      "text": "I 2023 var kakao det landet solgte mest av til utlandet. Et kakaotre blir opptil 15 meter høyt, og fruktene vokser rett ut av stammen.",
+      "sources": [
+        "wits-stp",
+        "snl-kakao"
+      ]
+    },
+    {
+      "id": "sao-tome-og-principe-12",
+      "title": "Teater, dans og musikk i ett",
+      "text": "Tchiloli er en dans som forteller en dramatisk historie. I danco-congo blandes musikk, dans og teater. Begge hører til São Tomé og Príncipe.",
+      "sources": [
+        "snl-s-o-tomi-og-prencipe"
+      ]
+    },
+    {
+      "id": "sao-tome-og-principe-13",
+      "title": "Hver sin rytme",
+      "text": "De to øyene har hver sin musikk. På São Tomé danser folk til rytmene ússua og socopé. På Príncipe heter rytmen dêxa.",
+      "sources": [
+        "snl-s-o-tomi-og-prencipe"
+      ]
+    },
+    {
+      "id": "sao-tome-og-principe-14",
+      "title": "Poeten som ble nasjonens mor",
+      "text": "Dikteren Alda do Espírito Santo blir kalt «nasjonens mor». Hun levde fra 1926 til 2010 og er landets mest kjente forfatter.",
+      "sources": [
+        "snl-s-o-tomi-og-prencipe"
+      ]
+    },
+    {
+      "id": "sao-tome-og-principe-15",
+      "title": "Ingen handel med Norge",
+      "text": "I 2024 solgte ikke Norge noe til São Tomé og Príncipe, og kjøpte heller ikke noe derfra. Landet har ingen norsk ambassade.",
+      "sources": [
+        "snl-s-o-tomi-og-prencipe"
+      ]
+    },
+    {
+      "id": "sao-tome-og-principe-16",
+      "title": "Tunfisk fra havet",
+      "text": "Havet rundt øyene er fullt av fisk, særlig tunfisk. På land dyrkes det kokosnøtter, pepper, kanel, kaffe og bananer. Halvparten av maten må likevel kjøpes fra utlandet.",
+      "sources": [
+        "snl-s-o-tomi-og-prencipe"
+      ]
+    },
+    {
+      "id": "sao-tome-og-principe-17",
+      "title": "To ulike naboer",
+      "text": "De aller fleste i landet bor på øya São Tomé. Bare noen få bor på Príncipe. Mellom de to øyene er det rundt 140 kilometer med hav.",
+      "sources": [
+        "snl-s-o-tomi-og-prencipe"
+      ]
+    },
+    {
+      "id": "sao-tome-og-principe-18",
+      "title": "Få gjester",
+      "text": "I 2021 kom det 15 100 utenlandske turister til øyene. Det er omtrent 40 om dagen. Turisme er ikke en stor næring her.",
+      "sources": [
+        "snl-s-o-tomi-og-prencipe"
+      ],
+      "note": "15 100 : 365 = 41"
+    },
+    {
+      "id": "sao-tome-og-principe-19",
+      "title": "Festningen som ble museum",
+      "text": "I byen São Tomé ligger en festning fra 1500-tallet. Nå er den nasjonalmuseum. Byen ble grunnlagt i 1485 og har også en gammel katedral.",
+      "sources": [
+        "snl-s-o-tomi"
+      ]
+    },
+    {
+      "id": "sao-tome-og-principe-20",
+      "title": "Opprør for friheten",
+      "text": "Slaver på øyene gjorde opprør allerede i 1517. Et enda større opprør kom i 1595. Landet ble selvstendig fra Portugal i 1975.",
+      "sources": [
+        "snl-s-o-tomi-og-prencipes-historie",
+        "snl-s-o-tomi-og-prencipe"
+      ]
+    },
+    {
+      "id": "sao-tome-og-principe-21",
+      "title": "Flinke til å lese",
+      "text": "I 2021 kunne rundt 95 prosent av de voksne lese og skrive. Nesten alle snakker portugisisk, i tillegg til egne blandingsspråk.",
+      "sources": [
+        "snl-s-o-tomi-og-prencipe"
+      ]
+    }
+  ]
+}

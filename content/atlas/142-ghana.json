@@ -1,0 +1,241 @@
+{
+  "id": "ghana",
+  "order": 142,
+  "name": "Ghana",
+  "label": "Land i Vest-Afrika",
+  "place": "ghana",
+  "status": "published",
+  "accent": "#f7d774",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Accra",
+      "sources": [
+        "snl-accra"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "35,1 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "238 539 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Kystlinje",
+      "value": "539 km",
+      "sources": [
+        "snl-ghana"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Gull",
+      "sources": [
+        "wits-gha"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-ghana.webp",
+    "caption": "Den store Voltasjøen ligger øst i landet. Den er laget av mennesker.",
+    "credit": "atlas-kart-terreng"
+  },
+  "facts": [
+    {
+      "id": "ghana-1",
+      "title": "Nordmenn målte fjellene på nytt",
+      "text": "I 2019 målte noen nordmenn fjellene i Ghana. Toppen som offisielt er høyest, var mye lavere enn folk trodde. De fant at Lakleta er høyest, med 907 meter.",
+      "sources": [
+        "snl-ghana"
+      ]
+    },
+    {
+      "id": "ghana-2",
+      "title": "Størst av de kunstige innsjøene",
+      "text": "Voltasjøen er 8500 kvadratkilometer, 23 ganger så stor som Mjøsa. Den ble til da elva Volta ble demmet opp for å lage strøm.",
+      "sources": [
+        "snl-ghana",
+        "snl-voltasjoen",
+        "snl-mjosa"
+      ],
+      "note": "8500 : 369 = 23"
+    },
+    {
+      "id": "ghana-3",
+      "title": "Trommer som snakker",
+      "text": "I Ghana brukes det taletrommer. Trommeslageren kan sende beskjeder med rytmer. Trommer har også vært et tegn på høvdingens makt.",
+      "sources": [
+        "snl-musikk-i-ghana"
+      ]
+    },
+    {
+      "id": "ghana-4",
+      "title": "Innsjøen etter en meteoritt",
+      "text": "For en til to millioner år siden slo en meteoritt ned i Ghana. Krateret er 10,5 kilometer bredt. Nå ligger innsjøen Bosumtwi der, med regnskog rundt.",
+      "sources": [
+        "snl-bosumtwi"
+      ]
+    },
+    {
+      "id": "ghana-5",
+      "title": "FN-sjefen fra Ghana",
+      "text": "Kofi Annan ble født i byen Kumasi. Fra 1997 til 2006 var han generalsekretær i FN. I 2001 delte han Nobels fredspris med FN.",
+      "sources": [
+        "snl-kofi-annan",
+        "snl-nobels-fredspris"
+      ]
+    },
+    {
+      "id": "ghana-6",
+      "title": "Den svarte stjernen",
+      "text": "Midt på flagget er det en svart stjerne. Rederiet Black Star Line, som skulle binde sammen svarte i USA og Afrika, hadde også en. Landslaget i fotball heter The Black Stars.",
+      "sources": [
+        "snl-ghanas-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "ghana-7",
+      "title": "Hun tegnet flagget",
+      "text": "Kunstneren Theodosia Okoh tegnet flagget til Ghana. Rødt er for blodet i frihetskampen, gult for mineralene og grønt for skogen.",
+      "sources": [
+        "snl-ghanas-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "ghana-8",
+      "title": "Seks dansk-norske fort",
+      "text": "Fra 1600-tallet ble det bygd seks dansk-norske handelsfort på kysten av Ghana. De viktigste varene langs kysten var gull, elfenben og slaver.",
+      "sources": [
+        "snl-ghana",
+        "snl-ghanas-historie"
+      ]
+    },
+    {
+      "id": "ghana-9",
+      "title": "Først ute sør for Sahara",
+      "text": "I 1957 ble Ghana den første kolonien sør for Sahara som ble selvstendig. Før det het landet Gullkysten og var styrt av Storbritannia.",
+      "sources": [
+        "snl-ghana"
+      ]
+    },
+    {
+      "id": "ghana-10",
+      "title": "Et lånt navn",
+      "text": "Ghana har navn etter et gammelt rike som lå lenger vest. Der kan ghana ha betydd «krigerhøvding». Det var en tittel for kongen.",
+      "sources": [
+        "snl-ghana"
+      ]
+    },
+    {
+      "id": "ghana-11",
+      "title": "Gullet",
+      "text": "I 2020 var Ghana størst i Afrika på gull, med nær 140 tonn. I 2023 var gull også det landet solgte aller mest av.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-ghana",
+        "wits-gha"
+      ]
+    },
+    {
+      "id": "ghana-12",
+      "title": "Bønnene i sjokoladen",
+      "text": "Kakao er viktig for Ghana, som er blant de tre landene som selger mest kakaobønner til andre land. Ashantifolket dyrker mye kakao rundt byen Kumasi.",
+      "sources": [
+        "snl-ghana",
+        "snl-ashanti"
+      ]
+    },
+    {
+      "id": "ghana-13",
+      "title": "Arv etter mor",
+      "text": "Hos ashantifolket går slekt og arv gjennom moren. Man hører altså til sin mors familie. Likevel er det oftest menn som har lederrollene.",
+      "sources": [
+        "snl-ashanti"
+      ]
+    },
+    {
+      "id": "ghana-14",
+      "title": "Hovedstaden i et mektig rike",
+      "text": "Kumasi ble hovedstad i ashantiriket i 1663. I 1874 ødela britene byen. Noen av de gamle husene i nærheten er nå på Unescos verdensarvliste.",
+      "sources": [
+        "snl-kumasi"
+      ]
+    },
+    {
+      "id": "ghana-15",
+      "title": "Høyt og lavt i musikken",
+      "text": "Highlife er en musikkstil som oppsto i byene langs kysten for over hundre år siden. Den blander lokale rytmer med militærmusikk og sjømannssanger.",
+      "sources": [
+        "snl-highlife"
+      ]
+    },
+    {
+      "id": "ghana-16",
+      "title": "Slottet fra 1482",
+      "text": "Portugiserne bygde slottet Elmina på kysten i 1482. Det var ti år før Columbus kom til Amerika. Etterpå kom handelsfolk fra mange andre land.",
+      "sources": [
+        "snl-ghanas-historie",
+        "snl-christofer-columbus"
+      ]
+    },
+    {
+      "id": "ghana-17",
+      "title": "Fisk som kan puste luft",
+      "text": "I elvene i Ghana lever det lungefisk. Den har lunger i tillegg til gjeller, så den kan puste luft. I elvene finnes også flodhester og krokodiller.",
+      "sources": [
+        "snl-dyreliv-i-ghana",
+        "snl-lungefisker"
+      ]
+    },
+    {
+      "id": "ghana-18",
+      "title": "Dyrene i skogen og på savannen",
+      "text": "Ghana har elefanter, løver, leoparder og sjimpanser. Det er sett over 700 fuglearter, og blant slangene finnes både pytoner, mambaer og kobraer.",
+      "sources": [
+        "snl-ghana",
+        "snl-dyreliv-i-ghana"
+      ]
+    },
+    {
+      "id": "ghana-19",
+      "title": "75 folk i ett land",
+      "text": "Det finnes nærmere 75 folkeslag i Ghana, og de fleste av dem er svært små. Engelsk er felles språk, men nesten alle snakker et afrikansk språk.",
+      "sources": [
+        "snl-ghana"
+      ]
+    },
+    {
+      "id": "ghana-20",
+      "title": "En million måtte reise",
+      "text": "På begynnelsen av 1980-tallet ble en million ghanesere kastet ut av Nigeria. Ghana har også hatt flere statskupp etter at landet ble selvstendig.",
+      "sources": [
+        "snl-ghana"
+      ],
+      "note": "Leksikonet sier 1982"
+    },
+    {
+      "id": "ghana-21",
+      "title": "Ulikt regn i nord og sør",
+      "text": "Sør i Ghana er det to regntider i året, men bare én i nord. Ved kysten er det rundt 26 grader i snitt, og varmere inne i landet.",
+      "sources": [
+        "snl-ghana"
+      ]
+    },
+    {
+      "id": "ghana-22",
+      "title": "Mannen som førte landet til frihet",
+      "text": "Kwame Nkrumah satt i fengsel da partiet hans vant valget i 1951. Han ble sluppet ut for å bli regjeringssjef, og ledet Ghana til frihet.",
+      "sources": [
+        "snl-kwame-nkrumah"
+      ]
+    }
+  ]
+}

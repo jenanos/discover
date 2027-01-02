@@ -1,0 +1,228 @@
+{
+  "id": "sierra-leone",
+  "order": 146,
+  "name": "Sierra Leone",
+  "label": "Land i Vest-Afrika",
+  "place": "sierra-leone",
+  "status": "published",
+  "accent": "#a7dfae",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Freetown",
+      "sources": [
+        "snl-freetown"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "8,8 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "72 300 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Kystlinje",
+      "value": "340 km",
+      "sources": [
+        "snl-sierra-leone"
+      ]
+    },
+    {
+      "label": "Viktig råvare",
+      "value": "Titan",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-sierra-leone"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-sierra-leone.webp",
+    "caption": "Fjellene er høyest i nordøst, nær grensen til Guinea.",
+    "credit": "atlas-kart-terreng"
+  },
+  "facts": [
+    {
+      "id": "sierra-leone-1",
+      "title": "Løvinnefjellene",
+      "text": "Den portugisiske sjøfareren Pedro de Sintra kalte fjellene ved kysten for Serra Leoa. Det betyr «Løvinnefjellene». Slik fikk landet Sierra Leone navnet sitt.",
+      "sources": [
+        "snl-sierra-leone"
+      ]
+    },
+    {
+      "id": "sierra-leone-2",
+      "title": "Byen for de frie",
+      "text": "Freetown betyr «Fri by». Den ble grunnlagt på slutten av 1700-tallet for slaver fra Nord-Amerika som var blitt fri. Siden kom det folk fra blant annet Jamaica.",
+      "sources": [
+        "snl-sierra-leone",
+        "snl-sierra-leones-historie"
+      ]
+    },
+    {
+      "id": "sierra-leone-3",
+      "title": "Base mot slaveriet",
+      "text": "Fra 1815 brukte britene Freetown som base i kampen mot slavehandelen. Folk fra slaveskip som marinen stanset, fikk bo i byen.",
+      "sources": [
+        "snl-sierra-leone",
+        "snl-sierra-leones-historie"
+      ]
+    },
+    {
+      "id": "sierra-leone-4",
+      "title": "Nesten alle forstår krio",
+      "text": "Krio er et språk som bygger på engelsk. Få har det som morsmål, men nesten alle i landet forstår det. Derfor fungerer det som fellesspråk.",
+      "sources": [
+        "snl-sierra-leone",
+        "snl-sierra-leones-befolkning"
+      ]
+    },
+    {
+      "id": "sierra-leone-5",
+      "title": "Vest-Afrikas første høyskole",
+      "text": "Fourah Bay College i Freetown åpnet i 1827. Det var den første høyskolen i Vest-Afrika. I dag er den del av et universitet.",
+      "sources": [
+        "snl-sierra-leone"
+      ]
+    },
+    {
+      "id": "sierra-leone-6",
+      "title": "Hvitfargen i malingen",
+      "text": "Mineralet rutil er viktig for Sierra Leone. Det inneholder titan og brukes blant annet til hvit maling. Rutil finnes i Norge også, og det har vært gruver her.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-sierra-leone",
+        "snl-rutil"
+      ]
+    },
+    {
+      "id": "sierra-leone-7",
+      "title": "Tre løver i våpenet",
+      "text": "I riksvåpenet er det tre løver, fakler, palmer og bølger. Løvene står for fjellene som ga landet navn. Bølgene står for havet og havna i Freetown.",
+      "sources": [
+        "snl-sierra-leones-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "sierra-leone-8",
+      "title": "Flagget fra 1961",
+      "text": "Flagget er grønt, hvitt og blått. Det ble tegnet av College of Arms, som er eksperter på våpenskjold i Storbritannia, og tatt i bruk i 1961.",
+      "sources": [
+        "snl-sierra-leones-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "sierra-leone-9",
+      "title": "Mor og datter skrev",
+      "text": "Adelaide Casely-Hayford og datteren Gladys er blant de kjente forfatterne fra Sierra Leone. Gladys var poet. En nyere forfatter er Ishmael Beah, født i 1980.",
+      "sources": [
+        "snl-sierra-leone"
+      ]
+    },
+    {
+      "id": "sierra-leone-10",
+      "title": "Diamanter og borgerkrig",
+      "text": "Fra 1991 til 2002 var det borgerkrig. Opprørerne tok kontroll over områder med diamanter. Nesten halve folket ble drevet fra hjemmene sine.",
+      "sources": [
+        "snl-sierra-leone"
+      ]
+    },
+    {
+      "id": "sierra-leone-11",
+      "title": "Stort og lite tommelpiano",
+      "text": "Kondi er et lite tommelpiano, og kongoma er et stort. Begge er vanlige instrumenter i Sierra Leone, sammen med trommer, xylofoner og harper.",
+      "sources": [
+        "snl-musikk-i-sierra-leone"
+      ]
+    },
+    {
+      "id": "sierra-leone-12",
+      "title": "Lovsanger på bestilling",
+      "text": "Noen musikere reiser fra sted til sted og lever av å lage og synge lovsanger. De gjør det for høvdinger og andre som betaler.",
+      "sources": [
+        "snl-musikk-i-sierra-leone"
+      ]
+    },
+    {
+      "id": "sierra-leone-13",
+      "title": "Hemmelige selskaper",
+      "text": "Mendefolket har hemmelige selskaper, ett for menn og ett for kvinner. De heter poro og sande, og de har tradisjonelt vært viktige i samfunnet.",
+      "sources": [
+        "snl-mende"
+      ]
+    },
+    {
+      "id": "sierra-leone-14",
+      "title": "Tusenvis døde av ebola",
+      "text": "I 2014 og 2015 var det et stort utbrudd av sykdommen ebola i Sierra Leone. Flere tusen mennesker døde. Nabolandene Guinea og Liberia ble også rammet.",
+      "sources": [
+        "snl-sierra-leone",
+        "snl-guinea",
+        "snl-liberia"
+      ]
+    },
+    {
+      "id": "sierra-leone-15",
+      "title": "Hulepiggsvin og dvergflodhest",
+      "text": "Ved elvene lever både vanlig flodhest og den sjeldne dvergflodhesten. Hulepiggsvin, skjelldyr og små antiloper er vanlige dyr i landet.",
+      "sources": [
+        "snl-dyreliv-i-sierra-leone"
+      ]
+    },
+    {
+      "id": "sierra-leone-16",
+      "title": "650 fuglearter",
+      "text": "Det er sett rundt 650 fuglearter i Sierra Leone. Mer enn 40 av dem er hauker og falker. Andre er solfugler, hornfugler og vevere.",
+      "sources": [
+        "snl-dyreliv-i-sierra-leone"
+      ]
+    },
+    {
+      "id": "sierra-leone-17",
+      "title": "Til flyplassen med ferge",
+      "text": "Den største flyplassen ligger på den andre siden av elva fra hovedstaden Freetown. Reisende kan ta ferge over, eller kjøre rundt på veien.",
+      "sources": [
+        "snl-freetown"
+      ]
+    },
+    {
+      "id": "sierra-leone-18",
+      "title": "Halvparten kan ikke lese",
+      "text": "I 2022 kunne rundt halvparten av de voksne i Sierra Leone ikke lese og skrive. I 2018 var det 22 av 100 barn som ikke gikk på skole.",
+      "sources": [
+        "snl-skole-og-utdanning-i-sierra-leone"
+      ]
+    },
+    {
+      "id": "sierra-leone-19",
+      "title": "Regn i sju måneder",
+      "text": "Regntida varer fra mai til november. Fra desember til mai er det tørrere, men det kommer litt regn da også.",
+      "sources": [
+        "snl-sierra-leone"
+      ]
+    },
+    {
+      "id": "sierra-leone-20",
+      "title": "Gull for salt",
+      "text": "På 700-tallet nådde handelen gjennom Sahara helt til Sierra Leone. Folk her kjøpte salt og betalte med gull og kolanøtter.",
+      "sources": [
+        "snl-sierra-leones-historie"
+      ]
+    },
+    {
+      "id": "sierra-leone-21",
+      "title": "Høvdinger i parlamentet",
+      "text": "I nasjonalforsamlingen sitter det også høvdinger. Distriktene velger dem i egne valg. Resten av medlemmene blir valgt av folket på vanlig måte.",
+      "sources": [
+        "snl-sierra-leone"
+      ]
+    }
+  ]
+}

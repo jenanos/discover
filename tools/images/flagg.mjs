@@ -23,6 +23,10 @@ const CODES = {
   lesotho: 'ls', seychellene: 'sc', 'sor-afrika': 'za', eswatini: 'sz', namibia: 'na', botswana: 'bw', zimbabwe: 'zw', mosambik: 'mz', madagaskar: 'mg',
   mauritius: 'mu', komorene: 'km', malawi: 'mw', zambia: 'zm', angola: 'ao', tanzania: 'tz', uganda: 'ug', rwanda: 'rw', burundi: 'bi', etiopia: 'et',
   eritrea: 'er', djibouti: 'dj', somalia: 'so', sudan: 'sd', 'sor-sudan': 'ss', 'kongo-kinshasa': 'cd', 'kongo-brazzaville': 'cg',
+  marokko: 'ma', algerie: 'dz', tunisia: 'tn', libya: 'ly', mauritania: 'mr', mali: 'ml', niger: 'ne', tsjad: 'td', 'den-sentralafrikanske-republikk': 'cf',
+  kamerun: 'cm', gabon: 'ga', 'ekvatorial-guinea': 'gq', 'sao-tome-og-principe': 'st', nigeria: 'ng', benin: 'bj', togo: 'tg', ghana: 'gh',
+  elfenbenskysten: 'ci', 'burkina-faso': 'bf', liberia: 'lr', 'sierra-leone': 'sl', guinea: 'gn', 'guinea-bissau': 'gw', senegal: 'sn', gambia: 'gm',
+  'kapp-verde': 'cv',
 };
 /** Dobbelt så stort som flagget vises i 1080p. */
 const BOX = { width: 320, height: 190 };

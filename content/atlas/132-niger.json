@@ -1,0 +1,245 @@
+{
+  "id": "niger",
+  "order": 132,
+  "name": "Niger",
+  "label": "Innlandsland i Vest-Afrika",
+  "place": "niger",
+  "status": "published",
+  "accent": "#f5b98a",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Niamey",
+      "sources": [
+        "snl-niamey"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "27,9 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "1,27 millioner km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Andel ørken",
+      "value": "To tredeler",
+      "sources": [
+        "snl-niger"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Uran",
+      "sources": [
+        "wits-ner"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-niger.webp",
+    "caption": "Mest sand og stein i nord, men grønt langs elva Niger i sørvest.",
+    "credit": "atlas-kart-terreng"
+  },
+  "facts": [
+    {
+      "id": "niger-1",
+      "title": "Stasjonen uten tog",
+      "text": "I 2014 åpnet det en jernbanestasjon i hovedstaden Niamey. Men det finnes ingen jernbane i Niger. Nå brukes stasjonen som restaurant i stedet.",
+      "sources": [
+        "snl-niamey"
+      ]
+    },
+    {
+      "id": "niger-2",
+      "title": "Skatter fra dinosaurenes tid",
+      "text": "Nordøst for byen Agadez ligger et av verdens viktigste funnsteder for dinosaurfossiler. De ligger spredt i et belte som er rundt 150 kilometer langt.",
+      "sources": [
+        "snl-tiniri"
+      ]
+    },
+    {
+      "id": "niger-3",
+      "title": "Elva som ga navn til et land",
+      "text": "Niger har navn etter elva Niger. Ordet kommer fra tuaregenes språk og betyr «strømmende vann». Likevel er to tredeler av landet ørken.",
+      "sources": [
+        "snl-niger"
+      ]
+    },
+    {
+      "id": "niger-4",
+      "title": "En ørken større enn Norge",
+      "text": "Ténéré er en sandørken med svære dyner. Den er på rundt 400 000 kvadratkilometer og ligger mest i Niger. I gjennomsnitt kommer det bare tolv millimeter regn i året.",
+      "sources": [
+        "snl-tiniri"
+      ],
+      "note": "Norge uten Svalbard og Jan Mayen er 323 807 km²."
+    },
+    {
+      "id": "niger-5",
+      "title": "Nesten som Indias flagg",
+      "text": "Flaggene til Niger og India har samme farger i samme rekkefølge. Forskjellen er merket i midten: Niger har en oransje sol, India har et hjul.",
+      "sources": [
+        "snl-nigers-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "niger-6",
+      "title": "Flagget uten fast form",
+      "text": "Ingen er helt enige om hvor bredt flagget til Niger skal være. Forskjellige offisielle kilder oppgir fire ulike mål. Derfor ser man det både langt og nesten kvadratisk.",
+      "sources": [
+        "snl-nigers-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "niger-7",
+      "title": "Skrift fra ørkenen",
+      "text": "Tuaregene i Niger har sitt eget skriftspråk. Det heter tifinagh. Landet har ti språk, og fransk blir brukt av myndighetene.",
+      "sources": [
+        "snl-niger"
+      ]
+    },
+    {
+      "id": "niger-8",
+      "title": "Vinden med støv",
+      "text": "Harmattan er en tørr vind fra Sahara som blåser mellom november og mars. Støvet kan stoppe flyene på Kanariøyene, og iblant når det helt til Karibia.",
+      "sources": [
+        "snl-harmattan"
+      ]
+    },
+    {
+      "id": "niger-9",
+      "title": "Kvinnen som gjorde motstand",
+      "text": "I 1899 kom franske soldater for å ta over området. Sarraounia Mangou, en kvinnelig prest og leder, kjempet mot dem. Det avgjørende slaget sto ved hovedsetet hennes.",
+      "sources": [
+        "snl-niger"
+      ]
+    },
+    {
+      "id": "niger-10",
+      "title": "Bilder fra en grønnere tid",
+      "text": "I Aïrfjellene har folk malt bilder på berget for flere tusen år siden. De viser at det var et rikt dyreliv der det nå er ørken.",
+      "sources": [
+        "snl-nigers-historie"
+      ]
+    },
+    {
+      "id": "niger-11",
+      "title": "Da Sahara var grønn",
+      "text": "For mellom 9500 og 5000 år siden var Sahara mye grønnere enn nå. Folk holdt kveg der. Så kom en lang tørke, og mange av samfunnene ble borte.",
+      "sources": [
+        "snl-niger"
+      ],
+      "note": "7500–3000 fvt. + ca. 2000 år"
+    },
+    {
+      "id": "niger-12",
+      "title": "Sjiraffer på savannen",
+      "text": "Lengst sør i Niger er det savanne, og der lever det sjiraffer. Hver sjiraff har sitt eget mønster av flekker, omtrent som et fingeravtrykk.",
+      "sources": [
+        "snl-niger",
+        "snl-sjiraff"
+      ]
+    },
+    {
+      "id": "niger-13",
+      "title": "Flodhestens solkrem",
+      "text": "I elva Niger lever det flodhester. Huden deres skiller ut en rødlig væske som virker som solkrem. Før trodde folk at dyrene svettet blod.",
+      "sources": [
+        "snl-niger",
+        "snl-flodhest"
+      ]
+    },
+    {
+      "id": "niger-14",
+      "title": "Et folk i vekst",
+      "text": "På ti år, fra 2014 til 2024, økte folketallet i Niger med litt over 40 prosent. Det er som om hver gruppe på fem mennesker ble til sju.",
+      "sources": [
+        "snl-niger"
+      ],
+      "note": "40,7 prosent. 7 : 5 = 1,4"
+    },
+    {
+      "id": "niger-15",
+      "title": "Uran under sanden",
+      "text": "I 2023 var uran det Niger solgte mest av til andre land. Metallet brukes som brensel i kjernekraftverk. I 1980-årene falt inntektene fra uran, og landet kom i krise.",
+      "sources": [
+        "wits-ner",
+        "snl-uran",
+        "snl-okonomi-og-naringsliv-i-niger"
+      ]
+    },
+    {
+      "id": "niger-16",
+      "title": "Løk til naboene",
+      "text": "Ikke alt Niger selger er metall. I 2023 var løk den fjerde største varen landet solgte til utlandet, etter uran, gull og drivstoff.",
+      "sources": [
+        "wits-ner"
+      ]
+    },
+    {
+      "id": "niger-17",
+      "title": "Teppe til bryllupet",
+      "text": "Djerma- og songhaifolket er kjent for vevde bryllupstepper. De er satt sammen av smale, hvite bånd og pyntet med mønstre i svart og rødt.",
+      "sources": [
+        "snl-kunst-i-niger"
+      ]
+    },
+    {
+      "id": "niger-18",
+      "title": "Fele med én streng",
+      "text": "Inzad er et av tuaregenes viktigste instrumenter. Det er en fele med bare én streng. Hva man synger, er avhengig av om man er mann eller kvinne.",
+      "sources": [
+        "snl-musikk-i-niger"
+      ]
+    },
+    {
+      "id": "niger-19",
+      "title": "Lite skog",
+      "text": "I 2023 var bare 0,8 prosent av Niger dekket av skog. I oasene er det mest daddelpalmer. Der det kommer litt mer regn, vokser det apebrødtrær.",
+      "sources": [
+        "snl-niger"
+      ]
+    },
+    {
+      "id": "niger-20",
+      "title": "Oksehodet i våpenet",
+      "text": "Riksvåpenet til Niger har en sol, et hirseaks og kryssede sverd fra tuaregene. Nederst er hodet av en zebu, en ku med pukkel på ryggen.",
+      "sources": [
+        "snl-nigers-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "niger-21",
+      "title": "Folk på flukt",
+      "text": "I 2026 var rundt 900 000 mennesker på flukt i Niger. Omtrent halvparten hadde flyktet innenfor landet. De fleste andre kom fra nabolandene Nigeria, Burkina Faso og Mali.",
+      "sources": [
+        "snl-niger"
+      ]
+    },
+    {
+      "id": "niger-22",
+      "title": "Presidenten som ble fjernet",
+      "text": "I juli 2023 tok militære makten i Niger. Lederen for presidentens egne livvakter satte ham av. Siden har landet vært et militærdiktatur.",
+      "sources": [
+        "snl-niger"
+      ]
+    },
+    {
+      "id": "niger-23",
+      "title": "Båt på ørkenelva",
+      "text": "Elva Niger er seilbar i 300 kilometer fra Niamey til grensen mot Benin, men bare når det er nok vann. Det er fra desember til mars.",
+      "sources": [
+        "snl-niamey"
+      ]
+    }
+  ]
+}

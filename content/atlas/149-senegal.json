@@ -1,0 +1,225 @@
+{
+  "id": "senegal",
+  "order": 149,
+  "name": "Senegal",
+  "label": "Land i Vest-Afrika",
+  "place": "senegal",
+  "status": "published",
+  "accent": "#a8dfa0",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Dakar",
+      "sources": [
+        "snl-dakar"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "18,9 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "196 710 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "581 m, uten navn",
+      "sources": [
+        "snl-senegal"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Oljeprodukter",
+      "sources": [
+        "wits-sen"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-senegal.webp",
+    "caption": "Senegal ligger rundt Gambia på tre kanter.",
+    "credit": "atlas-kart-terreng"
+  },
+  "facts": [
+    {
+      "id": "senegal-1",
+      "title": "Lengst vest i Afrika",
+      "text": "Hovedstaden Dakar ligger på en halvøy lengst vest på det afrikanske fastlandet. I 2025 bodde det rundt 3,6 millioner mennesker i området.",
+      "sources": [
+        "snl-dakar"
+      ]
+    },
+    {
+      "id": "senegal-2",
+      "title": "Presidenten som var dikter",
+      "text": "Léopold Sédar Senghor ga ut flere diktsamlinger. Han var også landets første president, fra 1960 til 1980. Han gikk av frivillig.",
+      "sources": [
+        "snl-liopold-sidar-senghor"
+      ]
+    },
+    {
+      "id": "senegal-3",
+      "title": "Stemmen fra Dakar",
+      "text": "Youssou N’Dour er en av Afrikas mest berømte sangere. Musikken heter mbalax og blander gamle trommerytmer med popmusikk. Han har også vært kulturminister.",
+      "sources": [
+        "snl-senegal",
+        "snl-youssou-n-dour"
+      ]
+    },
+    {
+      "id": "senegal-4",
+      "title": "Øya med den mørke historien",
+      "text": "Gorée er en liten øy rett utenfor Dakar. Her var det stor handel med slaver. Nå kommer turister for å se museer og gamle fort.",
+      "sources": [
+        "snl-gorie"
+      ]
+    },
+    {
+      "id": "senegal-5",
+      "title": "Vår båt",
+      "text": "Mange forteller at navnet Senegal betyr «vår båt» på språket wolof. Det er en myte. Navnet kommer fra elva Senegal.",
+      "sources": [
+        "snl-senegal"
+      ]
+    },
+    {
+      "id": "senegal-6",
+      "title": "Sangen som ber deg spille",
+      "text": "Nasjonalsangen i Senegal heter «Spill på koraene deres, slå på balafonene». Kora er en harpe, og balafon er en slags xylofon.",
+      "sources": [
+        "snl-senegal"
+      ]
+    },
+    {
+      "id": "senegal-7",
+      "title": "Opphavet til moderne afrikansk film",
+      "text": "Ousmane Sembène var havnearbeider og soldat før han begynte å lage film. Han er blitt kalt opphavet til moderne afrikansk film.",
+      "sources": [
+        "snl-ousmane-semb-ne"
+      ]
+    },
+    {
+      "id": "senegal-8",
+      "title": "Brytekamp med trommer",
+      "text": "Tradisjonell bryting heter laamb og er idrett både i Senegal og Gambia. Det spilles trommer når bryterne kommer inn, og mens de kjemper.",
+      "sources": [
+        "snl-musikk-i-gambia"
+      ]
+    },
+    {
+      "id": "senegal-9",
+      "title": "Grønn stjerne",
+      "text": "Den grønne stjernen gjør at ingen forveksler flagget med det til Mali. Flaggene har de samme tre stripene, i nesten helt like farger.",
+      "sources": [
+        "snl-senegals-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "senegal-10",
+      "title": "Nøtten som vokser under jorda",
+      "text": "Peanøtter er en viktig vare for Senegal. Når blomsten er ferdig, borer skaftet seg ned i jorda. Der blir nøtten moden.",
+      "sources": [
+        "snl-senegal",
+        "snl-peanott"
+      ]
+    },
+    {
+      "id": "senegal-11",
+      "title": "Skaldene i Senegal",
+      "text": "Griotene synger om mektige folk og slekter. Derfor blir de ofte sammenlignet med de norrøne skaldene. De kan også være rådgivere og mekle fred.",
+      "sources": [
+        "snl-griot"
+      ]
+    },
+    {
+      "id": "senegal-12",
+      "title": "Presidenten som tapte",
+      "text": "President Abdoulaye Wade tapte valget i 2012 for Macky Sall. Sall ville stille for tredje gang i 2024, men måtte gi det opp.",
+      "sources": [
+        "snl-senegal"
+      ]
+    },
+    {
+      "id": "senegal-13",
+      "title": "Tretti språk",
+      "text": "Det snakkes omkring 30 ulike språk i Senegal. Fransk er offisielt, men mange bruker wolof når de skal forstå hverandre.",
+      "sources": [
+        "snl-senegal"
+      ]
+    },
+    {
+      "id": "senegal-14",
+      "title": "Parken ved Gambiaelva",
+      "text": "Niokolo-Koba er en stor nasjonalpark med savanne og skog på begge sider av Gambiaelva. Den er 9130 kvadratkilometer og står på verdensarvlista.",
+      "sources": [
+        "snl-niokolo-koba"
+      ]
+    },
+    {
+      "id": "senegal-15",
+      "title": "Aper og krokodiller",
+      "text": "Senegal har flere arter av aper. I elvene lever det krokodiller, skilpadder og flodhester, og i øst går det leoparder og hyener. Godt over 600 fuglearter er sett.",
+      "sources": [
+        "snl-senegal"
+      ]
+    },
+    {
+      "id": "senegal-16",
+      "title": "Regn i sør, tørt i nord",
+      "text": "Sør i Senegal kommer det rundt 1500 millimeter regn i året, i nord under 400. Lengst sørvest er det regnskog, og i nord er det tørr savanne.",
+      "sources": [
+        "snl-senegal"
+      ]
+    },
+    {
+      "id": "senegal-17",
+      "title": "Rikt hav",
+      "text": "Havet utenfor Senegal er det beste området for fiske i Vest-Afrika. Tunfisk er særlig viktig. Mye fisk blir foredlet på fabrikker.",
+      "sources": [
+        "snl-senegal"
+      ]
+    },
+    {
+      "id": "senegal-18",
+      "title": "To unioner som ikke varte",
+      "text": "I 1960 ble Senegal selvstendig sammen med Mali. Det varte i to måneder. I 1982 prøvde de igjen med Gambia, men det ble slutt i 1989.",
+      "sources": [
+        "snl-senegals-flagg-og-vapen",
+        "snl-senegambia"
+      ]
+    },
+    {
+      "id": "senegal-19",
+      "title": "15 000 år med mennesker",
+      "text": "Det har bodd folk i Senegal i minst 15 000 år. Folkegruppene wolof og serer kom til området rundt år 500.",
+      "sources": [
+        "snl-senegal"
+      ]
+    },
+    {
+      "id": "senegal-20",
+      "title": "Over 300 partier",
+      "text": "I Senegal finnes det over 300 politiske partier. Presidenten velges for fem år om gangen og kan bare gjenvelges én gang.",
+      "sources": [
+        "snl-senegal"
+      ]
+    },
+    {
+      "id": "senegal-21",
+      "title": "Baaba Maal",
+      "text": "Sangeren Baaba Maal er kjent for den flotte stemmen sin. Han blander folkemusikk fra Vest-Afrika med moderne pop og har ry for å holde glimrende konserter.",
+      "sources": [
+        "snl-baaba-maal"
+      ]
+    }
+  ]
+}

@@ -1,5 +1,58 @@
 # Rapport
 
+## Atlas: Afrika del 2, 2. januar 2027
+
+26 nye land, fra Marokko til Kapp Verde. Atlas har nå 151 land og 3065 faktatekster. Afrika er ferdig, og 45 land gjenstår i planen.
+
+### Kontroll
+
+- Tre agenter uten forhistorie sjekket alle faktatekstene, egenskapene, bildetekstene og flaggene mot kildene. De fant rundt 130 ting. Rundt 30 var feil, blant annet titler uten dekning, utdaterte tall og eksport uten årstall. Det som hadde grunnlag, er rettet. De rettede tekstene er ikke sjekket av en ny agent.
+- Codex gikk gjennom pull requesten. Etter det er folketall og andeler uten årstall i kilden byttet med ord i ni land.
+- Noe av det agentene fant, bygget på egen kunnskap eller sider vi ikke kunne åpne. Da er påstanden tatt ut eller dempet, ikke byttet med et nytt tall.
+- Innholdskontrollen, 453 enhetstester og 1268 nettlesertester er bestått.
+- Alle 26 oppslagene er sett på som skjermbilder på PC. Marokko, Sentral-Afrika, São Tomé, Ekvatorial-Guinea, Gambia og Kapp Verde er også sett på i Chromium 61. Oppslagene er **ikke prøvd på TV**.
+
+### Kart og navn
+
+- **Vest-Sahara** er skilt fra Marokko med stiplet linje og har eget navn på kartene. Natural Earth regner det Marokko styrer, til Marokko, men det gjør ikke FN. Bildeteksten til Marokko sier at området er omstridt. `DELT` i `atlas_land.py` styrer dette.
+- NOAA var fortsatt nede, så høydene kommer fra reservekilden, som i del 1.
+- To navn er for lange for overskriften. Den sentralafrikanske republikk står som «Sentral-Afrika» og São Tomé og Príncipe som «São Tomé», med det fulle navnet i linja under.
+- Øya Annobón ligger for langt unna til å være med på kartet over Ekvatorial-Guinea. Bildeteksten sier det.
+- São Tomé og Príncipe sammenlignes med Hitra, Kapp Verde med Hinnøya.
+- Omrisset av Liberia og Guinea-Bissau er mindre enn det oppgitte arealet, trolig fordi Verdensbanken regner med vann. De har unntak i omrisstesten.
+
+### Der kildene er uenige eller tar feil
+
+| Tema | Det vi valgte |
+| --- | --- |
+| Skog i Gabon | 94 og 85 prosent. Vi bruker 94, som er nærmest Verdensbanken |
+| Kamerunfjellet | 4095 og 4040 m. Vi bruker 4095 |
+| Kroningen av Bokassa | 1976 og 1977. Flere artikler sier 1977 |
+| Høyeste punkt i Ghana | 885 og 907 m. Vi bruker 907, fra målingen i 2019 |
+| Slottet Elmina i Ghana | 1482 og 1483. Vi bruker 1482 |
+| Høyeste punkt i Liberia, Guinea og Elfenbenskysten | Alle deler Nimba-fjellet. Toppen på 1752 m ligger på grensen mellom Guinea og Elfenbenskysten |
+| Fuglearter i Den sentralafrikanske republikk | 800 og 600. Vi bruker 800, fra artikkelen om dyrelivet |
+| Fuglearter i Gambia | 560 og 600. Vi bruker «mer enn 600», fra artikkelen om dyrelivet |
+| Krypdyr i Togo | 107 og «mer enn 150». Vi bruker 107, fra artikkelen om dyrelivet |
+| Norske soldater i Abéché i Tsjad | 150 og 120. Vi bruker «rundt 150» |
+| Utvisningen av ghanesere fra Nigeria | Leksikonet sier 1982, men det var trolig i 1983. Vi skriver «på begynnelsen av 1980-tallet» |
+| Største moské sør for Sahara | Leksikonet sier Conakry, men det er trolig utdatert etter at Dakar fikk en ny i 2019. Vi skriver «en av de største» |
+| Plasser i nasjonalforsamlingen i Sierra Leone | Leksikonet sier 124, men tallet økte trolig i 2023. Vi oppgir ikke tall |
+| Under 15 år i Benin | 45 prosent (2023) og 41 (2025). Vi bruker det nyeste |
+| Mest eksport fra Benin | Leksikonet nevner gull først, WITS bomull. Vi bruker WITS |
+| Andel muslimer i Guinea | 89,1 og 85,2 prosent for samme år. Vi skriver «nesten ni av ti» |
+| Regntid i Liberia | April–september og mai–oktober |
+| Tsjadsjøen | Forskere er uenige om den krymper. Vi skriver at den endrer størrelse |
+| Folketallet i Accra, Conakry og Porto-Novo | Spriker etter hvor mye av byen som regnes med. Årstallet står i teksten |
+
+### Verdt å vite
+
+- **Eksport** er for 2023, unntatt Algerie (2017), Libya og Mali (2019), Guinea (2016) og Guinea-Bissau (2018). Ekvatorial-Guinea, Tsjad, Sierra Leone og Liberia har ikke brukbare tall i WITS, så der står det noe annet.
+- Kapp Verde har «Fisk» som viktig eksportvare. I WITS står drivstoff øverst, men det er trolig videresalg til skip og fly.
+- Den sentralafrikanske republikk innførte bitcoin som valuta i 2022. Ordningen skal være avviklet siden, men det har vi ikke en kilde for. Teksten sier bare hva som skjedde i 2022.
+- Flagget til Mauritania er det fra 2017, med røde striper.
+- Styret i Mali, Niger, Burkina Faso, Guinea og Gabon har skiftet ved kupp de siste årene, så de tekstene kan bli foreldet fort.
+
 ## Atlas: Afrika del 1, 2. januar 2027
 
 26 nye land, fra Lesotho til Kongo-Brazzaville. Atlas har nå 125 land og 2500 faktatekster. 71 land gjenstår i planen.

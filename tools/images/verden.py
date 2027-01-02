@@ -16,6 +16,9 @@ def read(name):
     r = shapefile.Reader(f'{data}/ne/{name}/{name}.shp', encoding='utf-8')
     parts = {}
     for s in r.iterShapeRecords(): parts.setdefault(SAMLET.get(s.record['ADM0_A3'], s.record['ADM0_A3']), []).append(shape(s.shape.__geo_interface__))
+    for k, (to, lat) in DELT.items():
+        parts.setdefault(to, []).extend(g.intersection(box(-180, -90, 180, lat)) for g in parts[k])
+        parts[k] = [g.intersection(box(-180, lat, 180, 90)) for g in parts[k]]
     return {k: unary_union([p.buffer(1e-3) for p in g]).buffer(-1e-3) if len(g) > 1 else g[0] for k, g in parts.items()}
 
 def polys(g): return [p for p in getattr(g, 'geoms', [g]) if p.geom_type == 'Polygon']
