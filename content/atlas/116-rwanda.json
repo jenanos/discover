@@ -1,0 +1,223 @@
+{
+  "id": "rwanda",
+  "order": 116,
+  "name": "Rwanda",
+  "label": "Land i Sentral-Afrika",
+  "place": "rwanda",
+  "status": "draft",
+  "accent": "#8fd0ff",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Kigali",
+      "sources": [
+        "snl-kigali"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "14,6 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "26 340 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Karisimbi, 4507 m",
+      "sources": [
+        "snl-rwanda"
+      ]
+    },
+    {
+      "label": "Mest eksport (2022)",
+      "value": "Gull",
+      "sources": [
+        "wits-rwa"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-rwanda.webp",
+    "caption": "Hele landet er høyland. Kivusjøen ligger på grensen i vest.",
+    "credit": "atlas-kart-terreng"
+  },
+  "facts": [
+    {
+      "id": "rwanda-1",
+      "title": "Kvinnen som levde med gorillaer",
+      "text": "Dian Fossey flyttet til Rwanda i 1967 og studerte fjellgorillaer på nært hold i mange år. Hun kjempet også mot krypskyttere. Boka hennes ble til en kjent film.",
+      "sources": [
+        "snl-dian-fossey"
+      ]
+    },
+    {
+      "id": "rwanda-2",
+      "title": "Gorillaen Digit",
+      "text": "En av gorillaene Dian Fossey kjente, het Digit. Etter ham kalte hun opp en organisasjon som skulle beskytte de siste fjellgorillaene. Den finnes ennå.",
+      "sources": [
+        "snl-dian-fossey"
+      ]
+    },
+    {
+      "id": "rwanda-3",
+      "title": "Hundre dager i 1994",
+      "text": "I 1994 ble mellom 800 000 og én million mennesker drept i Rwanda på hundre dager. De fleste var tutsier. Mange av dem som drepte, var vanlige folk som kjente ofrene.",
+      "sources": [
+        "snl-folkemordet-i-rwanda"
+      ]
+    },
+    {
+      "id": "rwanda-4",
+      "title": "Nytt flagg for en ny start",
+      "text": "Rwanda byttet flagg i 2001, fordi det gamle minnet folk om folkemordet. Det nye er blått, gult og grønt, med en sol oppe i hjørnet.",
+      "sources": [
+        "snl-rwandas-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "rwanda-5",
+      "title": "Flere kvinner enn menn",
+      "text": "Over halvparten av dem som sitter i Representantenes hus i Rwanda, er kvinner. Noen av plassene er satt av bare til kvinner. Få land i verden har så mange.",
+      "sources": [
+        "snl-rwanda"
+      ]
+    },
+    {
+      "id": "rwanda-6",
+      "title": "Alt ligger høyt",
+      "text": "I Rwanda er det laveste punktet 950 meter over havet. I gjennomsnitt ligger landet på 1700 meter. Derfor er det ikke så varmt, selv om ekvator er like ved.",
+      "sources": [
+        "snl-rwanda",
+        "snl-rwandas-geografi"
+      ]
+    },
+    {
+      "id": "rwanda-7",
+      "title": "En innsjø full av gass",
+      "text": "På bunnen av Kivusjøen er det store mengder gass fra vulkanene under. Kommer det et utbrudd, kan gassen boble opp og bli farlig for dem som bor rundt.",
+      "sources": [
+        "snl-kivusjoen"
+      ]
+    },
+    {
+      "id": "rwanda-8",
+      "title": "Vannet som velger vei",
+      "text": "Regn som faller i Rwanda, kan ende i to ulike hav. Det meste renner mot Nilen og Middelhavet. Resten renner mot Kongoelva og Atlanterhavet.",
+      "sources": [
+        "snl-rwandas-geografi",
+        "snl-rwanda"
+      ]
+    },
+    {
+      "id": "rwanda-9",
+      "title": "Kanskje Nilens begynnelse",
+      "text": "Elva Nyabarongo starter i Rwanda og ender til slutt i Victoriasjøen. Den er et av stedene som kan være den aller første kilden til Nilen.",
+      "sources": [
+        "snl-rwanda"
+      ]
+    },
+    {
+      "id": "rwanda-10",
+      "title": "Tettest på fastlandet",
+      "text": "På fastlandet i Afrika er Rwanda det tettest befolkede landet. Fastlands-Norge er tolv ganger så stort, men i 2025 bodde det 14,6 millioner i Rwanda.",
+      "sources": [
+        "snl-rwanda",
+        "vb-folketall",
+        "vb-areal",
+        "kartverket-areal"
+      ],
+      "note": "323807/26340 = 12,3"
+    },
+    {
+      "id": "rwanda-11",
+      "title": "Gull og te",
+      "text": "I 2022 var gull den største varen Rwanda solgte til utlandet. Te og kaffe er også viktig, for de fleste i landet jobber på jorda.",
+      "sources": [
+        "wits-rwa",
+        "snl-okonomi-og-naringsliv-i-rwanda"
+      ]
+    },
+    {
+      "id": "rwanda-12",
+      "title": "Et folk som jodler",
+      "text": "Twafolket regnes som de første som bodde i Rwanda. I musikken sin jodler de, og de synger med mange stemmer på én gang.",
+      "sources": [
+        "snl-musikk-i-rwanda",
+        "snl-rwandas-historie"
+      ]
+    },
+    {
+      "id": "rwanda-13",
+      "title": "Samme språk, samme land",
+      "text": "Hutuer og tutsier i Rwanda snakker samme språk. Da Belgia styrte, måtte alle bære et kort der det sto hvilken gruppe de hørte til.",
+      "sources": [
+        "snl-rwanda"
+      ]
+    },
+    {
+      "id": "rwanda-14",
+      "title": "Nesten alle forstår hverandre",
+      "text": "I mange land i Afrika snakkes det titalls språk. I Rwanda snakker nesten alle det samme, og det heter rwanda. Fransk og engelsk er også offisielle.",
+      "sources": [
+        "snl-rwanda"
+      ]
+    },
+    {
+      "id": "rwanda-15",
+      "title": "En by på 1567 meter",
+      "text": "Hovedstaden Kigali ligger 1567 meter over havet, mellom to fjell. Byen har vokst fort siden 1994. I 2025 bodde det 1,3 millioner i byen.",
+      "sources": [
+        "snl-kigali"
+      ]
+    },
+    {
+      "id": "rwanda-16",
+      "title": "Vulkaner på rekke",
+      "text": "I nordvest har Rwanda en rekke vulkaner som heter Virunga. Den høyeste, Karisimbi, er 4507 meter. Her lever en tredel av alle fjellgorillaer.",
+      "sources": [
+        "snl-rwanda"
+      ]
+    },
+    {
+      "id": "rwanda-17",
+      "title": "Under tre styrer",
+      "text": "Rwanda har vært et kongerike, en tysk koloni og styrt av Belgia. I 1961 stemte folket for å avskaffe kongen, og året etter ble landet fritt.",
+      "sources": [
+        "snl-rwanda"
+      ]
+    },
+    {
+      "id": "rwanda-18",
+      "title": "Sju hundre arter med fjær",
+      "text": "Rwanda er et lite land, men det er likevel sett over 700 fuglearter der. Blant dem er turakoer, hornfugler og den sjeldne treskonebben.",
+      "sources": [
+        "snl-dyreliv-i-rwanda"
+      ]
+    },
+    {
+      "id": "rwanda-19",
+      "title": "President siden 2000",
+      "text": "Paul Kagame har vært president i Rwanda siden 2000. Landet har vært stabilt og vokst fort, men flere politikere som er uenige med ham, er blitt arrestert.",
+      "sources": [
+        "snl-paul-kagame",
+        "snl-rwanda"
+      ]
+    },
+    {
+      "id": "rwanda-20",
+      "title": "Nasjonalsangen heter vakre Rwanda",
+      "text": "Sangen «Rwanda Nziza» betyr «vakre Rwanda». Den ble ny nasjonalsang fra slutten av 2001, samtidig med at landet fikk nytt flagg og nytt våpen.",
+      "sources": [
+        "snl-rwanda"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,222 @@
+{
+  "id": "djibouti",
+  "order": 120,
+  "name": "Djibouti",
+  "label": "Land på Afrikas horn",
+  "place": "djibouti",
+  "status": "draft",
+  "accent": "#7fe0c8",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Djibouti",
+      "sources": [
+        "snl-djibouti"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "1,2 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "23 200 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste fjell",
+      "value": "Mousa Ali, 2021 m",
+      "sources": [
+        "snl-mousa-ali"
+      ]
+    },
+    {
+      "label": "Laveste punkt",
+      "value": "155 m under havet",
+      "sources": [
+        "snl-assal"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-djibouti.webp",
+    "caption": "Djibouti ligger ved det smale stredet mellom Rødehavet og Adenbukta.",
+    "credit": "atlas-kart-terreng"
+  },
+  "facts": [
+    {
+      "id": "djibouti-1",
+      "title": "Afrikas bunn",
+      "text": "Ikke noe sted i Afrika ligger lavere enn Assalsjøen i Djibouti. Vannet er 155 meter under havets nivå. Sjøen ligger i et krater og er 19 kilometer lang.",
+      "sources": [
+        "snl-assal"
+      ]
+    },
+    {
+      "id": "djibouti-2",
+      "title": "Ti ganger saltere enn havet",
+      "text": "I én liter vann fra Assalsjøen er det 348 gram salt. Det er ti ganger mer enn i sjøvann. Saltet blir hentet ut og solgt.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-djibouti",
+        "snl-assal"
+      ]
+    },
+    {
+      "id": "djibouti-3",
+      "title": "Tåreporten",
+      "text": "Sundet utenfor Djibouti heter Bab al-Mandeb. Det betyr «Tåreporten» på arabisk, for det var farlig å seile der. Farvannet skiller Afrika fra Asia.",
+      "sources": [
+        "snl-bab-al-mandeb"
+      ]
+    },
+    {
+      "id": "djibouti-4",
+      "title": "En smal dør for verdens skip",
+      "text": "Ti prosent av all olje og alle containere som fraktes i verden, går gjennom sundet ved Djibouti. Det er en snarvei mellom Europa og Asia.",
+      "sources": [
+        "snl-bab-al-mandeb"
+      ]
+    },
+    {
+      "id": "djibouti-5",
+      "title": "Naboer i uniform",
+      "text": "USA, Kina og Frankrike har alle sammen militærbaser i lille Djibouti. Derfra passer de på skipene som skal gjennom det trange sundet.",
+      "sources": [
+        "snl-bab-al-mandeb"
+      ]
+    },
+    {
+      "id": "djibouti-6",
+      "title": "Annenhver bor i byen",
+      "text": "Hovedstaden heter det samme som landet. Der bor det rundt 600 000 mennesker, og det er omtrent halvparten av alle innbyggerne i 2024.",
+      "sources": [
+        "snl-djiboutis-befolkning"
+      ],
+      "note": "600 000 / 1 169 000 = 51 %"
+    },
+    {
+      "id": "djibouti-7",
+      "title": "Tretti grader i snitt",
+      "text": "I hovedstaden Djibouti er det i snitt 30 grader gjennom året. Selv i januar, den kaldeste måneden, er snittet 25 grader.",
+      "sources": [
+        "snl-djiboutis-geografi"
+      ]
+    },
+    {
+      "id": "djibouti-8",
+      "title": "Frost i ørkenlandet",
+      "text": "Ved kysten av Djibouti kan det bli over 41 grader. Men i høylandet kan temperaturen falle helt ned til null i desember.",
+      "sources": [
+        "snl-djibouti"
+      ]
+    },
+    {
+      "id": "djibouti-9",
+      "title": "Tre navn på hundre år",
+      "text": "Først het landet Fransk Somaliland. I 1967 fikk det navnet Det franske afar- og issa-territoriet. Da landet ble fritt i 1977, ble det Djibouti.",
+      "sources": [
+        "snl-djiboutis-historie"
+      ]
+    },
+    {
+      "id": "djibouti-10",
+      "title": "To folk i ett flagg",
+      "text": "Blått i flagget står for folkegruppen issa, og grønt står for afar. Den hvite trekanten betyr fred, og den røde stjernen betyr samhold.",
+      "sources": [
+        "snl-djiboutis-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "djibouti-11",
+      "title": "Toget til Etiopia",
+      "text": "Etiopia har ikke kyst og bruker havna i Djibouti. I 2018 åpnet en ny jernbane mellom de to hovedstedene. Den ble betalt med kinesiske penger.",
+      "sources": [
+        "snl-djibouti"
+      ]
+    },
+    {
+      "id": "djibouti-12",
+      "title": "Nesten bare ørken",
+      "text": "Rundt 90 prosent av Djibouti er ørken, for det meste av stein og gammel lava. Bare fire prosent av landet kan dyrkes.",
+      "sources": [
+        "snl-djibouti",
+        "snl-okonomi-og-naringsliv-i-djibouti"
+      ]
+    },
+    {
+      "id": "djibouti-13",
+      "title": "Flamingoer ved saltsjøen",
+      "text": "På grensen til Etiopia ligger Abbésjøen, som er salt. Likevel er det et rikt fugleliv der, med flamingoer, pelikaner og ibiser.",
+      "sources": [
+        "snl-djiboutis-geografi"
+      ]
+    },
+    {
+      "id": "djibouti-14",
+      "title": "Salt på vandring",
+      "text": "I mange hundre år har afarfolket gravd ut salt ved Assalsjøen og solgt det. De har levd som nomader i ørkenen med kameler og geiter.",
+      "sources": [
+        "snl-afar-folkegruppe"
+      ]
+    },
+    {
+      "id": "djibouti-15",
+      "title": "Dykker etter perler",
+      "text": "Utenfor kysten av Djibouti dykker folk etter perler. Rundt 2000 mennesker i landet driver også med fiske, men de fleste gjør det bare på deltid.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-djibouti"
+      ]
+    },
+    {
+      "id": "djibouti-16",
+      "title": "En øy i framtiden",
+      "text": "Djibouti ligger der Afrika holder på å sprekke opp. Forskere regner med at hele Afrikas horn en gang blir en øy i havet.",
+      "sources": [
+        "snl-afar",
+        "snl-djiboutis-geografi"
+      ]
+    },
+    {
+      "id": "djibouti-17",
+      "title": "Skog i saltvann",
+      "text": "Noen steder langs kysten av Djibouti vokser det mangrove, trær som tåler å stå i sjøvann. I fjellene finnes det også litt skog.",
+      "sources": [
+        "snl-djibouti"
+      ]
+    },
+    {
+      "id": "djibouti-18",
+      "title": "Lite land, mange fugler",
+      "text": "Djibouti er lite. Fastlands-Norge er nesten fjorten ganger så stort. Likevel er det sett rundt 360 fuglearter i det tørre landet.",
+      "sources": [
+        "snl-djibouti",
+        "vb-areal",
+        "kartverket-areal"
+      ],
+      "note": "323807/23200 = 13,96"
+    },
+    {
+      "id": "djibouti-19",
+      "title": "Skole på fransk",
+      "text": "Barna i Djibouti må gå på skole fra de er seks til de er seksten år. Skolen er gratis, og undervisningen er på fransk og arabisk. Den er bygd opp som i Frankrike.",
+      "sources": [
+        "snl-skole-og-utdanning-i-djibouti",
+        "snl-djibouti"
+      ]
+    },
+    {
+      "id": "djibouti-20",
+      "title": "Lyre og lutt",
+      "text": "Musikken i Djibouti spilles på bollelyre og på oud, et strengeinstrument. Det er fotball som er den mest populære sporten.",
+      "sources": [
+        "snl-djibouti"
+      ]
+    }
+  ]
+}

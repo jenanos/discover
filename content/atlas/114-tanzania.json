@@ -1,0 +1,215 @@
+{
+  "id": "tanzania",
+  "order": 114,
+  "name": "Tanzania",
+  "label": "Land i Øst-Afrika",
+  "place": "tanzania",
+  "status": "draft",
+  "accent": "#a6e27c",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Dodoma",
+      "sources": [
+        "snl-dodoma"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "70,5 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "945 500 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Kilimanjaro, 5895 m",
+      "sources": [
+        "snl-kilimanjaro"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Gull",
+      "sources": [
+        "wits-tza"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-tanzania.webp",
+    "caption": "Kilimanjaro ligger i nordøst. Øyene utenfor kysten er blant annet Zanzibar.",
+    "credit": "atlas-kart-terreng"
+  },
+  "facts": [
+    {
+      "id": "tanzania-1",
+      "title": "Afrikas tak",
+      "text": "Kilimanjaro er det høyeste fjellet i Afrika, 5895 meter over havet. Det står helt alene på savannen, og det er isbreer oppe på toppen, like ved ekvator.",
+      "sources": [
+        "snl-kilimanjaro",
+        "snl-tanzania"
+      ]
+    },
+    {
+      "id": "tanzania-2",
+      "title": "Halvannen million gnuer",
+      "text": "Hvert år vandrer gnuene over slettene i Serengeti sammen med sebraer. Det er rundt 1,5 millioner av dem. På det meste blir det født 8000 kalver på én dag.",
+      "sources": [
+        "snl-gnu"
+      ]
+    },
+    {
+      "id": "tanzania-3",
+      "title": "Jane og sjimpansene",
+      "text": "I 1960 slo Jane Goodall leir i skogen i Gombe i Tanzania. Hun så sjimpanser lage verktøy av kvister for å fiske termitter. Før det trodde folk at bare mennesker laget verktøy.",
+      "sources": [
+        "snl-jane-goodall"
+      ]
+    },
+    {
+      "id": "tanzania-4",
+      "title": "Sangeren i Queen",
+      "text": "Freddie Mercury, sangeren i rockebandet Queen, vokste opp på øya Zanzibar i Tanzania. Derfra dro han på kostskole i India. Til England kom han i 1964.",
+      "sources": [
+        "snl-freddie-mercury"
+      ]
+    },
+    {
+      "id": "tanzania-5",
+      "title": "En hel vulkan full av dyr",
+      "text": "Ngorongoro er et vulkankrater på 326 kvadratkilometer, og det er rundt 700 meter dypt. I området rundt lever løver, neshorn, flodhester og elefanter tett sammen.",
+      "sources": [
+        "snl-ngorongoro"
+      ]
+    },
+    {
+      "id": "tanzania-6",
+      "title": "Lyden av kubjeller",
+      "text": "Navnet Ngorongoro kommer fra masaiene. Det skal ligne på lyden av bjellene på kuene deres: ngoro-ngoro. Masaiene har lenge latt dyrene sine beite der.",
+      "sources": [
+        "snl-ngorongoro"
+      ]
+    },
+    {
+      "id": "tanzania-7",
+      "title": "To land i ett",
+      "text": "Tanzania ble til i 1964, da landet Tanganyika på fastlandet og øyene Zanzibar slo seg sammen. Navnet er også satt sammen av de to.",
+      "sources": [
+        "snl-tanzania"
+      ]
+    },
+    {
+      "id": "tanzania-8",
+      "title": "Stripa midt på flagget",
+      "text": "Flagget til Tanzania går på skrå og blander to gamle flagg. Det grønne, svarte og gule kom fra Tanganyika. Det blå kom fra Zanzibar.",
+      "sources": [
+        "snl-tanzanias-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "tanzania-9",
+      "title": "Fortidens mennesker",
+      "text": "I Olduvaidalen har forskere gravd fram steinredskaper og knokler av slektningene våre fra lenge før det moderne mennesket. De eldste lagene er rundt 2 millioner år gamle.",
+      "sources": [
+        "snl-olduvaidalen"
+      ]
+    },
+    {
+      "id": "tanzania-10",
+      "title": "Norges lengste samarbeid",
+      "text": "Norge har hjulpet Tanzania siden 1960-tallet. Det er det landet staten vår har samarbeidet lengst med uten stopp når det gjelder bistand.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-tanzania"
+      ]
+    },
+    {
+      "id": "tanzania-11",
+      "title": "Nobelpris fra Zanzibar",
+      "text": "Abdulrazak Gurnah vokste opp på Zanzibar og fikk Nobelprisen i litteratur i 2021. Morsmålet hans er swahili, men bøkene skriver han på engelsk.",
+      "sources": [
+        "snl-abdulrazak-gurnah"
+      ]
+    },
+    {
+      "id": "tanzania-12",
+      "title": "Et folk uten høvding",
+      "text": "Hadzaene er rundt tusen mennesker som har levd av å jakte og sanke. De har ingen leder og deler maten. Språket deres ligner ikke på noe annet vi kjenner.",
+      "sources": [
+        "snl-hadza"
+      ]
+    },
+    {
+      "id": "tanzania-13",
+      "title": "Blå stein",
+      "text": "Smykkesteinen tanzanitt har navn etter Tanzania, der den kommer fra. Den er klar og blå, og fargen kan bli sterkere når steinen blir varmet opp.",
+      "sources": [
+        "snl-tanzanitt"
+      ]
+    },
+    {
+      "id": "tanzania-14",
+      "title": "Flaggermus på halvannen meter",
+      "text": "På øya Pemba lever en flygehund som ikke finnes andre steder. Det er en stor flaggermus. Fra vingespiss til vingespiss måler den 1,6 meter.",
+      "sources": [
+        "snl-zanzibar"
+      ]
+    },
+    {
+      "id": "tanzania-15",
+      "title": "Krydderøya",
+      "text": "På Zanzibar dyrkes det mye kryddernellik som selges til andre land. Nesten alt kommer fra øya Pemba, mens turistene helst bor på naboøya Unguja.",
+      "sources": [
+        "snl-zanzibar"
+      ]
+    },
+    {
+      "id": "tanzania-16",
+      "title": "Nest dypest i verden",
+      "text": "Tanganyikasjøen er 1470 meter dyp. Bare Bajkalsjøen i Russland er dypere. Fire land deler innsjøen: Tanzania, Burundi, Zambia og Kongo.",
+      "sources": [
+        "snl-tanganyikasjoen"
+      ]
+    },
+    {
+      "id": "tanzania-17",
+      "title": "Hovedstaden som tok tid",
+      "text": "Tanzania bestemte i 1974 at Dodoma skulle bli ny hovedstad i stedet for Dar-es-Salaam. Først i 2019 var presidentens kontor og departementene på plass.",
+      "sources": [
+        "snl-dodoma"
+      ]
+    },
+    {
+      "id": "tanzania-18",
+      "title": "Melk til middag",
+      "text": "Masaiene lever tradisjonelt av kyr, sauer og geiter. De drikker mye melk. Iblant blandes den med litt blod som tappes fra oksene uten å slakte dem.",
+      "sources": [
+        "snl-masai"
+      ]
+    },
+    {
+      "id": "tanzania-19",
+      "title": "Bongo flava",
+      "text": "Den mest populære musikken i Tanzania heter bongo flava. Den blander hiphop og reggae med rytmer fra folkemusikken i landet.",
+      "sources": [
+        "snl-musikk-i-tanzania"
+      ]
+    },
+    {
+      "id": "tanzania-20",
+      "title": "VM-gull på maraton",
+      "text": "Alphonce Simbu fra Tanzania ble verdensmester i maraton i 2025. Han brukte 2 timer, 9 minutter og 48 sekunder på de 42 kilometerne.",
+      "sources": [
+        "snl-friidrett-verdensmestere-menn"
+      ]
+    }
+  ]
+}

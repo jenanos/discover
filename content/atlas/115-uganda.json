@@ -1,0 +1,219 @@
+{
+  "id": "uganda",
+  "order": 115,
+  "name": "Uganda",
+  "label": "Land i Øst-Afrika",
+  "place": "uganda",
+  "status": "draft",
+  "accent": "#ffd966",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Kampala",
+      "sources": [
+        "snl-kampala"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "51,4 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "241 551 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "5109 m",
+      "sources": [
+        "snl-ruwenzori"
+      ]
+    },
+    {
+      "label": "Mest eksport (2023)",
+      "value": "Gull",
+      "sources": [
+        "wits-uga"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-uganda.webp",
+    "caption": "Uganda deler Victoriasjøen med Tanzania og Kenya.",
+    "credit": "atlas-kart-terreng"
+  },
+  "facts": [
+    {
+      "id": "uganda-1",
+      "title": "Hjem til fjellgorillaen",
+      "text": "I fjellskogen i Uganda lever det truede fjellgorillaer. En voksen hann kan veie rundt 200 kilo. Likevel spiser den mest blader, røtter og stilker.",
+      "sources": [
+        "snl-uganda",
+        "snl-gorillaer"
+      ]
+    },
+    {
+      "id": "uganda-2",
+      "title": "Ny seng hver kveld",
+      "text": "Gorillaer bygger et enkelt reir å sove i hver eneste kveld, enten på bakken eller oppe i et tre. Store hanner sover alltid på bakken.",
+      "sources": [
+        "snl-gorillaer"
+      ]
+    },
+    {
+      "id": "uganda-3",
+      "title": "Nilen presses gjennom en sprekk",
+      "text": "Ved Murchison Falls er Nilen bare seks meter bred. Alt vannet må gjennom den trange kløften før det styrter 45 meter rett ned.",
+      "sources": [
+        "snl-murchison-falls"
+      ]
+    },
+    {
+      "id": "uganda-4",
+      "title": "Her starter den hvite Nilen",
+      "text": "Ved byen Jinja i Uganda renner Nilen ut av Victoriasjøen. Derfra er det fortsatt 5760 kilometer igjen før vannet når Middelhavet i Egypt.",
+      "sources": [
+        "snl-hvitnilen",
+        "snl-nilen",
+        "snl-victoriasjoen"
+      ]
+    },
+    {
+      "id": "uganda-5",
+      "title": "Trana på flagget",
+      "text": "Midt på flagget til Uganda står en gråkrontrane. Den har gul krone på hodet og er nasjonalfuglen. Stripene er svarte, gule og røde.",
+      "sources": [
+        "snl-ugandas-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "uganda-6",
+      "title": "Is ved ekvator",
+      "text": "Fjellene i Ruwenzori ligger nesten på ekvator, men høyt oppe er det isbreer. Det høyeste fjellet er 5109 meter. Nederst vokser det regnskog.",
+      "sources": [
+        "snl-ruwenzori"
+      ]
+    },
+    {
+      "id": "uganda-7",
+      "title": "Fotballgutten som ble løper",
+      "text": "Joshua Cheptegei spilte fotball og prøvde både lengde og tresteg før han begynte å løpe langt. Han har OL-gull både på 5000 meter og på 10 000 meter.",
+      "sources": [
+        "snl-joshua-cheptegei",
+        "snl-friidrett-olympiske-mestere-menn"
+      ]
+    },
+    {
+      "id": "uganda-8",
+      "title": "Gull på 400 meter hekk",
+      "text": "I OL i 1972 vant John Akii-Bua fra Uganda 400 meter hekk på 47,82 sekunder. Norske Karsten Warholm vant den samme øvelsen i 2021.",
+      "sources": [
+        "snl-friidrett-olympiske-mestere-menn"
+      ]
+    },
+    {
+      "id": "uganda-9",
+      "title": "Diktatoren Idi Amin",
+      "text": "Idi Amin tok makten i Uganda i 1971. Han styrte med vold, og tusenvis av mennesker ble drept. I 1979 ble han jaget fra landet.",
+      "sources": [
+        "snl-idi-amin"
+      ]
+    },
+    {
+      "id": "uganda-10",
+      "title": "Før diktator, bokser",
+      "text": "Før Idi Amin tok makten, var han ugandisk mester i boksing. Han var også god i svømming og rugby. I den britiske hæren begynte han som kokk.",
+      "sources": [
+        "snl-idi-amin"
+      ]
+    },
+    {
+      "id": "uganda-11",
+      "title": "Kongen uten makt",
+      "text": "Kongeriket Buganda har vært til siden 1500-tallet. I 1966 ble det avskaffet, men i 1993 fikk folket kongen sin tilbake. Han har ingen politisk makt.",
+      "sources": [
+        "snl-buganda"
+      ]
+    },
+    {
+      "id": "uganda-12",
+      "title": "Fuglen med en tresko i ansiktet",
+      "text": "Treskonebben har et enormt nebb som ligner på en tresko. Fuglen er 1,2 meter høy og jakter på lungefisk i sumper, blant annet i Uganda. Det finnes bare noen få tusen igjen.",
+      "sources": [
+        "snl-treskonebb"
+      ]
+    },
+    {
+      "id": "uganda-13",
+      "title": "Redningen på flyplassen",
+      "text": "I 1976 ble et fly kapret og tatt til flyplassen Entebbe i Uganda. Israelske soldater fløy dit og befridde rundt 200 gisler. Det er laget flere filmer om det.",
+      "sources": [
+        "snl-entebbe"
+      ]
+    },
+    {
+      "id": "uganda-14",
+      "title": "Sjøen som har tørket ut",
+      "text": "Victoriasjøen er den største innsjøen i Afrika, men den er ikke dyp. Den har tørket helt inn tre ganger. Siste gang var for rundt 15 000 år siden.",
+      "sources": [
+        "snl-victoriasjoen"
+      ]
+    },
+    {
+      "id": "uganda-15",
+      "title": "Ungt folk",
+      "text": "I 2021 var 78 prosent av innbyggerne i Uganda under 30 år. Det gjør landet til et av dem med yngst befolkning i hele verden.",
+      "sources": [
+        "snl-uganda"
+      ]
+    },
+    {
+      "id": "uganda-16",
+      "title": "Over tusen fugler",
+      "text": "Det er sett mer enn 1050 fuglearter i Uganda. Landet har også løver, sjiraffer, sjimpanser og nesten 350 pattedyrarter til sammen.",
+      "sources": [
+        "snl-dyreliv-i-uganda"
+      ]
+    },
+    {
+      "id": "uganda-17",
+      "title": "Norsk hjelp til strømmen",
+      "text": "Kraftverket Kiira ved Nilen ble ferdig i 1999. Norge var med på å betale, og det norske selskapet Kværner laget maskinene.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-uganda"
+      ]
+    },
+    {
+      "id": "uganda-18",
+      "title": "Byen på åsene",
+      "text": "Hovedstaden Kampala er bygget på mange åser med grønne sumper imellom. Den ligger 1200 meter over havet, så det er sjelden altfor varmt der.",
+      "sources": [
+        "snl-kampala"
+      ]
+    },
+    {
+      "id": "uganda-19",
+      "title": "Førti språk",
+      "text": "I Uganda snakkes det rundt førti språk. Derfor er engelsk det offisielle språket og det barna lærer på skolen. Mest utbredt ellers er luganda.",
+      "sources": [
+        "snl-uganda"
+      ]
+    },
+    {
+      "id": "uganda-20",
+      "title": "President siden 1986",
+      "text": "Yoweri Museveni har vært president i Uganda siden 1986. Grunnloven er endret to ganger for at han skal få fortsette.",
+      "sources": [
+        "snl-uganda",
+        "snl-yoweri-museveni"
+      ]
+    }
+  ]
+}

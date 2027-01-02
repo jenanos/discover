@@ -20,6 +20,9 @@ const CODES = {
   usbekistan: 'uz', turkmenistan: 'tm', kirgisistan: 'kg', tadsjikistan: 'tj', afghanistan: 'af', pakistan: 'pk', nepal: 'np', bhutan: 'bt',
   bangladesh: 'bd', 'sri-lanka': 'lk', kina: 'cn', mongolia: 'mn', 'sor-korea': 'kr', myanmar: 'mm', thailand: 'th', laos: 'la', kambodsja: 'kh',
   vietnam: 'vn', malaysia: 'my', singapore: 'sg', brunei: 'bn', indonesia: 'id', filippinene: 'ph', 'ost-timor': 'tl',
+  lesotho: 'ls', seychellene: 'sc', 'sor-afrika': 'za', eswatini: 'sz', namibia: 'na', botswana: 'bw', zimbabwe: 'zw', mosambik: 'mz', madagaskar: 'mg',
+  mauritius: 'mu', komorene: 'km', malawi: 'mw', zambia: 'zm', angola: 'ao', tanzania: 'tz', uganda: 'ug', rwanda: 'rw', burundi: 'bi', etiopia: 'et',
+  eritrea: 'er', djibouti: 'dj', somalia: 'so', sudan: 'sd', 'sor-sudan': 'ss', 'kongo-kinshasa': 'cd', 'kongo-brazzaville': 'cg',
 };
 /** Dobbelt så stort som flagget vises i 1080p. */
 const BOX = { width: 320, height: 190 };

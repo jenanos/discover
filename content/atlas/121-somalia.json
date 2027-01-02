@@ -1,0 +1,219 @@
+{
+  "id": "somalia",
+  "order": 121,
+  "name": "Somalia",
+  "label": "Land på Afrikas horn",
+  "place": "somalia",
+  "status": "draft",
+  "accent": "#8cc8ff",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Mogadishu",
+      "sources": [
+        "snl-mogadishu"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "19,7 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "637 657 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste fjell",
+      "value": "Shimber Berris, 2460 m",
+      "sources": [
+        "snl-somalia"
+      ]
+    },
+    {
+      "label": "Under 15 år (2025)",
+      "value": "47 %",
+      "sources": [
+        "vb-under-15"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-somalia.webp",
+    "caption": "Stiplet: Somaliland styrer seg selv, men nesten ingen land godtar det.",
+    "credit": "atlas-kart-terreng"
+  },
+  "facts": [
+    {
+      "id": "somalia-1",
+      "title": "Hundre liter på ti minutter",
+      "text": "Somalia er et land med mange dromedarer. Når en dromedar er riktig tørst, kan den drikke mer enn 100 liter vann på ti minutter.",
+      "sources": [
+        "snl-dromedar",
+        "snl-okonomi-og-naringsliv-i-somalia"
+      ]
+    },
+    {
+      "id": "somalia-2",
+      "title": "Pukkel full av fett",
+      "text": "Det er ikke vann i pukkelen på en dromedar, men fett. Den lever av fettet når det er lite mat. Øyenvippene er doble for å holde sanden ute.",
+      "sources": [
+        "snl-dromedar"
+      ]
+    },
+    {
+      "id": "somalia-3",
+      "title": "Lengst kyst på fastlandet",
+      "text": "Ikke noe annet land på det afrikanske fastlandet har så lang kyst som Somalia. Landet ligger på Afrikas horn, spissen som peker mot øst.",
+      "sources": [
+        "snl-somalias-geografi"
+      ]
+    },
+    {
+      "id": "somalia-4",
+      "title": "Nordmannen som ble statsminister",
+      "text": "Hassan Ali Khaire er både norsk og somalisk. I 2017 ble han statsminister i Somalia, og han satt til 2020. En annen norsk-somalier ledet parlamentet.",
+      "sources": [
+        "snl-somalia"
+      ]
+    },
+    {
+      "id": "somalia-5",
+      "title": "Pirater og en norsk fregatt",
+      "text": "På 2000-tallet kapret pirater fra Somalia mange skip. I 2009 og 2010 var en norsk fregatt med på å vokte skipene i området.",
+      "sources": [
+        "snl-somalia",
+        "snl-sjoroveri"
+      ]
+    },
+    {
+      "id": "somalia-6",
+      "title": "Ny måte å skrive på",
+      "text": "Somali fikk sitt offisielle skriftspråk først i 1972, og det bruker de samme bokstavene som vi gjør. Før det var det mest et talespråk.",
+      "sources": [
+        "snl-somalia",
+        "snl-somali-sprak"
+      ]
+    },
+    {
+      "id": "somalia-7",
+      "title": "Landet ingen vil godkjenne",
+      "text": "Somaliland i nord erklærte seg selvstendig i 1991. Det har egen hovedstad, president og valg. Bare Israel har godkjent det som land.",
+      "sources": [
+        "snl-somaliland"
+      ]
+    },
+    {
+      "id": "somalia-8",
+      "title": "Stjernen med fem tagger",
+      "text": "Flagget til Somalia er lyseblått med en hvit stjerne. De fem taggene stod for fem områder der det bor somaliere. Bare to av dem ble til Somalia.",
+      "sources": [
+        "snl-somalias-flagg-og-vapen",
+        "snl-somalia"
+      ]
+    },
+    {
+      "id": "somalia-9",
+      "title": "Fem språk, én forfatter",
+      "text": "Forfatteren Nuruddin Farah fra Somalia kan somali, arabisk, italiensk, fransk og engelsk. Bøkene skriver han på engelsk, som er fjerdespråket hans.",
+      "sources": [
+        "snl-nuruddin-farah"
+      ]
+    },
+    {
+      "id": "somalia-10",
+      "title": "Storby i middelalderen",
+      "text": "Den reisende Ibn Battuta kom til Mogadishu i 1331. Han fortalte om en stor og rik by. En moské fra 1269 står der fortsatt.",
+      "sources": [
+        "snl-mogadishu"
+      ]
+    },
+    {
+      "id": "somalia-11",
+      "title": "Gasellen med giraffhals",
+      "text": "Gerenuken i Somalia kalles også sjiraffgaselle. På de samme tørre slettene lever villesler, og lenger sør finnes flodhester og løver.",
+      "sources": [
+        "snl-dyreliv-i-somalia"
+      ]
+    },
+    {
+      "id": "somalia-12",
+      "title": "Apen egypterne dyrket",
+      "text": "I fjellene i Somalia lever hamadryasbavianen. Hannene har en sølvgrå kappe over skuldrene. I det gamle Egypt ble apen æret som en gud.",
+      "sources": [
+        "snl-hamadryasbavian"
+      ]
+    },
+    {
+      "id": "somalia-13",
+      "title": "Dyr på båt",
+      "text": "Somalia selger geiter, sauer og kameler til landene på Den arabiske halvøy. Levende dyr gir mer enn halvparten av inntektene fra eksport.",
+      "sources": [
+        "snl-somalia",
+        "snl-okonomi-og-naringsliv-i-somalia"
+      ]
+    },
+    {
+      "id": "somalia-14",
+      "title": "Penger fra slektninger",
+      "text": "Mange somaliere bor i andre land og sender penger hjem til familien. Pengene er viktige for hele økonomien i Somalia.",
+      "sources": [
+        "snl-somalia"
+      ]
+    },
+    {
+      "id": "somalia-15",
+      "title": "Slekt er alt",
+      "text": "Alle somaliere tilhører en klan. Det er en stor slekt der man regner seg tilbake gjennom farens familie. Klanen betyr mye for hvem man holder sammen med.",
+      "sources": [
+        "snl-somalia"
+      ]
+    },
+    {
+      "id": "somalia-16",
+      "title": "To kolonier ble ett land",
+      "text": "Nord i Somalia styrte britene, og i sør styrte Italia. I 1960 ble de to delene slått sammen til ett selvstendig land.",
+      "sources": [
+        "snl-somalia"
+      ]
+    },
+    {
+      "id": "somalia-17",
+      "title": "Nesten halvparten er barn",
+      "text": "I 2025 var 47 prosent av innbyggerne i Somalia under 15 år. Det er en av de høyeste andelene i verden.",
+      "sources": [
+        "vb-under-15"
+      ]
+    },
+    {
+      "id": "somalia-18",
+      "title": "Norge og Somalia",
+      "text": "I 2018 bodde det over 40 000 mennesker med somalisk bakgrunn i Norge. Nesten 14 000 av dem var født her.",
+      "sources": [
+        "snl-somalia"
+      ]
+    },
+    {
+      "id": "somalia-19",
+      "title": "Krig i mange år",
+      "text": "Diktatoren Siad Barre ble jaget i 1991, og staten falt sammen. Det fulgte mange år med borgerkrig. I 2012 fikk landet ny regjering og ny grunnlov.",
+      "sources": [
+        "snl-somalia"
+      ]
+    },
+    {
+      "id": "somalia-20",
+      "title": "Fra frost til 45 grader",
+      "text": "Nord i Somalia kan det bli 45 grader om sommeren, men frost inne i landet i januar. Lengst sør går ekvator gjennom landet.",
+      "sources": [
+        "snl-somalia"
+      ]
+    }
+  ]
+}

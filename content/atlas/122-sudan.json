@@ -1,0 +1,220 @@
+{
+  "id": "sudan",
+  "order": 122,
+  "name": "Sudan",
+  "label": "Land i Nordøst-Afrika",
+  "place": "sudan",
+  "status": "draft",
+  "accent": "#ffc46b",
+  "background": "#07121c",
+  "properties": [
+    {
+      "label": "Hovedstad",
+      "value": "Khartoum",
+      "sources": [
+        "snl-khartoum"
+      ]
+    },
+    {
+      "label": "Innbyggere (2025)",
+      "value": "51,7 millioner",
+      "sources": [
+        "vb-folketall"
+      ]
+    },
+    {
+      "label": "Areal",
+      "value": "1 878 000 km²",
+      "sources": [
+        "vb-areal"
+      ]
+    },
+    {
+      "label": "Høyeste punkt",
+      "value": "Deriba, 3042 m",
+      "sources": [
+        "snl-sudan"
+      ]
+    },
+    {
+      "label": "Mest eksport (2018)",
+      "value": "Gull",
+      "sources": [
+        "wits-sud"
+      ]
+    }
+  ],
+  "image": {
+    "file": "atlas-sudan.webp",
+    "caption": "De stiplede linjene viser områder som to land krever, som Abyei i sør.",
+    "credit": "atlas-kart-terreng"
+  },
+  "facts": [
+    {
+      "id": "sudan-1",
+      "title": "Flere pyramider enn Giza",
+      "text": "Ved den gamle byen Meroë i Sudan står over 90 pyramider på tre gravplasser. Ikke noe annet sted i verden er det så mange samlet.",
+      "sources": [
+        "snl-mero"
+      ]
+    },
+    {
+      "id": "sudan-2",
+      "title": "Faraoene fra sør",
+      "text": "I riket Kusj, i dagens Sudan, bodde det et mektig folk. For rundt 2700 år siden erobret de Egypt, og kongene deres ble faraoer der.",
+      "sources": [
+        "snl-kusj"
+      ]
+    },
+    {
+      "id": "sudan-3",
+      "title": "Der Nilen blir til Nilen",
+      "text": "I Khartoum møtes to store elver. Den hvite Nilen kommer fra Uganda og Sør-Sudan, og Den blå Nilen kommer fra Etiopia.",
+      "sources": [
+        "snl-khartoum",
+        "snl-hvitnilen",
+        "snl-den-bla-nilen"
+      ]
+    },
+    {
+      "id": "sudan-4",
+      "title": "Bokstaver fra Meroë",
+      "text": "Folket i Kusj brukte først egyptiske hieroglyfer. Så laget de sin egen skrift, meroitisk, som hadde et alfabet på bare 23 bokstaver.",
+      "sources": [
+        "snl-kusj"
+      ]
+    },
+    {
+      "id": "sudan-5",
+      "title": "Badeanlegg i ørkenen",
+      "text": "Kongene i Meroë hadde et eget badeanlegg bygd etter gresk og romersk modell. Byen hadde også palasser, templer og en solid bymur.",
+      "sources": [
+        "snl-mero"
+      ]
+    },
+    {
+      "id": "sudan-6",
+      "title": "Jern i haugevis",
+      "text": "Rundt ruinene av Meroë ligger det store hauger med slagg. Det er avfall fra jernverk og viser at byen laget svært mye jern i gamle dager.",
+      "sources": [
+        "snl-mero"
+      ]
+    },
+    {
+      "id": "sudan-7",
+      "title": "En gang størst i Afrika",
+      "text": "Sudan var det største landet i Afrika helt til Sør-Sudan ble et eget land i 2011. Nå er det nummer tre. Likevel er det nesten seks ganger så stort som Fastlands-Norge.",
+      "sources": [
+        "snl-sudan",
+        "vb-areal",
+        "kartverket-areal"
+      ],
+      "note": "1878000/323807 = 5,8"
+    },
+    {
+      "id": "sudan-8",
+      "title": "Limet i treet",
+      "text": "Saften fra et akasietre i Sudan blir til gummi arabicum. Det brukes blant annet i lim. Rundt 80 prosent av alt som finnes i verden, er i Sudan.",
+      "sources": [
+        "snl-okonomi-og-naringsliv-i-sudan",
+        "snl-gummi-arabicum"
+      ]
+    },
+    {
+      "id": "sudan-9",
+      "title": "Fuglen i våpenet",
+      "text": "Riksmerket til Sudan viser en sekretærfugl med utspilte vinger. Det er en haukefugl som lever i åpent landskap. Mottoet er «Seieren er vår».",
+      "sources": [
+        "snl-sudans-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "sudan-10",
+      "title": "Nytt flagg etter kuppet",
+      "text": "Det første flagget til Sudan var blått, gult og grønt. Etter et militærkupp i 1969 fikk landet et nytt i rødt, hvitt, svart og grønt.",
+      "sources": [
+        "snl-sudans-flagg-og-vapen"
+      ]
+    },
+    {
+      "id": "sudan-11",
+      "title": "Marked for kameler",
+      "text": "Omdurman ligger på den andre siden av Nilen for Khartoum. I byen er det et stort marked, og like utenfor er det et eget marked for kameler.",
+      "sources": [
+        "snl-omdurman"
+      ]
+    },
+    {
+      "id": "sudan-12",
+      "title": "Måtte flytte for demningen",
+      "text": "På 1960-tallet la Nassersjøen store deler av Nubia under vann. Mange nubiere i Sudan måtte flytte mer enn 900 kilometer fra hjemstedet sitt.",
+      "sources": [
+        "snl-nubia"
+      ]
+    },
+    {
+      "id": "sudan-13",
+      "title": "Hundrevis av kratere",
+      "text": "Midt i Sudan ligger Bayudaørkenen. Der er det et vulkanområde med flere hundre kratere. Også det høyeste punktet i landet er kanten av en gammel vulkan.",
+      "sources": [
+        "snl-sudan"
+      ]
+    },
+    {
+      "id": "sudan-14",
+      "title": "Kongeriket Darfur",
+      "text": "Darfur betyr «landet til furfolket». Fra 1100-tallet var det et eget kongedømme. I 2003 begynte det en krig der, og millioner måtte flykte.",
+      "sources": [
+        "snl-darfur"
+      ]
+    },
+    {
+      "id": "sudan-15",
+      "title": "Krig i hovedstaden",
+      "text": "I april 2023 begynte to militære styrker å kjempe om makten i Khartoum. Krigen spredte seg til hele landet, og i oktober gikk 19 millioner barn ikke på skole.",
+      "sources": [
+        "snl-sudan"
+      ]
+    },
+    {
+      "id": "sudan-16",
+      "title": "Jaget av folket",
+      "text": "Omar al-Bashir styrte Sudan i 30 år. I 2019 ble han avsatt etter store demonstrasjoner. To år senere tok militæret makten.",
+      "sources": [
+        "snl-sudan"
+      ]
+    },
+    {
+      "id": "sudan-17",
+      "title": "Tusen år med kirker",
+      "text": "De fleste i Sudan er muslimer i dag. Men på slutten av 500-tallet ble nord i landet kristent, og det varte i rundt tusen år.",
+      "sources": [
+        "snl-sudan"
+      ]
+    },
+    {
+      "id": "sudan-18",
+      "title": "Med i det første mesterskapet",
+      "text": "I 1957 ble det første afrikamesterskapet i fotball spilt. Bare tre lag var med: Sudan, Egypt og Etiopia. Egypt vant finalen mot Etiopia 4–0.",
+      "sources": [
+        "snl-afrikansk-fotball"
+      ]
+    },
+    {
+      "id": "sudan-19",
+      "title": "Trekkfugler fra Europa",
+      "text": "Det er sett mer enn 1000 fuglearter i Sudan. Noen av dem er trekkfugler som kommer fra Europa og Asia. Glenter og gribber er vanlige.",
+      "sources": [
+        "snl-dyreliv-i-sudan"
+      ]
+    },
+    {
+      "id": "sudan-20",
+      "title": "Musikk til bryllupet",
+      "text": "Sang, dans og trommer hører til i bryllup i Sudan. Musikerne spiller også tanbura, en lyre, og rango, som ligner på en xylofon.",
+      "sources": [
+        "snl-musikk-i-sudan"
+      ]
+    }
+  ]
+}
